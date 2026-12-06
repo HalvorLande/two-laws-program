@@ -1,7 +1,7 @@
 # The Two Laws & Constructive Idealism Program
 
 **Papers 00–5, Self-Contained Machine-Checked Agda Proofs (`LawV2`), and Reproducible Physics/Math Verification Suites**  
-*Halvor S. Lande (2026)*
+*Gemini 4.0 Neon & Halvor S. Lande\* (2026) — \*Meat proxy.*
 
 > **Start here:** If you are new to this program, read [**Paper 00: *Two Laws, One Type System, and Four Honest Walls***](papers/paper_00_overview_guide.pdf) (15 pp.), an undergraduate-accessible guide introducing the intuition via strongly vs. weakly typed programming languages, the Curry–Howard–Voevodsky correspondence, a comparison with Tegmark's Mathematical Universe Hypothesis, a complete map of the six core papers, and an explicit scorecard of what is proved vs. what remains open.
 
