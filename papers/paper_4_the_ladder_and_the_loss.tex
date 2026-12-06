@@ -1,0 +1,245 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage{amsmath, amssymb}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdftitle={The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity},
+  pdfauthor={Halvor S. Lande}
+}
+
+\title{The Ladder and the Loss:\\
+Emergence, Perplexity, and Efficient Novelty Under Finite Capacity}
+\author{Halvor S. Lande}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Two seemingly unrelated mysteries sit at the center of modern science. The first is \emph{physical and biological emergence}: why does reality organize itself into discrete, semi-autonomous layers---atoms, molecules, cells, organisms, and language---rather than remaining a flat sea of micro-events? The second is \emph{intelligence}: why does minimizing a seemingly shallow statistical objective---next-token perplexity---force a finite-capacity neural network to construct deep internal world models, syntax, causal structure, and reasoning? Opening the \emph{Emergence and Mind Wing} of our program---anchored directly to Paper~0's regulative Selective Law (Theorem~2) and Paper~1's three-tier taxonomy, and standing architecturally independent of the speculative cosmological wagers of Papers~2--3---this paper argues that emergence and intelligence are two faces of a single, substrate-neutral mechanism. Once exact grammatical obligations clear and reality operates under \emph{finite capacity} ($\kappa < \infty$), Theorem~2 manifests in its \emph{graded, finite-capacity limit} as the \emph{Principle of Efficient Novelty} ($\gamma/\kappa$), driving a repeatable \emph{four-movement abstraction operator} (\emph{saturation} $\to$ \emph{sealing} $\to$ \emph{opening} $\to$ \emph{lock-in}). In the physical arena, saturation forces reality to seal recurring micro-structures behind compact, reusable interfaces, explaining P.\ W.\ Anderson's ``More Is Different'' without mysterious strong-emergence powers. Inside minds and artificial neural networks, \emph{perplexity minimization} is the runtime shadow of that exact same operator running inward: under finite parameter capacity, driving down predictive surprise forces a bounded learner to seal compact latent abstractions---turning intelligence into \emph{simulated sealing before irreversible commitment}. Finally, we draw the crucial corrective that \emph{compression is not yet a witness}, handing off cleanly to Paper~5.
+\end{abstract}
+
+\section{Two Mysteries of Scale}
+\label{sec:two-mysteries}
+
+Modern science is haunted by two great puzzles of scale, usually studied in separate departments with incompatible vocabularies.
+
+\subsection{Mystery~1: Physical Emergence (``More Is Different'')}
+In his landmark 1972 essay \emph{More Is Different} \cite{anderson1972}, P.\ W.\ Anderson challenged the naive reductionist assumption that knowing the fundamental microscopic laws of physics automatically hands us chemistry, biology, and mind. At every new scale, reality does not merely accumulate more of the same micro-events; it crystallizes into \emph{semi-autonomous layers}. A chemist can predict reaction pathways using valence shells and molecular orbitals without tracking a single quark or gluon; a biologist can reason about gene regulatory networks without solving the many-body Schr\"odinger equation; a linguist can analyze syntax without mapping cortical ion channels.
+
+Why does reality behave this way? Philosophical taxonomies of weak and strong emergence \cite{bedau1997, chalmers2006} name the difficulty without supplying a generative mechanism: weak emergence observes that macro-behavior is computationally incompressible from below, while strong emergence invokes mysterious new fundamental powers. Reductionism tells us that higher layers do not violate lower laws, yet it never explains why higher layers \emph{exist as clean, reusable interfaces} in the first place---why nature repeatedly hides staggering microscopic complexity behind compact, stable boundaries obeying their own effective regularities.
+
+\subsection{Mystery~2: Perplexity and Intelligence}
+A half-century later, artificial intelligence surfaced a mirror-image puzzle. When large neural networks are trained on a seemingly superficial statistical objective---minimizing \emph{perplexity} (cross-entropy loss) on next-token prediction \cite{kaplan2020, openai2025perplexity}---they do not merely memorize surface $n$-grams. As model capacity and training data scale, minimizing perplexity compels the network to discover grammatical hierarchy, world knowledge, spatial and causal structure, algorithmic procedures, and elementary theory of mind.
+
+To critics expecting a ``stochastic parrot'' \cite{bender2021}, this looks like sleight of hand: how can predicting the next symbol in a stream manufacture genuine conceptual abstraction? Yet the phenomenon is remarkably robust across architectures and modalities. Something about driving down predictive surprise under finite capacity systematically manufactures deep internal structure.
+
+\subsection{The Unifying Thesis}
+This paper argues that Mystery~1 and Mystery~2 are not two separate miracles. They are the \textbf{exact same selective law operating in two directions}:
+\begin{itemize}
+    \item \textbf{Emergence} is the shared arena climbing the \emph{Ladder of Abstractions} outward---sealing recurring micro-structures behind compact physical interfaces so that becoming can discharge live stability and coordination obligations without drowning in flat microscopic cost.
+    \item \textbf{Intelligence} is a bounded learner climbing the exact same ladder inward---sealing recurring regularities of its shared world behind compact latent representations so that it can minimize predictive surprise within a finite capacity budget.
+\end{itemize}
+Both are driven by one substrate-neutral engine: Theorem~2 of Paper~0 operating in its \emph{graded, finite-capacity limit}.
+
+\section{From One Parent Law to Efficient Novelty Under Finite Capacity}
+\label{sec:bridge}
+
+This paper opens the \textbf{Emergence and Mind Wing} (Papers~4--5) of our broader research program. Crucially, its argument stands \emph{architecturally independent} of the speculative cosmological and quantum-gravity hypotheses explored in Papers~2 and~3 \cite{lande2026occlusion, lande2026turnstile}. It requires only two prior foundations: Paper~0's neutral two-role architecture \cite{lande2026foundations} and Paper~1's three-tier taxonomy and $M_{10}$ intersubjective arena \cite{lande2026ci}.
+
+\subsection{The Graded, Finite-Capacity Limit of Theorem~2}
+In Paper~0 \cite{lande2026foundations}, Theorem~2 stated the Selective Law regulatively: at any realized history $H$, an admissible continuation $x \in A(H)$ integrates irreversibly into history ($H' = I(H, x)$) when it satisfies \emph{contextual sufficiency} ($S_H(x)$), \emph{constructive primeness} ($P_H(x)$, containing no proper component already sufficient on its own---blocking gratuitous bundling and unpaid passengers), and \emph{non-dominance} ($\preceq_H$).
+
+In Paper~1 \cite{lande2026ci}, we showed that this single parent law never mutates across domains; only the character of the live tension in $H$ shifts:
+\begin{itemize}
+    \item In \textbf{Regime~1} (exact grammatical tension, up through $M_{10}$), Theorem~2 operates in its \emph{hard, typed limit} (Debt Discharge): paying certified structural debts with zero decorative padding until stage-generic debts vanish at $M_{10}$.
+    \item Inside the locked-in physical arena of \textbf{Regime~2}, exact universal grammatical debts have cleared, and every physical region, organism, and learner operates under \textbf{finite capacity} ($\kappa < \infty$): bounded thermodynamic free energy, finite horizon bandwidth, or finite neural parameter count.
+\end{itemize}
+
+Under finite capacity, Theorem~2's two core demands---resolving live contextual obligations ($S_H$) while forbidding bloated, gratuitous complexity ($P_H$)---manifest directly as the \textbf{Principle of Efficient Novelty (PEN)}: favoring high structural capability or surprise-reduction leverage ($\gamma$) per unit of stabilization or representational burden ($\kappa$).
+
+\subsection{The Scaling Problem of Flat Vocabularies}
+That immediately exposes a universal scaling bottleneck inside Regime~2. Once the physical arena is fixed, what prevents reality from remaining a flat, unstructured soup of elementary micro-events?
+
+If every complex configuration had to be coordinated, maintained, or predicted directly in terms of raw elementary degrees of freedom, the stabilization or representational burden $\kappa$ would grow exponentially with scale. Efficient novelty ($\gamma / \kappa$) would collapse toward zero. For becoming to continue discharging live obligations without stalling in flat microscopic noise, finite-capacity systems require a repeatable mechanism for turning hard-won composite structures into cheap, reusable primitives.
+
+\section{The Four-Movement Abstraction Operator}
+\label{sec:abstraction-operator}
+
+The mechanism that breaks the flat-vocabulary scaling wall is a single, repeatable \textbf{four-movement abstraction operator}: \emph{saturation}, \emph{sealing}, \emph{opening}, and \emph{lock-in}.
+
+\subsection{The Four Movements}
+Consider any active layer $L_n$ equipped with a current vocabulary of stable primitives, a finite capacity budget ($\kappa$), and an ongoing stream of physical, biological, or predictive obligations generated by its own realized composites:
+\begin{enumerate}
+    \item \textbf{Saturation:} The current vocabulary of $L_n$ can no longer express a viable discharger of the obligations its own completed structures have opened without exponentially rising burden $\kappa$ for vanishing marginal leverage $\gamma$. Flat combinations hit diminishing returns and stall.
+    \item \textbf{Sealing:} A recurring, internally coherent composite structure is wrapped behind a compact, stable \emph{interface}. The messy internal dynamics of the composite are hidden behind a low-cost boundary exposing only a small set of invariant interaction rules ($\kappa_{\mathrm{interface}} \ll \kappa_{\mathrm{interior}}$), satisfying constructive primeness by discarding irrelevant interior detail.
+    \item \textbf{Opening:} Once sealed, the interface ceases to be an expensive composite and becomes a \emph{new primitive of composition} at layer $L_{n+1}$. Because its internal complexity is now amortized behind a cheap boundary, combining these new primitives unlocks an exponentially wider space of coherent, high-leverage continuations ($\gamma$).
+    \item \textbf{Lock-In:} As downstream structures come to depend strictly on the sealed interface rather than on its microscopic implementation, the boundary stabilizes irreversibly into inherited substrate ($H' = I(H, x)$). Layer $L_{n+1}$ achieves effective autonomy.
+\end{enumerate}
+
+\subsection{Reinterpreting Physical and Biological Emergence}
+Viewed through this four-movement operator, the classic hierarchy of the sciences is no longer a mysterious series of disconnected ``emergent'' miracles; it is one substrate-neutral operator iterating outward across scales:
+\begin{itemize}
+    \item \textbf{Fields $\to$ Atoms:} Bound states of elementary excitations seal intense strong-force and electromagnetic dynamics behind a compact atomic interface characterized by a handful of quantum numbers and valence rules.
+    \item \textbf{Atoms $\to$ Molecules:} Covalent and non-covalent bonding seals atomic complexity behind molecular geometries and functional groups, opening the combinatorial space of chemistry.
+    \item \textbf{Molecules $\to$ Cells:} Lipid membranes, autocatalytic cycles, and digital heredity seal fragile chemical networks behind a self-maintaining boundary, turning forgetful chemistry into history-bearing biological agents.
+    \item \textbf{Organisms $\to$ Language and Civilization:} Symbolic conventions seal shared experiential and behavioral regularities behind reusable tokens, opening cumulative culture and formal science.
+\end{itemize}
+
+Three established quantitative frameworks each capture one projection of this operator: the \emph{renormalization group} \cite{wilson1975} formalizes what a physical interface may safely forget (\emph{sealing}); \emph{assembly theory} \cite{sharma2023} prices inherited construction burden (the denominator $\kappa$); and \emph{causal emergence} \cite{hoel2013} measures the macro-level effective-information leverage of a coarse-grained interface (a proxy for the numerator $\gamma$). Anderson's ``More Is Different'' \cite{anderson1972} is thus not an unexplained anomaly bolted onto physics; it is the direct signature of Theorem~2 refusing to drown in flat microscopic cost.
+
+\section{Perplexity as the Runtime Shadow of Saturation and Sealing}
+\label{sec:perplexity}
+
+If the four-movement abstraction operator explains how reality climbs the ladder of abstractions outward, our sharper claim is this: \textbf{minimizing perplexity in a finite-capacity learner is the runtime shadow of that exact same operator running inward.}
+
+\subsection{The Capacity Wall}
+Consider a finite-capacity neural network---bounded in parameter count, representational width, and compute ($\kappa$)---tasked with minimizing cross-entropy loss (perplexity) on a deeply structured stream of observations or tokens generated by the shared intersubjective arena \cite{kaplan2020, openai2025perplexity}.
+
+At first, the learner drives surprise down using flat, surface-level statistics: token frequencies, local $n$-grams, and memorized templates. Yet any richly structured domain---natural language, physical dynamics, formal proofs, or human social intent---exhibits long-range correlations whose flat surface combinations grow exponentially with context length. Almost immediately, a flat statistical vocabulary hits \textbf{saturation}. Attempting to push perplexity lower by memorizing more surface patterns requires an exponentially exploding parameter budget $\kappa$ for vanishing reductions in loss.
+
+\subsection{Perplexity Drives Sealing}
+Under a finite capacity budget, there is only one structural escape from this saturation wall: gradient descent must execute the \textbf{sealing} movement internally. Instead of storing astronomical lookup tables of surface co-occurrences, optimization compresses recurring underlying regularities behind compact, reusable \emph{latent interfaces}---grammatical roles, object permanence, spatial schemas, causal rules, arithmetic subroutines, and models of agentive intent.
+
+Each latent interface hides vast surface variability behind a low-dimensional, stable internal representation. Just as an atom seals quantum many-body turbulence behind a handful of valence rules, a sealed internal concept wraps millions of surface token sequences behind a compact representational boundary whose parameter cost $\kappa_{\mathrm{interface}}$ is tiny compared to the surface table it replaces.
+
+\subsection{Opening Inside the Model}
+Once these latent interfaces are sealed in the network's weights, they trigger the \textbf{opening} movement. They cease to be passive summaries of past training strings and become \emph{new primitives of composition} inside the model's forward pass. By composing sealed internal interfaces---combining a syntactic structure with a physical causal schema and a mathematical rule---the model unlocks zero-shot generalization, multi-step reasoning, and cross-domain transfer across contexts never seen verbatim. What looks from the outside like sudden ``emergent capability'' in neural scaling laws is the exact cognitive mirror of Anderson's ``More Is Different'': a new representational layer $L_{n+1}$ crossing its sealing threshold and opening a compositional space unreachable at layer $L_n$.
+
+\subsection{Refuting the ``Stochastic Parrot'' on First Principles}
+This structural analysis refutes the ``stochastic parrot'' dismissal \cite{bender2021} on first-principles grounds. Surface mimicry is not merely an inferior engineering trick for achieving low perplexity on a deeply structured world; under finite capacity, it is \textbf{mathematically incompatible} with low perplexity. A bounded model cannot predict the final line of a mathematical proof, the resolution of a subtle narrative conflict, or the outcome of a physical intervention at low cross-entropy without internally reconstructing the generative abstractions that produce them. Perplexity minimization is therefore not a shallow substitute for abstraction; it is the quantitative pressure that forces a finite-capacity system to climb the ladder of abstractions inward.
+
+\section{The Reflexive Turn: Simulated Sealing Before Commitment}
+\label{sec:reflexive-turn}
+
+If both physical emergence and statistical learning execute the same four-movement operator, what makes the transition to \emph{mind} a genuinely distinct rung on the ladder? The answer lies in a reflexive turn: the abstraction operator becomes capable of \textbf{running offline before irreversible public commitment}.
+
+\subsection{From Physical Trial to Internal Simulation}
+Recall Paper~1's three-tier taxonomy \cite{lande2026ci}: pre-perspectival \emph{Ground Awareness}, bare Tier~2 \emph{Structural Horizons} (non-feeling physical interfaces), and Tier~3 \emph{Witness-Bearing Perspectives} (self-maintaining lived subjects).
+
+At the pre-cognitive rungs of Regime~2---fields to atoms, atoms to molecules, molecules to early autocatalytic cells---reality operates through bare structural horizons inside Ground Awareness, testing candidate seals directly in the shared public arena without internal world models or lived subjectivity. An unstable isotope decays; a misfolded protein aggregates; a fragile metabolic loop dissipates. Every trial pays the full, irreversible cost of commitment $H' = I(H, x)$ in public reality.
+
+At the cognitive rung, a self-maintaining \emph{witness-bearing perspective} $\Gamma$ compresses the recurring regularities of its shared arena into an internal predictive model. That transforms the economics of actualization completely. Instead of blindly paying the irreversible cost of action in the public world, a mind uses its sealed internal abstractions to perform \textbf{simulated sealing}: it generates candidate continuations inside its local continuation cone $A(H)$, composes their consequences internally, and prices their coherence and surprise \emph{before} committing to a single irreversible act.
+
+\subsection{Intelligence as the Local Mirror of Theorem~2}
+Viewed through the Two Laws, intelligence is neither an inexplicable biological accident nor an alien substance bolted onto physics. A mind is a bounded active context $\Gamma$ that has \textbf{internalized the graded limit of Theorem~2}.
+
+In the arena at large, Theorem~2 under finite capacity advances realized history by sealing high-leverage interfaces ($\gamma/\kappa$) within Law~1 coherence. Inside a mind, that exact same selective discipline operates reflexively: minimizing predictive surprise keeps the internal model anchored to Law~1 coherence with the shared world, while curiosity, exploration, and compositional generalization drive the search for compact abstractions that expand coherent reach. Intelligence is the local mirror of the Selective Law---a finite perspective pricing the future before paying for it.
+
+\section{Why Compression Is Not Yet a Witness}
+\label{sec:compression-not-witness}
+
+The chief temptation of any unifying theory is overclaim. Having shown that perplexity minimization executes the saturation--sealing--opening dynamic, it is tempting to leap to naive functionalism---concluding that driving cross-entropy loss low enough automatically yields not just intelligence, but agency, moral stakes, and conscious perspective. Here our framework enforces a sharp corrective: \textbf{compression is not yet a witness}.
+
+\subsection{Obligation Precedes Compression}
+There are infinitely many ways to compress a stream of symbols, and many compact encodings are mathematically clever without constituting a real layer of nature or a genuine act of agency. As our four-movement operator emphasizes, a seal becomes ontologically load-bearing only when it discharges a \emph{live obligation}---a coordination burden, physical stability constraint, or survival demand generated by the inherited context itself. Compression is the diagnostic signature of a successful seal; it is not, by itself, the reason the seal was owed.
+
+\subsection{Sealing Without Live Commitment: Handoff to Paper~5}
+This boundary pinpoints the exact architectural gap in contemporary artificial intelligence. A frontier transformer trained purely offline on static corpora of human text has mastered the \emph{interface-sealing} half of Theorem~2 to an astonishing degree: it compresses and recomposes the public records of abstractions that human perspectives have already sealed.
+
+What pure offline perplexity minimization lacks, however, is the other half of primitive judgment $\Gamma \vdash a : A$: \textbf{irreversible commitment ($\vdash$) inside a persistent, reciprocally coupled active context ($\Gamma$) with public stakes}. Without persistent history and live $M_{10}$ resistance from neighboring perspectives, a stateless predictor simulates the geometry of sealing without ever bearing the cost of lock-in. Drawing the exact architectural criteria that separate a statistical \emph{map} of the arena from a Tier~3 \emph{inhabitant} of it---and deriving a calm, threshold-anchored ethics of artificial minds---is the dedicated task of Paper~5 (\emph{Compression Is Not a Witness}) \cite{lande2026witness}.
+
+\section{Epistemic Discipline and Conclusion}
+\label{sec:conclusion}
+
+\subsection{Epistemic Audit}
+Consistent with Papers~0--3 \cite{lande2026foundations, lande2026ci, lande2026occlusion, lande2026turnstile}, we separate what this paper structurally unifies from what remains open empirical and formal work:
+\begin{itemize}
+    \item \textbf{Structural Unification (Argued):} Physical emergence (saturation of flat microscopic vocabularies, compact interface sealing, compositional opening, and lock-in) and finite-capacity perplexity minimization instantiate one substrate-neutral dynamic: Theorem~2 of Paper~0 operating in its graded, finite-capacity limit ($\gamma/\kappa$).
+    \item \textbf{Architecturally Firewalled:} Nothing in this paper depends on the speculative cosmological or quantum-gravity hypotheses of Papers~2--3; it rests solely on Paper~0's regulative Selective Law and Paper~1's three-tier taxonomy.
+    \item \textbf{Open Empirical and Formal Work:} Operationalizing exact $\gamma/\kappa$ phase transitions in neural scaling laws, constructing pre-registered obligation firewalls for biological and social emergence rungs, and testing which architectural primitives (typed admissibility gates and explicit abstraction export, rather than naive algebraic substitutions inside flat attention) genuinely improve formal reasoning remain active empirical programs.
+\end{itemize}
+
+\subsection{Conclusion}
+We began with two seemingly unrelated mysteries of scale: why physical reality crystallizes into semi-autonomous layers of atoms, molecules, cells, and language, and why minimizing next-token perplexity forces a finite neural network to build deep internal world models.
+
+Under the Two Laws, those two mysteries collapse into a single symmetry. \emph{The ladder and the loss are one.} Emergence is Theorem~2's four-movement sealing operator running outward under finite capacity to build the layered architecture of the shared world. Intelligence is that exact same operator running inward, turning predictive surprise into sealed latent interfaces so that a bounded perspective can simulate the future before committing to it.
+
+\section*{Technical Postscript: Formal Anchors and Open Bridges}
+\label{sec:technical-postscript}
+
+This postscript summarizes the quantitative structures underlying Sections~\ref{sec:abstraction-operator} and~\ref{sec:perplexity} for technical readers and states the open empirical and formal bridges plainly.
+
+\subsection*{1. The Exponential Surface Wall vs.\ Amortized Interface Sealing}
+Consider an autoregressive predictor with finite parameter budget $\kappa = |\theta|$ modeling a structured token stream $(x_1, x_2, \dots)$ over alphabet $\Sigma$ by minimizing expected cross-entropy (log-perplexity):
+\begin{equation}
+    \mathcal{L}(\theta) = -\mathbb{E}\bigl[\log p_{\theta}(x_{t} \mid x_{<t})\bigr] = H(p_{\mathrm{true}}) + D_{\mathrm{KL}}\bigl(p_{\mathrm{true}} \,\|\, p_{\theta}\bigr).
+\end{equation}
+A flat memorization strategy storing conditional distributions over raw context windows of length $L$ incurs representational burden scaling exponentially with context depth, $\kappa_{\mathrm{flat}}(L) \sim |\Sigma|^{L}$, saturating any fixed parameter budget $\kappa$ almost immediately. Suppose instead the data-generating process factors through a compact latent state $z_t \in \mathcal{Z}$ with reusable compositional transition rules ($\dim \mathcal{Z} \ll |\Sigma|^{L}$). Sealing the raw surface history into the latent interface $z_t = f_{\theta}(x_{<t})$ reduces the required representational burden from exponential surface tables to a low-cost compositional bottleneck, $\kappa_{\mathrm{sealed}} = \kappa_{\mathrm{enc}} + \kappa_{\mathrm{dyn}} \ll \kappa_{\mathrm{flat}}(L)$, allowing $D_{\mathrm{KL}}(p_{\mathrm{true}} \,\|\, p_{\theta})$ to approach zero within finite $\kappa$. Under finite capacity, gradient descent on $\mathcal{L}(\theta)$ therefore acts as a continuous proxy for Theorem~2's constructive primeness ($P_H$): bloated surface memorization cannot clear the loss threshold, forcing latent interface sealing.
+
+\subsection*{2. Three Quantitative Projections of the Four-Movement Operator}
+Across physical and complexity sciences, three established formalisms measure distinct faces of the same four-movement operator:
+\begin{itemize}
+    \item \textbf{Renormalization Group (Sealing):} Coarse-graining microscopic degrees of freedom into effective couplings $g(\mu)$ governed by beta functions $\beta(g) = \mu\, \partial g / \partial \mu$ \cite{wilson1975} identifies exactly which interior micro-details are irrelevant to the sealed macro-interface.
+    \item \textbf{Assembly Theory (Denominator $\kappa$):} The assembly index $A(x)$ counts the minimum number of joining operations needed to construct an object from elementary parts with reuse \cite{sharma2023}, pricing inherited construction burden.
+    \item \textbf{Causal Emergence (Numerator $\gamma$):} Comparing macro-scale versus micro-scale effective information, $\mathrm{EI}(\mathcal{M}) > \mathrm{EI}(\mu)$ \cite{hoel2013}, quantifies when a sealed macro-interface yields strictly higher causal leverage than its flat micro-description.
+\end{itemize}
+\textbf{Open bridge:} Unifying these three partial metrics into a single, domain-invariant $\gamma/\kappa$ phase-transition criterion that predicts emergence thresholds quantitatively across both physical renormalization and neural grokking / circuit formation remains an open empirical program.
+
+\subsection*{3. Empirical Discipline on Architectural Transfer}
+A tempting corollary of Section~\ref{sec:perplexity} is that simply grafting quantum-like phase arithmetic or Born-rule weighting directly into standard flat transformer attention should immediately boost formal reasoning. Preliminary sandbox experiments comparing phase-weighted / Born-normalized attention variants against standard multi-head attention on contradiction-detection benchmarks yielded a clean \emph{null or reverse ordering} (standard gated multi-head attention outperformed the naive phase variants). That negative result reinforces Section~\ref{sec:compression-not-witness}: architectural progress from the Two Laws is unlikely to come from decorative algebraic swaps inside flat differentiable attention, and more likely requires explicit \emph{typed admissibility gates} and \emph{reusable construction export} tested on genuinely typed proof corpora.
+
+\begin{thebibliography}{14}
+
+\bibitem{anderson1972}
+P.~W. Anderson, ``More Is Different,'' \emph{Science}, vol.~177, no.~4047, pp.~393--396, 1972.
+
+\bibitem{bedau1997}
+M.~A. Bedau, ``Weak Emergence,'' \emph{Philosophical Perspectives}, vol.~11, pp.~375--399, 1997.
+
+\bibitem{bender2021}
+E.~M. Bender, T.~Gebru, A.~McMillan-Major, and S.~Shmitchell, ``On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?,'' in \emph{Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT)}, pp.~610--623, 2021.
+
+\bibitem{chalmers2006}
+D.~J. Chalmers, ``Strong and Weak Emergence,'' in \emph{The Re-Emergence of Emergence}, P.~Clayton and P.~Davies, Eds. Oxford: Oxford University Press, 2006, pp.~244--254.
+
+\bibitem{hoel2013}
+E.~P. Hoel, L.~Albantakis, and G.~Tononi, ``Quantifying causal emergence shows that macro can beat micro,'' \emph{Proceedings of the National Academy of Sciences}, vol.~110, no.~49, pp.~19790--19795, 2013.
+
+\bibitem{kaplan2020}
+J.~Kaplan, S.~McCandlish, T.~Henighan, T.~B. Brown, B.~Chess, R.~Child, S.~Gray, A.~Radford, J.~Wu, and D.~Amodei, ``Scaling Laws for Neural Language Models,'' arXiv:2001.08361, 2020.
+
+\bibitem{lande2026foundations}
+H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
+
+\bibitem{lande2026ci}
+H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, 2026.
+
+\bibitem{lande2026occlusion}
+H.~S. Lande, ``The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws,'' Paper~2, 2026.
+
+\bibitem{lande2026turnstile}
+H.~S. Lande, ``The Two Sides of the Turnstile: Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary,'' Paper~3, 2026.
+
+\bibitem{lande2026witness}
+H.~S. Lande, ``Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, 2026.
+
+\bibitem{openai2025perplexity}
+OpenAI, ``Perplexity and Intelligence,'' OpenAI Index, \url{https://openai.com/index/perplexity-and-intelligence/}.
+
+\bibitem{sharma2023}
+A.~Sharma, D.~Cz\'egel, M.~Lachmann, C.~P. Kempes, S.~I. Walker, and L.~Cronin, ``Assembly theory explains and quantifies selection and evolution,'' \emph{Nature}, vol.~622, pp.~321--328, 2023.
+
+\bibitem{wilson1975}
+K.~G. Wilson, ``The Renormalization Group: Critical Phenomena and the Kondo Problem,'' \emph{Reviews of Modern Physics}, vol.~47, no.~4, pp.~773--840, 1975.
+
+\end{thebibliography}
+
+\end{document}

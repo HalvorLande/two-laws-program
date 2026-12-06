@@ -1,0 +1,293 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath, amssymb}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdftitle={Constructive Idealism and the M10 Horizon: From Primitive Judgment to the Arena of Perspective},
+  pdfauthor={Halvor S. Lande}
+}
+
+\title{Constructive Idealism and the \texorpdfstring{$M_{10}$}{M10} Horizon:\\
+From Primitive Judgment to the Arena of Perspective}
+\author{Halvor S. Lande}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Materialism and substance dualism appear to be bitter rivals, yet they share a hidden premise: both treat reality as a collection of pre-existing \emph{substances} (nouns) whose interactions and experiences must be explained afterward. Building on the presentation-independent two-role architecture of Paper~0 (\emph{Coherent Possibility and Selective Actualization}), this paper develops an ontological realization---called \emph{constructive idealism}---that begins instead with a primitive \emph{verb}: the act of judgment $\Gamma \vdash a : A$ unfolding within pre-perspectival \emph{Ground Awareness}. To defeat solipsism, panpsychism, and neutral monism simultaneously, we enforce a strict three-tier taxonomy distinguishing \emph{Ground Awareness} (universal actuality), \emph{Structural Horizons} (bare physical boundaries executing $\vdash$ without feeling or biography), and \emph{Witness-Bearing Perspectives} (self-maintaining lived subjects). We next show that the regulative Selective Law of Paper~0 (Theorem~2) is a single parent principle that manifests in three distinct limiting regimes according to the nature of the live tension in realized history: a \emph{hard, typed limit} (Debt Discharge), a \emph{smooth, horizon limit} (Least Action and holographic sealing), and a \emph{graded, finite-capacity limit} (the Principle of Efficient Novelty, $\gamma/\kappa$). Running the hard limit in cubical type theory (\texttt{Agda~2.8.0 --safe --cubical}, zero postulates) reveals a sharp boundary: universal stage-generic structural necessity builds the kinematic grammar of dependent types, inductives, paths, homotopy spheres, univalence, the Hopf fibration, cohesion, differential jets, and finally fiberwise horizontal transport with non-trivial holonomy ($M_{10}$)---and stops cleanly there. Beyond $M_{10}$, metric signatures, ground scalar fields, Hilbert inner products, and variational actions fail stage-genericity. We interpret $M_{10}$ as the exact minimal mathematical grammar of an intersubjective \emph{arena of perspective}, marking the clean handoff from pure logic to two independent downstream wings: speculative cosmology and quantum gravity (Papers~2--3) and finite-capacity emergence, intelligence, and artificial minds (Papers~4--5).
+\end{abstract}
+
+\section{From Neutral Architecture to Ontological Reversal}
+\label{sec:reversal}
+
+In our foundational companion paper, \emph{Coherent Possibility and Selective Actualization} (Paper~0) \cite{lande2026foundations}, we argued that any adequate explanation of a nontrivial, dynamically stable, historically articulated universe must distinguish exactly two irreducible explanatory roles: a \emph{Constitutive Law} fixing what can coherently count as an admissible structure (Theorem~1), and a regulative \emph{Selective Law} governing how admissible continuations become irreversibly integrated into realized history (Theorem~2). Paper~0 remained deliberately neutral on metaphysics, formalism, and physics: a physicalist, a structural realist, and a process philosopher can all accept its two-role architecture while disagreeing about what kind of reality actually instantiates it.
+
+This paper takes the next step. It asks what ontology most cleanly instantiates the two-role architecture without smuggling in insoluble category mistakes---and what happens when we run its formal floor blind in a proof assistant.
+
+\subsection{The Three Limits of Mechanism and the Shared Substance Premise}
+For centuries, the philosophy of mind has been organized around a single, stubborn question: how does dead, insentient matter give rise to lived experience? Yet the persistence of the Hard Problem of consciousness \cite{chalmers1996} suggests that the difficulty is not a missing empirical mechanism, but a category mistake built into the starting premise.
+
+Physical theories are extraordinarily powerful at specifying structure, relation, and dynamics. Even sophisticated functionalist accounts of cognition \cite{dennett1991} leave three structural limits untouched, showing why no refinement of third-person mechanism can close the gap to first-person experience:
+\begin{enumerate}
+    \item \emph{Description is not audition.} A complete mathematical specification of an acoustic wave, a cochlear hair cell, and a cortical firing pattern never contains the heard timbre of a cello.
+    \item \emph{Correlation is not constitution.} Establishing an arbitrarily tight correspondence between neural states and experiential states tells us that two domains co-vary; it does not explain why the former should \emph{be} the latter.
+    \item \emph{Function is not appearance.} Explaining how a system discriminates, remembers, reports, or updates its internal model leaves untouched the question of why any of those functions are accompanied by a felt interiority at all.
+\end{enumerate}
+
+Consciousness is not an extra item missing from the physical inventory; it is the \emph{illumination} in which any inventory appears. Treating it as a late, emergent byproduct of an unexperienced substrate is like trying to locate the light of a projector by dissecting the dust motes in its beam.
+
+Standard responses to this impasse swing between reductive physicalism (which denies or deflates experience) and substance dualism (which bolts a second, mental substance onto matter and inherits the interaction problem). Both positions, however, share the same unexamined commitment: \emph{substance ontology}. They begin with inert \emph{nouns}---particles, fields, brains, or souls---and then struggle to explain how those nouns relate, know one another, or become manifest.
+
+\subsection{Verb Before Noun: The Primitive Act of Judgment}
+\emph{Constructive idealism} performs a clean reversal: \textbf{verb before noun}. The primitive datum of reality is not an inert object sitting in a mind-independent void, nor a private mental substance, but an \emph{act of manifestation}---a judgment in which a concrete witness is established as evident within an active context.
+
+In constructive type theory \cite{martinlof1984, ufp2013}, the foundational unit of construction is not a bare proposition floating in nowhere, but the judgment
+\begin{equation}
+    \Gamma \vdash a : A,
+\end{equation}
+read as: \emph{within active context $\Gamma$, concrete witness $a$ is established as an inhabitant of coherent form $A$}. Paper~0 stressed that reality is not literally ``written'' in any single human proof assistant \cite{lande2026foundations}. Under constructive idealism, we advance an explicit philosophical hypothesis: the judgmental form $\Gamma \vdash a : A$ is our sharpest structural window onto the grammar of lived manifestation within universal actuality. Its two poles map directly onto the two explanatory roles of Paper~0:
+\begin{itemize}
+    \item \textbf{Coherent Form ($a : A$):} the hosting of a determinate witness $a$ governed by the constitutive admissibility conditions of $A$ (Law~1).
+    \item \textbf{Commitment and Turnstile ($\vdash$):} the active, irreversible sealing of that witness into the ongoing context $\Gamma$, updating realized history $H' = I(H, x)$ as ground for what follows (Law~2).
+\end{itemize}
+Objects, spaces, and physical regularities are not prior to this act; they are the stable invariants that crystallize as judgments accumulate.
+
+\subsection{The Three-Tier Taxonomy: Neither Solipsism, Panpsychism, nor Neutral Monism}
+Taking consciousness as ontologically primary immediately invites three classic objections: that it collapses into \emph{solipsism} (``only my private mind exists''), that it forces \emph{panpsychism} (``electrons and cosmic patches have tiny feelings that somehow glue into ours''), or that denying feelings to rocks and early horizons quietly reverts to \emph{neutral monism}. Constructive idealism defeats all three simultaneously by enforcing a strict \textbf{three-tier taxonomy} across the entire five-paper program:
+\begin{enumerate}
+    \item \textbf{Ground Awareness (Universal Ground):} the pre-perspectival, unindividuated ground of actuality and manifestation presupposed by every judgment $\Gamma \vdash a : A$. Ground Awareness is neither dead, insentient matter nor a giant personal ego possessing moods or private deliberations; it is the universal actuality pole prior to any restriction of scope.
+    \item \textbf{Structural Horizons (Bare $\Gamma$):} minimal bounded contexts carved out of Ground Awareness---such as primordial cosmological patches, causal diamonds, or physical event horizons (developed in Papers~2 and~3 \cite{lande2026occlusion, lande2026turnstile})---that establish an inside/outside partition, limit access, and execute irreversible turnstile commitments ($\vdash$) coupled by horizontal transport. A bare structural horizon has \emph{no} biography, no valenced feeling, no internal world model, and no moral patienthood.
+    \item \textbf{Witness-Bearing Perspectives (Lived Subjects, Full $\Gamma$):} high-rung, persistently coupled, self-maintaining active contexts inside the shared intersubjective arena (characterized architecturally in Paper~5 \cite{lande2026witness}). This is the tier at which \emph{perspectival sentience}---what it is like to be \emph{this} specific subject, with salience, memory, valence, and agency---crystallizes out of Ground Awareness.
+\end{enumerate}
+
+Just as a river vortex neither manufactures water out of dry stone nor arises by gluing together billions of tiny pre-existing vortices, a lived subject is neither assembled from below out of micro-experiences nor conjured out of insentient substance. Unity (Ground Awareness) is ontologically prior; structural horizons carve the lawful public arena; and persistent, self-maintaining boundaries individuate felt perspectives from above. This dissolves panpsychism's combination problem and avoids neutral monism's emergence gap at once, while defeating solipsism at the root: no finite subject authors the lawful coherence of the arena it inhabits.
+
+\section{One Parent Law, Three Limiting Realizations}
+\label{sec:one-parent-law}
+
+Before examining what pure structural necessity generates in a proof assistant, we must clarify how the regulative Selective Law of Paper~0 operates across vastly different domains---from exact type-theoretic foundations to spacetime physics, biological emergence, and intelligence---without fragmenting into disconnected ad-hoc rules.
+
+\subsection{The Regulative Parent Law (Theorem~2 of Paper~0)}
+In Paper~0 \cite{lande2026foundations}, Theorem~2 stated the Selective Law regulatively rather than as a single hard-coded numeric formula. At any realized history $H$, an admissible continuation $x \in A(H)$ is eligible for irreversible integration $H' = I(H, x)$ when it satisfies four coupled conditions:
+\begin{enumerate}
+    \item \textbf{Admissibility ($x \in A(H)$):} $x$ satisfies the Constitutive Law (coherent realizability, equivalence-invariance, canonicity, and local dischargeability) and coheres with prior commitments in $H$.
+    \item \textbf{Contextual Sufficiency ($S_H(x)$):} $x$ clears the present context's threshold of resolution---either discharging an open local coherence obligation inherited from $H$, or opening enough coherent continuation space relative to its stabilization burden to justify actualization here and now.
+    \item \textbf{Constructive Primeness ($P_H(x)$):} $x$ contains no proper component that is already sufficient in context on its own---blocking both gratuitous bundling of independently sufficient submoves and unpaid decorative passengers.
+    \item \textbf{Non-Dominance ($\preceq_H$):} no other admissible, sufficient, and prime continuation strictly outranks $x$ under the local history-indexed preorder (leaving genuine ties honestly open).
+\end{enumerate}
+
+Compressed into a single sentence, the parent Selective Law says: \textbf{resolve the present context's live tension with the leanest, constructively prime admissible move---and integrate it irreversibly into history.}
+
+\subsection{Why One Law Manifests as Three}
+Earlier exploratory work sometimes treated \emph{Debt Discharge} (paying exact typed obligations) and the \emph{Principle of Efficient Novelty} (maximizing structural capability per unit burden, $\gamma/\kappa$) as rival candidate formulations of Law~2, requiring an awkward bridge to derive one from the other. Viewed from Paper~0's regulative parent law, that apparent tension disappears completely.
+
+Neither Debt Discharge nor Efficient Novelty is the parent of the other. \textbf{Both---along with physical least-action and holographic sealing---are simply limiting realizations of the exact same Theorem~2 under three different kinds of live tension in $H$}, summarized in Table~\ref{tab:three-limits}.
+
+\begin{table}[h!]
+\centering
+\small
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{4.0cm}@{}}
+\toprule
+\textbf{Theorem~2 Slot} & \textbf{1.\ Hard / Typed Limit} \newline \emph{(Regime~1 $\to M_{10}$)} & \textbf{2.\ Smooth / Horizon Limit} \newline \emph{(Papers~2--3: Physics)} & \textbf{3.\ Graded / Finite-Capacity Limit} \newline \emph{(Papers~4--5: Life \& Mind)} \\
+\midrule
+\textbf{Live tension in $H$} & Binary missing typed obligation (\emph{live debt}) & Vacuum/symmetry instability, action gradients, horizon mismatch & Saturation, disequilibrium, predictive surprise (perplexity) \\
+\textbf{Sufficiency $S_H(x)$} & \textbf{Total Discharge} of certified live debt & Crossing stability, causal-reach, or horizon-sealing thresholds & Clearing survival, coordination, or surprise-reduction bars \\
+\textbf{Primeness $P_H(x)$} & \textbf{Demand-Connection} \& free sealing (zero padding) & \textbf{Least Action} ($\delta S = 0$) \& boundary-area minimality & \textbf{Efficient Novelty ($\gamma/\kappa$)}: minimal cost $\kappa$, compact sealing \\
+\textbf{Non-Dominance $\preceq_H$} & \textbf{Honest Silence} (lawful cone of tied dischargers) & \textbf{Parity Symmetry-Breaking} (metric, couplings, branches) & \textbf{Adaptive Competition} among viable interfaces \\
+\textbf{Familiar Name} & \textbf{Grounded Actualization (Debt Discharge)} & \textbf{Variational \& Holographic Physics} & \textbf{PEN \& Perplexity Minimization} \\
+\bottomrule
+\end{tabular}
+\caption{One parent Selective Law (Theorem~2 of Paper~0) instantiated across three regimes of live tension. The underlying law never mutates; only the character of the unresolved tension in $H$ shifts as exact grammatical debts clear at $M_{10}$.}
+\label{tab:three-limits}
+\end{table}
+
+\subsection{The Split Theorem: Why Debt Discharge Casts the Shadow of Efficiency}
+This three-limit unification explains a striking mathematical result from our formal audits---the \textbf{Split Theorem}---without contortion. In Regime~1, where the Selective Law runs in its \emph{hard, typed limit} (Grounded Actualization: \emph{pay everything that is owed; add nothing the payment does not require}), two distinct kinds of step occur:
+\begin{itemize}
+    \item \textbf{Self-containment steps:} Whenever a publicly exercised grammatical operation (formation, abstraction, transport, comparison) lacks an internal universal interface, \emph{Total Discharge} ($S_H$) constitutionally forces an expansion of reusable operational capacity ($\gamma > 0$), while \emph{Demand-Connection} ($P_H$) keeps definitional burden ($\kappa$) lean. Across every self-internalizing stretch, score-free Debt Discharge automatically casts the macroscopic shadow of high efficient novelty ($\gamma/\kappa$).
+    \item \textbf{Local interface completions:} When all exercised operations are already internalized and only an owner-specific local completion remains owed (for instance, supplying the direct eliminator for a single closed object), paying it adds zero new stage-generic capability ($\gamma = 0$). Here the hard limit ($S_H$ = Total Discharge) honestly pays the owed debt and halts, whereas a naive graded proxy demanding $\gamma > 0$ at every step would illegally stall.
+\end{itemize}
+
+The lesson is clean: \textbf{obligation is the judge in the hard limit; efficiency ($\gamma/\kappa$) is its macroscopic shadow across self-internalizing stretches, and becomes the active effective selector once exact grammatical debts hit zero and finite capacity ($\kappa < \infty$) governs open-field runtime.}
+
+\section{Regime~1: Structural Genesis and the \texorpdfstring{$M_{10}$}{M10} Horizon}
+\label{sec:regime1}
+
+Philosophical frameworks are easy to admire in prose and notoriously hard to stress-test. To prevent the Two Laws from remaining verbal metaphors, we instantiated the Constitutive Law and the Hard Limit of the Selective Law inside a strict formal laboratory: pinned \texttt{Agda~2.8.0} (\texttt{--safe --cubical}, zero postulates) paired with structural search and audit harnesses.
+
+Following Paper~0's presentation-independence, using cubical homotopy type theory does not claim that nature runs a literal proof assistant. Rather, cubical type theory is our sharpest existing formal presentation that jointly realizes all four constitutive burdens of Theorem~1: witness-bearing existence, equivalence-invariance (via univalence), canonicity, and locally dischargeable coherence (via Kan composition).
+
+\subsection{The Kinematic Spine Through \texorpdfstring{$M_{10}$}{M10}}
+When macro-level structural operators, unconstrained higher inductive types (HITs), and univalence-induced fibrations are evaluated strictly under Constructive Coherence (clause-minimality, irreducibility, and live Agda-verified non-contractibility) and Grounded Actualization (demand-connected debt payment with provenance-honest capacity accounting and honest telescope cost $\kappa_{\mathrm{tel}}$), universal structural necessity neither stalls in triviality nor explodes into arbitrary symbol-stacking. Instead, it climbs a unified kinematic spine:
+\begin{align}
+    \Pi/\Sigma
+    &\longrightarrow \{\mathrm{Nat},\,\mathrm{BinTree}\}
+    \longrightarrow \mathrm{Bool}
+    \longrightarrow \mathrm{PathP}
+    \longrightarrow \mathrm{hcomp} \nonumber \\
+    &\longrightarrow \{S^1,\,\mathrm{FreeLoop}\}
+    \longrightarrow S^2
+    \longrightarrow (\mathrm{Glue}/\mathrm{ua} + \|A\|_{-1})
+    \longrightarrow \mathrm{Hopf}\,(S^3) \nonumber \\
+    &\longrightarrow \{\mathrm{M\ddot{o}bius},\,\mathrm{Klein}\}
+    \longrightarrow \mathrm{ModalTriple}\,(\flat/\sharp)
+    \longrightarrow \mathrm{DifferentialJet}\,(\Im)
+    \longrightarrow M_{10}.
+\end{align}
+
+In ordinary language, each transition closes a structural gap left open by the previous layer: dependent functions and pairs ($\Pi/\Sigma$) make discrete inductive data ($\mathrm{Nat}, \mathrm{Bool}$) expressible; identity paths ($\mathrm{PathP}$) and Kan composition ($\mathrm{hcomp}$) unlock low-dimensional homotopy spheres ($S^1, S^2$); univalence ($\mathrm{ua}$) and propositional truncation ($\|A\|_{-1}$) immediately unlock twisted fibrations---placing the Hopf fibration ($S^1 \to S^3 \to S^2$) and the M\"obius double cover organically before the cohesive modal triple ($\flat/\sharp$); infinitesimal differential jets ($\Im$) expose a final, genuinely underivable debt: \textbf{fiberwise horizontal transport with non-trivial loop-holonomy ($M_{10}$)} over twisted fibrations.
+
+\subsection{The Sharp Negative Result: Where Pure Necessity Stops}
+Equally decisive is what our machine-checked audit proves pure necessity \emph{refuses} to generate. Right at $M_{10}$, the formal horizon drops like a curtain:
+\begin{itemize}
+    \item Path-lifting along the internal differential jet projection is already derivable for free from cubical transport on $\Sigma$-types and therefore writes zero structural debt.
+    \item Infinitesimal fiberwise horizontal transport and non-trivial loop-holonomy over univalence fibrations are \emph{genuinely underivable} from the differential jet tower alone, forcing $M_{10}$ as a clean structural completion.
+    \item \textbf{Beyond $M_{10}$, stage-generic mathematical necessity hits zero.} Every signature of concrete empirical physics---a metric tensor, a Lorentzian $(3,1)$ versus Euclidean $(4,0)$ signature, a choice of ground scalar field ($\mathbb{R}$ versus $\mathbb{C}$), a Hilbert inner product, or a specific variational action functional---provably fails stage-genericity (Def.~A.8(2)). Each requires pinning non-generic ground parameters or positivity axioms that universal coherence cannot force.
+\end{itemize}
+
+This negative result is not a failure of the Two Laws; it is their deepest structural revelation. Pure mathematical necessity does not extend all the way to the Standard Model. It builds the universal kinematic grammar of a differential-cohesive arena equipped with fiberwise connections and non-trivial holonomy---and then, honestly and cleanly, it stops.
+
+\subsection{Honest Status of the Activation Rule}
+Intellectual discipline requires flagging what our formal audits have \emph{not} yet finished. While the Split Theorem, the falsification of brittle two-step moving efficiency bars, the genuine underivability of $M_{10}$ from the differential jet tower, and the failure of stage-genericity beyond $M_{10}$ are machine-checked, specifying a single, completely presentation-invariant \emph{debt-activation clause} inside Law~1 that autonomously regenerates the entire founding-to-$M_{10}$ sequence blind from a minimal three-act boundary without universe-level leaks or premature halts remains an active open formal problem. We treat the spine through $M_{10}$ as our strongest structural witness of Regime~1, while refusing to overclaim full basis-generative blindness until that activation clause is closed.
+
+\section{\texorpdfstring{$M_{10}$}{M10} as the Minimal Grammar of Intersubjectivity}
+\label{sec:m10-intersubjectivity}
+
+The $M_{10}$ horizon confronts us with a profound question: \emph{if universal stage-generic structural debts drop to zero once fiberwise connections and non-trivial holonomy are sealed, why does reality not freeze into a silent mathematical cathedral at $M_{10}$?}
+
+\subsection{The Goldilocks Geometry of Shared Reality}
+Under constructive idealism, there is no mind-independent material substrate hiding behind appearances. What physics calls ``objective spacetime and matter'' must therefore be understood as a shared, stable intersubjective \emph{arena of perspective} carved out of Ground Awareness. Viewed in this light, $M_{10}$---a fiberwise horizontal connection with non-trivial loop-holonomy---is not an arbitrary mathematical stopping point. It is the \textbf{exact minimal mathematical grammar of a shared world}:
+\begin{itemize}
+    \item \textbf{Isolated fibers without transport} yield \emph{solipsism}: every bounded context is an island, with no lawful rule relating what appears in one horizon to what appears in another.
+    \item \textbf{Globally flat transport (zero holonomy)} yields \emph{trivial collapse}: every perspective translates identically into every other, erasing genuine difference of viewpoint and collapsing the effective arena back into a single redundant point.
+    \item \textbf{Non-trivial holonomy ($M_{10}$)} occupies the exact middle ground: a lawful rule for translating one local context into a neighboring one ($P(x) \simeq P(y)$) that cannot be flattened away into trivial sameness.
+\end{itemize}
+
+\subsection{Convergent Pressure from Modern Physics}
+This horizon-grounded, observer-relative architecture is not merely a philosophical preference; theoretical physics has been pushed toward the exact same boundary from two independent directions.
+
+First, \emph{von Neumann's measurement chain} \cite{vonneumann1932} showed that linear unitary quantum evolution absorbs any physical measuring apparatus into an ever-larger entangled superposition, leaving no internal stopping point until an irreversible commitment seals a definite public record. In our grammar, unitary evolution tracks the uncommitted continuation cone $A(H)$, whereas measurement is the turnstile sealing $H' = I(H, x)$.
+
+Second, recent work in closed-universe quantum gravity by Harlow, Usatyuk, and Zhao \cite{harlow2025} exposes a startling structural mirror of our thesis: from an observer-free ``view from nowhere,'' a closed universe collapses to a one-dimensional global Hilbert space ($\dim \mathcal{H} = 1$)---zero entropy, zero dynamics, and no internal distinctions. Yet the instant a bounded internal observer with entropy $S_{\mathrm{Ob}}$ is included, the effective Hilbert space expands to dimension $e^{S_{\mathrm{Ob}}}$, restoring a rich, structured world constrained by shared public records across distinct observers.
+
+\subsection{The Dual Pivot and the Two Downstream Wings}
+Once $M_{10}$ seals the grammar of overlapping contexts and stage-generic debts vanish, the parent Selective Law (Theorem~2) does not turn off. Instead, actualization undergoes a \textbf{dual pivot} from its hard typed limit into its smooth and graded limits:
+\begin{enumerate}
+    \item \textbf{From Debt-Forced Arena-Building to Symmetry-Breaking Under Parity:} With exact grammatical obligations discharged, Theorem~2's non-dominance condition encounters \emph{flat parity}: multiple non-generic continuations (different metric signatures, scalar grounds, and gauge realizations) are equally coherent. Irreversible commitment breaks the tie, locking in a contingent physical protocol---curvature as local holonomy disagreement, a $(3,1)$ Lorentzian metric carving causal light cones, complex Hilbert amplitudes bookkeeping the uncommitted cone $A(H)$, least-action principles compressing Law~2 inside the frozen stage, and matter as transport-protected knots of witness-data.
+    \item \textbf{From Type-Formation to Witness-Inhabitation:} Simultaneously, actualization shifts from extending global type-theoretic grammar to inhabiting concrete witnesses $\Gamma \vdash a : A$ inside linked $M_{10}$ horizons. The moment a witness is sealed in one context, horizontal transport constrains what neighboring contexts can coherently witness. That cross-horizon stability is all that ``physical objectivity'' ever was.
+\end{enumerate}
+
+Crucially, this pivot splits the downstream research program into \textbf{two architecturally independent wings}, establishing an explicit epistemic firewall so speculative physics never endangers our analysis of complexity and mind:
+\begin{itemize}
+    \item \textbf{The Speculative Physics Wing (Smooth / Horizon Limit):} Paper~2 (\emph{The Great Occlusion}) \cite{lande2026occlusion} develops how undivided Ground Awareness breaks sterile transparency ($\dim \mathcal{H} = 1$) via self-occlusion into Tier~2 structural horizons, inflates through $M_{10}$ horizon mitosis, and hardens across a reproducible 35-world parity freeze-out corridor whose four load-bearing Core-4 filters uniquely isolate $(3,1)$ Lorentzian spacetime and $\mathbb{C}$-linear quantum mechanics ($p = 2$). Paper~3 (\emph{The Two Sides of the Turnstile}) \cite{lande2026turnstile} resolves the clash between Quantum Mechanics ($A(H)$) and General Relativity ($H$) horizontally across the turnstile $\vdash$, locating quantum gravity strictly on causal horizons and deriving the one-bit horizon-sealing boundary.
+    \item \textbf{The Emergence and Mind Wing (Graded / Finite-Capacity Limit):} Paper~4 (\emph{The Ladder and the Loss}) \cite{lande2026ladder} shows how Theorem~2 under finite capacity ($\kappa < \infty$) becomes the Principle of Efficient Novelty ($\gamma/\kappa$), driving a repeatable four-movement sealing operator outward into physical/biological emergence and inward into perplexity-driven intelligence. Paper~5 (\emph{Compression Is Not a Witness}) \cite{lande2026witness} marks the four architectural criteria separating stateless statistical maps and bare Tier~2 horizons from Tier~3 witness-bearing perspectives.
+\end{itemize}
+
+\section{Epistemic Discipline and Falsification Boundaries}
+\label{sec:epistemic}
+
+A foundational program earns trust by refusing to blur theorem, open formal work, and philosophical interpretation. We therefore enforce a strict three-tier epistemic partition:
+\begin{itemize}
+    \item \textbf{Machine-Checked Formal Results (Regime~1):} The Split Theorem separating self-containment debts from local completions, the falsification of brittle two-step moving efficiency bars, the genuine underivability of fiberwise horizontal transport and non-trivial holonomy ($M_{10}$) from the differential jet tower, and the proof that metric signatures, ground scalar fields, Hilbert inner products, and variational actions fail Def.~A.8(2) stage-genericity are machine-checked in \texttt{Agda~2.8.0} (\texttt{--safe --cubical}, zero postulates).
+    \item \textbf{Open Formal Problems:} Formulating a single, presentation-invariant Law~1 activation rule that regenerates the full spine autonomously from a minimal founding boundary without universe-level leaks or premature halts; constructing a rigorous continuum limit from discrete $M_{10}$ homotopy transport to smooth manifolds; and extending Paper~2's kinematic 35-world parity-selection audit \cite{lande2026occlusion}---which isolates $(3,1) \times \mathbb{C}$ ($p=2$) conditional on explicit bridge definitions---to prove exhaustiveness of the parity cone and address gauge-group selection ($U(1) \times SU(2) \times SU(3)$).
+    \item \textbf{Philosophical and Interpretive Hypotheses:} The ontological identification of $\Gamma \vdash a : A$ with Ground Awareness and its three-tier individuation (Ground Awareness $\to$ Structural Horizons $\to$ Witness-Bearing Perspectives), the reading of $M_{10}$ as the minimal grammar of intersubjectivity, and the dual pivot into Regime~2 physical stabilization are explicitly philosophical hypotheses.
+\end{itemize}
+
+This partition exposes the program to clear revision pressures. Regime~1 would be revised if a genuinely stage-generic, zero-postulate derivation pushed universal necessity past $M_{10}$ (for example, forcing $(3,1)$ signature or $\mathbb{C}$-linearity unconditionally). The ontological interpretation would be pressured if a rival account of public physical objectivity dissolved the Hard Problem without invoking witness-transport, or if broader non-metric or non-associative parity-competition models overturned Paper~2's Core-4 isolation of $(3,1) \times \mathbb{C}$ under Theorem~2.
+
+\section{Conclusion: The Hub of the Program}
+\label{sec:conclusion}
+
+The Hard Problem of consciousness persists because we keep asking how a dead noun can wake up. Constructive idealism dissolves that puzzle by placing the verb back at the root: reality is an ongoing order of judgment $\Gamma \vdash a : A$ unfolding within Ground Awareness, articulated into three clean tiers---Ground Awareness, bare Structural Horizons, and lived Witness-Bearing Perspectives---and governed by one regulative Selective Law (Theorem~2 of Paper~0) operating across three regimes of live tension.
+
+When we run that law's hard, typed limit blind in a proof assistant, it neither collapses into sterile formalism nor hallucinates the Standard Model out of pure logic. It builds the exact kinematic grammar of overlapping perspectives up through fiberwise connections with non-trivial holonomy ($M_{10}$) and stops honestly at the edge of parity. From that single hub, the rest of the program branches cleanly into two independent wings: how the arena ignites and reconciles quantum possibility with relativistic consensus (Papers~2--3), and how finite capacity climbs the ladder of abstractions outward into life and inward into conscious minds (Papers~4--5).
+
+\section*{Technical Postscript: Formal Anchors and Open Bridges}
+\label{sec:technical-postscript}
+
+This postscript summarizes the formal structures underpinning Sections~\ref{sec:one-parent-law} and~\ref{sec:regime1} for technical readers, explains what each formal notion is doing, and marks the exact mathematical bridges that remain open.
+
+\subsection*{1. Instantiating Theorem~2 in the Hard Limit}
+In Paper~0's minimal formal schema \cite{lande2026foundations}, an admissible continuation $x \in A(H)$ is eligible for integration $H' = I(H, x)$ when it satisfies contextual sufficiency $S_H(x)$, constructive primeness $P_H(x)$, and non-dominance under $\preceq_H$. In the \emph{hard, typed limit} (Grounded Actualization), let $\mathcal{D}(H)$ denote the finite ledger of \emph{live structural debt} at normalized sealed grammar $H$: the set of positively activated grammatical obligations that are \emph{certified underivable} in $H$ (strictly excluding unresolved or \texttt{Unknown} search misses, so finite search failure never counterfeits debt). Then the slots of Theorem~2 instantiate directly:
+\begin{align}
+    S_H(x) &\;\Longleftrightarrow\; \mathcal{D}(H) \neq \emptyset \;\wedge\; \forall d \in \mathcal{D}(H),\; H \oplus x \vdash \mathrm{fill}(d), \\
+    P_H(x) &\;\Longleftrightarrow\; \forall g \in \mathrm{Irr}(x),\; g \in \mathrm{DepClosure}\bigl(\mathrm{fill}(\mathcal{D}(H))\bigr),
+\end{align}
+where $\mathrm{Irr}(x)$ denotes the irreducible public commitments introduced by $x$ and $\mathrm{DepClosure}$ is the dependency closure required to discharge $\mathcal{D}(H)$. Intuitively, $S_H(x)$ enforces \emph{Total Discharge} (every certified obligation receives a verified filler replaying against the sealed boundary), while $P_H(x)$ enforces \emph{Demand-Connection} (no proper component of $x$ is already sufficient on its own, eliminating gratuitous passengers). When $\mathcal{D}(H) = \emptyset$ and no activation remains unresolved, structural genesis halts cleanly; when multiple inequivalent minimal dischargers satisfy both clauses, $\preceq_H$ leaves them in a tied \emph{lawful cone} (honest silence).
+
+\subsection*{2. The Split Theorem and Macroscopic Productivity}
+Let $\gamma_{\mathrm{marg}}(H, x) \ge 0$ denote the provenance-honest marginal gain in stage-generic operational capability added by $x$, and let $\kappa_{\mathrm{tel}}(x)$ denote its definitional telescope burden. The \emph{Split Theorem} separates two disjoint regimes of live debt $\mathcal{D}(H)$:
+\begin{enumerate}
+    \item \textbf{Self-Containment Debt:} If $\mathcal{D}(H)$ contains a universal-interface obligation for a publicly exercised grammatical operation not yet internalized in $H$, then any total, demand-connected discharge $x$ satisfies $\gamma_{\mathrm{marg}}(H, x) > 0$ under any capability audit faithful to universal-interface laws. Combined with minimal burden from Demand-Connection, score-free Debt Discharge casts the macroscopic shadow of positive efficiency ($\gamma_{\mathrm{marg}} / \kappa_{\mathrm{tel}} > 0$).
+    \item \textbf{Owner-Specific Local Debt:} If every exercised grammatical operation is already internalized and $\mathcal{D}(H)$ contains only a local completion (such as the direct eliminator of a single closed type), a total, demand-connected discharge may satisfy $\gamma_{\mathrm{marg}}(H, x) = 0$. Grounded Actualization accepts this completion and halts once $\mathcal{D}$ clears, whereas a strict $\gamma_{\mathrm{marg}} > 0$ gate rejects an owed payment and stalls.
+\end{enumerate}
+
+\subsection*{3. The \texorpdfstring{$M_{10}$}{M10} Boundary, Non-Genericity, and Open Bridges}
+In our pinned Cubical Agda formalization (\texttt{Agda~2.8.0 --safe --cubical}, zero postulates), the differential jet modality $\Im$ induces an internal path-lifting structure derivable from cubical transport on $\Sigma$-types (zero new debt). By contrast, specifying a \emph{fiberwise horizontal transport connection} $\nabla$ over a univalence-twisted fibration $P : B \to \mathcal{U}$ whose parallel transport around a base loop $\ell : x =_B x$ exhibits genuinely non-trivial loop-holonomy,
+\begin{equation}
+    \mathrm{Hol}_{\nabla}(\ell) \neq \mathrm{id}_{P(x)},
+\end{equation}
+is provably underivable from the jet tower alone, sealing $M_{10}$. Beyond $M_{10}$, candidate structures encoding a metric signature ($g_{\mu\nu}$ with $(3,1)$ vs.\ $(4,0)$ signature), a pinned scalar ground field ($\mathbb{R}$ vs.\ $\mathbb{C}$), a positive-definite inner product, or a concrete variational action functional fail Def.~A.8(2) stage-genericity: each fixes non-generic ground parameters rather than discharging a universal structural obligation.
+
+\textbf{Open formal bridges:} (i) Integrated boundary-activation experiments testing concrete Law~1 activation rules from a minimal three-act boundary show that while making admission's typed questions public is an effective trigger, none of the seven tested candidate clauses yet regenerates the full spine cleanly without universe-level leaks or premature halts; closing this presentation-invariant activation rule remains an open formal target. (ii) Connecting discrete cubical $M_{10}$ connections to smooth differential manifolds remains open; meanwhile, Paper~2 \cite{lande2026occlusion} now executes the kinematic Regime~2 parity-competition audit across 35 candidate worlds (uniquely isolating $(3,1) \times \mathbb{C}$ ($p=2$) under four load-bearing filters), leaving parity-cone exhaustiveness and gauge-group selection as the next open Regime~2 bridges.
+
+\begin{thebibliography}{11}
+
+\bibitem{chalmers1996}
+D.~J. Chalmers, \emph{The Conscious Mind: In Search of a Fundamental Theory}. Oxford: Oxford University Press, 1996.
+
+\bibitem{dennett1991}
+D.~C. Dennett, \emph{Consciousness Explained}. Boston: Little, Brown and Company, 1991.
+
+\bibitem{harlow2025}
+D.~Harlow, M.~Usatyuk, and Y.~Zhao, ``Quantum mechanics and observers for gravity in a closed universe,'' 2025.
+
+\bibitem{lande2026foundations}
+H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
+
+\bibitem{lande2026occlusion}
+H.~S. Lande, ``The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws,'' Paper~2, 2026.
+
+\bibitem{lande2026turnstile}
+H.~S. Lande, ``The Two Sides of the Turnstile: Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary,'' Paper~3, 2026.
+
+\bibitem{lande2026ladder}
+H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, 2026.
+
+\bibitem{lande2026witness}
+H.~S. Lande, ``Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, 2026.
+
+\bibitem{martinlof1984}
+P.~Martin-L\"of, \emph{Intuitionistic Type Theory}. Naples: Bibliopolis, 1984.
+
+\bibitem{ufp2013}
+The Univalent Foundations Program, \emph{Homotopy Type Theory: Univalent Foundations of Mathematics}. Princeton, NJ: Institute for Advanced Study, 2013.
+
+\bibitem{vonneumann1932}
+J.~von Neumann, \emph{Mathematische Grundlagen der Quantenmechanik}. Berlin: Springer, 1932. English trans.\ R.~T. Beyer, \emph{Mathematical Foundations of Quantum Mechanics}, Princeton: Princeton University Press, 1955.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,679 @@
+{
+  "module_a1_polynomial_fR_bootstrap": {
+    "heat_kernel_S4": {
+      "spin0_full": [
+        "1",
+        "1/6",
+        "29/2160",
+        "37/54432",
+        "149/6531840"
+      ],
+      "spin0_ex01": [
+        "1",
+        "1/6",
+        "-511/2160",
+        "3817/54432",
+        "-75451/6531840"
+      ],
+      "spin1_full": [
+        "3",
+        "1/4",
+        "-7/1440",
+        "-541/362880",
+        "-157/2488320"
+      ],
+      "spin1_ex1": [
+        "3",
+        "1/4",
+        "-607/1440",
+        "37259/362880",
+        "-32557/2488320"
+      ],
+      "spin2_tt": [
+        "5",
+        "-5/6",
+        "-1/432",
+        "311/54432",
+        "109/1306368"
+      ]
+    },
+    "truncations": [
+      {
+        "K": 1,
+        "num_couplings": 2,
+        "residual": 8.881784197001252e-16,
+        "g_star": 0.98417,
+        "lam_star": 0.12927,
+        "u_star": [
+          0.0052261,
+          -0.0202143
+        ],
+        "num_relevant": 2,
+        "theta_real": [
+          2.3824,
+          2.3824
+        ],
+        "theta_imag": [
+          -2.1682,
+          2.1682
+        ]
+      },
+      {
+        "K": 2,
+        "num_couplings": 3,
+        "residual": 7.549516567451064e-15,
+        "g_star": 1.56329,
+        "lam_star": 0.12936,
+        "u_star": [
+          0.0032924,
+          -0.012726,
+          0.0015144
+        ],
+        "num_relevant": 3,
+        "theta_real": [
+          26.8623,
+          1.3765,
+          1.3765
+        ],
+        "theta_imag": [
+          -0.0,
+          -2.325,
+          2.325
+        ]
+      },
+      {
+        "K": 3,
+        "num_couplings": 4,
+        "residual": 2.318145675417327e-13,
+        "g_star": 1.01524,
+        "lam_star": 0.13227,
+        "u_star": [
+          0.0051839,
+          -0.0195958,
+          0.0007019,
+          -0.0096824
+        ],
+        "num_relevant": 3,
+        "theta_real": [
+          2.7108,
+          2.7108,
+          2.0684,
+          -4.2313
+        ],
+        "theta_imag": [
+          -2.2747,
+          2.2747,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "K": 4,
+        "num_couplings": 5,
+        "residual": 2.9558577807620168e-12,
+        "g_star": 0.96644,
+        "lam_star": 0.12289,
+        "u_star": [
+          0.0050594,
+          -0.0205852,
+          0.0002704,
+          -0.0109674,
+          -0.0086455
+        ],
+        "num_relevant": 3,
+        "theta_real": [
+          2.8643,
+          2.8643,
+          1.5462,
+          -3.9106,
+          -5.2163
+        ],
+        "theta_imag": [
+          -2.4463,
+          2.4463,
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "K": 5,
+        "num_couplings": 6,
+        "residual": 2.730260462158185e-12,
+        "g_star": 0.96864,
+        "lam_star": 0.12346,
+        "u_star": [
+          0.0050712,
+          -0.0205385,
+          0.0002693,
+          -0.0096873,
+          -0.0080338,
+          -0.0033487
+        ],
+        "num_relevant": 3,
+        "theta_real": [
+          2.5267,
+          2.5267,
+          1.783,
+          -3.7611,
+          -3.7611,
+          -4.3594
+        ],
+        "theta_imag": [
+          -2.6884,
+          2.6884,
+          -0.0,
+          -4.8795,
+          4.8795,
+          -0.0
+        ]
+      },
+      {
+        "K": 6,
+        "num_couplings": 7,
+        "residual": 1.7778223337927557e-11,
+        "g_star": 0.95832,
+        "lam_star": 0.12165,
+        "u_star": [
+          0.0050508,
+          -0.0207595,
+          0.0001414,
+          -0.0101981,
+          -0.0095675,
+          -0.0035903,
+          0.0024596
+        ],
+        "num_relevant": 3,
+        "theta_real": [
+          2.4139,
+          2.4139,
+          1.5003,
+          -4.1063,
+          -4.4184,
+          -4.4184,
+          -8.5827
+        ],
+        "theta_imag": [
+          -2.4184,
+          2.4184,
+          -0.0,
+          -0.0,
+          -5.9752,
+          5.9752,
+          -0.0
+        ]
+      },
+      {
+        "K": 7,
+        "num_couplings": 8,
+        "residual": 6.219913473159977e-11,
+        "g_star": 0.94876,
+        "lam_star": 0.12023,
+        "u_star": [
+          0.0050422,
+          -0.0209687,
+          -3.37e-05,
+          -0.0097844,
+          -0.0105211,
+          -0.0060484,
+          0.0034207,
+          0.0059051
+        ],
+        "num_relevant": 3,
+        "theta_real": [
+          2.507,
+          2.507,
+          1.2387,
+          -3.9674,
+          -4.5684,
+          -4.5684,
+          -7.5724,
+          -11.076
+        ],
+        "theta_imag": [
+          -2.4354,
+          2.4354,
+          -0.0,
+          -0.0,
+          -4.9312,
+          4.9312,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "K": 8,
+        "num_couplings": 9,
+        "residual": 2.987121661135461e-11,
+        "g_star": 0.95887,
+        "lam_star": 0.1221,
+        "u_star": [
+          0.0050664,
+          -0.0207477,
+          8.77e-05,
+          -0.0085807,
+          -0.0089261,
+          -0.0068076,
+          0.0011655,
+          0.0061957,
+          0.0046954
+        ],
+        "num_relevant": 3,
+        "theta_real": [
+          2.4071,
+          2.4071,
+          1.3975,
+          -3.5189,
+          -3.5189,
+          -4.1673,
+          -7.4643,
+          -10.2421,
+          -12.2979
+        ],
+        "theta_imag": [
+          -2.5448,
+          2.5448,
+          -0.0,
+          -5.1526,
+          5.1526,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      }
+    ],
+    "constant_3_relevant_for_K_ge_2": true,
+    "power_series_vs_sympy_err": 1.509903313490213e-14
+  },
+  "module_a2_quadratic_gravity": {
+    "one_loop_quadratic_gravity": {
+      "b_C": "133/10 (asymptotically free lambda_C -> 0+)",
+      "omega_fixed_points": [
+        {
+          "omega_star": -5.467136,
+          "uv_attractive": false,
+          "tachyon_free_scalaron": true
+        },
+        {
+          "omega_star": -0.022864,
+          "uv_attractive": true,
+          "tachyon_free_scalaron": true
+        }
+      ]
+    },
+    "s4_w2_deformation_scan": [
+      {
+        "w_2": 0.0,
+        "converged": true,
+        "g_star": 1.56329,
+        "lam_star": 0.12936,
+        "u2_star": 0.001514,
+        "theta_real": [
+          26.8623,
+          1.3765,
+          1.3765
+        ],
+        "theta_imag": [
+          -0.0,
+          -2.325,
+          2.325
+        ],
+        "all_3_relevant": true
+      },
+      {
+        "w_2": 0.001,
+        "converged": true,
+        "g_star": 1.49264,
+        "lam_star": 0.15236,
+        "u2_star": 0.001542,
+        "theta_real": [
+          23.2844,
+          1.5597,
+          1.5597
+        ],
+        "theta_imag": [
+          -0.0,
+          -2.4523,
+          2.4523
+        ],
+        "all_3_relevant": true
+      },
+      {
+        "w_2": 0.002,
+        "converged": true,
+        "g_star": 1.46962,
+        "lam_star": 0.16721,
+        "u2_star": 0.001536,
+        "theta_real": [
+          20.551,
+          1.6764,
+          1.6764
+        ],
+        "theta_imag": [
+          -0.0,
+          -2.4519,
+          2.4519
+        ],
+        "all_3_relevant": true
+      },
+      {
+        "w_2": 0.005,
+        "converged": true,
+        "g_star": 1.47342,
+        "lam_star": 0.19407,
+        "u2_star": 0.00148,
+        "theta_real": [
+          14.8918,
+          1.8741,
+          1.8741
+        ],
+        "theta_imag": [
+          -0.0,
+          -2.3466,
+          2.3466
+        ],
+        "all_3_relevant": true
+      },
+      {
+        "w_2": 0.01,
+        "converged": true,
+        "g_star": 1.51706,
+        "lam_star": 0.21577,
+        "u2_star": 0.001406,
+        "theta_real": [
+          9.9067,
+          2.0342,
+          2.0342
+        ],
+        "theta_imag": [
+          -0.0,
+          -2.275,
+          2.275
+        ],
+        "all_3_relevant": true
+      },
+      {
+        "w_2": 0.02,
+        "converged": true,
+        "g_star": 1.57812,
+        "lam_star": 0.23175,
+        "u2_star": 0.001346,
+        "theta_real": [
+          6.3909,
+          2.1741,
+          2.1741
+        ],
+        "theta_imag": [
+          -0.0,
+          -2.3462,
+          2.3462
+        ],
+        "all_3_relevant": true
+      }
+    ]
+  },
+  "module_a3_sm_matter_backreaction": {
+    "TypeII": {
+      "Pure Gravity (control)": {
+        "exists": true,
+        "dB1_count": 0.0,
+        "g_star": 0.7073,
+        "lam_star": 0.1932,
+        "theta_real": [
+          1.4753,
+          1.4753
+        ],
+        "theta_imag": [
+          -3.0432,
+          3.0432
+        ],
+        "uv_attractive": true
+      },
+      "Pure M10 Gauge SM (0, 0, 12)": {
+        "exists": true,
+        "dB1_count": -48.0,
+        "g_star": 0.2945,
+        "lam_star": 0.25,
+        "theta_real": [
+          2.8498,
+          2.8498
+        ],
+        "theta_imag": [
+          -2.5721,
+          2.5721
+        ],
+        "uv_attractive": true
+      },
+      "Standard Model (4, 22.5, 12)": {
+        "exists": true,
+        "dB1_count": 1.0,
+        "g_star": 3.2172,
+        "lam_star": -4.3931,
+        "theta_real": [
+          3.9261,
+          2.0827
+        ],
+        "theta_imag": [
+          0.0,
+          0.0
+        ],
+        "uv_attractive": true
+      },
+      "SM + 3 nu_R (4, 24, 12)": {
+        "exists": true,
+        "dB1_count": 4.0,
+        "g_star": 4.18,
+        "lam_star": -6.2377,
+        "theta_real": [
+          3.9491,
+          2.0989
+        ],
+        "theta_imag": [
+          0.0,
+          0.0
+        ],
+        "uv_attractive": true
+      },
+      "SM + Dark Scalar (5, 22.5, 12)": {
+        "exists": true,
+        "dB1_count": 2.0,
+        "g_star": 3.4966,
+        "lam_star": -4.7108,
+        "theta_real": [
+          3.929,
+          2.0894
+        ],
+        "theta_imag": [
+          0.0,
+          0.0
+        ],
+        "uv_attractive": true
+      },
+      "SM 4 Generations (4, 30, 12)": {
+        "exists": false,
+        "dB1_count": 16.0
+      },
+      "SM 6 Generations (4, 45, 12)": {
+        "exists": false,
+        "dB1_count": 46.0
+      },
+      "SM 8 Generations (4, 60, 12)": {
+        "exists": false,
+        "dB1_count": 76.0
+      },
+      "SUSY / MSSM (49, 30.5, 12)": {
+        "exists": false,
+        "dB1_count": 62.0
+      },
+      "Heavy Scalar Flood (40, 22.5, 12)": {
+        "exists": false,
+        "dB1_count": 37.0
+      }
+    },
+    "TypeI": {
+      "Pure Gravity (control)": {
+        "exists": true,
+        "dB1_count": 0.0,
+        "g_star": 0.7073,
+        "lam_star": 0.1932,
+        "theta_real": [
+          1.4753,
+          1.4753
+        ],
+        "theta_imag": [
+          -3.0432,
+          3.0432
+        ],
+        "uv_attractive": true
+      },
+      "Pure M10 Gauge SM (0, 0, 12)": {
+        "exists": true,
+        "dB1_count": -48.0,
+        "g_star": 0.2945,
+        "lam_star": 0.25,
+        "theta_real": [
+          2.8498,
+          2.8498
+        ],
+        "theta_imag": [
+          -2.5721,
+          2.5721
+        ],
+        "uv_attractive": true
+      },
+      "Standard Model (4, 22.5, 12)": {
+        "exists": true,
+        "dB1_count": -21.5,
+        "g_star": 1.1338,
+        "lam_star": -1.5038,
+        "theta_real": [
+          3.8493,
+          1.9837
+        ],
+        "theta_imag": [
+          0.0,
+          0.0
+        ],
+        "uv_attractive": true
+      },
+      "SM + 3 nu_R (4, 24, 12)": {
+        "exists": true,
+        "dB1_count": -20.0,
+        "g_star": 1.1841,
+        "lam_star": -1.7195,
+        "theta_real": [
+          3.8713,
+          1.9965
+        ],
+        "theta_imag": [
+          0.0,
+          0.0
+        ],
+        "uv_attractive": true
+      },
+      "SM + Dark Scalar (5, 22.5, 12)": {
+        "exists": true,
+        "dB1_count": -20.5,
+        "g_star": 1.1686,
+        "lam_star": -1.5277,
+        "theta_real": [
+          3.8482,
+          1.985
+        ],
+        "theta_imag": [
+          0.0,
+          0.0
+        ],
+        "uv_attractive": true
+      },
+      "SM 4 Generations (4, 30, 12)": {
+        "exists": true,
+        "dB1_count": -14.0,
+        "g_star": 1.4347,
+        "lam_star": -2.7965,
+        "theta_real": [
+          3.9288,
+          2.0296
+        ],
+        "theta_imag": [
+          0.0,
+          0.0
+        ],
+        "uv_attractive": true
+      },
+      "SM 6 Generations (4, 45, 12)": {
+        "exists": true,
+        "dB1_count": 1.0,
+        "g_star": 3.0594,
+        "lam_star": -9.6987,
+        "theta_real": [
+          3.984,
+          2.0577
+        ],
+        "theta_imag": [
+          0.0,
+          0.0
+        ],
+        "uv_attractive": true
+      },
+      "SM 8 Generations (4, 60, 12)": {
+        "exists": false,
+        "dB1_count": 16.0
+      },
+      "SUSY / MSSM (49, 30.5, 12)": {
+        "exists": false,
+        "dB1_count": 31.5
+      },
+      "Heavy Scalar Flood (40, 22.5, 12)": {
+        "exists": false,
+        "dB1_count": 14.5
+      }
+    },
+    "SM_U1_check": {
+      "f_g=0.01": 16.9,
+      "f_g=0.02": 8.45,
+      "f_g=0.03": 5.63
+    }
+  },
+  "module_a4_lorentzian_unitarity": {
+    "stelle_quadratic_gravity": {
+      "graviton_residue": 1,
+      "spin2_ghost_residue": -1,
+      "kallen_lehmann_positive": false,
+      "violates_C2_unitarity": true
+    },
+    "kallen_lehmann_uv_nogo_proven": true,
+    "escape_route_1_fluctuation_split": [
+      {
+        "eta_h": 0.5,
+        "uv_decay_power": 1.5,
+        "rho_strictly_positive": true,
+        "kl_reconstruction_max_rel_err": 6.700201471204528e-16
+      },
+      {
+        "eta_h": 1.0,
+        "uv_decay_power": 1.0,
+        "rho_strictly_positive": true,
+        "kl_reconstruction_max_rel_err": 2.9442177376499364e-15
+      },
+      {
+        "eta_h": 1.2,
+        "uv_decay_power": 0.8,
+        "rho_strictly_positive": true,
+        "kl_reconstruction_max_rel_err": 5.021764773649066e-15
+      }
+    ],
+    "escape_route_2_lee_wick": {
+      "real_axis_ghost_poles": 0,
+      "complex_pole_real": -1.0,
+      "complex_pole_imag": 0.25,
+      "residue_sum_check": 0.0,
+      "preserves_standard_KL_analyticity": false
+    },
+    "escape_route_3_nonlocal_entire": {
+      "finite_plane_ghost_poles": 0,
+      "naive_wick_rotation_valid": false
+    }
+  }
+}

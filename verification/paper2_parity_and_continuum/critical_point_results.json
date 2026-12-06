@@ -1,0 +1,263 @@
+{
+  "module_1_cdt_critical_point": {
+    "phase_scan": {
+      "N4=160": {
+        "peak_k_kin": 0.4,
+        "peak_chi": 0.7054,
+        "scan": [
+          {
+            "k_kin": 0.2,
+            "M_mean": 0.6933,
+            "chi_M": 0.015,
+            "sigma_t": 1.596
+          },
+          {
+            "k_kin": 0.4,
+            "M_mean": 0.377,
+            "chi_M": 0.7054,
+            "sigma_t": 4.517
+          },
+          {
+            "k_kin": 0.55,
+            "M_mean": 0.2026,
+            "chi_M": 0.6277,
+            "sigma_t": 6.75
+          },
+          {
+            "k_kin": 0.65,
+            "M_mean": 0.2201,
+            "chi_M": 0.3194,
+            "sigma_t": 6.226
+          },
+          {
+            "k_kin": 0.72,
+            "M_mean": 0.1726,
+            "chi_M": 0.1776,
+            "sigma_t": 6.422
+          },
+          {
+            "k_kin": 0.8,
+            "M_mean": 0.2073,
+            "chi_M": 0.3145,
+            "sigma_t": 5.711
+          },
+          {
+            "k_kin": 0.95,
+            "M_mean": 0.1558,
+            "chi_M": 0.1272,
+            "sigma_t": 6.141
+          },
+          {
+            "k_kin": 1.2,
+            "M_mean": 0.1327,
+            "chi_M": 0.103,
+            "sigma_t": 6.253
+          },
+          {
+            "k_kin": 1.6,
+            "M_mean": 0.0838,
+            "chi_M": 0.0989,
+            "sigma_t": 7.623
+          }
+        ]
+      },
+      "N4=320": {
+        "peak_k_kin": 0.55,
+        "peak_chi": 0.5282,
+        "scan": [
+          {
+            "k_kin": 0.2,
+            "M_mean": 0.4245,
+            "chi_M": 0.161,
+            "sigma_t": 2.458
+          },
+          {
+            "k_kin": 0.4,
+            "M_mean": 0.4218,
+            "chi_M": 0.1005,
+            "sigma_t": 2.393
+          },
+          {
+            "k_kin": 0.55,
+            "M_mean": 0.4432,
+            "chi_M": 0.5282,
+            "sigma_t": 2.655
+          },
+          {
+            "k_kin": 0.65,
+            "M_mean": 0.3488,
+            "chi_M": 0.4916,
+            "sigma_t": 2.971
+          },
+          {
+            "k_kin": 0.72,
+            "M_mean": 0.3285,
+            "chi_M": 0.2027,
+            "sigma_t": 2.931
+          },
+          {
+            "k_kin": 0.8,
+            "M_mean": 0.2415,
+            "chi_M": 0.0525,
+            "sigma_t": 3.276
+          },
+          {
+            "k_kin": 0.95,
+            "M_mean": 0.2465,
+            "chi_M": 0.2139,
+            "sigma_t": 3.26
+          },
+          {
+            "k_kin": 1.2,
+            "M_mean": 0.1907,
+            "chi_M": 0.0993,
+            "sigma_t": 3.574
+          },
+          {
+            "k_kin": 1.6,
+            "M_mean": 0.1629,
+            "chi_M": 0.0969,
+            "sigma_t": 3.564
+          }
+        ]
+      }
+    },
+    "exact_saddle_d_H": 4.1715,
+    "phase_C_de_sitter_fss": {
+      "N4=800": {
+        "sigma_t": 4.84,
+        "V_max_over_N4": 0.0825,
+        "de_sitter_cos3_R2": 0.9997
+      },
+      "N4=1600": {
+        "sigma_t": 5.3263,
+        "V_max_over_N4": 0.0734,
+        "de_sitter_cos3_R2": 0.99962
+      },
+      "N4=3200": {
+        "sigma_t": 5.7469,
+        "V_max_over_N4": 0.0664,
+        "de_sitter_cos3_R2": 0.99987
+      },
+      "N4=6400": {
+        "sigma_t": 6.5177,
+        "V_max_over_N4": 0.0584,
+        "de_sitter_cos3_R2": 0.99966
+      }
+    },
+    "measured_d_H_mc": 7.5448,
+    "scaling_exponent_mc": 0.1325
+  },
+  "module_2_coupled_frg": {
+    "D=2": {
+      "N_Weyl": 0,
+      "has_NGFP": false,
+      "ym_dim": -2
+    },
+    "D=3": {
+      "N_Weyl": 0,
+      "has_NGFP": true,
+      "g_star": 0.1989,
+      "lam_star": 0.0629,
+      "theta_real": [
+        1.1476,
+        1.1476
+      ],
+      "theta_imag": [
+        -0.8274,
+        0.8274
+      ],
+      "uv_attractive": true,
+      "ym_dim": -1,
+      "verdict": "FAILS WEYL OR YM-DIM"
+    },
+    "D=4": {
+      "N_Weyl": 10,
+      "has_NGFP": true,
+      "g_star": 0.7073,
+      "lam_star": 0.1932,
+      "theta_real": [
+        1.4753,
+        1.4753
+      ],
+      "theta_imag": [
+        -3.0432,
+        3.0432
+      ],
+      "uv_attractive": true,
+      "ym_dim": 0,
+      "verdict": "MATCHES ALL 3"
+    },
+    "D=5": {
+      "N_Weyl": 35,
+      "has_NGFP": true,
+      "g_star": 2.8526,
+      "lam_star": 0.2374,
+      "theta_real": [
+        2.6871,
+        2.6871
+      ],
+      "theta_imag": [
+        -5.1544,
+        5.1544
+      ],
+      "uv_attractive": true,
+      "ym_dim": 1,
+      "verdict": "FAILS WEYL OR YM-DIM"
+    },
+    "D=6": {
+      "N_Weyl": 84,
+      "has_NGFP": true,
+      "g_star": 13.7949,
+      "lam_star": 0.2592,
+      "theta_real": [
+        4.3319,
+        4.3319
+      ],
+      "theta_imag": [
+        -7.1419,
+        7.1419
+      ],
+      "uv_attractive": true,
+      "ym_dim": 2,
+      "verdict": "FAILS WEYL OR YM-DIM"
+    }
+  },
+  "module_3_benincasa_dowker": {
+    "KR 3-layer poset": {
+      "N0": 2818,
+      "N1": 0,
+      "N2": 0,
+      "N3": 0,
+      "S_BD4_per_N": -29.046
+    },
+    "1D Total Chain": {
+      "N0": 149,
+      "N1": 148,
+      "N2": 147,
+      "N3": 146,
+      "S_BD4_per_N": 1.622
+    },
+    "Branching Causal Tree": {
+      "N0": 149,
+      "N1": 147,
+      "N2": 143,
+      "N3": 135,
+      "S_BD4_per_N": 1.263
+    },
+    "Minkowski (1,1) Sprinkling": {
+      "N0": 540,
+      "N1": 413,
+      "N2": 344,
+      "N3": 280,
+      "S_BD4_per_N": 0.686
+    },
+    "Minkowski (3,1) Sprinkling": {
+      "N0": 579,
+      "N1": 130,
+      "N2": 50,
+      "N3": 28,
+      "S_BD4_per_N": 1.796
+    }
+  }
+}

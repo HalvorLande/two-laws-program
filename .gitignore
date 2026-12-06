@@ -1,0 +1,26 @@
+# Agda build artifacts
+*.agdai
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# LaTeX intermediate files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Build / temporary directories
+_build/
+.DS_Store
+Thumbs.db

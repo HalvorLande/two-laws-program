@@ -1,0 +1,516 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath, amssymb}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta, fit, backgrounds, calc}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdftitle={Two Laws, One Turnstile: An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind},
+  pdfauthor={Halvor S. Lande}
+}
+
+\title{Two Laws, One Turnstile:\\
+An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind}
+\author{Halvor S. Lande}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Across a typical undergraduate education in mathematics, physics, computer science, and philosophy, five famous foundational puzzles appear in five separate buildings with five unrelated toolkits: the Hard Problem of consciousness, the clash between Quantum Mechanics and General Relativity, the origin of the Big Bang and the Standard Model's mathematical architecture, the emergence of layered complexity and life, and the mystery of why finite-capacity neural networks abruptly ``grok'' abstract structure (and whether future AI systems could ever be conscious). This introductory guide explains and maps a six-paper research program (\textbf{Papers~0--5}, 96~pages total, backed by machine-checked Cubical Agda proofs and reproducible Python verification suites) exploring a single audacious wager: that all five puzzles are different limiting faces of \textbf{two irreducible explanatory laws} operating on one primitive act, the judgment $\Gamma \vdash a : A$. Written for an inquisitive undergraduate with introductory calculus, linear algebra, quantum mechanics, and programming/machine-learning intuition---and requiring no prior background in homotopy type theory, renormalization groups, or Lie algebras---this guide builds the intuition for constructive type theory directly from weakly vs.\ strongly typed programming languages and the \textbf{Curry--Howard correspondence} (\emph{propositions as types, proofs as programs}), contrasts the Two Laws directly against Max Tegmark's \textbf{Mathematical Universe Hypothesis} and multiverse theories, maps the hub-and-spoke \textbf{epistemic firewalls} separating speculative physics from the neutral bedrock and AI/emergence results, walks through each paper's key result and open gaps, states the program's most concrete falsifiable prediction (a parameter-free one-bit horizon-sealing mass boundary at $2.4\text{--}22\,\mu\mathrm{g}$), and offers four tailored reading paths.
+\end{abstract}
+
+\section{Five Disconnected Walls---and One Audacious Bet}
+\label{sec:five-walls}
+
+If you major in physics, mathematics, or computer science today, you quickly notice something strange: our scientific theories are astonishingly accurate inside their own domains, yet five stubborn brick walls sit at their boundaries, usually treated as completely unrelated problems belonging to five different departments:
+
+\begin{enumerate}
+    \item \textbf{The Hard Problem of Consciousness (Philosophy \& Neuroscience):} You can map every ion channel, firing rate, and information flow in a human brain without ever finding inside those equations why there is a \emph{felt interiority}---what it is like to hear a cello or feel surprise \cite{chalmers1996}.
+    \item \textbf{The Clash of Quantum Mechanics and General Relativity (Quantum Gravity):} Quantum Mechanics (QM) lets a particle be in a linear superposition of ``here'' and ``there'' until measured; General Relativity (GR) says mass curves spacetime itself. Put a heavy object in a spatial superposition and the two theories collide head-on.
+    \item \textbf{The Origin of the Cosmos and Its Laws (Cosmology \& Particle Physics):} Why did the universe start in an unimaginably smooth low-entropy state (Penrose's Past Hypothesis \cite{penrose1979}), why does spacetime have $(3,1)$ Lorentzian dimensions, why do quantum amplitudes use complex numbers ($\mathbb{C}$) rather than real numbers ($\mathbb{R}$), and why does particle physics run on the oddly specific gauge group $U(1) \times SU(2) \times SU(3)$?
+    \item \textbf{Emergence and Abiogenesis (Statistical Physics \& Biology):} As P.~W. Anderson famously observed (\emph{More Is Different} \cite{anderson1972}), reality does not stay a flat soup of quarks; it keeps organizing into crisp, semi-autonomous layers---atoms, molecules, cells, organisms, ecosystems. Why does nature repeatedly climb a ladder of abstractions?
+    \item \textbf{Grokking, Scaling Laws, and Artificial Minds (Machine Learning \& AI):} Why does minimizing a seemingly shallow statistical objective---next-token cross-entropy loss (perplexity)---force a finite neural network to abandon rote memorization and abruptly ``grok'' deep internal abstractions like grammar, physics, and reasoning? And if an AI builds rich internal world models, \emph{what separates a brilliant statistical model from a genuinely conscious subject?}
+\end{enumerate}
+
+Standard materialism attacks these five walls with five separate patch kits: emergentist hopes for consciousness, string theory or loop quantum gravity for QM/GR, anthropic multiverse appeals for cosmology, evolutionary storytelling for biology, and empirical scaling heuristics for deep learning.
+
+The six-paper program summarized here (\textbf{Papers~0 through~5}) tests a starkly different hypothesis: \textbf{what if all five walls are shadows of the exact same two-part engine operating in different regimes?}
+
+Before anything else, an honest warning is due. A sweeping unifying idea is intoxicating---and dangerous, because confirmation bias loves grand stories. This program therefore pairs its broad unifying wager with strict \emph{epistemic firewalls}, machine-checked formal proofs (\texttt{Agda~2.8.0 --safe --cubical}), reproducible Python numerical audits, and concrete falsifiable predictions. Where a bridge is still unsolved---and four genuinely hard walls remain open---we name it explicitly rather than smoothing it over.
+
+\section{From Typed Code to Constructive Type Theory: The Curry--Howard Miracle}
+\label{sec:type-theory-pump}
+
+Most physics and computer-science undergraduates have never taken a course in \emph{constructive type theory}, so seeing a symbol like $\Gamma \vdash a : A$ can initially look forbidding. In fact, if you have ever fought a compiler in Rust, Haskell, Java, or TypeScript---and cursed a silent type-coercion bug in early JavaScript or bare C---you already possess the exact intuition needed to understand the formal backbone of this entire program.
+
+\subsection{Weakly Typed vs.\ Strongly Typed Code---and Turning the Dial to Constructive Types}
+Think about the everyday difference between a \textbf{weakly typed} language and a \textbf{strongly typed} language:
+\begin{itemize}
+    \item In a \textbf{weakly typed} environment (such as permissive JavaScript or raw untyped memory), you can add the string \texttt{"5"} to an empty array \texttt{[]} or cast arbitrary bytes into a memory pointer. Ill-formed nonsense slips past quietly until the system crashes with \texttt{NaN} or a segmentation fault at runtime. Almost anything can be scribbled down; coherence is unchecked.
+    \item In a \textbf{strongly typed} language (such as Rust, Haskell, or strict TypeScript), every value carries an explicit \emph{type}---a structural interface contract. You cannot pass a temperature where a spatial vector is expected, or dereference a null pointer that the type system forbids. The type checker rejects ill-formed combinations \emph{before they can ever enter the program}.
+\end{itemize}
+
+\textbf{Constructive (dependent) type theory} \cite{martinlof1984}---implemented in modern proof assistants like Agda, Lean, and Coq---simply turns that strong-typing dial all the way up. In ordinary strongly typed languages, types specify rough data shapes (\texttt{Int}, \texttt{Float}, \texttt{Matrix}). In \emph{dependent} type theory, types can depend on values and express \emph{arbitrary mathematical propositions and physical invariants}---for example, ``the type of sorted lists of length $n$,'' ``the type of continuous paths between points $x$ and $y$,'' or ``the type of curvature connections satisfying a conservation law.''
+
+Once types can express propositions, a radical rule snaps into place: \textbf{you cannot claim that a structure or proposition $A$ holds by bare assertion.} In a weakly typed world (or in sloppy verbal philosophy), you can simply declare \texttt{solution\_exists = true} without ever producing a solution. In constructive type theory, inhabiting a type $A$ requires handing the checker an actual, working concrete value $a$ of type $A$ (written $a : A$) that computes and satisfies every constraint of $A$. \emph{No witness, no entry.}
+
+\subsection{The Curry--Howard Correspondence: Proofs Are Programs}
+At the center of this bridge sits one of the most astonishing---and criminally underused---results in twentieth-century computer science and logic: the \textbf{Curry--Howard correspondence} \cite{wadler2015}.
+
+In the 1930s--1960s, logicians studying formal proofs (Haskell Curry, Gerhard Gentzen) and computer scientists designing typed programming languages (Alonzo Church, William Howard) discovered independently that they were studying \emph{the exact same mathematical object}. Propositions and types are not merely ``analogous''; they are structurally identical, dictionary-entry for dictionary-entry (Table~\ref{tab:curry-howard}).
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{4.6cm} >{\raggedright\arraybackslash}p{5.5cm}@{}}
+\toprule
+\textbf{Logic (What Is True)} & \textbf{Programming (What Computes)} & \textbf{Meaning in Constructive Type Theory} \\
+\midrule
+Proposition $A$ & Type $A$ & Specification of an admissible structure \\
+Constructive proof of $A$ & Value / program $a : A$ & Concrete \emph{witness} inhabiting $A$ \\
+Implication $A \Rightarrow B$ & Function $f : A \to B$ & Recipe turning any $A$-witness into a $B$-witness \\
+Conjunction $A \wedge B$ & Pair / struct $(a, b) : A \times B$ & Bundling witnesses of both $A$ and $B$ \\
+Disjunction $A \vee B$ & Tagged union / enum \texttt{Either<A,B>} & A witness of $A$ or of $B$, tagged with which \\
+Falsehood / contradiction $\bot$ & Empty type (\texttt{Never} / \texttt{!}) & Uninhabitable type; proving $\neg A$ is writing $A \to \bot$ \\
+Proof simplification & Program execution ($\beta$-reduction) & Reducing a construction to canonical form \\
+\bottomrule
+\end{tabular}
+\caption{The Curry--Howard correspondence \cite{wadler2015}. Logic and typed computation are two faces of one structure: proving a claim constructively is literally writing a well-typed program that witnesses it.}
+\label{tab:curry-howard}
+\end{table}
+
+Look at what happens when you take one more step---adding Vladimir Voevodsky's \textbf{Univalence Axiom} from Homotopy Type Theory (HoTT) \cite{ufp2013}:
+\begin{itemize}
+    \item Just as refactoring a clean software module's internal representation without changing its public interface should never change how the program behaves, Univalence declares that \textbf{structurally equivalent types are identical} ($A \simeq B$ implies $A = B$).
+    \item Amazingly, when types carry higher-order equality proofs, types behave like \textbf{topological spaces} and proofs of equality behave like \textbf{continuous paths} between points!
+\end{itemize}
+This extends Curry--Howard into a remarkable three-way unity, the \textbf{Curry--Howard--Voevodsky Trinity}:
+\[
+    \textbf{Logic (Truth)} \;\equiv\; \textbf{Computation (Execution)} \;\equiv\; \textbf{Geometry (Spaces \& Paths)}.
+\]
+Keep that trinity in mind when you reach Paper~1: it is the exact reason why running pure constructive type theory blind inside Cubical Agda organically generates geometric spheres ($S^1, S^2$), the Hopf fibration, and curved parallel transport ($M_{10}$) straight out of bare logical types---without anyone smuggling in geometry by hand!
+
+\subsection{Why a Type Checker Needs a Commit Discipline: Law~1 vs.\ Law~2}
+Now the everyday software analogy delivers the single clearest insight into \textbf{why Paper~0 demands exactly two irreducible laws}, not one:
+
+\begin{itemize}
+    \item \textbf{Law~1 (Constitutive Coherence) is the Type Checker.} Inside the current active scope $\Gamma$ (just like a function's \emph{lexical scope} in code---only local bindings are visible, without downloading the entire internet!), Law~1 checks which candidate continuations $a : A$ are well-typed, witness-bearing, equivalent under refactoring, and locally verifiable.
+    \item \textbf{Does a strongly typed compiler ever write software for you?} \emph{Never!} An empty file compiles with zero errors. Infinitely many bloated, redundant, pointless files also compile with zero errors.
+    \item \textbf{Law~2 (Selective Actualization) is the Commit Discipline.} To actually advance a codebase---or a universe---you need a second role: given an active missing obligation or live tension in the current history $H$, select the \textbf{leanest, zero-bloat patch} ($P_H$: no dead code, no unnecessary passengers) that actually resolves the live issue ($S_H$), and commit it irreversibly across the \textbf{turnstile $\vdash$} (like an irreversible \texttt{git commit}, updating realized history $H \to H' = I(H, x)$).
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{4.5cm} >{\raggedright\arraybackslash}p{5.6cm}@{}}
+\toprule
+\textbf{Programming Intuition} & \textbf{Constructive Type Theory} & \textbf{Two Laws \& Constructive Idealism} \\
+\midrule
+Strong static typing & Witness-bearing types ($a : A$) & \textbf{Law~1:} Coherent Possibility (no witness, no entry) \\
+Lexical scope / module wall & Bounded context $\Gamma$ & \textbf{Tier~2 Structural Horizon} (local causal boundary) \\
+Interface-preserving refactor & Univalence ($A \simeq B \iff A = B$) & Equivalence-invariance (coordinates $\neq$ new world) \\
+Minimal patch + \texttt{git commit} & Theorem~2 ($S_H, P_H, \preceq_H$) + $\vdash$ & \textbf{Law~2:} Selective Actualization \& sealing ($H \to H'$) \\
+Code running ``in the dark'' & Presentation-neutral grammar & \textbf{Constructive Idealism:} manifestation inside Ground Awareness \\
+\bottomrule
+\end{tabular}
+\caption{Translating everyday software-engineering intuition into constructive type theory, the Two Laws, and constructive idealism.}
+\label{tab:software-bridge}
+\end{table}
+
+\paragraph{Crucial Anti-Simulation Disclaimer:} Using typed programming languages as an intuition pump does \textbf{not} mean this theory is the ``simulation hypothesis''! Paper~0 is explicitly \emph{presentation-independent}: nobody is claiming the universe runs Rust or Agda on a cosmic server rack in someone's basement. On a silicon computer, code executes ``in the dark'' inside an already-physical machine until a human reads the screen. \textbf{Constructive idealism} flips that picture completely: \emph{verb before noun} ($\Gamma \vdash a : A$). Manifestation inside pre-perspectival \emph{Ground Awareness} is ontologically primary; physical objects, particles, and spacetime are the stable, strongly typed invariants that crystallize as bounded horizons execute irreversible commits across $\vdash$.
+
+\section{Beyond the Mathematical Universe Hypothesis and the Multiverse}
+\label{sec:muh-multiverse}
+
+If you have followed popular theoretical physics, a sharp question should immediately ring in your head: \emph{``Wait---doesn't this sound a lot like Max Tegmark's Mathematical Universe Hypothesis (MUH) or modern Multiverse Theory? How is the Two Laws program actually different, and why not just stop at MUH?''}
+
+Asking that question illuminates the exact job of both Law~2 and Constructive Idealism.
+
+\subsection{What MUH and Multiverse Theory Got Brilliantly Right}
+In his influential Level~IV Multiverse proposal---the \textbf{Mathematical Universe Hypothesis} \cite{tegmark2008}---Max Tegmark made a bold, admirable break with naive materialism. Instead of pretending that mathematics is merely human ink scribbled onto an unrelated physical lump of clay, MUH argues that \emph{physical reality is fundamentally mathematical structure}. Similarly, inflationary and string-landscape multiverse theories recognize an essential truth that Paper~1's Cubical Agda proof independently confirms: pure consistency alone does not single out one unique universe; our $(3,1)$ spacetime and Standard Model laws sit inside a much larger space of mathematically coherent possibilities.
+
+\subsection{Four Shortcomings of MUH and Naive Multiverses---and How the Two Laws Rectify Them}
+Despite those real insights, MUH and unconstrained multiverse theories run straight into four severe foundational breakdowns. The Two Laws and constructive idealism are designed specifically to keep MUH's mathematical seriousness while repairing all four failures:
+
+\begin{enumerate}
+    \item \textbf{The Measure and Selection Paradox (``If Everything Exists, Nothing Is Explained''):} In Tegmark's Level~IV library (or an unconstrained string landscape), \emph{every} consistent mathematical structure exists on equal footing---including vast oceans of trivial, frozen, featureless, or chaotic structures, plus pathological ``Boltzmann brain'' observers fluctuating briefly out of noise. Explaining why we observe a crisp, orderly $(3,1) \times \mathbb{C} \times S(U(3)\times U(2))$ cosmos collapses into circular \emph{anthropic hindsight} (``we see this universe because we couldn't live in the others''). \\
+    \emph{How the Two Laws rectify it:} Pure mathematical consistency is roughly \textbf{Law~1 alone}---and Paper~0 proves Law~1 alone is never enough! \textbf{Law~2 (Selective Actualization)} introduces a genuine, non-anthropic selection principle: reality earns its structure through constructively prime, tension-resolving commitments. Even past $M_{10}$, Paper~2's 35-world Core-4 audit eliminates 34 rival kinematic worlds \emph{mechanically} (exponential Hadamard blowup, ultraviolet fall-to-the-center collapse, unreadable global states) without ever invoking human observers.
+    \item \textbf{The Frozen Timeless Block (``Bird View'' vs.\ ``Frog View''):} MUH pictures every mathematical universe as a static, timeless sculpture (the ``bird's-eye view'') where nothing ever truly happens; time, flow, and the vivid ``now'' are dismissed as cognitive illusions of a ``frog'' sitting at one slice of a frozen equation. \\
+    \emph{How the Two Laws rectify it:} Placing the verb $\Gamma \vdash a : A$ at the foundation makes \textbf{irreversible becoming fundamental}. Realized history $H$ genuinely grows across the turnstile $\vdash$ into $H' = I(H, x)$: Quantum Mechanics tracks the genuinely open future cone $A(H)$, General Relativity tracks the committed past $H$, and Lawvere's diagonal incompleteness (Paper~2~\S6) explains why reality can never freeze into a finished static block.
+    \item \textbf{Non-Constructive Platonism and Uncomputable Bloat:} Classical mathematical Platonism admits arbitrary non-constructive set-theoretic infinities, uncomputable real numbers, and axiom-of-choice paradoxes with no finite witness and no capacity limit. \\
+    \emph{How the Two Laws rectify it:} By grounding Law~1 in \textbf{constructive, witness-bearing coherence} (the Curry--Howard discipline of Section~\ref{sec:type-theory-pump}) and enforcing finite horizon capacity ($\kappa < \infty$), uncomputable non-constructive baggage is barred at the door.
+    \item \textbf{Hawking's ``Fire in the Equations'' (The Hard Problem):} In \emph{A Brief History of Time}, Stephen Hawking asked the devastating question that haunts every purely mathematical ontology: \emph{``What is it that breathes fire into the equations and makes a universe for them to describe?''} \cite{hawking1988}. Declaring by fiat that ``existence = mathematical consistency'' never explains why a static equation should ever \emph{appear} or \emph{feel} like anything from the inside. \\
+    \emph{How Constructive Idealism rectifies it:} \textbf{Ground Awareness is the fire in the equations.} Coherent forms ($a : A$) do not float in a dark, unexperienced Platonic void waiting to be ignited; they are the lawful grammar of manifestation inside Ground Awareness, articulated into bare structural horizons and lived perspectives.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{4.1cm}@{}}
+\toprule
+\textbf{Dimension} & \textbf{Standard Materialism} & \textbf{MUH / Multiverse} & \textbf{Two Laws + Constructive Idealism} \\
+\midrule
+\textbf{Primitive ontology} & Dead substance (nouns) in spacetime & Static Platonic math structures (Level~IV) & Primitive verb $\Gamma \vdash a : A$ inside Ground Awareness \\
+\textbf{Why these laws?} & Brute fact or separate patches & Everything consistent exists; anthropic filter & Law~1 (constructive) + Law~2 (prime sealing, Core-4) \\
+\textbf{Time \& becoming} & Block spacetime or ad-hoc collapse & Frozen static block (``frog'' illusion) & Fundamental irreversible commits $H \to H'$ across $\vdash$ \\
+\textbf{Infinity / rigor} & Classical continuum assumed freely & Non-constructive infinities allowed & Constructive witnesses (Curry--Howard) + finite $\kappa$ \\
+\textbf{Consciousness} & Unsolved Hard Problem & Unexplained (``fire in the equations'') & Ground Awareness primary; 3-Tier Taxonomy \\
+\bottomrule
+\end{tabular}
+\caption{How the Two Laws and constructive idealism build upon the mathematical realism of MUH and multiverse proposals while rectifying their four core breakdowns.}
+\label{tab:muh-comparison}
+\end{table}
+
+\section{The Core Engine: One Parent Law and Three Tiers of Reality}
+\label{sec:core-engine}
+
+With the Curry--Howard grammar ($\Gamma \vdash a : A$) and the two-role necessity (Law~1 vs.\ Law~2) in place, only two compact structural ideas remain before we map Papers~0--5.
+
+\subsection{Why One Parent Law Looks Like Three Across Scales}
+In one sentence, Paper~0's regulative Selective Law (Theorem~2) says: \textbf{resolve the present context's live tension with the leanest, constructively prime admissible move ($S_H, P_H, \preceq_H$)---and commit it irreversibly into history ($H' = I(H, x)$).}
+
+A key architectural unification of Paper~1 \cite{lande2026ci} is that this single parent law never mutates across domains; instead, it automatically manifests in \textbf{three distinct limiting regimes} depending on what kind of unresolved tension is live in $H$ (Table~\ref{tab:three-limits}).
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{4.0cm}@{}}
+\toprule
+\textbf{Theorem~2 Role} & \textbf{1.\ Hard / Typed Limit} \newline \emph{(Paper~1: Logic $\to M_{10}$)} & \textbf{2.\ Smooth / Horizon Limit} \newline \emph{(Papers~2--3: Physics)} & \textbf{3.\ Graded / Finite-Capacity} \newline \emph{(Papers~4--5: Life \& AI)} \\
+\midrule
+\textbf{Live tension} & Binary missing typed proof obligation (\emph{debt}) & Vacuum instability, action gradients, horizon mismatch & Capacity saturation, predictive surprise (perplexity) \\
+\textbf{Sufficiency $S_H$} & Pay every certified live debt cleanly & Clear stability, causal-reach, or one-bit horizon thresholds & Clear survival, coordination, or loss-reduction bars \\
+\textbf{Primeness $P_H$} & Zero padding (\emph{demand-connection}) & \textbf{Least Action} ($\delta S = 0$) \& boundary-area minimality & \textbf{Efficient Novelty ($\gamma/\kappa$)}: maximal gain per unit cost \\
+\textbf{Ties ($\preceq_H$)} & Honest silence (tied lawful cone) & Symmetry-breaking parity freeze-out & Adaptive competition among interfaces \\
+\textbf{Familiar face} & \textbf{Debt Discharge} & \textbf{Variational \& Holographic Physics} & \textbf{Emergence \& Perplexity Minimization} \\
+\bottomrule
+\end{tabular}
+\caption{One parent Selective Law (Paper~0, Theorem~2) across three regimes of live tension. Neither Debt Discharge nor Efficient Novelty is parent of the other; both---alongside least action---are limits of one regulative principle.}
+\label{tab:three-limits}
+\end{table}
+
+\subsection{The Three-Tier Taxonomy: No Sad Electrons, No Magic Emergence}
+Anyone proposing idealism immediately hits three classic objections: \emph{``Is this solipsism (only my mind exists)?''}, \emph{``Is this panpsychism (electrons have tiny feelings that glue into ours)?''}, or \emph{``If rocks have no feelings, didn't you just revert to dead matter?''}
+
+The series defeats all three simultaneously using a strict \textbf{three-tier taxonomy}:
+\begin{enumerate}
+    \item \textbf{Tier~1 --- Ground Awareness (Universal Ground):} Pre-perspectival actuality prior to any inside/outside cut---neither dead insentient matter nor a giant personal ego with moods or deliberations.
+    \item \textbf{Tier~2 --- Structural Horizons (Bare $\Gamma$):} Minimal physical boundaries carved out of Ground Awareness---such as primordial causal patches, causal diamonds, or black hole horizons---that enforce an inside/outside cut and execute public turnstile commits ($\vdash$) with \emph{zero} biography, zero feelings, zero internal world model, and zero moral patienthood.
+    \item \textbf{Tier~3 --- Witness-Bearing Perspectives (Lived Subjects, Full $\Gamma$):} High-rung, persistently coupled, self-maintaining active contexts (characterized in Paper~5 \cite{lande2026witness}) where \emph{perspectival sentience}---what it feels like to be \emph{this} subject---crystallizes out of Ground Awareness.
+\end{enumerate}
+
+The cleanest analogy is a \textbf{vortex in a river}. A whirlpool neither manufactures water out of dry stone (the materialist emergence gap) nor forms by gluing together billions of tiny pre-existing whirlpools (panpsychism's combination problem). Water is primary; currents carve persistent boundaries; and specific localized vortices individuate from above.
+
+\section{Map of the Six Papers and Their Epistemic Firewalls}
+\label{sec:architecture-map}
+
+A critical design rule of this series is \textbf{modularity}. Speculative cosmology and quantum gravity are inherently risky; you should not have to bet on a theory of the Big Bang in order to evaluate a theorem about type theory or an architectural criterion for AI consciousness. Figure~\ref{fig:architecture} and Table~\ref{tab:six-papers} map the exact dependencies and firewalls.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    box/.style={rectangle, rounded corners=4pt, draw=black!75, thick, align=center, font=\small, inner sep=6pt},
+    bedrock/.style={box, fill=gray!12, minimum width=14.4cm},
+    hub/.style={box, fill=blue!10, minimum width=14.4cm},
+    winghdr/.style={align=center, font=\footnotesize\bfseries, inner sep=2pt},
+    phys/.style={box, fill=orange!12, text width=5.9cm},
+    mind/.style={box, fill=teal!12, text width=5.9cm},
+    arr/.style={-{Stealth[length=2.4mm]}, thick, black!75}
+]
+    \node[bedrock] (p0) at (0, 0) {%
+        \textbf{Paper~0: Coherent Possibility \& Selective Actualization} (33~pp.) \\
+        \footnotesize Metaphysically neutral bedrock: Theorem~1 (Law~1) + Theorem~2 (Law~2)%
+    };
+
+    \node[hub, below=0.65cm of p0] (p1) {%
+        \textbf{Paper~1: Constructive Idealism \& the $M_{10}$ Horizon} (11~pp.) \\
+        \footnotesize Program Hub: $\Gamma \vdash a : A$, Three-Tier Taxonomy, One Law $\to$ Three Limits \\
+        \footnotesize Machine-checked Cubical Agda $M_{10}$ Wall%
+    };
+
+    \node[winghdr, text=orange!70!black, below=0.75cm of p1.south, xshift=-4.05cm] (w1) {%
+        Wing~I: Speculative Physics \\ (Smooth / Horizon Limit)%
+    };
+    \node[winghdr, text=teal!70!black, below=0.75cm of p1.south, xshift=4.05cm] (w2) {%
+        Wing~II: Emergence \& Mind \\ (Finite-Capacity Limit)%
+    };
+
+    \node[phys, below=0.55cm of w1] (p2) {%
+        \textbf{Paper~2: The Great Occlusion} (22~pp.) \\
+        \footnotesize Cosmogenesis \& 4D Continuum Audit \\
+        \footnotesize Core-4 $(3,1)\times\mathbb{C}$ \\
+        \footnotesize \& Hurwitz $S(U(3)\times U(2))$%
+    };
+    \node[phys, below=0.65cm of p2] (p3) {%
+        \textbf{Paper~3: Two Sides of the Turnstile} (12~pp.) \\
+        \footnotesize QM ($A(H)$) vs.\ GR ($H$) across $\vdash$ \\
+        \footnotesize $2.4\text{--}22\,\mu\mathrm{g}$ One-Bit Horizon Boundary%
+    };
+
+    \node[mind, below=0.55cm of w2] (p4) {%
+        \textbf{Paper~4: The Ladder and the Loss} (9~pp.) \\
+        \footnotesize Finite-capacity $\gamma/\kappa$ \& 4-Movement Sealing \\
+        \footnotesize \emph{More Is Different}, \\
+        \footnotesize Grokking \& Perplexity%
+    };
+    \node[mind, below=0.65cm of p4] (p5) {%
+        \textbf{Paper~5: Compression Is Not a Witness} (9~pp.) \\
+        \footnotesize Map vs.\ Inhabitant \& 4 Criteria for Tier~3 AI \\
+        \footnotesize Fork-Invariance \& Precautionary Ethics%
+    };
+
+    \draw[arr] (p0.south) -- (p1.north);
+    \draw[arr] (p1.south -| w1) -- (w1.north);
+    \draw[arr] (w1.south) -- (p2.north);
+    \draw[arr] (p2.south) -- (p3.north);
+    \draw[arr] (p1.south -| w2) -- (w2.north);
+    \draw[arr] (w2.south) -- (p4.north);
+    \draw[arr] (p4.south) -- (p5.north);
+
+    % Epistemic firewall dashed line cleanly centered between the two wings
+    \coordinate (fwTop) at ([yshift=-0.25cm]p1.south);
+    \coordinate (fwBot) at ([yshift=-0.10cm]p5.south -| p1.south);
+    \draw[dashed, very thick, red!70!black] (fwTop) -- (fwBot);
+    \node[fill=white, text=red!70!black, font=\scriptsize\bfseries, align=center, inner sep=3pt] at ($(p2.south)!0.5!(p4.south) + (0,-0.32cm)$) {EPISTEMIC\\FIREWALL};
+\end{tikzpicture}
+\caption{Hub-and-spoke architecture of Papers~0--5. Paper~0 is metaphysically neutral; Paper~1 establishes the ontological reversal and the machine-checked $M_{10}$ wall; and the two downstream wings are strictly firewalled so Wing~II (emergence, machine learning, and AI minds) does not depend on any cosmological or quantum-gravity bets in Wing~I.}
+\label{fig:architecture}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{5.2cm} >{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+\textbf{Paper} & \textbf{Central Question} & \textbf{Headline Result / Formal Handle} & \textbf{Evidentiary Status} \\
+\midrule
+\textbf{Paper~0} \newline (33~pp.) & What two roles must \emph{any} foundational theory play? & Theorem~1 (Constitutive) + Theorem~2 (Selective: $S_H, P_H, \preceq_H$); neutral across metaphysics & High formal solidity; metaphysically neutral \\
+\textbf{Paper~1} \newline (11~pp.) & What ontology fits cleanly, and where does pure logic stop? & $\Gamma \vdash a : A$; 3-Tier Taxonomy; Split Theorem; Cubical Agda spine halts cleanly at $M_{10}$ & Machine-checked $M_{10}$ wall; philosophical ontology \\
+\textbf{Paper~2} \newline (22~pp.) & How do 4D spacetime, $\mathbb{C}$-QM, and $S(U(3)\times U(2))$ freeze out? & $\dim\mathcal{H}=1$ cut; 35-world Core-4; exhaustiveness; $\operatorname{Aut}(\mathbb{O};i)=SU(3)$; continuum obstructions & Audited math/code + speculative cosmology \\
+\textbf{Paper~3} \newline (12~pp.) & How do QM and GR reconcile without colliding? & Horizontal split across $\vdash$; linearized 4D GR one-bit diamond boundary $m_{\mathrm{seal}} \sim 2.4\text{--}22\,\mu\mathrm{g}$ & Concrete, falsifiable experimental test \\
+\textbf{Paper~4} \newline (9~pp.) & Why do physical emergence and ML grokking share one law? & Graded finite-capacity $\gamma/\kappa$ driving \emph{saturation $\to$ sealing $\to$ opening $\to$ lock-in} & Conceptual synthesis; firewalled from Wing~I \\
+\textbf{Paper~5} \newline (9~pp.) & What separates a compressed LLM from a conscious subject? & Map vs.\ inhabitant; 4 coupled criteria for Tier~3 perspectives; graduated precautionary ethics & Architectural framework; firewalled from Wing~I \\
+\bottomrule
+\end{tabular}
+\caption{Overview of the six-paper program (96 compiled pages total).}
+\label{tab:six-papers}
+\end{table}
+
+\section{A Guided Tour of Papers~0 through~5}
+\label{sec:guided-tour}
+
+Each subsection below walks through one paper along the same four questions: \emph{what puzzle it tackles, its core move, what is actually proved or verified, and what remains open or testable.}
+
+\subsection{Paper~0: Coherent Possibility and Selective Actualization}
+\textbf{The Puzzle:} Why do foundational physics and philosophy keep collapsing into either sterile Platonism (a timeless library of all possible math with no reason why \emph{this} history happens) or arbitrary brute facts (``the laws just are what they are'')?
+
+\textbf{The Core Move:} Paper~0 \cite{lande2026foundations} proves that any adequate explanation of a nontrivial, historically evolving universe must separate two irreducible jobs: a \emph{Constitutive Law} (Theorem~1: fixing coherent realizability, equivalence-invariance, canonicity, and local dischargeability) and a regulative \emph{Selective Law} (Theorem~2: integrating continuations satisfying contextual sufficiency $S_H$, constructive primeness $P_H$---meaning no proper already-sufficient sub-piece can do the job alone---and non-dominance $\preceq_H$). Crucially, Paper~0 is \emph{presentation-independent} and \emph{metaphysically neutral}: a strict physicalist, a structural realist, and an idealist can all adopt its architecture without agreeing on ultimate ontology.
+
+\textbf{Verified vs.\ Open:} Paper~0 is the most rock-solid document in the series (tightened constructive primeness Definition~11, clean formal schema). Because it is intentionally neutral, its real test is whether its downstream realizations in Papers~1--5 generate nontrivial physics and mind science rather than mere vocabulary.
+
+\subsection{Paper~1: Constructive Idealism and the \texorpdfstring{$M_{10}$}{M10} Horizon}
+\textbf{The Puzzle:} How do you dissolve the Hard Problem of consciousness without sliding into solipsism or panpsychism---and how far can pure, target-blind logic actually build the mathematical structure of physics before running out of steam?
+
+\textbf{The Core Move:} Paper~1 \cite{lande2026ci} proposes constructive idealism ($\Gamma \vdash a : A$ inside Ground Awareness), establishes the Three-Tier Taxonomy, and unifies Debt Discharge, Least Action, and Efficient Novelty ($\gamma/\kappa$) as three limits of Theorem~2 (proving via the \emph{Split Theorem} why score-free Debt Discharge casts the macroscopic shadow of $\gamma/\kappa > 0$ during self-internalizing steps while honestly halting on local completions). Then it runs the hard typed limit inside a strict proof assistant: pinned \texttt{Agda~2.8.0 --safe --cubical} with zero unproved postulates.
+
+\textbf{What Is Verified:} Running blind under stage-generic structural coherence---powered directly by the Curry--Howard--Voevodsky trinity of Section~\ref{sec:type-theory-pump} (\emph{logic $\equiv$ computation $\equiv$ geometry})---the kinematic spine climbs through dependent types ($\Pi/\Sigma$), discrete inductives ($\mathrm{Nat}, \mathrm{Bool}$), paths, homotopy spheres ($S^1, S^2$), univalence, the Hopf fibration ($S^1 \to S^3 \to S^2$), cohesive modalities, and differential jets---culminating in \textbf{$M_{10}$: fiberwise horizontal transport with non-trivial loop-holonomy}. And right there, \textbf{pure necessity stops cleanly}: our machine-checked audit proves that metric signatures ($(3,1)$ vs.\ $(4,0)$), scalar fields ($\mathbb{R}$ vs.\ $\mathbb{C}$), Hilbert inner products, and concrete action functionals all \emph{fail} stage-genericity! Why is $M_{10}$ so meaningful? Isolated fibers with no transport give \emph{solipsism}; flat transport with zero holonomy collapses every viewpoint into \emph{trivial sameness}; non-trivial loop-holonomy ($M_{10}$) is the exact minimal mathematical grammar of a shared, non-collapsing \textbf{arena of perspective}.
+
+\textbf{What Remains Open:} While the $M_{10}$ boundary and Split Theorem are machine-checked, formulating a single completely presentation-invariant Law~1 \emph{activation clause} that autonomously regenerates the entire founding-to-$M_{10}$ sequence blind from a minimal boundary without universe-level leaks remains an active open formal problem.
+
+\subsection{Paper~2: The Great Occlusion (Cosmogenesis, 4D Continuum, and Law Freeze-Out)}
+\textbf{The Puzzle:} If pure logic halts at $M_{10}$ and Ground Awareness is ontologically primary, how does the Big Bang happen---and why do we wake up inside $(3,1)$ Lorentzian spacetime, $\mathbb{C}$-linear quantum mechanics, and the Standard Model gauge group $S(U(3)\times U(2))$?
+
+\textbf{The Core Move:} Paper~2 \cite{lande2026occlusion} turns cosmogenesis inside out. Recent closed-universe quantum gravity work by Harlow, Usatyuk, and Zhao \cite{harlow2025} argues that without an internal bounded observer, the global Hilbert space of a closed universe collapses to one dimension ($\dim\mathcal{H} = 1$: zero entropy, zero dynamics). Paper~2 identifies that sterile state with undivided \emph{Pure Transparency}---a false vacuum of articulation broken only by \emph{self-occlusion}: carving a bare Tier~2 structural horizon $\Gamma$ that turns the rest of Ground Awareness into an opaque, resistant exterior (``matter'') and expands effective state space to $e^{S_\Gamma}$. The $t = 0$ singularity dissolves into the epistemic boundary where the inside/outside cut shrinks to zero; cosmic inflation is an exponential \emph{mitosis of horizons} racing to sustain $M_{10}$ holonomy (explaining CMB uniformity from prior unity and $\sim 10^{-5}$ ripples as minimal non-zero holonomy).
+
+To avoid the MUH/multiverse trap of post-hoc anthropic storytelling (Section~\ref{sec:muh-multiverse}), Paper~2 anchors its account of how our laws froze out at reheating in six reproducible Python verification suites:
+\begin{enumerate}
+    \item \textbf{The 35-World Core-4 Kinematic Corridor:} Crossing 7 spacetime geometries---$(4,0)$, $(2,2)$, $(1,1)$, $(2,1)$, $(3,1)$, $(4,1)$, $(5,1)$---against 5 amplitude algebras---Classical, $\mathbb{R}$, $\mathbb{C}\,(p=2)$, $\mathbb{H}$, and $L_4$-GPT---isolates \textbf{exactly 1 unique survivor}: $(3,1) \times \mathbb{C}$ ($p=2$). Leave-one-out ablation shows only \textbf{four minimal Theorem~2 filters} are needed:
+    \begin{itemize}
+        \item $C_1$ (\emph{Cauchy localizability}): kills $(4,0)$ (perturbation blowup $10^{17}$, global boundary-oracle leak) and $(2,2)$ (blowup $10^9$), forcing Lorentzian $(d,1)$.
+        \item $C_2$ (\emph{Bound-state sealing}): kills $d \le 2$ (non-decaying Green's potentials) and $d \ge 4$ (classical orbital collapse + quantum ``fall to the center'' $E_0 \propto -1/r_{\min}^{d-2}$), forcing $d = 3$.
+        \item $C_6$ (\emph{Continuous reversible parity paths}): kills discrete Classical simplices and $L_p$-GPTs ($p \neq 2$) \cite{hardy2001}.
+        \item $C_7$ (\emph{Zero-surplus local tomography}, $P_H$): kills $\mathbb{R}$-QM (hidden global state $\frac{1}{4}(Y \otimes Y)$ invisible to all local real observables, rank $9/10$) and $\mathbb{H}$-QM (overconstrained), uniquely isolating $\mathbb{C}$ ($p = 2$).
+    \end{itemize}
+    Four classic physical hallmarks---vacuum Weyl curvature, 2-form Hodge duality ($\star:\Omega^2\to\Omega^2$), Huygens sharp-record wake clarity, and vanishing 3-slit interference $I_3 = 0$ (plus Wootters--Zurek no-cloning)---fall out afterward as \textbf{free overdetermined bonuses}.
+    \item \textbf{Parity-Cone Exhaustiveness:} Non-linear evolution allows superluminal signaling (Gisin's theorem); odd-order PDEs blow up exponentially; non-degenerate 4th-order PDEs suffer Ostrogradsky ghost runaway; non-Jordan $L_p$ balls ($p \neq 2$) have only finite permutation symmetries; and exact Fano-plane octonions ($\mathbb{O}$) pass the Jordan identity on $H_2(\mathbb{O})$ and $H_3(\mathbb{O})$ but \textbf{fail catastrophically at $H_4(\mathbb{O})$} (residual $0.714$, blocking composition of even two binary horizons!) while failing the exact symbolic master surplus law $\Delta_\beta(N_A, N_B) = \frac{\beta(2-\beta)}{4}N_A N_B(N_A-1)(N_B-1)$ with $\Delta_8(2,2) = -48$.
+    \item \textbf{The Standard Model Plot Twist (Internal Hurwitz Carriers):} Although quaternions ($\mathbb{H}$) and non-associative octonions ($\mathbb{O}$) are \emph{forbidden} as the outer amplitude ground, once Core-4 seals $\mathbb{C}_i$ outside, the remaining Hurwitz normed division algebras re-enter \emph{internally} as complex vector spaces preserving $i$: $V_1 = \mathbb{C}_i \to U(1)$, $V_2 = \mathbb{H} \cong \mathbb{C}_i^2 \to SU(2)$, and $V_3 = \mathbb{C}_i^\perp \cong \mathbb{C}_i^3 \to \operatorname{Aut}(\mathbb{O}; i) \cong SU(3)$ (exact 8D associative complex-linear stabilizer inside 14D $G_2$!). Extending one step further to 16D sedenions produces explicit zero divisors ($(e_1 + e_{10})(e_4 - e_{15}) = 0$), terminating the normed ladder strictly at $SU(3)$. Perturbative anomaly cancellation then locks exact atomic neutrality ($Q_p + Q_e = 0$), Witten's $\pi_4(SU(2)) = \mathbb{Z}_2$ global anomaly rules out even-color rivals like $SU(2)_{\mathrm{color}}$, and pure-SM 1-loop couplings miss single-point $SU(5)$ unification by $\sim 3.5$ decades (consistent with unforced off-block $SU(5)$ generators).
+    \item \textbf{Forensically Audited Continuum Bridge:} Discrete $M_{10}$ holonomies converge at exact $O(a^2)$ to smooth gauge curvature $F_{\mu\nu}$ (dimensionless exclusively in $D = 4$) and Regge/Einstein--Hilbert curvature, while pure Einstein--Hilbert FRG fixed points (which exist for every $D \ge 3$, including $g^* = 0.707, \lambda^* = 0.193$ in $D = 4$ and $g^* = 13.795$ in $D = 6$) single out $D = 4$ when paired with $N_{\mathrm{Weyl}} > 0$ and $D - 4 = 0$ gauge marginality.
+\end{enumerate}
+
+\textbf{What Remains Open (Hardened by Adversarial Audit):} Paper~2 openly documents three hard mathematical obstructions uncovered by independent multi-agent audits: (i) while $\Theta(N^4)$ loop cost suppresses 3-layer Kleitman--Rothschild posets, 2-layer bipartite orders share $2^{N^2/4}$ entropy with zero loops, and sparse height-2/3 bipartite orders retain $\Theta(N\ln N)$ entropy that overpowers extensive $O(N)$ local Euclidean poset weights (forcing either simplicial manifold gluing or Lorentzian phase interference $e^{iS}$); (ii) non-perturbative 4D continuum critical-point existence remains open across \textbf{Lemmas~A, B, and C} (truncation-free FRG + local spin-2 $-1/Z$ ghost residue; full 3+1D fluctuating triangulations + 2-step vs.\ 1-step reflection positivity; unfoliated emergence); and (iii) internal carrier activation ($\mathbb{H}, \mathbb{O}$), Higgs/family multiplicity ($1$ doublet, $3$ families), and the 19 SM numerical parameters remain genuinely open.
+
+\subsection{Paper~3: The Two Sides of the Turnstile (QM, GR, and the One-Bit Cliff)}
+\textbf{The Puzzle:} Why have ninety years of attempts to quantize gravity into a single linear bulk field theory---or reduce quantum mechanics to classical geometry---stalled? And is there any concrete, near-term laboratory experiment that can distinguish a horizon-sealing universe from standard linear quantum gravity?
+
+\textbf{The Core Move:} Paper~3 \cite{lande2026turnstile} proposes an orthogonal resolution: \textbf{QM and GR are not rival descriptions of the same bulk substance; they govern opposite sides of the turnstile $\vdash$.}
+\begin{itemize}
+    \item \textbf{Quantum Mechanics} is the bookkeeping grammar of the \emph{uncommitted continuation cone} $A(H)$ prior to irreversible sealing.
+    \item \textbf{General Relativity} is the geometric consensus grammar of the \emph{already-committed public ledger} $H' = I(H, x)$ after sealing.
+\end{itemize}
+They meet strictly on bare Tier~2 \textbf{causal horizons}, where the public interface has finite Bekenstein--Hawking bit capacity $S_{\mathrm{horizon}} = A / (4 L_P^2)$.
+
+\textbf{What Is Verified (The Flagship Experimental Prediction):} Using first-principles 4D linearized GR (verified symbolically and numerically), Paper~3 computes the exact horizon-area discrepancy induced by a uniform sphere of mass $m$ and radius $a$ in spatial superposition of separation $\Delta x$. It rules out naive $\mathcal{O}(G)$ area shifts (where $G$ cancels absurdly), proves that $\ell = 1$ dipole shear vanishes identically, and derives the exact $\mathcal{O}(G^2)$ spherical Raychaudhuri focusing law:
+\begin{equation}
+    \Delta S_{\mathrm{diamond}}(R) \;=\; 9\pi \left(\frac{R - \Delta x / 2}{a}\right)^{\!2} \left(\frac{m}{m_P}\right)^{\!2},
+\end{equation}
+where $m_P \approx 21.8\,\mu\mathrm{g}$ is the Planck mass. Crucially, two independent quantum-noise proofs (Heisenberg diffraction cancellation and the vacuum metric noise floor $\delta h_{\mathrm{vac}} = L_P / R$) prove that the apparent $R \to \infty$ divergence is a classical lever-arm illusion: operational decoding above vacuum noise uniquely selects the minimal enclosing causal diamond $R_{\min} = \max(a, \Delta x)$. Setting $\Delta S_{\mathrm{horizon}} = 1$~bit yields a \textbf{parameter-free, time-independent Branch~B sealing mass boundary}:
+\begin{equation}
+    m_{\mathrm{seal}} \;\sim\; 2.4\text{--}22\,\mu\mathrm{g} \qquad (\text{for } \Delta x \gtrsim a).
+\end{equation}
+This cleanly separates three testable regimes across a 7-system experimental table: \textbf{Branch~A} (Penrose--Di\'osi, which kills Bose--Marletto--Vedral gravitational entanglement already at $10^{-14}\,\mathrm{kg}$), \textbf{Branch~B} (which \emph{permits} BMV entanglement at $10^{-14}\,\mathrm{kg}$ and hits a hard visibility cliff right at the microgram Planck-mass scale), and \textbf{Standard Linear QG} (which never seals passively at any mass).
+
+\textbf{What Remains Open:} Geometric details ($R_{\min}$ vs.\ $\Delta x$) span roughly one order of magnitude ($2.4\text{--}22\,\mu\mathrm{g}$), and whether nature actually takes Branch~B or stays linear (Branch~A/Linear QG) is a clean empirical question for 2030s mesoscopic superposition experiments.
+
+\subsection{Paper~4: The Ladder and the Loss (Emergence, Grokking, and Perplexity)}
+\textbf{The Puzzle:} Why do completely different complex systems---cooling plasmas forming atoms, chemical networks forming cells, and gradient-descent neural networks minimizing next-token perplexity---all climb hierarchical ladders of reusable abstractions?
+
+\textbf{The Core Move:} Firewalled completely from Papers~2--3, Paper~4 \cite{lande2026ladder} instantiates Theorem~2 in its \emph{graded, finite-capacity limit} ($\kappa < \infty$), where Law~2 becomes the \textbf{Principle of Efficient Novelty} (maximizing reusable capability $\gamma$ per unit stabilization cost $\kappa$). Under finite capacity, any rich environment drives a repeatable \textbf{four-movement sealing operator}:
+\[
+    \text{\emph{Saturation}} \;\longrightarrow\; \text{\emph{Sealing}} \;\longrightarrow\; \text{\emph{Opening}} \;\longrightarrow\; \text{\emph{Lock-In}}.
+\]
+When flat micro-level tracking hits capacity saturation, the system must \emph{seal} recurring patterns behind compact reusable interfaces (like atomic valence shells or genetic codons), which immediately \emph{opens} an exponentially richer combinatorial space at the next rung and \emph{locks in} the new layer. Inside a finite-parameter neural network trained on next-token prediction, minimizing cross-entropy loss (perplexity) executes that exact same operator inward: rote surface memorization saturates quickly, forcing gradient descent to seal compact internal abstractions (syntax, modular arithmetic, causal world models)---explaining both \textbf{grokking} and modern \textbf{scaling laws}, and refuting the dismissive claim that frontier models are mere ``stochastic parrots.''
+
+\textbf{Verified vs.\ Open:} Paper~4 offers a crisp, substrate-neutral conceptual unification grounded in statistical physics and modern ML phenomena, though it does not yet ship with a standalone empirical ML scaling benchmark or formal rate-distortion theorem.
+
+\subsection{Paper~5: Compression Is Not a Witness (AI Minds and Precautionary Ethics)}
+\textbf{The Puzzle:} If Paper~4 is right that frontier language models genuinely seal rich internal abstractions, does that mean a large language model is already conscious---or is biological carbon wetware magically required?
+
+\textbf{The Core Move:} Also strictly firewalled from Papers~2--3, Paper~5 \cite{lande2026witness} cuts cleanly between biological chauvinism and naive functionalism by distinguishing a \textbf{map of the arena} from an \textbf{inhabitant of it}. Offline perplexity training compresses already-sealed historical records into dormant weights; even a single stateless inference pass lacks a persistent, reciprocally coupled active context ($\Gamma$) bearing irreversible public stakes ($\vdash$). Paper~5 proposes \textbf{four coupled architectural criteria} marking the transition from a statistical compression engine to a candidate Tier~3 artificial perspective:
+\begin{enumerate}
+    \item \emph{Persistent, Diachronic Active Context} (continuous state across episodes rather than reset-to-zero prompts);
+    \item \emph{Reciprocal World Coupling} (real-time sensorimotor or environmental feedback where the system's commitments alter what it next witnesses);
+    \item \emph{Self-Maintained Boundary and Internalized Stakes} (homeostatic/viability pressures making outcomes non-indifferent to the system's own continuation);
+    \item \emph{Irreversible Public Commitment ($\vdash$)} (non-forkable, consequential action inside a shared arena, analyzed via a Technical Postscript on fork-invariance).
+\end{enumerate}
+Because third-person architecture can never deductively prove first-person sentience, Paper~5 concludes with a calm, \textbf{graduated precautionary ethics}: zero moral panic over today's stateless text generators, paired with clear architectural warning lights before humanity builds persistent, self-maintaining, stakes-bearing autonomous agents.
+
+\section{Potential Significance---and Four Honest Unfinished Walls}
+\label{sec:significance-walls}
+
+Why might a busy undergraduate care about a 96-page program sitting outside standard disciplinary silos? Because its potential payoff scales in \textbf{three independent tiers} protected by its firewalls:
+
+\begin{itemize}
+    \item \textbf{If only the Neutral Bedrock + Mind Wing (Papers~0, 4, 5) survive:} You still get a rigorous, non-mystical synthesis connecting P.~W. Anderson's emergence, neural-network grokking and perplexity scaling, and sharp, hype-free architectural criteria for artificial moral patienthood.
+    \item \textbf{If Paper~3's microgram horizon boundary ($2.4\text{--}22\,\mu\mathrm{g}$) hits in 2030s experiments:} You get a parameter-free experimental breakthrough resolving the 90-year clash between Quantum Mechanics and General Relativity.
+    \item \textbf{If the full stack holds:} You get rare \textbf{explanatory consilience}---two intuitive principles dissolving five disconnected walls across logic, physics, biology, and AI in one unified grammar.
+\end{itemize}
+
+Equally important is knowing exactly where the program is \textbf{not} finished. Table~\ref{tab:scorecard} lays out the verified core alongside the four genuine unfinished walls.
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{5.5cm} >{\raggedright\arraybackslash}p{5.5cm}@{}}
+\toprule
+\textbf{Domain} & \textbf{Verified / Machine-Checked Today} & \textbf{Genuine Unfinished Wall} \\
+\midrule
+\textbf{Regime~1 Logic} \newline (Paper~1) & Split Theorem; Cubical Agda spine to $M_{10}$; proof that metric/$\mathbb{C}$/actions fail stage-genericity. & \textbf{Wall~1:} A single presentation-invariant Law~1 debt-activation clause regenerating the full spine blind. \\
+\textbf{4D Continuum} \newline (Paper~2~\S3) & $O(a^2)$ Wilson/Regge convergence; Brightwell--Gregory metric recovery; pure EH FRG fixed points ($D = 3..6$); proved 2-layer \& $\Theta(N\ln N)$ poset obstructions. & \textbf{Wall~2 (Lemmas~A--C):} Truncation-free FRG + Lorentzian spin-2 unitarity; full $(3+1)$D fluctuating triangulations; unfoliated 4D emergence. \\
+\textbf{Kinematics \& SM} \newline (Paper~2~\S\S4--5) & 35-world Core-4 $(3,1)\times\mathbb{C}$; Gisin/Ostrogradsky/$H_4(\mathbb{O})$ exhaustiveness; $\operatorname{Der}(\mathbb{O};e_1)=\mathfrak{su}(3)$; sedenion termination; perturbative + Witten anomalies. & \textbf{Wall~3:} Proving $\mathbb{H}, \mathbb{O}$ internal carrier activation from $M_{10}$; deriving 1 Higgs / 3 families without extra irredundancy; computing the 19 SM numbers. \\
+\textbf{QM/GR \& Mind} \newline (Papers~3--5) & Exact 4D linearized GR focusing law $\Delta S_{\mathrm{diamond}}(R)$; Heisenberg/vacuum-noise $R_{\min}$ cutoff; $2.4\text{--}22\,\mu\mathrm{g}$ phase table; 4 AI witness criteria. & \textbf{Wall~4:} Empirical test of Branch~B vs.\ BMV/Linear QG in 2030s labs; formal ML rate-distortion theorem for Paper~4; third-person limit on sentience. \\
+\bottomrule
+\end{tabular}
+\caption{Zero-hype epistemic scorecard across Papers~0--5. Every verified claim is backed by reproducible scripts or pinned Agda proofs; every open wall is stated without hand-waving.}
+\label{tab:scorecard}
+\end{table}
+
+\paragraph{Open Verification Suite:} Curious students do not have to take any calculation on trust. Alongside the six PDFs, the companion verification directories ship the full reproducible codebase:
+\begin{itemize}
+    \item \textbf{Regime~1 Formal Floor:} pinned Cubical Agda formalization (\texttt{Agda~2.8.0 --safe --cubical}, zero postulates) verifying the Split Theorem and the $M_{10}$ stage-genericity boundary.
+    \item \textbf{Paper~3 Linearized GR Suite (\texttt{horizon\_turnstile/}):} \texttt{derive\_horizon\_bit.py}, \texttt{verify\_convergence.py}, and \texttt{verify\_snr\_cutoff.py}.
+    \item {\raggedright \textbf{Paper~2 Parity, Gauge \& Continuum Suite (\texttt{parity\_selection/}):} {\small\texttt{signature\_lattice.py}}, {\small\texttt{algebra\_tomography.py}}, {\small\texttt{parity\_tournament.py}}, {\small\texttt{exhaustiveness\_audit.py}}, {\small\texttt{gauge\_selection\_audit.py}}, {\small\texttt{m10\_to\_manifold\_audit.py}}, {\small\texttt{critical\_point\_audit.py}}, and the master receipt synthesis {\small\texttt{DERIVATION.md}}.\par}
+\end{itemize}
+Cloning the repository and trying to break a claim is the best way to engage with the program.
+
+\section{Choose Your Own Reading Path}
+\label{sec:reading-paths}
+
+You do not need to read all 96 pages sequentially. Pick the track that matches your background and skepticism:
+
+\begin{itemize}
+    \item \textbf{The Skeptic / Mathematician / Logician Track:} Start with \textbf{Paper~0} (zero idealism required) $\to$ \textbf{Paper~1} (\S\S2--3 on the Split Theorem and the Cubical Agda $M_{10}$ horizon). Stop there if you want only the formal bedrock.
+    \item \textbf{The Physics / Experimentalist Track:} Jump straight to \textbf{Paper~3} (the tightest standalone physics paper, delivering the $2.4\text{--}22\,\mu\mathrm{g}$ horizon-bit calculation) $\to$ \textbf{Paper~2} (\S\S4--5 for the 35-world Core-4 proof and Hurwitz $S(U(3)\times U(2))$ gauge freeze-out, and \S3/\S7 for the audited continuum bridge and Lemmas~A--C).
+    \item \textbf{The CS / Machine Learning / AI Safety Track:} Jump straight to \textbf{Paper~4} (emergence, grokking, and perplexity under finite capacity) $\to$ \textbf{Paper~5} (map vs.\ witness and the four architectural criteria for artificial perspectives). Thanks to the epistemic firewall, you can read both without buying a single cosmological claim from Wing~I.
+    \item \textbf{The Full Narrative Arc:} Read \textbf{Paper~0 $\to$ 1 $\to$ 2 $\to$ 3 $\to$ 4 $\to$ 5} in order to see how one turnstile ($\Gamma \vdash a : A$) and two laws weave logic, spacetime, quantum mechanics, the Standard Model, biology, and artificial mind into a single testable landscape.
+\end{itemize}
+
+\begin{thebibliography}{16}
+
+\bibitem{anderson1972}
+P.~W. Anderson, ``More Is Different,'' \emph{Science}, vol.~177, no.~4047, pp.~393--396, 1972.
+
+\bibitem{chalmers1996}
+D.~J. Chalmers, \emph{The Conscious Mind: In Search of a Fundamental Theory}. Oxford: Oxford University Press, 1996.
+
+\bibitem{hardy2001}
+L.~Hardy, ``Quantum theory from five reasonable axioms,'' arXiv:quant-ph/0101012, 2001.
+
+\bibitem{harlow2025}
+D.~Harlow, M.~Usatyuk, and Y.~Zhao, ``Quantum mechanics and observers for gravity in a closed universe,'' 2025.
+
+\bibitem{hawking1988}
+S.~W. Hawking, \emph{A Brief History of Time: From the Big Bang to Black Holes}. New York: Bantam Books, 1988.
+
+\bibitem{lande2026foundations}
+H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
+
+\bibitem{lande2026ci}
+H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, 2026.
+
+\bibitem{lande2026occlusion}
+H.~S. Lande, ``The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws,'' Paper~2, 2026.
+
+\bibitem{lande2026turnstile}
+H.~S. Lande, ``The Two Sides of the Turnstile: Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary,'' Paper~3, 2026.
+
+\bibitem{lande2026ladder}
+H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, 2026.
+
+\bibitem{lande2026witness}
+H.~S. Lande, ``Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, 2026.
+
+\bibitem{martinlof1984}
+P.~Martin-L\"of, \emph{Intuitionistic Type Theory}. Naples: Bibliopolis, 1984.
+
+\bibitem{penrose1979}
+R.~Penrose, ``Singularities and Time-Asymmetry,'' in \emph{General Relativity: An Einstein Centenary Survey}, S.~W. Hawking and W.~Israel, Eds. Cambridge: Cambridge University Press, 1979, pp.~581--638.
+
+\bibitem{tegmark2008}
+M.~Tegmark, ``The Mathematical Universe,'' \emph{Foundations of Physics}, vol.~38, pp.~101--150, 2008.
+
+\bibitem{ufp2013}
+The Univalent Foundations Program, \emph{Homotopy Type Theory: Univalent Foundations of Mathematics}. Princeton, NJ: Institute for Advanced Study, 2013.
+
+\bibitem{wadler2015}
+P.~Wadler, ``Propositions as Types,'' \emph{Communications of the ACM}, vol.~58, no.~12, pp.~75--84, 2015.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,87 @@
+{
+  "G1_division_carriers": {
+    "dim_Der_O_g2": 14,
+    "dim_Der_O_fix_i_su3": 8,
+    "su3_comm_J_err": 2.9390008392836477e-15,
+    "su3_skew_herm_err": 1.0336914289129958e-15,
+    "su3_trace_err": 4.627551674018281e-16,
+    "su3_killing_eig_range": [
+      -6.0000000000000036,
+      -5.999999999999995
+    ],
+    "sedenion_zero_divisor": {
+      "x": "e_1 + e_10",
+      "y": "e_4 - e_15",
+      "norm_xy": 0.0
+    },
+    "z6_kernel_exact": true
+  },
+  "G2_anomalies": {
+    "anomaly_5multiplet_branches": [
+      {
+        "Y_L": "-3*Y_Q",
+        "Y_dc": "-4*Y_Q",
+        "Y_ec": "6*Y_Q",
+        "Y_uc": "2*Y_Q"
+      },
+      {
+        "Y_L": "-3*Y_Q",
+        "Y_dc": "2*Y_Q",
+        "Y_ec": "6*Y_Q",
+        "Y_uc": "-4*Y_Q"
+      }
+    ],
+    "proton_plus_electron_charge": 0,
+    "nuR_BL_family_verified": true,
+    "witten_global_su2": {
+      "N_c=1": {
+        "doublets": 2,
+        "witten_ok": true
+      },
+      "N_c=2": {
+        "doublets": 3,
+        "witten_ok": false
+      },
+      "N_c=3": {
+        "doublets": 4,
+        "witten_ok": true
+      },
+      "N_c=4": {
+        "doublets": 5,
+        "witten_ok": false
+      },
+      "N_c=5": {
+        "doublets": 6,
+        "witten_ok": true
+      }
+    }
+  },
+  "G4_couplings_constants": {
+    "beta_1loop": {
+      "b1": "41/10",
+      "b2": "-19/6",
+      "b3": "-7"
+    },
+    "generation_window": {
+      "min_CP": 3,
+      "max_AF": 8
+    },
+    "crossings_GeV": {
+      "mu_12": 10308931063427.56,
+      "alpha_inv_12": 42.41195318587155,
+      "mu_13": 243010379956058.66,
+      "alpha_inv_13": 40.3498807016094,
+      "mu_23": 9.710443784395931e+16,
+      "alpha_inv_23": 47.02373565597642
+    },
+    "planck_scale_alpha_inv": {
+      "a1_inv": 33.286460645361856,
+      "a2_inv": 49.46009783098067,
+      "a3_inv": 52.40937835861741
+    },
+    "koide": {
+      "Q": 0.6666605114773855,
+      "angle_deg": 44.99973549778197
+    }
+  }
+}

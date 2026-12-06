@@ -1,0 +1,165 @@
+{
+  "bridge_1_kr_suppression": {
+    "scaling": [
+      {
+        "N": 24,
+        "S_KR": 99.8,
+        "links": 67,
+        "M10_plaquettes": 114,
+        "plaquettes_over_S_KR": 1.14
+      },
+      {
+        "N": 48,
+        "S_KR": 399.3,
+        "links": 283,
+        "M10_plaquettes": 2253,
+        "plaquettes_over_S_KR": 5.64
+      },
+      {
+        "N": 96,
+        "S_KR": 1597.0,
+        "links": 1156,
+        "M10_plaquettes": 41621,
+        "plaquettes_over_S_KR": 26.06
+      }
+    ],
+    "monte_carlo_phases": {
+      "Phase_I_Crumpled_KR": {
+        "init_chain": 3,
+        "final_chain": 21,
+        "init_links": 172,
+        "final_links": 55,
+        "final_avg_deg": 1.528,
+        "final_max_deg": 3,
+        "final_M10_diamonds": 7,
+        "final_R": 0.927,
+        "accept_rate": 0.994
+      },
+      "Phase_II_Extended_M10": {
+        "init_chain": 3,
+        "final_chain": 15,
+        "init_links": 165,
+        "final_links": 72,
+        "final_avg_deg": 2.0,
+        "final_max_deg": 3,
+        "final_M10_diamonds": 50,
+        "final_R": 0.9095,
+        "accept_rate": 0.805
+      },
+      "Phase_III_Tree_Branched": {
+        "init_chain": 3,
+        "final_chain": 34,
+        "init_links": 158,
+        "final_links": 37,
+        "final_avg_deg": 1.028,
+        "final_max_deg": 2,
+        "final_M10_diamonds": 0,
+        "final_R": 0.9857,
+        "accept_rate": 0.916
+      }
+    }
+  },
+  "bridge_2_m10_holonomy_to_curvature": {
+    "convergence": [
+      {
+        "a": 0.4,
+        "F_err": 0.1858375240560152,
+        "wilson_err": 0.05111030860979071,
+        "conv_order": null
+      },
+      {
+        "a": 0.2,
+        "F_err": 0.0938553841157101,
+        "wilson_err": 0.013226216218752973,
+        "conv_order": 0.986
+      },
+      {
+        "a": 0.1,
+        "F_err": 0.04673746691662135,
+        "wilson_err": 0.0033355541376006714,
+        "conv_order": 1.006
+      },
+      {
+        "a": 0.05,
+        "F_err": 0.023265081512082907,
+        "wilson_err": 0.0008357163896849373,
+        "conv_order": 1.006
+      },
+      {
+        "a": 0.025,
+        "F_err": 0.011599569487466602,
+        "wilson_err": 0.00020904224599604948,
+        "conv_order": 1.004
+      }
+    ],
+    "F_norm_sq_exact": 0.7794610269276463
+  },
+  "bridge_3_regge_to_einstein_hilbert": {
+    "subdivisions": [
+      {
+        "level": 0,
+        "V": 12,
+        "mean_edge_a": 1.05146,
+        "gauss_bonnet_err": 3.552713678800501e-15,
+        "K_regge_global": 1.312478,
+        "area_err": 2.9918292310852337,
+        "area_conv_order": null
+      },
+      {
+        "level": 1,
+        "V": 42,
+        "mean_edge_a": 0.58228,
+        "gauss_bonnet_err": 1.7763568394002505e-15,
+        "K_regge_global": 1.077185,
+        "area_err": 0.900439222640868,
+        "area_conv_order": 1.732
+      },
+      {
+        "level": 2,
+        "V": 162,
+        "mean_edge_a": 0.29933,
+        "gauss_bonnet_err": 8.881784197001252e-15,
+        "K_regge_global": 1.019183,
+        "area_err": 0.23652201912448234,
+        "area_conv_order": 1.929
+      },
+      {
+        "level": 3,
+        "V": 642,
+        "mean_edge_a": 0.15073,
+        "gauss_bonnet_err": 3.197442310920451e-14,
+        "K_regge_global": 1.004788,
+        "area_err": 0.05987788038931008,
+        "area_conv_order": 1.982
+      }
+    ]
+  },
+  "bridge_4_coordinate_free_metric": {
+    "brightwell_gregory_2D": {
+      "N": 300,
+      "pairs_tested": 20091,
+      "pearson_r": 0.9605,
+      "R2": 0.9225,
+      "rel_rmse": 0.1455
+    },
+    "brightwell_gregory_4D": {
+      "N": 400,
+      "pairs_tested": 2080,
+      "pearson_r": 0.7454,
+      "R2": 0.5556,
+      "rel_rmse": 0.1605
+    },
+    "spectral_dim_3D_complex": {
+      "t=0.5": 3.322,
+      "t=1.0": 3.627,
+      "t=2.0": 3.275,
+      "t=4.0": 3.087
+    },
+    "spectral_dim_KR_poset": {
+      "t=0.02": 1.963,
+      "t=0.05": 4.554,
+      "t=0.1": 5.653,
+      "t=0.5": 0.0
+    }
+  }
+}

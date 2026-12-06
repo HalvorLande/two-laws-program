@@ -1,0 +1,35 @@
+{
+  "analytic": {
+    "leading_capacity_limit_bits": 4.0,
+    "leading_equal_floor_one_bit_shift_applies": true,
+    "structured_capacity_limit_bits": 3.9776321869715456,
+    "structured_crossover_bits": 4.069067573295153
+  },
+  "configuration": {
+    "analytic_k_max": 16,
+    "control_trials_per_k": 800,
+    "gravity_bits": 5,
+    "k_max": 9,
+    "pgm_enabled": true,
+    "pointer_bits": 5,
+    "structured_trials_per_k": 400
+  },
+  "interpretation": {
+    "capacity": "minus log2 of annealed second-Renyi purity",
+    "gravity_simulation_status": "structured real-Gaussian large-d surrogate for the Appendix-B contractions",
+    "public_seal": "equiprobable codeword recoverability by a POVM"
+  },
+  "runtime": {
+    "bit_generator": "PCG64DXSM",
+    "numpy": "2.3.5",
+    "python": "3.12.13"
+  },
+  "schema_version": 1,
+  "seed": 250102359,
+  "validation": {
+    "all_pgm_means_respect_rank_bound": true,
+    "normal_99_two_sided_multiplier": 2.5758293035489,
+    "one_stage_max_abs_standardized_residual": 2.239691757395984,
+    "structured_max_abs_standardized_residual_vs_moment_ratio": 1.2162078636041411
+  }
+}

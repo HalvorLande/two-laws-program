@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-labelledby="title desc">
+<title id="title">Public-ledger capacity transition</title>
+<desc id="desc">Second-Renyi capacity and marginal efficiency as the number of prospective record bits crosses observer and gravity limits.</desc>
+<rect width="1120" height="720" fill="#fbfaf7"/>
+<text x="56.00" y="38.00" fill="#17212b" font-size="24" font-weight="700">Public-ledger capacity transition</text>
+<text x="56.00" y="62.00" fill="#53606c" font-size="14">HUZ leading and structured-Wick curves; n_p=5, n_g=5</text>
+<rect x="82.0" y="82.0" width="996.0" height="306.0" rx="8" fill="#ffffff" stroke="#d8d4ca"/>
+<rect x="82.0" y="478.0" width="996.0" height="172.0" rx="8" fill="#ffffff" stroke="#d8d4ca"/>
+<line x1="82.0" x2="1078.0" y1="388.00" y2="388.00" stroke="#ece9e2"/>
+<text x="70.00" y="393.00" fill="#53606c" font-size="12" text-anchor="end">0</text>
+<line x1="82.0" x2="1078.0" y1="337.00" y2="337.00" stroke="#ece9e2"/>
+<text x="70.00" y="342.00" fill="#53606c" font-size="12" text-anchor="end">1</text>
+<line x1="82.0" x2="1078.0" y1="286.00" y2="286.00" stroke="#ece9e2"/>
+<text x="70.00" y="291.00" fill="#53606c" font-size="12" text-anchor="end">2</text>
+<line x1="82.0" x2="1078.0" y1="235.00" y2="235.00" stroke="#ece9e2"/>
+<text x="70.00" y="240.00" fill="#53606c" font-size="12" text-anchor="end">3</text>
+<line x1="82.0" x2="1078.0" y1="184.00" y2="184.00" stroke="#ece9e2"/>
+<text x="70.00" y="189.00" fill="#53606c" font-size="12" text-anchor="end">4</text>
+<line x1="82.0" x2="1078.0" y1="133.00" y2="133.00" stroke="#ece9e2"/>
+<text x="70.00" y="138.00" fill="#53606c" font-size="12" text-anchor="end">5</text>
+<line x1="82.0" x2="1078.0" y1="82.00" y2="82.00" stroke="#ece9e2"/>
+<text x="70.00" y="87.00" fill="#53606c" font-size="12" text-anchor="end">6</text>
+<line x1="82.0" x2="1078.0" y1="650.00" y2="650.00" stroke="#ece9e2"/>
+<text x="70.00" y="655.00" fill="#53606c" font-size="12" text-anchor="end">0</text>
+<line x1="82.0" x2="1078.0" y1="607.00" y2="607.00" stroke="#ece9e2"/>
+<text x="70.00" y="612.00" fill="#53606c" font-size="12" text-anchor="end">0.25</text>
+<line x1="82.0" x2="1078.0" y1="564.00" y2="564.00" stroke="#ece9e2"/>
+<text x="70.00" y="569.00" fill="#53606c" font-size="12" text-anchor="end">0.5</text>
+<line x1="82.0" x2="1078.0" y1="521.00" y2="521.00" stroke="#ece9e2"/>
+<text x="70.00" y="526.00" fill="#53606c" font-size="12" text-anchor="end">0.75</text>
+<line x1="82.0" x2="1078.0" y1="478.00" y2="478.00" stroke="#ece9e2"/>
+<text x="70.00" y="483.00" fill="#53606c" font-size="12" text-anchor="end">1</text>
+<text x="82.00" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">1</text>
+<text x="148.40" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">2</text>
+<text x="281.20" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">4</text>
+<text x="414.00" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">6</text>
+<text x="546.80" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">8</text>
+<text x="679.60" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">10</text>
+<text x="812.40" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">12</text>
+<text x="945.20" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">14</text>
+<text x="1078.00" y="674.00" fill="#53606c" font-size="12" text-anchor="middle">16</text>
+<text x="20.00" y="235.00" fill="#17212b" font-size="13" transform="rotate(-90 20 235.0)" text-anchor="middle">capacity C2 (bits)</text>
+<text x="20.00" y="564.00" fill="#17212b" font-size="13" transform="rotate(-90 20 564.0)" text-anchor="middle">dC2 / dK</text>
+<text x="580.00" y="696.00" fill="#17212b" font-size="14" text-anchor="middle">prospective independent record bits K</text>
+<path d="M 82.00 337.00 L 148.40 286.00 L 214.80 235.00 L 281.20 184.00 L 347.60 184.00 L 414.00 184.00 L 480.40 184.00 L 546.80 184.00 L 613.20 184.00 L 679.60 184.00 L 746.00 184.00 L 812.40 184.00 L 878.80 184.00 L 945.20 184.00 L 1011.60 184.00 L 1078.00 184.00" fill="none" stroke="#9b9488" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M 82.00 345.67 L 148.40 302.42 L 214.80 264.83 L 281.20 235.00 L 347.60 213.83 L 414.00 200.42 L 480.40 192.67 L 546.80 188.46 L 613.20 186.26 L 679.60 185.14 L 746.00 184.57 L 812.40 184.29 L 878.80 184.14 L 945.20 184.07 L 1011.60 184.04 L 1078.00 184.02" fill="none" stroke="#276b9a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M 82.00 349.95 L 148.40 306.39 L 214.80 268.34 L 281.20 237.92 L 347.60 216.17 L 414.00 202.28 L 480.40 194.21 L 546.80 189.81 L 613.20 187.51 L 679.60 186.34 L 746.00 185.74 L 812.40 185.44 L 878.80 185.29 L 945.20 185.22 L 1011.60 185.18 L 1078.00 185.16" fill="none" stroke="#d06b36" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 82.00 497.11 L 148.40 512.40 L 214.80 535.33 L 281.20 564.00 L 347.60 592.67 L 414.00 615.60 L 480.40 630.89 L 546.80 639.88 L 613.20 644.79 L 679.60 647.35 L 746.00 648.67 L 812.40 649.33 L 878.80 649.66 L 945.20 649.83 L 1011.60 649.92 L 1078.00 649.96" fill="none" stroke="#27876a" stroke-width="4" stroke-linejoin="round"/>
+<line x1="281.20" x2="281.20" y1="82.0" y2="650.0" stroke="#6e5aa3" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="289.20" y="105.00" fill="#6e5aa3" font-size="13" font-weight="700">K_cap = 4.000</text>
+<text x="1070.00" y="174.00" fill="#276b9a" font-size="13" text-anchor="end">plateau = 4.000 bits</text>
+<line x1="126" x2="162" y1="108" y2="108" stroke="#276b9a" stroke-width="4"/>
+<text x="170.00" y="113.00" fill="#17212b" font-size="13">leading three-saddle</text>
+<line x1="348" x2="384" y1="108" y2="108" stroke="#d06b36" stroke-width="3"/>
+<text x="392.00" y="113.00" fill="#17212b" font-size="13">structured Wick</text>
+<line x1="548" x2="584" y1="108" y2="108" stroke="#9b9488" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="592.00" y="113.00" fill="#17212b" font-size="13">hard min approximation</text>
+<text x="1070.00" y="503.00" fill="#27876a" font-size="13" text-anchor="end">1/2 at the continuous crossover</text>
+</svg>

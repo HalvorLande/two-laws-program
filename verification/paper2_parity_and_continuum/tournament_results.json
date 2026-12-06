@@ -1,0 +1,677 @@
+{
+  "total_worlds": 35,
+  "unique_survivors": [
+    "(3,1) x Complex (C, p=2)"
+  ],
+  "minimal_core_4": {
+    "criteria": [
+      "C1_CauchyLocal",
+      "C2_BoundSealing",
+      "C6_ContRev",
+      "C7_ZeroSurplus"
+    ],
+    "survivors": [
+      "(3,1) x Complex (C, p=2)"
+    ]
+  },
+  "ablation": {
+    "C1_CauchyLocal": {
+      "description": "Localizability & Cauchy Stability (AV1)",
+      "survivors": [
+        "(3,1) x Complex (C, p=2)"
+      ],
+      "newly_admitted": []
+    },
+    "C2_BoundSealing": {
+      "description": "Bound-State Sealing Stability (AV2A)",
+      "survivors": [
+        "(3,1) x Complex (C, p=2)"
+      ],
+      "newly_admitted": []
+    },
+    "C3_WeylProp": {
+      "description": "M10 Vacuum Weyl Curvature Propagation (AV2B)",
+      "survivors": [
+        "(3,1) x Complex (C, p=2)"
+      ],
+      "newly_admitted": []
+    },
+    "C4_Hodge2Form": {
+      "description": "2-Form Hodge Self-Duality Closure (AV2B)",
+      "survivors": [
+        "(3,1) x Complex (C, p=2)"
+      ],
+      "newly_admitted": []
+    },
+    "C5_HuygensClarity": {
+      "description": "Huygens Sharp-Record Clarity (AV2C)",
+      "survivors": [
+        "(3,1) x Complex (C, p=2)"
+      ],
+      "newly_admitted": []
+    },
+    "C6_ContRev": {
+      "description": "Continuous Reversible Parity Paths (AV3A)",
+      "survivors": [
+        "(3,1) x Complex (C, p=2)"
+      ],
+      "newly_admitted": []
+    },
+    "C7_ZeroSurplus": {
+      "description": "Zero-Surplus Local Tomography P_H (AV3A)",
+      "survivors": [
+        "(3,1) x Real (R)",
+        "(3,1) x Complex (C, p=2)",
+        "(3,1) x Quaternionic (H)"
+      ],
+      "newly_admitted": [
+        "(3,1) x Real (R)",
+        "(3,1) x Quaternionic (H)"
+      ]
+    },
+    "C8_PairwiseP2": {
+      "description": "Pairwise Coherence I_3=0 & U(N) (AV3B)",
+      "survivors": [
+        "(3,1) x Complex (C, p=2)"
+      ],
+      "newly_admitted": []
+    }
+  },
+  "worlds": [
+    {
+      "label": "(4,0) x Classical",
+      "geom": "(4,0)",
+      "alg": "Classical",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": false
+      },
+      "passed": 3,
+      "survives_all": false
+    },
+    {
+      "label": "(4,0) x Real (R)",
+      "geom": "(4,0)",
+      "alg": "Real (R)",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(4,0) x Complex (C, p=2)",
+      "geom": "(4,0)",
+      "alg": "Complex (C, p=2)",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": true
+      },
+      "passed": 5,
+      "survives_all": false
+    },
+    {
+      "label": "(4,0) x Quaternionic (H)",
+      "geom": "(4,0)",
+      "alg": "Quaternionic (H)",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(4,0) x L4-GPT (C, p=4)",
+      "geom": "(4,0)",
+      "alg": "L4-GPT (C, p=4)",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": false
+      },
+      "passed": 2,
+      "survives_all": false
+    },
+    {
+      "label": "(2,2) x Classical",
+      "geom": "(2,2)",
+      "alg": "Classical",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": false
+      },
+      "passed": 3,
+      "survives_all": false
+    },
+    {
+      "label": "(2,2) x Real (R)",
+      "geom": "(2,2)",
+      "alg": "Real (R)",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(2,2) x Complex (C, p=2)",
+      "geom": "(2,2)",
+      "alg": "Complex (C, p=2)",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": true
+      },
+      "passed": 5,
+      "survives_all": false
+    },
+    {
+      "label": "(2,2) x Quaternionic (H)",
+      "geom": "(2,2)",
+      "alg": "Quaternionic (H)",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(2,2) x L4-GPT (C, p=4)",
+      "geom": "(2,2)",
+      "alg": "L4-GPT (C, p=4)",
+      "scores": {
+        "C1_CauchyLocal": false,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": false
+      },
+      "passed": 2,
+      "survives_all": false
+    },
+    {
+      "label": "(1,1) x Classical",
+      "geom": "(1,1)",
+      "alg": "Classical",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": false
+      },
+      "passed": 2,
+      "survives_all": false
+    },
+    {
+      "label": "(1,1) x Real (R)",
+      "geom": "(1,1)",
+      "alg": "Real (R)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 3,
+      "survives_all": false
+    },
+    {
+      "label": "(1,1) x Complex (C, p=2)",
+      "geom": "(1,1)",
+      "alg": "Complex (C, p=2)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": true
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(1,1) x Quaternionic (H)",
+      "geom": "(1,1)",
+      "alg": "Quaternionic (H)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 3,
+      "survives_all": false
+    },
+    {
+      "label": "(1,1) x L4-GPT (C, p=4)",
+      "geom": "(1,1)",
+      "alg": "L4-GPT (C, p=4)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": false
+      },
+      "passed": 1,
+      "survives_all": false
+    },
+    {
+      "label": "(2,1) x Classical",
+      "geom": "(2,1)",
+      "alg": "Classical",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": false
+      },
+      "passed": 2,
+      "survives_all": false
+    },
+    {
+      "label": "(2,1) x Real (R)",
+      "geom": "(2,1)",
+      "alg": "Real (R)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 3,
+      "survives_all": false
+    },
+    {
+      "label": "(2,1) x Complex (C, p=2)",
+      "geom": "(2,1)",
+      "alg": "Complex (C, p=2)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": true
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(2,1) x Quaternionic (H)",
+      "geom": "(2,1)",
+      "alg": "Quaternionic (H)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 3,
+      "survives_all": false
+    },
+    {
+      "label": "(2,1) x L4-GPT (C, p=4)",
+      "geom": "(2,1)",
+      "alg": "L4-GPT (C, p=4)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": false,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": false
+      },
+      "passed": 1,
+      "survives_all": false
+    },
+    {
+      "label": "(3,1) x Classical",
+      "geom": "(3,1)",
+      "alg": "Classical",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": true,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": false
+      },
+      "passed": 6,
+      "survives_all": false
+    },
+    {
+      "label": "(3,1) x Real (R)",
+      "geom": "(3,1)",
+      "alg": "Real (R)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": true,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 7,
+      "survives_all": false
+    },
+    {
+      "label": "(3,1) x Complex (C, p=2)",
+      "geom": "(3,1)",
+      "alg": "Complex (C, p=2)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": true,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": true
+      },
+      "passed": 8,
+      "survives_all": true
+    },
+    {
+      "label": "(3,1) x Quaternionic (H)",
+      "geom": "(3,1)",
+      "alg": "Quaternionic (H)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": true,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 7,
+      "survives_all": false
+    },
+    {
+      "label": "(3,1) x L4-GPT (C, p=4)",
+      "geom": "(3,1)",
+      "alg": "L4-GPT (C, p=4)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": true,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": true,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": false
+      },
+      "passed": 5,
+      "survives_all": false
+    },
+    {
+      "label": "(4,1) x Classical",
+      "geom": "(4,1)",
+      "alg": "Classical",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": false
+      },
+      "passed": 3,
+      "survives_all": false
+    },
+    {
+      "label": "(4,1) x Real (R)",
+      "geom": "(4,1)",
+      "alg": "Real (R)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(4,1) x Complex (C, p=2)",
+      "geom": "(4,1)",
+      "alg": "Complex (C, p=2)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": true
+      },
+      "passed": 5,
+      "survives_all": false
+    },
+    {
+      "label": "(4,1) x Quaternionic (H)",
+      "geom": "(4,1)",
+      "alg": "Quaternionic (H)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(4,1) x L4-GPT (C, p=4)",
+      "geom": "(4,1)",
+      "alg": "L4-GPT (C, p=4)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": false,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": false
+      },
+      "passed": 2,
+      "survives_all": false
+    },
+    {
+      "label": "(5,1) x Classical",
+      "geom": "(5,1)",
+      "alg": "Classical",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": false
+      },
+      "passed": 4,
+      "survives_all": false
+    },
+    {
+      "label": "(5,1) x Real (R)",
+      "geom": "(5,1)",
+      "alg": "Real (R)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 5,
+      "survives_all": false
+    },
+    {
+      "label": "(5,1) x Complex (C, p=2)",
+      "geom": "(5,1)",
+      "alg": "Complex (C, p=2)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": true,
+        "C8_PairwiseP2": true
+      },
+      "passed": 6,
+      "survives_all": false
+    },
+    {
+      "label": "(5,1) x Quaternionic (H)",
+      "geom": "(5,1)",
+      "alg": "Quaternionic (H)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": true,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": true
+      },
+      "passed": 5,
+      "survives_all": false
+    },
+    {
+      "label": "(5,1) x L4-GPT (C, p=4)",
+      "geom": "(5,1)",
+      "alg": "L4-GPT (C, p=4)",
+      "scores": {
+        "C1_CauchyLocal": true,
+        "C2_BoundSealing": false,
+        "C3_WeylProp": true,
+        "C4_Hodge2Form": false,
+        "C5_HuygensClarity": true,
+        "C6_ContRev": false,
+        "C7_ZeroSurplus": false,
+        "C8_PairwiseP2": false
+      },
+      "passed": 3,
+      "survives_all": false
+    }
+  ]
+}

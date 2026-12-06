@@ -1,0 +1,92 @@
+{
+  "front_a_second_order_linear_pde": {
+    "A1_parabolic_superluminal_tail": 17.482823917577466,
+    "A2_odd_order_max_imag_omega": 8.660254037844387,
+    "A2_odd_order_growth": 33281361.238793626,
+    "A3_order2_max_norm": 1.1914328441743025,
+    "A3_order4_blowup_time": 12.388,
+    "A3_order4_max_E_pos": 241097.1345589077,
+    "A4_gisin_initial_diff": 0.0,
+    "A4_gisin_trace_distance": 0.20759734782713848
+  },
+  "front_b_associative_jordan_division": {
+    "B1_octonion_norm_err": 8.881784197001252e-16,
+    "B1_octonion_non_assoc": 16.840886072878956,
+    "B1_jordan_residuals": {
+      "H_2(O)": 3.407272155982064e-16,
+      "H_3(O)": 3.903175653473406e-16,
+      "H_4(O)": 0.7139593273886352
+    },
+    "B2_master_formula": "-N_A*N_B*beta*(N_A - 1)*(N_B - 1)*(beta - 2)/4",
+    "B2_surplus_2x2": {
+      "Classical": {
+        "beta": 0,
+        "Delta(2,2)": 0
+      },
+      "Real (R)": {
+        "beta": 1,
+        "Delta(2,2)": 1
+      },
+      "Complex (C)": {
+        "beta": 2,
+        "Delta(2,2)": 0
+      },
+      "Quaternionic (H)": {
+        "beta": 4,
+        "Delta(2,2)": -8
+      },
+      "Octonionic (O)": {
+        "beta": 8,
+        "Delta(2,2)": -48
+      }
+    },
+    "B3_lp_isometry_violations": {
+      "p=1.0": 0.04872942966564464,
+      "p=1.5": 0.011397706243834627,
+      "p=2.0": 2.220446049250313e-16,
+      "p=3.0": 0.011399433109338775,
+      "p=4.0": 0.017801112880903913,
+      "p=6.0": 0.025203150828240206
+    }
+  },
+  "front_c_non_metric_causal_sets": {
+    "KR_3layer_poset": {
+      "N": 200,
+      "longest_chain": 3,
+      "ordering_fraction_R": 0.3793467336683417,
+      "myrheim_meyer_dim": 2.361644870150476,
+      "reconverging_M10_loops": 2500,
+      "avg_link_degree": 25.245,
+      "chain_to_N_ratio": 0.015
+    },
+    "Causal_Tree": {
+      "N": 200,
+      "longest_chain": 8,
+      "ordering_fraction_R": 0.05793969849246231,
+      "myrheim_meyer_dim": 4.642737922713813,
+      "reconverging_M10_loops": 0,
+      "avg_link_degree": 0.995,
+      "chain_to_N_ratio": 0.04
+    },
+    "Minkowski_2D_diamond": {
+      "N": 200,
+      "longest_chain": 21,
+      "ordering_fraction_R": 0.46241206030150755,
+      "myrheim_meyer_dim": 2.1036278275043507,
+      "reconverging_M10_loops": 7490,
+      "avg_link_degree": 4.09,
+      "chain_to_N_ratio": 0.105
+    },
+    "Minkowski_4D_diamond": {
+      "N": 200,
+      "longest_chain": 7,
+      "ordering_fraction_R": 0.1077889447236181,
+      "myrheim_meyer_dim": 3.910763375561114,
+      "reconverging_M10_loops": 591,
+      "avg_link_degree": 5.975,
+      "chain_to_N_ratio": 0.035
+    },
+    "KR_500_chain": 3,
+    "Mink4_500_chain": 9
+  }
+}
