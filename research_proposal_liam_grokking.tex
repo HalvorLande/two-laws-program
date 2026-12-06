@@ -1,0 +1,426 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta, calc, decorations.pathreplacing}
+\usepackage{hyperref}
+
+\definecolor{accentblue}{HTML}{1B4F72}
+\definecolor{accentteal}{HTML}{117864}
+\definecolor{accentorange}{HTML}{A04000}
+\definecolor{accentred}{HTML}{922B21}
+\definecolor{softbg}{HTML}{F4F6F7}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accentblue,
+  citecolor=accentblue,
+  urlcolor=accentblue,
+  pdftitle={Grokking and the Two Laws: An Empirical Research Proposal Testing Finite-Capacity Sealing},
+  pdfauthor={Halvor S. Lande}
+}
+
+\setlist[itemize]{leftmargin=1.6em, itemsep=0.25em, topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.8em, itemsep=0.25em, topsep=0.35em}
+
+\title{Grokking and the Two Laws:\\
+An Empirical Research Proposal Testing Finite-Capacity\\
+Interface Sealing and the $\gamma/\kappa$ Phase Transition}
+\author{Research Proposal for Liam\\
+\small Wing~II Empirical Verification Program (\texttt{two-laws-program}, Companion to Paper~4)}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Within the \emph{Two Laws \& Constructive Idealism} research program (Papers~00--5), formal and numerical verification suites already exist for Paper~1 (machine-checked Cubical Agda proofs up to the $M_{10}$ horizon), Paper~2 (parity-selection, gauge-algebra, and continuum audits), and Paper~3 (first-principles linearized GR horizon-bit calculations). By contrast, \textbf{Paper~4 (\emph{The Ladder and the Loss})}---which argues that physical emergence and neural perplexity minimization obey one substrate-neutral finite-capacity dynamic---currently stands as a conceptual synthesis with an explicit open empirical bridge. This proposal defines a self-contained, pre-registered machine-learning research project for Liam to rigorously test---and attempt to falsify---the \textbf{Grokking $\leftrightarrow$ Two Laws hypothesis}: the claim that neural grokking is an observable laboratory instance of Paper~0's regulative Selective Law (Theorem~2) operating in its graded, finite-capacity limit ($\kappa < \infty$) as the \emph{Principle of Efficient Novelty} ($\gamma/\kappa$) and driving Paper~4's four-movement abstraction operator (\emph{saturation} $\to$ \emph{sealing} $\to$ \emph{opening} $\to$ \emph{lock-in}). Architecturally firewalled from the speculative physics of Papers~2--3 and strictly bounded by Paper~5 (\emph{Compression Is Not a Witness}), this proposal specifies concrete operational proxies for structural leverage ($\gamma$) and representational burden ($\kappa$), four pre-registerable empirical predictions, three strong rival explanations with sharp falsification criteria, a six-phase experimental roadmap tailored to local compute, and strict experimental governance.
+\end{abstract}
+
+\tableofcontents
+\vspace{0.5em}
+\hrule
+\vspace{0.8em}
+
+\section{Project Context and Pre-Flight Orientation}
+\label{sec:context}
+
+\subsection{Why This Project Exists Inside \texorpdfstring{\texttt{two-laws-program}}{two-laws-program}}
+The \texttt{two-laws-program} repository currently pairs its theoretical papers with reproducible formal or numerical verification across three of its four main pillars:
+\begin{itemize}
+    \item \textbf{Paper~1} is backed by 13 machine-checked Agda modules (\path{proofs/agda/LawV2/}) verifying the Split Theorem and the $M_{10}$ stage-genericity boundary.
+    \item \textbf{Paper~2} is backed by Python symbolic/numerical audits and three independent adversarial reviews (\path{verification/paper2_parity_and_continuum/}).
+    \item \textbf{Paper~3} is backed by exact linearized 4D GR scripts deriving the $2.4\text{--}22\,\mu\mathrm{g}$ one-bit horizon boundary (\texttt{verification/paper3\_horizon\_turnstile/}).
+    \item \textbf{Paper~4 (Wing~II: Emergence \& Mind)} currently has \emph{no} standalone empirical verification suite. As flagged explicitly in Paper~00 (\emph{Overview Guide}, \S4.5 \& \S5) and Paper~4 (Technical Postscript, \S2), operationalizing a quantitative $\gamma/\kappa$ phase-transition criterion across neural grokking and circuit formation remains an open empirical program \cite{lande2026overview, lande2026ladder}.
+\end{itemize}
+
+Your mission is to build that missing empirical laboratory---not to ``confirm'' the Two Laws by cherry-picking metrics, but to put Paper~4's core machine-learning claim through an honest, pre-registered stress test where a sharp \textbf{null or partial falsification} is just as valuable and publishable as a confirmation.
+
+\subsection{Pre-Flight Reading Track}
+Thanks to the program's hub-and-spoke \textbf{epistemic firewall} (Paper~00, Figure~1), you do \emph{not} need to read or accept the speculative cosmology and quantum-gravity physics of Papers~2--3 to execute this project. Start with this targeted reading order inside \texttt{papers/}:
+\begin{enumerate}
+    \item \textbf{Paper~00} (\path{paper_00_overview_guide.pdf}, 15~pp.) \cite{lande2026overview}: Read in full for the big picture, the typing/Curry--Howard intuition pump, and the epistemic firewall.
+    \item \textbf{Paper~4} (\path{paper_4_the_ladder_and_the_loss.pdf}, 9~pp.) \cite{lande2026ladder}: Read closely---this is the direct theoretical target of your experiments, especially \S\S2--4 and the Technical Postscript (\S\S1--3).
+    \item \textbf{Paper~1} (\path{paper_1_constructive_idealism_and_the_m10_horizon.pdf}, \S2 only) \cite{lande2026ci}: Focus on Table~1 (One Parent Law $\to$ Three Limiting Regimes) to see how the graded finite-capacity limit ($\gamma/\kappa$) emerges from Theorem~2 without competing against Debt Discharge.
+    \item \textbf{Paper~5} (\path{paper_5_compression_is_not_a_witness.pdf}, \S\S1, 3, 6) \cite{lande2026witness}: Read as your claim-hygiene guardrail separating offline interface sealing from lived agency or consciousness.
+    \item \textbf{Paper~0} (\path{foundations_reality.pdf}, Theorems~1 \&~2 only) \cite{lande2026foundations}: Reference as needed for the exact, metaphysically neutral definitions of admissibility, contextual sufficiency ($S_H$), and constructive primeness ($P_H$).
+\end{enumerate}
+
+\section{Articulating the ``Grokking \texorpdfstring{$\leftrightarrow$}{<->} Two Laws'' Hypothesis}
+\label{sec:hypothesis}
+
+\subsection{The Empirical Phenomenon: Neural Grokking}
+In standard supervised deep learning, generalization usually improves smoothly alongside training loss. In \textbf{grokking}---first isolated systematically by Power et~al.\ \cite{power2022} on small algorithmic tasks such as modular addition $(a + b) \bmod p$---a neural network exhibits a striking delayed phase transition:
+\begin{enumerate}
+    \item Very early in training, training accuracy hits $100\%$ while validation accuracy stays flat at random chance (pure \textbf{memorization}).
+    \item For hundreds or thousands of additional optimization steps, training loss remains near zero and validation accuracy barely moves.
+    \item Then, abruptly---especially under finite effective capacity pressure such as weight decay---validation accuracy rockets from chance to near-$100\%$, accompanied by the crystallization of clean, low-dimensional internal algorithms (e.g., trigonometric Fourier circuits \cite{nanda2023}).
+\end{enumerate}
+
+\subsection{Core Theoretical Claim}
+Paper~4 \cite{lande2026ladder} proposes that grokking is not merely an optimization quirk of small transformers. Rather:
+\begin{quote}
+\textbf{Core Hypothesis:} \emph{Neural grokking is a direct empirical laboratory instance of Paper~0's regulative Selective Law (Theorem~2) operating in its graded, finite-capacity limit ($\kappa < \infty$) as the Principle of Efficient Novelty ($\gamma/\kappa$). Under finite effective capacity, minimizing cross-entropy loss forces a learner to execute Paper~4's repeatable four-movement abstraction operator---\emph{saturation} $\to$ \emph{sealing} $\to$ \emph{opening} $\to$ \emph{lock-in}---producing a quantitatively detectable $\gamma/\kappa$ phase transition as a compact, constructively prime latent interface replaces a bloated surface lookup table.}
+\end{quote}
+
+\subsection{Exact Structural Mapping: Two Laws \texorpdfstring{$\leftrightarrow$}{<->} Grokking}
+Table~\ref{tab:mapping} maps each formal slot of Papers~0, 1, and~4 onto concrete elements of a grokking experiment.
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}p{4.8cm} >{\raggedright\arraybackslash}p{6.0cm}@{}}
+\toprule
+\textbf{Two-Law Concept} & \textbf{Role in Papers~0, 1 \& 4} & \textbf{Concrete Role in Grokking} \\
+\midrule
+\textbf{Law~1: Constitutive Constraint} (Theorem~1) & Fixes coherent, equivalence-invariant admissible structure $A(H)$. & The true generative rule of the task (e.g., $(a+b)\bmod p$, group law $S_5$, formal grammar) governing the token stream. \\
+\textbf{Law~2: Selective Law} in Finite-Capacity Limit ($\kappa < \infty$) & Resolve live tension with maximal structural leverage $\gamma$ per unit burden $\kappa$ (PEN). & Gradient descent minimizing cross-entropy loss (perplexity) subject to bounded effective capacity (width, weight decay, bottleneck). \\
+\textbf{Contextual Sufficiency ($S_H$)} & Clear the present context's resolution or surprise-reduction bar. & Driving empirical cross-entropy loss $\mathcal{L}(\theta) = H(p_{\mathrm{true}}) + D_{\mathrm{KL}}(p_{\mathrm{true}}\,\|\,p_\theta)$ toward zero. \\
+\textbf{Constructive Primeness ($P_H$)} & Forbid gratuitous bundling and unpaid passengers; prefer lean prime dischargers. & Capacity / regularization pressure penalizing sprawling surface lookup tables ($\kappa_{\mathrm{flat}}$) whenever a compact latent circuit ($\kappa_{\mathrm{sealed}} \ll \kappa_{\mathrm{flat}}$) suffices. \\
+\textbf{Non-Dominance ($\preceq_H$)} & Competition among admissible, sufficient, prime continuations. & Competition between memorizing sub-circuits and compact generalizing circuits across training trajectories. \\
+\bottomrule
+\end{tabular}
+\caption{Direct structural correspondence between Paper~0/1/4 primitives and a controlled neural grokking setup.}
+\label{tab:mapping}
+\end{table}
+
+\subsection{The Four-Movement Operator Mapped onto a Grokking Trajectory}
+Paper~4 predicts that every genuine grokking transition decomposes into four sequentially ordered movements (illustrated conceptually in Figure~\ref{fig:grokking-four-movements}):
+\begin{enumerate}
+    \item \textbf{Movement~1 --- Saturation (Memorization Plateau):} Early optimization fits the training split via flat surface statistics / memorized pairs. Training sufficiency is met locally, but representational burden $\kappa_{\mathrm{flat}}$ is large while out-of-sample predictive leverage $\gamma$ stays near zero ($\gamma/\kappa \approx 0$). Under capacity pressure, this flat solution is \emph{non-prime}: it carries massive unpaid representational bloat and cannot scale to unseen combinations.
+    \item \textbf{Movement~2 --- Sealing (Latent Interface Crystallization):} Capacity pressure forces gradient descent to discard irrelevant surface variation (analogous to Renormalization Group coarse-graining \cite{wilson1975}) and wrap the task's invariant structure behind a compact, low-dimensional \emph{latent interface} (e.g., periodic Fourier embeddings or group representations) with $\kappa_{\mathrm{sealed}} \ll \kappa_{\mathrm{flat}}$.
+    \item \textbf{Movement~3 --- Opening (The Grokking Jump):} Once sealed, the latent interface ceases to be a passive summary and operates as a reusable compositional primitive at layer $L_{n+1}$. Generalization leverage $\gamma$ across the unseen domain jumps abruptly, producing a sharp spike in $\gamma/\kappa$.
+    \item \textbf{Movement~4 --- Lock-In (Cleanup and Stabilization):} Downstream readout weights come to rely strictly on the sealed interface while redundant memorizing pathways are pruned or suppressed, stabilizing the generalizing circuit as the network's persistent computational substrate.
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    x=0.98cm, y=0.96cm,
+    font=\small,
+    phasebox/.style={rectangle, rounded corners=3pt, draw=black!50, fill=softbg, align=center, font=\scriptsize\bfseries, inner sep=4pt, minimum height=1.05cm},
+    arr/.style={-{Stealth[length=2.2mm]}, thick, black!70}
+]
+    % Axes
+    \draw[-{Stealth[length=2.4mm]}, thick] (0,0) -- (13.4,0) node[below left, font=\footnotesize, yshift=-2pt] {Training Steps ($\log t$)};
+    \draw[-{Stealth[length=2.4mm]}, thick] (0,0) -- (0,4.5) node[above, font=\footnotesize] {Normalized Metric};
+
+    % Vertical phase boundaries
+    \draw[dashed, gray!70] (3.1,0) -- (3.1,4.25);
+    \draw[dashed, gray!70] (6.8,0) -- (6.8,4.25);
+    \draw[dashed, gray!70] (9.9,0) -- (9.9,4.25);
+
+    % Phase shading
+    \fill[orange!6] (0.02,0.02) rectangle (3.08,4.2);
+    \fill[blue!6] (3.12,0.02) rectangle (6.78,4.2);
+    \fill[teal!7] (6.82,0.02) rectangle (9.88,4.2);
+    \fill[gray!8] (9.92,0.02) rectangle (13.2,4.2);
+
+    % Phase labels at top
+    \node[font=\scriptsize\bfseries, text=accentorange] at (1.55, 3.92) {1.\ SATURATION};
+    \node[font=\scriptsize, text=black!75] at (1.55, 3.60) {\emph{Flat memorization}};
+
+    \node[font=\scriptsize\bfseries, text=accentblue] at (4.95, 3.92) {2.\ SEALING};
+    \node[font=\scriptsize, text=black!75] at (4.95, 3.60) {\emph{$\kappa \downarrow$; circuit forms}};
+
+    \node[font=\scriptsize\bfseries, text=accentteal] at (8.35, 3.92) {3.\ OPENING};
+    \node[font=\scriptsize, text=black!75] at (8.35, 3.60) {\emph{$\gamma \uparrow$; $\gamma/\kappa$ spikes}};
+
+    \node[font=\scriptsize\bfseries, text=black!80] at (11.55, 3.92) {4.\ LOCK-IN};
+    \node[font=\scriptsize, text=black!75] at (11.55, 3.60) {\emph{Memorizer pruned}};
+
+    % Train accuracy curve (rises fast and stays high)
+    \draw[very thick, black!75, densely dashed]
+        (0.1,0.2) .. controls (0.9,0.5) and (1.4,3.1) .. (2.6,3.25) -- (13.1,3.25);
+
+    % Effective burden kappa (rises during memorization, drops during sealing/lock-in)
+    \draw[very thick, accentorange]
+        (0.1,0.5) .. controls (1.3,2.4) and (2.2,2.9) .. (3.2,2.85)
+        .. controls (4.6,2.8) and (5.6,2.0) .. (6.9,1.35)
+        .. controls (8.3,1.0) and (9.6,0.85) .. (13.1,0.78);
+
+    % Validation accuracy / leverage gamma (flat, then sharp S-jump at Opening)
+    \draw[very thick, accentteal]
+        (0.1,0.18) -- (6.2,0.22)
+        .. controls (7.1,0.26) and (7.5,2.75) .. (8.7,3.15)
+        .. controls (9.5,3.22) and (10.5,3.24) .. (13.1,3.24);
+
+    % Efficient novelty ratio gamma / kappa (spikes sharply across Sealing -> Opening)
+    \draw[ultra thick, accentblue]
+        (0.1,0.12) -- (5.4,0.15)
+        .. controls (6.7,0.22) and (7.3,1.65) .. (8.8,2.95)
+        .. controls (9.8,3.35) and (11.0,3.45) .. (13.1,3.48);
+
+    % Legend box cleanly centered below axis
+    \node[draw=black!35, fill=white, rounded corners=2pt, inner sep=4pt, anchor=north, font=\scriptsize] at (6.7,-0.75) {%
+        \begin{tabular}{@{}llll@{}}
+            \textcolor{black!75}{\textbf{- - -}}\ Train Acc.\ ($S_H$ local) &
+            \textcolor{accentorange}{\textbf{---}}\ Burden $\kappa$ (rank/norm/MDL) &
+            \textcolor{accentteal}{\textbf{---}}\ Val Acc.\ / Leverage $\gamma$ &
+            \textcolor{accentblue}{\textbf{---}}\ Efficiency Ratio $\gamma/\kappa$
+        \end{tabular}
+    };
+\end{tikzpicture}
+\caption{Conceptual prediction of Paper~4's four-movement abstraction operator mapped onto a grokking trajectory. The core empirical question (Tests~P1--P2) is whether measurable sealing (burden reduction $\kappa \downarrow$ and irrelevant-detail shedding) reliably leads the abrupt opening jump ($\gamma \uparrow$) and defines a predictive $\gamma/\kappa$ phase boundary.}
+\label{fig:grokking-four-movements}
+\end{figure}
+
+\section{Operationalizing \texorpdfstring{$\gamma$ and $\kappa$}{gamma and kappa}: From Metaphor to Measurement}
+\label{sec:metrics}
+
+A serious danger in any unifying theory is keeping key variables elastic so that any curve can be narrated post-hoc as ``sealing.'' To prevent that failure, Paper~4's Technical Postscript (\S2) identifies three existing quantitative frameworks that project onto distinct parts of the four-movement operator: \emph{Renormalization Group} (forgetting irrelevant micro-detail $\leftrightarrow$ sealing), \emph{Assembly Theory} (construction burden $\leftrightarrow$ $\kappa$), and \emph{Causal Emergence} (macro effective-information leverage $\leftrightarrow$ $\gamma$) \cite{wilson1975, sharma2023, hoel2013}.
+
+Before running any headline sweep, you must freeze a small, principled battery of \textbf{concrete operational proxies} for $\kappa$ and $\gamma$, alongside simpler baseline comparators (Table~\ref{tab:metrics}).
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{4.9cm} >{\raggedright\arraybackslash}p{3.8cm}@{}}
+\toprule
+\textbf{Quantity} & \textbf{Metric Proxy} & \textbf{Operational Definition} & \textbf{What It Captures} \\
+\midrule
+\textbf{Burden $\kappa$} & Effective Rank ($r_{\mathrm{eff}}$) & $\exp\bigl(-\sum_i p_i \log p_i\bigr)$ on normalized singular values of layer weights / activations & Dimensional collapse during latent interface sealing \\
+\textbf{Burden $\kappa$} & Weight Norm ($\|\theta\|_2$) & Global and per-module Frobenius / $L_2$ norm & Standard regularization / capacity pressure baseline \\
+\textbf{Burden $\kappa$} & Circuit Sparsity / Spectral Entropy & Concentration of energy in top-$k$ Fourier modes or active pruned subnetwork size & Elimination of non-prime ``unpaid passengers'' ($P_H$) \\
+\textbf{Burden $\kappa$} & Prequential / MDL Code Length & Online codelength or lossless compressed description length of active weights & Information-theoretic assembly / construction cost \\
+\midrule
+\textbf{Leverage $\gamma$} & Out-of-Sample Information ($I_{\mathrm{OOD}}$) & Reduction in held-out cross-entropy relative to uniform baseline: $H(Y) - \mathcal{L}_{\mathrm{val}}(\theta)$ & Direct predictive surprise-reduction leverage \\
+\textbf{Leverage $\gamma$} & Macro Causal Emergence ($\mathrm{EI}$) & Effective information of coarse-grained latent states vs.\ raw input/micro-activations \cite{hoel2013} & Macro-interface causal leverage over flat micro-states \\
+\textbf{Leverage $\gamma$} & Compositional / OOD Reach & Exact accuracy on held-out structural slices (unseen operands, deeper compositions) & \emph{Opening} of new compositional space at $L_{n+1}$ \\
+\bottomrule
+\end{tabular}
+\caption{Pre-registered candidate proxies for representational burden ($\kappa$) and structural leverage ($\gamma$). Note: external complexity comparators such as \emph{epiplexity} or \emph{learnable novelty} may be logged as secondary diagnostics, never silently substituted for a frozen primary metric.}
+\label{tab:metrics}
+\end{table}
+
+\paragraph{Operational Ratio and Normalization Discipline.}
+Raw ratios $\gamma/\kappa$ can become numerically unstable when $\kappa$ approaches an arbitrary floor or carries mismatched units. In Phase~1 you should evaluate both the raw efficiency ratio $\eta(t) = \gamma(t)/\kappa(t)$ and its scale-invariant log-margin form $\log\gamma(t) - \beta \log\kappa(t)$, as well as testing whether \textbf{separating} $\Delta \kappa(t)$ (sealing rate) and $\Delta \gamma(t)$ (opening rate) reveals a clean temporal lag that a single scalar ratio would obscure.
+
+\section{Testable Predictions, Rival Explanations, and Falsification}
+\label{sec:predictions}
+
+To make this project genuinely scientific rather than confirmatory storytelling, every experiment must adjudicate between Paper~4's predictions and strong, standard deep-learning rival hypotheses.
+
+\subsection{Four Pre-Registerable Empirical Predictions (P1--P4)}
+\begin{enumerate}
+    \item \textbf{P1 --- Sealing Precedes Opening (Temporal-Lag Test):} Across grokking seeds, measurable compression of the internal representation---dropping effective rank $r_{\mathrm{eff}}$, concentration of spectral/Fourier energy, and shedding of irrelevant surface variance---consistently \emph{leads} the discontinuous jump in validation accuracy ($\gamma$) by a statistically reproducible lag $\Delta t > 0$. (Inspired directly by the ``compression-before-capability'' diagnostic.)
+    \item \textbf{P2 --- Capacity Phase Diagram \& $\gamma/\kappa$ Crossover:} Sweeping effective capacity pressure (weight decay $\lambda$, hidden width $d$, and training fraction $\alpha$) maps out three sharp regimes predicted by Theorem~2:
+    \begin{itemize}
+        \item \emph{Weak capacity pressure ($\kappa_{\mathrm{eff}} \to \infty$, e.g., $\lambda \approx 0$ + wide network):} Constructive primeness ($P_H$) is unforced; flat memorization persists indefinitely and grokking stalls or disappears.
+        \item \emph{Finite-capacity grokking window:} Memorization saturates, sealing overtakes memorization at a quantifiable $\gamma/\kappa$ crossover, and abrupt generalization occurs.
+        \item \emph{Over-constrained bottleneck ($\kappa < \kappa_{\mathrm{sealed}}$):} Even the minimal sealed interface cannot clear contextual sufficiency ($S_H$); both train and validation accuracy fail.
+    \end{itemize}
+    Furthermore, the composite $\gamma/\kappa$ (or coupled sealing precursor) must predict the grokking transition time $t_{\mathrm{grok}}$ across this phase diagram strictly better than training loss alone and competitively against or beyond raw weight norm alone.
+    \item \textbf{P3 --- Causal Load-Bearing Intervention (Not Mere Correlation):} Observational correlation along a training curve is necessary but \emph{insufficient}. Two active interventions must hold:
+    \begin{itemize}
+        \item \emph{Interface ablation \& restoration:} Ablating the sealed latent interface (e.g., zeroing the sealed Fourier subspace or low-rank bottleneck) collapses validation accuracy to chance while restoring it recovers generalization---proving the sealed interface is causally load-bearing.
+        \item \emph{Mid-run capacity-pressure toggle:} Training with $\lambda = 0$ until deep memorization, then switching on weight decay ($\lambda > 0$) mid-run should actively trigger the \emph{sealing $\to$ opening $\to$ lock-in} cascade; conversely, removing weight decay \emph{after} Lock-In should leave the sealed circuit stable rather than immediately reverting to flat lookup memorization.
+    \end{itemize}
+    \item \textbf{P4 --- Cross-Domain Invariance:} Paper~4 claims that the four-movement operator is \emph{substrate- and domain-invariant}. Therefore, the qualitative temporal ordering (P1), capacity phase boundary (P2), and causal circuit sealing (P3) must transfer beyond Fourier-friendly cyclic addition ($\mathbb{Z}_p$) to structurally distinct domains: non-Abelian group multiplication (e.g., $S_5$), sparse parity / Boolean composition, and hierarchical formal grammars (e.g., Dyck-$k$ or nested arithmetic) capable of exhibiting \emph{multi-rung} sealing ($L_1 \to L_2 \to L_3$).
+\end{enumerate}
+
+\subsection{Strong Rival Explanations and Explicit Falsification Criteria}
+Your experimental analysis must actively test the Two-Law hypothesis against three strong mainstream ML rivals:
+\begin{itemize}
+    \item \textbf{Rival~A (Pure Optimization / Lazy-to-Rich Margin Drift):} Grokking is completely explained by standard optimization geometry---for example, lazy kernel regime transitioning to rich feature learning via $L_2$ norm minimization / margin growth \cite{kumar2024, liu2022}---such that adding a causal-emergence / structural-leverage numerator ($\gamma$) or a four-movement framework adds \emph{zero} predictive power over simple weight-norm trajectories.
+    \item \textbf{Rival~B (Coexisting Circuits Without Constructive Primeness):} Generalizing circuits form smoothly alongside memorizing circuits without measurably shedding or pruning bloated non-prime representational burden $\kappa_{\mathrm{flat}}$---undermining the claim that Theorem~2's Constructive Primeness ($P_H$) drives the transition.
+    \item \textbf{Rival~C (Task-Specific Fourier Artifact):} Clean phase-transition signatures appear only in Abelian modular arithmetic (where exact trigonometric rings align trivially with MLP/transformer dot products) and vanish or behave incoherently on non-Abelian groups, sparse parity, or compositional grammars.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{5.5cm} >{\raggedright\arraybackslash}p{5.8cm}@{}}
+\toprule
+\textbf{Outcome Category} & \textbf{Empirical Signature} & \textbf{Impact on Paper~4} \\
+\midrule
+\textbf{Strong Support} & P1--P4 pass across $\ge 3$ task families; $\gamma/\kappa$ or coupled $(\Delta\kappa, \Delta\gamma)$ outperforms single-scalar norm baselines in predicting $t_{\mathrm{grok}}$; causal ablations confirm lock-in. & Upgrades Paper~4's Open Bridge from conceptual synthesis to audited empirical regularity inside \texttt{two-laws-program}. \\
+\textbf{Refinement / Boundary} & Sealing/opening holds in algorithmic tasks (P1--P3), but raw $\gamma/\kappa$ reduces cleanly to norm/MDL decay (Rival~A) or fails on one task family. & Tightens Paper~4 by replacing speculative $\gamma/\kappa$ universality with the exact empirically verified compression mechanism. \\
+\textbf{Clean Falsification} & Validation jumps occur with no $\kappa$ reduction (Rival~B), no causal sealing lag (P1 fails), or grokking thrives equally at $\kappa \to \infty$ without capacity pressure. & Forces explicit revision of Paper~4~\S4 and Technical Postscript~\S2; reported in full as a first-class negative audit. \\
+\bottomrule
+\end{tabular}
+\caption{Pre-committed interpretation matrix. Nulls and refinements are scientifically productive outcomes, not failures.}
+\label{tab:outcomes}
+\end{table}
+
+\section{High-Level Research Plan (Six Phases, 12 Weeks)}
+\label{sec:plan}
+
+This roadmap is scoped for fast, high-discipline iteration on local hardware (e.g., Apple M4 Pro 48\,GB unified memory or a single consumer GPU). Because canonical grokking models use tiny 1--2 layer transformers or 2-layer MLPs ($10^5$--$10^6$ parameters), full multi-seed sweeps run in minutes to hours rather than weeks, allowing clean statistical rigor and deep mechanistic inspection.
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{1.9cm} >{\raggedright\arraybackslash}p{7.6cm}@{}}
+\toprule
+\textbf{Phase} & \textbf{Milestone} & \textbf{Horizon} & \textbf{Core Deliverables \& Gate} \\
+\midrule
+\textbf{Phase~0} & Orientation \& Clean Scaffold & Weeks~1--2 & Read Papers~00, 4, 1~(\S2), 5; scaffold clean PyTorch package (\path{verification/paper4_grokking/}), deterministic seeding, and \path{preregistration.json} template. \\
+\textbf{Phase~1} & Canonical Baseline \& Probes & Weeks~2--4 & Reproduce modular addition $(a+b)\bmod p$ grokking \cite{power2022, nanda2023}; verify all $\kappa$ and $\gamma$ probes on synthetic toy controls before touching headline runs. \\
+\textbf{Phase~2} & Phase Diagram \& Lag Audit & Weeks~4--6 & Pre-registered multi-seed sweep over $(\lambda, d, \alpha)$; test \textbf{P1} (sealing leads opening) and \textbf{P2} ($\gamma/\kappa$ crossover vs.\ Rival~A norm/loss baselines). \\
+\textbf{Phase~3} & Causal Interventions & Weeks~6--8 & Test \textbf{P3}: Fourier/low-rank circuit ablation \& restoration, mid-run weight-decay toggle (on/off), and bottleneck clamping to verify lock-in. \\
+\textbf{Phase~4} & Cross-Domain Suite & Weeks~8--11 & Test \textbf{P4} on 3 non-Abelian / compositional tasks: $S_5$ composition, $k$-sparse parity, and hierarchical Dyck/arithmetic grammar (multi-rung sealing). \\
+\textbf{Phase~5} & Audit \& Paper~4 Companion & Weeks~11--12 & Adversarial self-audit against Rivals~A--C; write final empirical report (\texttt{DERIVATION.md} / LaTeX companion) and wire fast smoke tests into \texttt{verify\_all.py}. \\
+\bottomrule
+\end{tabular}
+\caption{High-level six-phase experimental roadmap for Liam's Grokking $\leftrightarrow$ Two Laws research project.}
+\label{tab:roadmap}
+\end{table}
+
+\subsection{Phase-by-Phase Technical Breakdown}
+
+\paragraph{Phase 0 --- Orientation, Governance, and Clean Workspace Setup (Weeks 1--2).}
+Keep the experimental codebase strictly clean and separate from older Lean/QCA codebases. Create a dedicated directory inside this repository---for example, \texttt{verification/paper4\_grokking/}---with:
+\begin{itemize}
+    \item a minimal PyTorch training/probing package (\texttt{src/}, \texttt{configs/}, \texttt{tests/}, \texttt{results/});
+    \item unit tests verifying deterministic seeding, metric invariance under permutation/rescaling, and zero data leakage between train and validation splits;
+    \item a short \texttt{research\_log.md} and an immutable \texttt{preregistration.json} schema (recording seeds, hyperparameters, SHA-256 dataset hashes, primary decision metrics, and stop rules \emph{before} each headline sweep).
+\end{itemize}
+
+\paragraph{Phase 1 --- Canonical Modular-Addition Baseline and Metric Validation (Weeks 2--4).}
+Reproduce the cleanest known grokking benchmark: a 1-layer transformer and a 2-layer MLP trained on $(a + b) \bmod p$ (e.g., $p = 97$ or $p = 113$, train fraction $\alpha = 0.3\text{--}0.5$, AdamW with weight decay $\lambda \in [0.1, 1.0]$) \cite{power2022, nanda2023}. Implement and unit-test every metric in Table~\ref{tab:metrics} on dense log-spaced checkpoints:
+\begin{itemize}
+    \item Verify that known ground-truth progress measures from Nanda et~al.\ \cite{nanda2023} (excluded loss, restricted loss, Fourier key-frequency fraction) are cleanly recovered.
+    \item Compute $\kappa$ proxies (effective rank $r_{\mathrm{eff}}$, $\|\theta\|_2$, active Fourier/subnetwork sparsity, prequential MDL) and $\gamma$ proxies ($I_{\mathrm{OOD}}$, coarse-grained causal emergence $\mathrm{EI}(\mathcal{M})$ on hidden representations).
+    \item \emph{Sanity gate:} Confirm on synthetic lookup-table vs.\ analytical-circuit weights that your $\kappa$ and $\gamma$ estimators clearly separate flat memorization from sealed computation before running any hypothesis test.
+\end{itemize}
+
+\paragraph{Phase 2 --- Capacity Phase Diagram and Temporal-Lag Audit (Weeks 4--6).}
+Freeze a pre-registered grid over effective capacity controls: weight decay $\lambda \in \{0, 0.01, 0.1, 0.3, 1.0, 3.0\}$, hidden width $d$, and train fraction $\alpha \in \{0.2, 0.3, 0.5, 0.7\}$, across at least $5$ random seeds per cell.
+\begin{itemize}
+    \item \textbf{Test P1 (Lag analysis):} Define formal onset times $t_{\kappa}$ (first sustained drop in effective rank / spectral entropy / MDL) and $t_{\gamma}$ (validation accuracy crossing $50\%$ and $90\%$). Measure the paired distribution of $t_{\gamma} - t_{\kappa}$ across all grokking runs.
+    \item \textbf{Test P2 (Predictive head-to-head against Rival~A):} Evaluate whether $\gamma/\kappa$ (or the onset of sealing $\Delta \kappa$) predicts the grokking boundary and $t_{\mathrm{grok}}$ out-of-sample across held-out $(\lambda, d, \alpha)$ cells better than (i) training loss alone, (ii) raw $\|\theta\|_2$ norm decay alone, and (iii) gradient-norm / margin heuristics.
+\end{itemize}
+
+\paragraph{Phase 3 --- Mechanistic Ablation and Active Capacity Perturbations (Weeks 6--8).}
+Move from passive curve-watching to causal mechanism testing (\textbf{Test P3}):
+\begin{itemize}
+    \item \textbf{Circuit ablation \& restoration:} At checkpoints before, during, and after grokking, project out the top-$k$ sealed latent directions (e.g., key Fourier modes or top singular subspace), measure the drop in train vs.\ validation accuracy, and verify exact restoration when re-inserted. Compare against ablating equal-norm random or non-sealed subspaces.
+    \item \textbf{Mid-run $P_H$ toggle (weight-decay switch):} Train with $\lambda = 0$ until $100\%$ train accuracy / $0\%$ validation accuracy is deeply entrenched. Then switch $\lambda > 0$ on at step $t_0$ and track whether sealing ($\kappa \downarrow$) initiates immediately and triggers opening ($\gamma \uparrow$). Conversely, switch $\lambda \to 0$ \emph{after} Lock-In to test whether the sealed interface remains an irreversibly stable attractor.
+    \item \textbf{Control comparison (Rival~B):} Test whether memorizing pathways are genuinely pruned or suppressed during Lock-In (via excluded-loss growth) or survive intact alongside the generalizing circuit.
+\end{itemize}
+
+\paragraph{Phase 4 --- Cross-Domain Invariance and Multi-Rung Sealing (Weeks 8--11).}
+To test \textbf{P4} (and guard against Rival~C), port the \emph{exact same frozen probe suite}---without task-specific retuning---to three structurally distinct task families:
+\begin{enumerate}
+    \item \textbf{Non-Abelian Group Composition ($S_5$ or Dihedral $D_n$):} Breaks the simple 1D Fourier symmetry of $\mathbb{Z}_p$, testing whether sealing generalizes to higher-dimensional irreducible group representations.
+    \item \textbf{$k$-Sparse Parity / Boolean Composition:} Classic sharp-threshold generalization benchmark testing whether $\kappa$ collapse and $\gamma$ opening look structurally isomorphic outside modular arithmetic.
+    \item \textbf{Compositional / Multi-Rung Grammar (e.g., Nested Arithmetic or Dyck-$k$ / Two-Hop Composition):} The most exciting stretch test of Paper~4's \emph{ladder} metaphor---checking whether a network trained on a two-level compositional task exhibits \textbf{staged, sequential sealing} ($L_1$ primitive sealing $\to$ $L_2$ compositional opening), mirroring Anderson's layered hierarchy inside a single training run.
+\end{enumerate}
+
+\paragraph{Phase 5 --- Adversarial Self-Audit and Integration into \texttt{two-laws-program} (Weeks 11--12).}
+Mirror the forensic standard of Paper~2's adversarial audits:
+\begin{itemize}
+    \item Write a dedicated ``Trying to Break Our Own Conclusion'' section explicitly arguing the strongest case for Rivals~A, B, and~C against your collected data.
+    \item Produce a reproducible summary packet (\texttt{DERIVATION.md}, JSON receipts, publication-quality figures, and a short LaTeX companion report) plus a fast deterministic smoke test wired into \texttt{verify\_all.py}.
+\end{itemize}
+
+\section{Experimental Governance, Claim Hygiene, and Guardrails}
+\label{sec:governance}
+
+Strong results come from strict habits. Carry these five house rules across every phase of the project:
+
+\begin{enumerate}
+    \item \textbf{Pre-Register Before Running Headline Sweeps:} Before launching Phases~2, 3, or~4, commit an immutable \texttt{preregistration.json} specifying exact hyperparameters, seeds, dataset hashes, primary metric definitions, Rival~A/B/C baselines, and falsification thresholds. Never edit a preregistration after viewing results; exploratory follow-ups go in clearly labeled new packets.
+    \item \textbf{Report Nulls in Full:} If $\gamma/\kappa$ fails to beat raw $L_2$ weight norm, or if Causal Emergence $\mathrm{EI}$ is too noisy to track cleanly in continuous hidden layers, report that cleanly. Identifying where a theoretical proxy breaks is real scientific progress.
+    \item \textbf{Five-Tier Claim Hygiene:} Label every finding explicitly as one of: (i) \emph{formal result}, (ii) \emph{implemented empirical result}, (iii) \emph{diagnostic regularity}, (iv) \emph{mechanism hypothesis}, or (v) \emph{system-level conjecture}. Never say a modular-addition sweep ``proves Theorem~2.''
+    \item \textbf{Avoid Decorative ``Physics-Flavored'' Architecture Swaps:} As documented in Paper~4's Technical Postscript (\S3), earlier sandbox experiments grafting naive phase-weighted or Born-rule arithmetic directly into flat transformer attention yielded clean null/reverse results against standard multi-head attention. Keep the neural architectures \emph{completely standard} (vanilla MLPs and transformers) so any observed phase transition tests the structural finite-capacity law itself rather than custom algebraic gimmicks.
+    \item \textbf{Enforce the Paper~5 Firewall (\emph{Compression Is Not a Witness}):} Even a clean, cross-domain confirmation of P1--P4 tests \emph{only} the \textbf{interface-sealing half} of Theorem~2---how a bounded offline learner builds a compact statistical \emph{map} of structured data. It says nothing about consciousness, agency, moral patienthood, or Tier~3 witness-bearing perspectives ($\Gamma \vdash a : A$ with irreversible public stakes), which sit strictly on the other side of Paper~5's architectural boundary \cite{lande2026witness}.
+\end{enumerate}
+
+\section{Recommended Immediate First Week}
+\label{sec:first-week}
+
+To turn this proposal into momentum right away, Week~1 has just four concrete steps:
+\begin{enumerate}
+    \item Read Paper~00 (\emph{Overview Guide}) and Paper~4 (\emph{The Ladder and the Loss}) inside \texttt{papers/}, noting any step in Paper~4's argument that feels vague, circular, or easy to break.
+    \item Set up a clean Python virtual environment (PyTorch + NumPy + SciPy + Matplotlib + Pytest) and scaffold \path{verification/paper4_grokking/}.
+    \item Implement a minimal, 100-line reproducible $(a + b) \bmod 97$ grokking run on local hardware and confirm you can observe the memorization plateau and abrupt validation jump in under 5~minutes per seed.
+    \item Draft the Phase~1 probe design note (locking down the exact formulas for $r_{\mathrm{eff}}$, spectral/Fourier concentration, MDL, $I_{\mathrm{OOD}}$, and coarse-grained $\mathrm{EI}$) before launching the Phase~2 pre-registered sweep.
+\end{enumerate}
+
+\begin{thebibliography}{12}
+
+\bibitem{anderson1972}
+P.~W. Anderson, ``More Is Different,'' \emph{Science}, vol.~177, no.~4047, pp.~393--396, 1972.
+
+\bibitem{hoel2013}
+E.~P. Hoel, L.~Albantakis, and G.~Tononi, ``Quantifying causal emergence shows that macro can beat micro,'' \emph{Proceedings of the National Academy of Sciences}, vol.~110, no.~49, pp.~19790--19795, 2013.
+
+\bibitem{kumar2024}
+T.~Kumar, B.~Bordelon, S.~J. Gershman, and C.~Pehlevan, ``Grokking as the Transition from Lazy to Rich Training Dynamics,'' in \emph{International Conference on Learning Representations (ICLR)}, 2024, arXiv:2310.06110.
+
+\bibitem{lande2026overview}
+Gemini~4.0~Neon and H.~S. Lande, ``Two Laws, One Turnstile: An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind,'' Paper~00, \texttt{two-laws-program}, 2026.
+
+\bibitem{lande2026foundations}
+H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, \texttt{two-laws-program}, 2026.
+
+\bibitem{lande2026ci}
+H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, \texttt{two-laws-program}, 2026.
+
+\bibitem{lande2026ladder}
+H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, \texttt{two-laws-program}, 2026.
+
+\bibitem{lande2026witness}
+H.~S. Lande, ``Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, \texttt{two-laws-program}, 2026.
+
+\bibitem{liu2022}
+Z.~Liu, O.~Kitouni, N.~Nolan, E.~J. Michaud, M.~Tegmark, and M.~Williams, ``Towards Understanding Grokking: An Effective Theory of Representation Learning,'' in \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2022, arXiv:2205.10343.
+
+\bibitem{nanda2023}
+N.~Nanda, L.~Chan, T.~Lieberum, J.~Smith, and J.~Steinhardt, ``Progress Measures for Grokking via Mechanistic Interpretability,'' in \emph{International Conference on Learning Representations (ICLR)}, 2023, arXiv:2301.05217.
+
+\bibitem{power2022}
+A.~Power, Y.~Burda, H.~Edwards, I.~Babuschkin, and V.~Misra, ``Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets,'' arXiv:2201.02177, 2022.
+
+\bibitem{sharma2023}
+A.~Sharma, D.~Cz\'egel, M.~Lachmann, C.~P. Kempes, S.~I. Walker, and L.~Cronin, ``Assembly theory explains and quantifies selection and evolution,'' \emph{Nature}, vol.~622, pp.~321--328, 2023.
+
+\bibitem{wilson1975}
+K.~G. Wilson, ``The Renormalization Group: Critical Phenomena and the Kondo Problem,'' \emph{Reviews of Modern Physics}, vol.~47, no.~4, pp.~773--840, 1975.
+
+\end{thebibliography}
+
+\end{document}
