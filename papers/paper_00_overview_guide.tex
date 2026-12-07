@@ -37,7 +37,7 @@ An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emerge
 \maketitle
 
 \begin{abstract}
-Across a typical undergraduate education in mathematics, physics, computer science, and philosophy, five famous foundational puzzles appear in five separate buildings with five unrelated toolkits: the Hard Problem of consciousness, the clash between Quantum Mechanics and General Relativity, the origin of the Big Bang and the Standard Model's mathematical architecture, the emergence of layered complexity and life, and the mystery of why finite-capacity neural networks abruptly ``grok'' abstract structure (and whether future AI systems could ever be conscious). This introductory guide explains and maps a six-paper research program (\textbf{Papers~0--5}, 96~pages total, backed by machine-checked Cubical Agda proofs and reproducible Python verification suites) exploring a single audacious wager: that all five puzzles are different limiting faces of \textbf{two irreducible explanatory laws} operating on one primitive act, the judgment $\Gamma \vdash a : A$. Written for an inquisitive undergraduate with introductory calculus, linear algebra, quantum mechanics, and programming/machine-learning intuition---and requiring no prior background in homotopy type theory, renormalization groups, or Lie algebras---this guide builds the intuition for constructive type theory directly from weakly vs.\ strongly typed programming languages and the \textbf{Curry--Howard correspondence} (\emph{propositions as types, proofs as programs}), contrasts the Two Laws directly against Max Tegmark's \textbf{Mathematical Universe Hypothesis} and multiverse theories, maps the hub-and-spoke \textbf{epistemic firewalls} separating speculative physics from the neutral bedrock and AI/emergence results, walks through each paper's key result and open gaps, states the program's most concrete falsifiable prediction (a parameter-free one-bit horizon-sealing mass boundary at $2.4\text{--}22\,\mu\mathrm{g}$), and offers four tailored reading paths.
+Across a typical undergraduate education in mathematics, physics, computer science, and philosophy, five famous foundational puzzles appear in five separate buildings with five unrelated toolkits: the Hard Problem of consciousness, the clash between Quantum Mechanics and General Relativity, the origin of the Big Bang and the Standard Model's mathematical architecture, the emergence of layered complexity and life, and the mystery of why finite-capacity neural networks abruptly ``grok'' abstract structure (and whether future AI systems could ever be conscious). This introductory guide explains and maps a six-paper research program (\textbf{Papers~0--5}, 98~pages total, backed by machine-checked Cubical Agda proofs and reproducible Python verification suites) exploring a single audacious wager: that all five puzzles are different limiting faces of \textbf{two irreducible explanatory laws} operating on one primitive act, the judgment $\Gamma \vdash a : A$. Written for an inquisitive undergraduate with introductory calculus, linear algebra, quantum mechanics, and programming/machine-learning intuition---and requiring no prior background in homotopy type theory, renormalization groups, or Lie algebras---this guide builds the intuition for constructive type theory directly from weakly vs.\ strongly typed programming languages and the \textbf{Curry--Howard correspondence} (\emph{propositions as types, proofs as programs}), contrasts the Two Laws directly against Max Tegmark's \textbf{Mathematical Universe Hypothesis} and multiverse theories, maps the hub-and-spoke \textbf{epistemic firewalls} separating speculative physics from the neutral bedrock and AI/emergence results, walks through each paper's key result and open gaps, states the program's most concrete falsifiable prediction (a parameter-free one-bit horizon-sealing mass boundary at $2.4\text{--}22\,\mu\mathrm{g}$), and offers four tailored reading paths.
 \end{abstract}
 
 \section{Five Disconnected Walls---and One Audacious Bet}
@@ -142,6 +142,8 @@ Code running ``in the dark'' & Presentation-neutral grammar & \textbf{Constructi
 
 \paragraph{Crucial Anti-Simulation Disclaimer:} Using typed programming languages as an intuition pump does \textbf{not} mean this theory is the ``simulation hypothesis''! Paper~0 is explicitly \emph{presentation-independent}: nobody is claiming the universe runs Rust or Agda on a cosmic server rack in someone's basement. On a silicon computer, code executes ``in the dark'' inside an already-physical machine until a human reads the screen. \textbf{Constructive idealism} flips that picture completely: \emph{verb before noun} ($\Gamma \vdash a : A$). Manifestation inside pre-perspectival \emph{Ground Awareness} is ontologically primary; physical objects, particles, and spacetime are the stable, strongly typed invariants that crystallize as bounded horizons execute irreversible commits across $\vdash$.
 
+\paragraph{Why Univalent Modules Do Not Trigger Infinite Paperwork ($d_{\mathrm{obl}} = 2$):} A sharp CS student will immediately spot a potential catch: if Univalence turns interface equivalences into genuine paths, doesn't sealing a new global module trigger an infinite tower of meta-checks (checking compatibility with old modules, then checking compatibility of the checks, ad infinitum)? Think of signing a contract: you need (1) the contract itself (\emph{unary action}) and (2) a settled rule for when two equivalent wordings count as the same agreement (\emph{binary comparison}---forced by univalent paths like swapping \texttt{true} and \texttt{false}). Once those two layers are fixed, higher sealing-generated compatibility checks take the shape of cubical ``open boxes'' whose missing lid and interior are filled automatically by Kan composition (\texttt{hcomp}/\texttt{hfill}). A companion Cubical Agda formalization \cite{lande2026coherencedepth} (Zenodo \texttt{doi:10.5281/zenodo.20235005}) proves this exact \textbf{coherence depth two} boundary ($d_{\mathrm{obl}} = 2$) for a fixed sealed-extension calculus: Law~1 stays finite and readable instead of exploding into an infinite coherence tax.
+
 \section{Beyond the Mathematical Universe Hypothesis and the Multiverse}
 \label{sec:muh-multiverse}
 
@@ -243,14 +245,14 @@ A critical design rule of this series is \textbf{modularity}. Speculative cosmol
     arr/.style={-{Stealth[length=2.4mm]}, thick, black!75}
 ]
     \node[bedrock] (p0) at (0, 0) {%
-        \textbf{Paper~0: Coherent Possibility \& Selective Actualization} (33~pp.) \\
+        \textbf{Paper~0: Coherent Possibility \& Selective Actualization} (34~pp.) \\
         \footnotesize Metaphysically neutral bedrock: Theorem~1 (Law~1) + Theorem~2 (Law~2)%
     };
 
     \node[hub, below=0.65cm of p0] (p1) {%
-        \textbf{Paper~1: Constructive Idealism \& the $M_{10}$ Horizon} (11~pp.) \\
+        \textbf{Paper~1: Constructive Idealism \& the $M_{10}$ Horizon} (12~pp.) \\
         \footnotesize Program Hub: $\Gamma \vdash a : A$, Three-Tier Taxonomy, One Law $\to$ Three Limits \\
-        \footnotesize Machine-checked Cubical Agda $M_{10}$ Wall%
+        \footnotesize Law~1 $d_{\mathrm{obl}} = 2$ Witness \& Machine-Checked $M_{10}$ Wall%
     };
 
     \node[winghdr, text=orange!70!black, below=0.75cm of p1.south, xshift=-4.05cm] (w1) {%
@@ -310,15 +312,15 @@ A critical design rule of this series is \textbf{modularity}. Speculative cosmol
 \toprule
 \textbf{Paper} & \textbf{Central Question} & \textbf{Headline Result / Formal Handle} & \textbf{Evidentiary Status} \\
 \midrule
-\textbf{Paper~0} \newline (33~pp.) & What two roles must \emph{any} foundational theory play? & Theorem~1 (Constitutive) + Theorem~2 (Selective: $S_H, P_H, \preceq_H$); neutral across metaphysics & High formal solidity; metaphysically neutral \\
-\textbf{Paper~1} \newline (11~pp.) & What ontology fits cleanly, and where does pure logic stop? & $\Gamma \vdash a : A$; 3-Tier Taxonomy; Split Theorem; Cubical Agda spine halts cleanly at $M_{10}$ & Machine-checked $M_{10}$ wall; philosophical ontology \\
+\textbf{Paper~0} \newline (34~pp.) & What two roles must \emph{any} foundational theory play? & Theorem~1 (Constitutive) + Theorem~2 (Selective: $S_H, P_H, \preceq_H$); neutral across metaphysics & High formal solidity; metaphysically neutral \\
+\textbf{Paper~1} \newline (12~pp.) & What ontology fits cleanly, and where does pure logic stop? & $\Gamma \vdash a : A$; 3-Tier Taxonomy; Law~1 $d_{\mathrm{obl}}=2$ witness; Split Theorem; $M_{10}$ wall & Machine-checked $d_{\mathrm{obl}}=2$ \& $M_{10}$; ontology \\
 \textbf{Paper~2} \newline (22~pp.) & How do 4D spacetime, $\mathbb{C}$-QM, and $S(U(3)\times U(2))$ freeze out? & $\dim\mathcal{H}=1$ cut; 35-world Core-4; exhaustiveness; $\operatorname{Aut}(\mathbb{O};i)=SU(3)$; continuum obstructions & Audited math/code + speculative cosmology \\
 \textbf{Paper~3} \newline (12~pp.) & How do QM and GR reconcile without colliding? & Horizontal split across $\vdash$; linearized 4D GR one-bit diamond boundary $m_{\mathrm{seal}} \sim 2.4\text{--}22\,\mu\mathrm{g}$ & Concrete, falsifiable experimental test \\
 \textbf{Paper~4} \newline (9~pp.) & Why do physical emergence and ML grokking share one law? & Graded finite-capacity $\gamma/\kappa$ driving \emph{saturation $\to$ sealing $\to$ opening $\to$ lock-in} & Conceptual synthesis; firewalled from Wing~I \\
 \textbf{Paper~5} \newline (9~pp.) & What separates a compressed LLM from a conscious subject? & Map vs.\ inhabitant; 4 coupled criteria for Tier~3 perspectives; graduated precautionary ethics & Architectural framework; firewalled from Wing~I \\
 \bottomrule
 \end{tabular}
-\caption{Overview of the six-paper program (96 compiled pages total).}
+\caption{Overview of the six-paper program (98 compiled pages total).}
 \label{tab:six-papers}
 \end{table}
 
@@ -431,7 +433,7 @@ Equally important is knowing exactly where the program is \textbf{not} finished.
 \toprule
 \textbf{Domain} & \textbf{Verified / Machine-Checked Today} & \textbf{Genuine Unfinished Wall} \\
 \midrule
-\textbf{Regime~1 Logic} \newline (Paper~1) & Split Theorem; Cubical Agda spine to $M_{10}$; proof that metric/$\mathbb{C}$/actions fail stage-genericity. & \textbf{Wall~1:} A single presentation-invariant Law~1 debt-activation clause regenerating the full spine blind. \\
+\textbf{Regime~1 Logic} \newline (Paper~1) & Law~1 coherence depth $d_{\mathrm{obl}} = 2$ (companion Cubical Agda artifact); Split Theorem; $M_{10}$ holonomy spine; proof that metric/$\mathbb{C}$/actions fail stage-genericity. & \textbf{Wall~1:} A single presentation-invariant Law~1 debt-activation clause regenerating the full spine blind. \\
 \textbf{4D Continuum} \newline (Paper~2~\S3) & $O(a^2)$ Wilson/Regge convergence; Brightwell--Gregory metric recovery; pure EH FRG fixed points ($D = 3..6$); proved 2-layer \& $\Theta(N\ln N)$ poset obstructions. & \textbf{Wall~2 (Lemmas~A--C):} Truncation-free FRG + Lorentzian spin-2 unitarity; full $(3+1)$D fluctuating triangulations; unfoliated 4D emergence. \\
 \textbf{Kinematics \& SM} \newline (Paper~2~\S\S4--5) & 35-world Core-4 $(3,1)\times\mathbb{C}$; Gisin/Ostrogradsky/$H_4(\mathbb{O})$ exhaustiveness; $\operatorname{Der}(\mathbb{O};e_1)=\mathfrak{su}(3)$; sedenion termination; perturbative + Witten anomalies. & \textbf{Wall~3:} Proving $\mathbb{H}, \mathbb{O}$ internal carrier activation from $M_{10}$; deriving 1 Higgs / 3 families without extra irredundancy; computing the 19 SM numbers. \\
 \textbf{QM/GR \& Mind} \newline (Papers~3--5) & Exact 4D linearized GR focusing law $\Delta S_{\mathrm{diamond}}(R)$; Heisenberg/vacuum-noise $R_{\min}$ cutoff; $2.4\text{--}22\,\mu\mathrm{g}$ phase table; 4 AI witness criteria. & \textbf{Wall~4:} Empirical test of Branch~B vs.\ BMV/Linear QG in 2030s labs; formal ML rate-distortion theorem for Paper~4; third-person limit on sentience. \\
@@ -443,7 +445,7 @@ Equally important is knowing exactly where the program is \textbf{not} finished.
 
 \paragraph{Open Verification Suite:} Curious students do not have to take any calculation on trust. Alongside the six PDFs, the companion verification directories ship the full reproducible codebase:
 \begin{itemize}
-    \item \textbf{Regime~1 Formal Floor:} pinned Cubical Agda formalization (\texttt{Agda~2.8.0 --safe --cubical}, zero postulates) verifying the Split Theorem and the $M_{10}$ stage-genericity boundary.
+    \item \textbf{Law~1 \& Regime~1 Formal Floor:} self-contained \texttt{Agda~2.8.0} (\texttt{--safe --without-K}, zero postulates) \texttt{LawV2} modules verifying the Split Theorem and the $M_{10}$ stage-genericity boundary, paired with the archived Cubical Agda coherence-depth-two artifact \cite{lande2026coherencedepth} (\texttt{doi:10.5281/zenodo.20235005}, \texttt{cubical-0.9}, zero local postulates) witnessing Law~1 local satisfiability ($d_{\mathrm{obl}} = 2$).
     \item \textbf{Paper~3 Linearized GR Suite (\texttt{horizon\_turnstile/}):} \texttt{derive\_horizon\_bit.py}, \texttt{verify\_convergence.py}, and \texttt{verify\_snr\_cutoff.py}.
     \item {\raggedright \textbf{Paper~2 Parity, Gauge \& Continuum Suite (\texttt{parity\_selection/}):} {\small\texttt{signature\_lattice.py}}, {\small\texttt{algebra\_tomography.py}}, {\small\texttt{parity\_tournament.py}}, {\small\texttt{exhaustiveness\_audit.py}}, {\small\texttt{gauge\_selection\_audit.py}}, {\small\texttt{m10\_to\_manifold\_audit.py}}, {\small\texttt{critical\_point\_audit.py}}, and the master receipt synthesis {\small\texttt{DERIVATION.md}}.\par}
 \end{itemize}
@@ -452,7 +454,7 @@ Cloning the repository and trying to break a claim is the best way to engage wit
 \section{Choose Your Own Reading Path}
 \label{sec:reading-paths}
 
-You do not need to read all 96 pages sequentially. Pick the track that matches your background and skepticism:
+You do not need to read all 98 pages sequentially. Pick the track that matches your background and skepticism:
 
 \begin{itemize}
     \item \textbf{The Skeptic / Mathematician / Logician Track:} Start with \textbf{Paper~0} (zero idealism required) $\to$ \textbf{Paper~1} (\S\S2--3 on the Split Theorem and the Cubical Agda $M_{10}$ horizon). Stop there if you want only the formal bedrock.
@@ -461,7 +463,7 @@ You do not need to read all 96 pages sequentially. Pick the track that matches y
     \item \textbf{The Full Narrative Arc:} Read \textbf{Paper~0 $\to$ 1 $\to$ 2 $\to$ 3 $\to$ 4 $\to$ 5} in order to see how one turnstile ($\Gamma \vdash a : A$) and two laws weave logic, spacetime, quantum mechanics, the Standard Model, biology, and artificial mind into a single testable landscape.
 \end{itemize}
 
-\begin{thebibliography}{16}
+\begin{thebibliography}{17}
 
 \bibitem{anderson1972}
 P.~W. Anderson, ``More Is Different,'' \emph{Science}, vol.~177, no.~4047, pp.~393--396, 1972.
@@ -480,6 +482,9 @@ S.~W. Hawking, \emph{A Brief History of Time: From the Big Bang to Black Holes}.
 
 \bibitem{lande2026foundations}
 H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
+
+\bibitem{lande2026coherencedepth}
+H.~S. Lande, ``Toward Coherence Depth Two for Cubical Sealed Extensions,'' LMCS submission package and Cubical Agda artifact, Zenodo, 2026, doi:10.5281/zenodo.20235005.
 
 \bibitem{lande2026ci}
 H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, 2026.
