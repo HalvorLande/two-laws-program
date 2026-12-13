@@ -99,3 +99,17 @@ agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs
 ~~~powershell
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Release.agda
 ~~~
+
+## Can a public power exist while a batch remains opaque?
+
+[Pending.agda](Pending.agda) models named deposits and control over the destination of a collective answer.
+
+* `Registry.gain` and `persists` establish a newly executable routing choice, preserved by further independent registrations. `invisible` and `no-verdict` exclude a nonconstant judgment of the deposited values from this view alone.
+* `Pair.same`, `realizes` and `routed` check that all two-entry assignments can share the same public view, yet closing can deliver the correct parity to the chosen destination.
+* `Joint.no-one-bit` shows that one local bit cannot support both a local full-list test and joint recovery of two named answers with just one later bit. It suffices to vary one other entry and require rejection of that single change. The proof even allows a sender knowing all three bits.
+
+[The investigation](../../../verification/paper2_geometry_origin/pending.md) tests primeness against a placeholder and compares completed and stalled network histories. These selection results are separate from the Agda proof.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Pending.agda
+~~~

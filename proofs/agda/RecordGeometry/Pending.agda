@@ -3,7 +3,7 @@
 module RecordGeometry.Pending where
 
 open import Cubical.Foundations.Prelude
-open import Cubical.Data.Bool using (Bool; false; true; false≢true; _≟_; _⊕_; if_then_else_)
+open import Cubical.Data.Bool using (Bool; false; true; not; false≢true; not≢const; _≟_; _⊕_; if_then_else_)
 open import Cubical.Data.Empty.Base using (⊥)
 import Cubical.Data.Empty as ⊥
 open import Cubical.Data.Sigma.Base using (_×_)
@@ -118,3 +118,36 @@ module Pair where
   routed : ∀ x y c → close (λ z → z false ⊕ z true) (chosen x y c) (ready x y) false
                      ≡ (c , x ⊕ y)
   routed x y c = refl
+
+-- Fix a joint request for the first two bits. A local audit sees a claim
+-- for all three. The later decoder sees only the receipt and one extra bit.
+module Joint (store : Bool × Bool → Bool → Bool)
+             (audit : Bool → Bool × Bool → Bool → Bool)
+             (accept : ∀ p x → audit (store p x) p x ≡ true)
+             (reject : ∀ p x → audit (store p x) p (not x) ≡ false) where
+
+  distinct : ∀ p → store p false ≡ store p true → ⊥
+  distinct p eq = false≢true
+    (sym (reject p false) ∙ cong (λ v → audit v p true) eq ∙ accept p true)
+
+  -- Each requested pair occurs with the same receipt value, false.
+  common : ∀ p → Σ[ x ∈ Bool ] store p x ≡ false
+  common p = choose (store p false) (store p true) refl refl
+    where
+    choose : ∀ u v → store p false ≡ u → store p true ≡ v → Σ[ x ∈ Bool ] store p x ≡ false
+    choose false _ f _ = false , f
+    choose true false _ g = true , g
+    choose true true f g = ⊥.rec (distinct p (f ∙ sym g))
+
+  -- Even an arbitrary extra bit chosen with knowledge of all three inputs
+  -- misses a pair differing from each possible output in one coordinate.
+  no-one-bit : (decode : Bool → Bool → Bool × Bool) →
+               (∀ p x → Σ[ b ∈ Bool ] decode (store p x) b ≡ p) → ⊥
+  no-one-bit decode deliver = missed (fst reply)
+    (cong (λ v → decode v (fst reply)) (sym (snd (common target))) ∙ snd reply)
+    where
+    target = not (fst (decode false false)) , not (snd (decode false true))
+    reply = deliver target (fst (common target))
+    missed : ∀ b → decode false b ≡ target → ⊥
+    missed false p = not≢const _ (sym (cong fst p))
+    missed true p = not≢const _ (sym (cong snd p))

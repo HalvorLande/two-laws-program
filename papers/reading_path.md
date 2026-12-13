@@ -52,9 +52,9 @@ Technical postscript on the scope of the proofs  ·  [p. 10](paper_1_constructiv
 7. Which symmetries preserve complex amplitudes?  ·  [p. 12](paper_2_the_great_occlusion.pdf#page=12)
 8. What could a horizon hide from an observer today?  ·  [p. 14](paper_2_the_great_occlusion.pdf#page=14)
 9. What evidence could settle the remaining questions?  ·  [p. 15](paper_2_the_great_occlusion.pdf#page=15)
-10. Agreement on geometry still leaves the fate of a record open  ·  [p. 17](paper_2_the_great_occlusion.pdf#page=17)
+10. Agreement on geometry still leaves the fate of a record open  ·  [p. 18](paper_2_the_great_occlusion.pdf#page=18)
 
-Technical postscript on reproducing the comparisons  ·  [p. 17](paper_2_the_great_occlusion.pdf#page=17)
+Technical postscript on reproducing the comparisons  ·  [p. 18](paper_2_the_great_occlusion.pdf#page=18)
 
 ## Paper 3 · [Horizons Turn Quantum Alternatives Into Irreversible History](paper_3_the_two_sides_of_the_turnstile.pdf)
 

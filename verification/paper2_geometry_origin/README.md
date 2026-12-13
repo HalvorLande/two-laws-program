@@ -27,6 +27,7 @@ Symmetry of the initial state leaves room for a covariantly selected history to 
 | What a public read must survive | [Replay and one failed signer](public_replay.md). Source loss can be invisible. Relay loss can expose a new capability. Requiring direct local access makes a ring the cheapest way to guarantee every read through one loss. |
 | What each party can do on its own | [Reciprocal commitments](local_right.md). A binding handle need not let its holder recover a value offline. A weaker ability to check relationships after one agreement is set aside already selects a ring under the one-loss requirement. |
 | What remains valid when a signer is disputed | [Release and continuing rights](release.md). Commuting additions need not be locally reversible. One earlier audit still exercisable on the same entries can suffice for the ring minimum. |
+| What an entry must enable before closure | [Pending commitments](pending.md). A gain can be immediate and continuing while the entry stays opaque. Having to honor two reads together changes which networks can finish connected. |
 
 ### Patterns of use can exceed the capacity of flat causal pasts
 
@@ -62,6 +63,10 @@ For $n\ge6$ the unique cheapest repair of a line with the earlier two-round copi
 
 [What survives a dispute?](release.md) separates the truth of other commitments from the holder's ability to certify them. If each station with three or more partners must keep even one nonconstant local check on a proper part of the current list as well as today's full audit, the ring is again the cheapest complete solution under the one-loss demand. A register that seals just once can avoid this condition. When every earlier prefix check on the same entries remains usable, $d$ partners require at least $d-1$ bits, rising to $d$ if the holder must also accept a fresh raw entry without outside help.
 
+### A public gain can leave the holder waiting for a collective check
+
+[The pending register](pending.md) opens a binding instruction immediately without exposing the hidden entry. Even a payload-sensitive online read need not supply a local audit. With separate reply slots, a ring and a two-hub network can grow under identical open rules. Requiring even one pair of claims to be answerable together over one remaining bit leaves only rings among completed connected graphs in a specified price interval. Some runs still halt early or finish disconnected.
+
 ## Plan of attack
 
 1. **Recover the order of occurrences without a coordinate system.** The first pass is complete. The cut reconstruction gives a conditional positive theorem. The three obstructions identify conditions it cannot supply.
@@ -69,7 +74,7 @@ For $n\ge6$ the unique cheapest repair of a line with the earlier two-round copi
 3. **Test whether access has a stable dimension.** [The first positive case](locality.md) gives linear growth in relay depth for every tie resolution. The contrast with stars and dense graphs identifies the service comparison as a necessary subject of investigation. A line by itself cannot account for three spatial dimensions.
 4. **Test continuity and clocks only after access is identified.** Seek an operational reason why neighboring records admit joint reports at arbitrarily fine resolution. Exact prefixes alone fail. Compare independently composed clock counts and the surviving comparison order against the [flat calibration](../paper2_chart_free/README.md) and [curvature](../paper2_curvature/README.md) controls. Keep the physical assumptions of those experiments explicit.
 
-**Next priority.** Determine when an unfinished group of individually committed entries must issue its own independently exercisable audit. Compare incremental acknowledgment with a single final seal while holding the individual services and public order fixed.
+**Next priority.** Determine when independently held rights must be jointly exercisable. Test whether serving one can defer another under the same public deadlines, information budget and authenticated calls.
 
 ## Reproduce the investigation
 
@@ -84,6 +89,8 @@ python verification/paper2_geometry_origin/verify_locality.py
 python verification/paper2_geometry_origin/verify_public_replay.py
 python verification/paper2_geometry_origin/verify_local_right.py
 python verification/paper2_geometry_origin/verify_release.py
+python verification/paper2_geometry_origin/verify_pending.py
+python verification/paper2_geometry_origin/verify_open_rosters.py
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PairCharge.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Interpolation.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Standby.agda
@@ -92,6 +99,7 @@ agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/LocalRight.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/LocalRestriction.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Release.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Pending.agda
 ~~~
 
-The Agda proofs check the separate charge client's minimal state, the integer interpolation obstruction, the information required by late readers, the local cost comparison for substitutes, adaptive replay, local receipt rights, cancellation and the separation forced by live prefix checks. The real-valued error margin, finite cardinality arguments, network selection proofs and causal-past bounds are analytic. Python checks finite cases and controls. This investigation is separate from the published papers and their default verification runner.
+The Agda proofs check the separate charge client's minimal state, the integer interpolation obstruction, the information required by late readers, the local cost comparison for substitutes, adaptive replay, local receipt rights, cancellation, the separation forced by live prefix checks, opaque registration and a joint delivery bound. The real-valued error margin, finite cardinality arguments, network selection proofs and causal-past bounds are analytic. Python checks finite cases and controls. This investigation is separate from the published papers and their default verification runner.
