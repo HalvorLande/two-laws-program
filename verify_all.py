@@ -3,11 +3,13 @@
 Standalone verification runner for the Two Laws & Constructive Idealism Program.
 
 Default run executes:
+  - Paper 2 operational geometry (9 scripts)
   - Paper 2 core verification suite (7 scripts)
   - Paper 2 public ledger capacity unit tests
   - Paper 3 horizon turnstile verification suite (16 scripts)
 
 Optional flags:
+  --geometry-only   Run just the 9 standard-library Paper 2 operational geometry scripts
   --agda            Also type-check all 13 --safe --without-K Agda modules (requires `agda` on PATH)
   --include-lemmas  Also run the Astra & Gemini independent Lemma A-C audit scripts (several minutes)
 """
@@ -23,7 +25,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
+GEOMETRY_SCRIPTS: list[tuple[str, Path]] = [
+    ("Paper 2 | check_jet_tower", ROOT / "verification/paper2_cohesive_pilot/check_jet_tower.py"),
+    ("Paper 2 | verify_records", ROOT / "verification/paper2_cohesive_pilot/verify_records.py"),
+    ("Paper 2 | check_smooth", ROOT / "verification/paper2_cohesive_pilot/check_smooth.py"),
+    ("Paper 2 | verify_calibration", ROOT / "verification/paper2_chart_free/verify_calibration.py"),
+    ("Paper 2 | check_obstructions", ROOT / "verification/paper2_chart_free/check_obstructions.py"),
+    ("Paper 2 | verify_radar", ROOT / "verification/paper2_chart_free/verify_radar.py"),
+    ("Paper 2 | holonomy", ROOT / "verification/paper2_curvature/holonomy.py"),
+    ("Paper 2 | ranges", ROOT / "verification/paper2_curvature/ranges.py"),
+    ("Paper 2 | motion", ROOT / "verification/paper2_curvature/motion.py"),
+]
+
 CORE_SCRIPTS: list[tuple[str, Path]] = [
+    *GEOMETRY_SCRIPTS,
     # Paper 2: Parity selection, continuum, gauge freeze-out, and critical points
     ("Paper 2 | signature_lattice", ROOT / "verification/paper2_parity_and_continuum/signature_lattice.py"),
     ("Paper 2 | algebra_tomography", ROOT / "verification/paper2_parity_and_continuum/algebra_tomography.py"),
@@ -98,9 +113,12 @@ def verify_agda() -> list[tuple[str, bool, float, str]]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Verify the Two Laws & Constructive Idealism repository.")
+    parser.add_argument("--geometry-only", action="store_true", help="Run the nine Paper 2 geometry checks only.")
     parser.add_argument("--agda", action="store_true", help="Also verify all 13 Agda LawV2 modules.")
     parser.add_argument("--include-lemmas", action="store_true", help="Also run Astra & Gemini Lemma A-C audit scripts.")
     args = parser.parse_args()
+    if args.geometry_only and (args.agda or args.include_lemmas):
+        parser.error("--geometry-only cannot be combined with --agda or --include-lemmas")
 
     results: list[tuple[str, bool, float, str]] = []
 
@@ -114,7 +132,7 @@ def main() -> int:
             results.append((label, ok, dt, detail))
         print()
 
-    scripts = list(CORE_SCRIPTS)
+    scripts = list(GEOMETRY_SCRIPTS if args.geometry_only else CORE_SCRIPTS)
     if args.include_lemmas:
         scripts.extend(LEMMA_SCRIPTS)
 

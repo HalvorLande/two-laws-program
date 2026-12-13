@@ -1,0 +1,402 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[a4paper, margin=2.45cm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta, calc}
+\usepackage{hyperref}
+
+% --- Unified Monograph Visual Theme (Two Laws Program v1.3.0) ---
+\definecolor{titleblue}{HTML}{1B4F72}
+\definecolor{accentteal}{HTML}{117864}
+\definecolor{accentorange}{HTML}{A04000}
+\definecolor{accentred}{HTML}{922B21}
+\definecolor{softbg}{HTML}{F4F6F7}
+\definecolor{scopebg}{HTML}{FBF8F3}
+
+\hypersetup{
+  linktoc=all, bookmarksdepth=2, colorlinks=true,
+  linkcolor=titleblue,
+  citecolor=titleblue,
+  urlcolor=titleblue,
+  pdftitle={What does it cost two laboratories to agree on causality?},
+  pdfauthor={Halvor S. Lande and GPT-6.3 Astra}
+}
+
+\titleformat{\section}{\large\bfseries\color{titleblue}}{\thesection}{0.75em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{titleblue!85!black}}{\thesubsection}{0.6em}{}
+\setlist[itemize]{leftmargin=1.45em, itemsep=0.25em, topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.65em, itemsep=0.25em, topsep=0.35em}
+\setlength{\parskip}{0.40em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+
+\newcommand{\takeawaybox}[2]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\tabcolsep}{0pt}%
+  \colorbox{softbg}{%
+    \begin{tabular}{@{}!{\color{titleblue}\vrule width 2.6pt}p{\dimexpr\linewidth-2.6pt\relax}@{}}
+      \hspace*{9pt}\begin{minipage}{\dimexpr\linewidth-22pt\relax}\vspace{6pt}%
+      \small\textbf{\color{titleblue}#1}\enspace #2%
+      \vspace{6pt}\end{minipage}%
+    \end{tabular}%
+  }%
+  \endgroup\par\medskip
+}
+
+\newcommand{\scopebox}[2]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\tabcolsep}{0pt}%
+  \colorbox{scopebg}{%
+    \begin{tabular}{@{}!{\color{accentorange}\vrule width 2.6pt}p{\dimexpr\linewidth-2.6pt\relax}@{}}
+      \hspace*{9pt}\begin{minipage}{\dimexpr\linewidth-22pt\relax}\vspace{6pt}%
+      \small\textbf{\color{accentorange}#1}\enspace #2%
+      \vspace{6pt}\end{minipage}%
+    \end{tabular}%
+  }%
+  \endgroup\par\medskip
+}
+
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\pr}{\mathbb P}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\spat}{\mathrm{sp}}
+\newcommand{\unk}{\mathsf{U}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\pagehead}[1]{\clearpage\section{#1}}
+\title{\textcolor{titleblue}{\Large\bfseries What does it cost two laboratories\\[2pt] to agree on causality?}\\[4pt]
+\textcolor{accentteal}{\normalsize A second mathematical supplement to \emph{The Great Occlusion} (Paper 2)}}
+\author{Halvor S. Lande \and GPT-6.3 Astra}
+\date{13 December 2026\quad\textbullet\quad Research draft}
+\begin{document}
+\maketitle\vspace{-1.3em}
+
+\begin{abstract}
+A laboratory records a flash. A distant laboratory records another. Could the first have influenced the second? The laboratories have independent inertial frames and may exchange light signals before the experiment. We charge for the calibration that survives into the experiment and for each event description. When a wrong answer is forbidden, a fixed bit budget leaves some pairs undecided.
+
+In four-dimensional Minkowski spacetime a general relative frame costs ten additional bits per doubling of precision. The two events cost eight. We prove matching bounds on the exponent, exhibit the light readings and give an exact minimax calculation for two stationary clocks on a line. We also test a different arrangement in which both laboratories keep using the same physical receivers. Which apparatus remains available when the flashes occur changes the answer.
+\end{abstract}
+
+\takeawaybox{The price of a one-time comparison.}{With $T$ stored bits in total, the best worst-case undecided fraction for one fresh pair scales as $2^{-T/18}$ in the four-dimensional experiment below. A supplied frame gives $2^{-T/8}$ \cite{pilot}. If $L$ pairs share the calibration, the corresponding denominators become $8L+10$ and $8L$. The calibration is paid once per stable frame.}
+
+\begingroup\footnotesize
+\setlength{\parskip}{-2pt}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\endgroup
+\medskip
+{\small\color{accentteal}\textbf{Scope.} The experiment recovers relations across frames. Local geometry, clock stability, light propagation and the sampling rule are inputs.}
+
+\pagehead{What must survive after the calibration equipment is gone?}\label{sec:model}
+Each laboratory has its own rulers, locally synchronized clocks and labelled stations. Set $c=1$. In dimension $D=1+d$, with $d=1$ or $3$, write the metric as $-dt^2+\|d\mathbf x\|^2$. The laboratories initially know the unit of proper time and the future direction. They have no common time zero, position, velocity or spatial axes. For the analysis, let
+\[
+   Gx=\Lambda x+b
+\]
+carry A's readings into B's frame. This map is unknown. It belongs to a fixed compact family of proper, future-preserving Poincar\'e maps containing a neighborhood of the identity. The full-dimensional overlap assumption matters for the lower bound. The pose is stable throughout the run.
+
+\subsection{One record per event, one archive for the run}
+\begin{enumerate}
+\item \textbf{Calibrate.} Light signals may be sent before observation. The entire dependence of subsequent processing on that experiment must pass through an archive $J$ with at most $2^K$ values. This includes private calibration memory. An adjusted analog clock or a remaining physical alignment carrying extra frame information would change the experiment.
+\item \textbf{Observe.} Draw $L$ independent pairs of events $X,Y$, each uniform in its \emph{own} Cartesian unit box $[0,1)^D$. Local numbers are independent of each other and of the frame and archive. Each A event produces a separate $B_A$-bit word, each B event a $B_B$-bit word. Encoders may use $J$ and randomization. Neither sees the other event. No fresh inter-lab range or arrival time accompanies the words.
+\item \textbf{Compare.} Give the reader all the words. For $(t,\mathbf z)=Y-GX$, certify future if $t>\|\mathbf z\|$, past if $-t>\|\mathbf z\|$, spacelike if $|t|<\|\mathbf z\|$. Allow abstention. A false assertion must have probability zero in every allowed frame. Our constructions abstain also on every null or coincident pair.
+\end{enumerate}
+Let $\unk^*$ be the infimum over protocols of the worst-frame expected fraction of abstentions. The total cost is
+\[
+                       T=K+L(B_A+B_B).
+\]
+We price distinct retained digital registers once. Event identities and channels follow a fixed schedule. Fixed headers can be charged separately. We count calibration pulse readings regardless of which station holds them. We grant a common reader in the causal future and no side channel through packet timing. Instrument construction, transient arithmetic, energy, duplicate copies and bandwidth are separate resources.
+
+\scopebox{Why fresh local samples?}{A collection of events already known to coincide in the two frames is itself a calibration resource. Here even revealing every local event in full teaches the reader nothing about $G$ before a comparison.}
+
+\pagehead{Ten arrival times distinguish nearby frames in four dimensions}\label{sec:fine}
+A emits labelled light flashes. Each selected stationary receiver in B records just one number. For a flash at A's $y$ and a receiver at B's $\mathbf q$ it is
+\[
+ h_{y,\mathbf q}(G)=(Gy)^0+\| (Gy)_{\spat}-\mathbf q\|.
+\]
+No receiver needs the emission time in its own frame. The emission schedule in A's frame and the program of receiver positions in B's frame are agreed in advance. A single flash can supply several readings.
+
+\subsection{A schedule that separates the unknowns}
+First work near the identity. Take $y_0=(-P,\mathbf 0)$ well before observation, $e_0$ the time basis vector and $e_i$ the spatial axes. For each row below place the receiver at $\mathbf q=\mathbf y-\mathbf n$. The nominal flight time is one. Use $e_i$ also for the corresponding spatial unit vector when specifying $\mathbf n$.
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Emission & Directions $\mathbf n$ & Count & What the readings resolve\\
+\midrule
+$y_0$ & $-e_1,e_1,e_2,\ldots,e_d$ & $D$ & Image of the first emission\\
+$y_0+e_0$ & $e_i$ for $1\le i\le d$ & $d$ & Relative velocity\\
+$y_0+e_i$ & $e_j$ for $1\le i<j\le d$ & $d(d-1)/2$ & Spatial rotation\\
+\bottomrule
+\end{tabular}
+\end{center}
+Use local parameters $\theta$ consisting of displacement $a$ of $y_0$, boost components $v_i$ and the entries below the diagonal of a skew matrix $\Omega$. For $w=y-y_0$ put
+\[
+ G_\theta y=y_0+a+\Lambda_\theta w,\quad
+ \Lambda_\theta=(I+A/2)(I-A/2)^{-1},\qquad
+ A=\begin{pmatrix}0&v^\top\\ v&\Omega\end{pmatrix}.
+\]
+Since $A^\top\eta+\eta A=0$ for $\eta=\mathrm{diag}(-1,1,\ldots,1)$, this gives a Lorentz map near the identity, with differential $A$. The row of the timing differential is
+\[
+             (1,\mathbf n^\top)(a+Aw).
+\]
+The first group gives $a^0$ by averaging the opposite readings, then all $a^i$. Subtract the matching first reading from each second reading to recover $v_i$. The last differences give $v_i+\Omega_{ji}$. Thus the square differential is invertible with
+\[
+              p=D+d+d(d-1)/2=D(D+1)/2
+\]
+rows. This uses three receipts in two dimensions and ten in four. It proves sufficiency of a design. A bit lower bound below addresses a different question from the minimum number of physical pulses.
+
+\takeawaybox{If the relative clock unit is unknown.}{Allow $G$ a positive overall scale. An extra $-e_1$ reading at the second epoch makes the two opposite differences $\sigma\pm v_1$, where $\sigma$ is the infinitesimal scale change. The scale separates, and the rest follows. The parameter count rises to four or eleven.}
+
+\pagehead{A finite preliminary survey removes the alignment assumption}\label{sec:global}
+Building all the receivers around an already accurate guess would give away part of the answer. We need one protocol that works over the whole allowed compact family. There are two stages. The first may be expensive, but its cost is independent of the requested precision.
+
+\subsection{Each nominal pose admits a robust local inverse}
+At a nominal $G_*$, replace each receiver position by the spatial part of
+$G_*(y+(1,-\mathbf n))$. Keep the receiver at rest in B. Perturb by $G=G_*\circ G_\theta$. The nominal flight vector is now $\Lambda_*(1,-\mathbf n)$. Differentiating the null separation at reception rescales the previous row by $1/(\Lambda_*(1,-\mathbf n))^0>0$. Hence the rank is unchanged. For a similarity with unknown relative unit the factor also includes the positive nominal scale.
+
+Write $h$ for the full list of arrival times. On a sufficiently small closed parameter box about this pose we can fix a matrix $P_*$ with
+\[
+                  \|I-P_*Dh\|_\infty\le q<1.
+\]
+Indeed the inverse differential works at the center, and the strict bound is open. For measured times $m$ accurate to $\delta$, iterate
+\[
+           z\longmapsto \Pi_{\rm box}\bigl(z+P_*(m-h(z))\bigr)
+\]
+with componentwise clipping. The distance to the true parameter after a step is at most $q$ times the previous distance plus $\|P_*\|_\infty\delta$. This handles even midpoints outside the image of $h$. Calculating $h(z)$ to error $\delta$ and rounding the next iterate to that precision adds only $O(\delta)$. A finite number of steps gives a certified $O(\delta)$ error. The strict inequalities allow fixed rational approximations to the design, with the actual receiver positions used in $h$.
+
+\subsection{A coarse survey selects a safe box}
+Choose $P$ so the fine receptions precede observation throughout the family. Cover the family by finitely many such boxes with smaller open interiors still covering it. Compactness gives a positive tolerance in affine coefficients within which a survey can select a box containing all compatible poses. The reader can use a fixed finite table.
+
+Before the fine flashes, A sends $D+1$ affinely independent flashes near $(-Q,0)$, at fixed unit basis offsets, with $Q$ much larger than $P$. B uses a finite spatial grid covering their possible locations to mesh radius $r$. For an emission at $(t,\mathbf x)$ in B, a nearest station receives by $t+r$. Among receipts rounded to within $r$, the earliest reported time approximates $t$ within $2r$, and its station is within $3r$ of $\mathbf x$. The $D+1$ images determine the affine coefficients to $O((1+Q)r)$ by subtraction and extrapolation. Fix $Q$ first and then make $r$ sufficiently small.
+
+A nearby station can relay to B's origin by $-Q\min_{\Lambda}(\Lambda^0{}_0-\|\Lambda_{\spat,0}\|)+O(1)$. The minimum is positive by compactness. Thus even with a return instruction to the finite fine array, a fixed cutoff works. Count every coarse slot, absence flag and program index in a constant $K_0$. Late reports are ignored.
+
+\pagehead{Why any smaller archive leaves some comparisons ambiguous}\label{sec:lower}
+\textbf{Theorem.} Under the experiment of \S\ref{sec:model}, with fixed family and independently encoded events, there are constants independent of the bit widths and $L$ such that
+\[
+ \boxed{\displaystyle\unk^*=\Theta\!\left(2^{-K/p}+2^{-B_A/D}+2^{-B_B/D}\right).}
+\]
+Here the widths are fixed separately. The same proof applies to a compact family with an unknown relative unit bounded away from zero, using the larger $p$.
+
+\textbf{Upper bound.} Retain the coarse survey and $p$ fine timestamps of $\lfloor(K-K_0)/p\rfloor$ bits each, on fixed bounded ranges. The preceding inverse bounds the error in $GX$ uniformly on the event box by $O(2^{-K/p})$. Give each local coordinate its share of the event bits, rounding down. The two scalars $t\pm\|\mathbf z\|$ then have error bounded by a constant times the displayed sum, by the reverse triangle inequality. Issue only strict signs outside these bounds. Conditional on $X$ and B's spatial position, a uniform B time can lie near either zero only on two intervals of that order. For insufficient bits, abstain always and enlarge the constant.
+
+\textbf{A geometric fact.} Two apices $x,x'$ in $I=[1/4,3/4]^D$ separated by $\rho=\|x-x'\|_\infty$ require different answers on at least $c_D\rho$ of the B box. Order their times as $t'\ge t$ and write $\Delta$ for the spatial shift. Choose
+\[
+  \mathbf y=\mathbf x+r\mathbf n,\quad 1/16<r<1/8,\quad
+  \mathbf n\cdot\Delta\le-\|\Delta\|/2,\quad
+  t+r<s<t+r+\rho/4 .
+\]
+Here $\mathbf n$ is a unit direction. A fixed positive fraction qualify, including at least one sign on a line. The strip lies in the box. It is future to $x$ but below the future boundary of $x'$, since $t'+\|r\mathbf n-\Delta\|\ge t+r+\rho/2$.
+
+\textbf{Event words.} At the identity grant the other event exactly and condition on the archive and any independent common randomness. A word $i$ of probability $m_i$ has input mass $q_i$ from $I$. Its positive-probability support in $I$ has volume at least $q_i$, hence sup diameter at least $q_i^{1/D}$. After discarding a null set of inputs, the reader must abstain where any fixed two compatible inputs disagree. Taking the supremum over pairs and using convexity gives
+\[
+       \unk\ge c_D\sum_i m_i q_i^{1/D}
+           \ge c_D |I|^{1+1/D}\,2^{-B_A/D}.
+\]
+The other independent words cannot distinguish these inputs. Interchange A and B for the other term.
+
+\pagehead{Calibration is paid once, while event descriptions recur}\label{sec:price}
+\textbf{Calibration words.} Even grant the reader all exact local events. Restrict to a small parameter cube of side $s_0$ about the identity mapping $C=[3/8,5/8]^D$ into $I$. Distinct parameters separate the affine coefficients by at least a constant times their maximum coordinate distance. This follows from the local smooth inverse of the Cayley parametrization, with scale recovered from the determinant if needed.
+
+For $f(x)=G_\theta x-G_{\theta'}x$, the integral $\int_C\|f(x)\|_\infty\,dx$ is a norm on affine maps, hence dominates a constant times their maximum coefficient. Integrating the preceding cone strip over $C$ shows that the probability of disagreement is at least $c\|\theta-\theta'\|_\infty$. The accompanying proof gives explicit constants.
+
+Put a uniform proof prior on the cube. A calibration word of mass $m_j$ has positive likelihood on parameter volume at least $s_0^p m_j$, even for randomized calibration. Its compatible set therefore has sup diameter at least $s_0m_j^{1/p}$. For almost every compatible frame the conditional error vanishes by nonnegativity. For any two such frames the distribution of the remaining reader inputs is identical. Thus it must decline on their disagreement set. This argument applies to each fresh pair even when all other pairs are revealed. Taking diameters and averaging,
+\[
+           \unk\ \ge\ c s_0\sum_j m_j^{1+1/p}
+               \ \ge\ c s_0\,2^{-K/p}.
+\]
+The worst frame dominates this prior average. Combining the three lower bounds proves the theorem, since their maximum dominates one third of their sum. \hfill$\square$
+
+\subsection{A fixed total budget changes the exponent}
+Balance $K/p$, $B_A/D$ and $B_B/D$ up to rounding. Their minimum cannot exceed their weighted mean $T/(p+2DL)$. Thus the optimum after choosing the allocation is
+\[
+             \boxed{\displaystyle \unk^*_{T,L}=\Theta(2^{-T/(2DL+p)}) .}
+\]
+The fixed overhead $K_0$ affects constants. Integer rounding and these constants are uniform in $L$. For a target abstention $\epsilon$, this is $(2DL+p)\log_2(1/\epsilon)+O(L+1)$ bits.
+
+\takeawaybox{When is the original law recovered?}{Let $b=T/(2L)$ include the calibration charge per event. The exponent in $b$ is $1/(D+p/(2L))$. As $L$ grows this tends to $1/D$. To match $2^{-b/D}$ even within a constant factor as $b$ grows requires $b/L$ bounded, since the gap in base-two logarithms is $bp/[D(2DL+p)]$ up to $O(1)$. A new frame every pair prevents amortization.}
+
+\subsection{Unknown directional delay imposes a resolution limit}
+Allow each inter-lab timestamp to carry an extra unknown delay in $[0,\eta]$, measured in the receiving clock, for sufficiently small $\eta$. Assume all calibration data come from such labelled signals between locally stationary stations. In relative rest, for any baseline length $r$ the two reception increments are $r+c+d_{AB}$ and $r-c+d_{BA}$, where $c$ is B's time offset. The worlds
+\[
+            (c,d_{AB},d_{BA})=(0,\eta,0),\quad(\eta,0,\eta)
+\]
+give identical timings, even for adaptive exchanges. Yet the time translation changes the required answer on probability at least $c_D' \eta$ by the interior cone argument. Conversely the coarse survey has fixed slack and the fine inverse adds $O(\eta)$ to its error. Thus the charged optimum for two labs becomes $\Theta(2^{-T/(2DL+p)}+\eta)$ in this worst-case delay model. Reciprocity of the delays would exclude this example.
+
+\pagehead{For two stationary clocks the calibration price is exact}\label{sec:exact}
+Here use independent local null squares $(u,v)=(t+x,t-x)\in[0,1)^2$, and grant both fresh events exactly. Assume relative rest with known orientation. A lies to B's right, and
+\[
+ G_{a,b}(u,v)=(u+a,v-b),\qquad 0\le a,b\le h\le1 .
+\]
+The separation is $(a+b)/2$ and the clock offset $(a-b)/2$. At local reading $-2$ each origin emits a pulse. The A pulse reaches B at $-2+a$, and the B pulse reaches A at $-2+b$. These two receptions isolate the unknowns without requiring simultaneous emissions.
+
+\textbf{Exact result.} Put $F(z)=z-z^2/2$ on $[0,1]$, $H=F(h)>0$. For $M=n^2$ possible archive values, even allowing randomized calibration,
+\[
+            \boxed{\displaystyle\unk^*=1-(1-H/n)^2 .}
+\]
+For $h=1/2$ and two bits per reception this gives $183/1024$, about $17.87\%$.
+
+\textbf{Encoding.} The differences $d_1=Y_u-X_u$ and $d_2=X_v-Y_v$ are independent with density $1-|z|$ on $[-1,1]$. The signs of $d_1-a$ and $d_2-b$ give the two required null signs after reversing the second. Partition each calibration coordinate into $n$ equal bins in $F$. Each threshold interval catches its difference with probability $H/n$. Decline if either does. This yields the formula at every frame.
+
+\textbf{Why coupling the two readings cannot help.} Use a proof prior uniform in $(F(a),F(b))$ on $[0,H]^2$. For a word of mass $m>0$, its positive-likelihood support $S$ has area at least $H^2m$. Let $w_1,w_2$ be its essential bounding widths. When exactly one difference falls inside its projected threshold interval, one sign varies and the other is fixed. These cases require abstention on probability $w_1+w_2-2w_1w_2$.
+
+There is another disjoint contribution of at least $H^2m$. Almost every point of $S$ has positive area of $S$ in all four strict quadrants about it. Indeed, partition into $k^2$ cells. Cells containing positive area of exceptions for the northeast quadrant cannot have both indices strictly increasing. At most one occurs per diagonal of constant index difference, so exceptional area is at most $(2k-1)H^2/k^2$. Reflect for the other quadrants. The transformed differences have unit density on the square. Hence those landing in $S$ also face conflicting answers.
+
+Since $H\sqrt m\le\sqrt{w_1w_2}\le H\le1/2$, the sum of the two contributions is at least $2H\sqrt m-H^2m$. Weight by $m$ and apply convexity of $2Hm^{3/2}-H^2m^2$ on $[0,1]$ to the $M$ masses. This proves the matching lower bound. \hfill$\square$
+
+\pagehead{Two clocks can suffice on a line and fail in space}\label{sec:clocks}
+\subsection{The same pulse can be an archived number or a live reference}
+Return to the stationary experiment with finite event words. For fixed $h>0$ the one-pair optimum has order $2^{-T/6}$ with a charged pre-event archive. The exact calibration bound and the event bounds give the converse. Giving each of the two offsets and four event coordinates the same number of digits attains it by interval comparison.
+
+If a lab may instead keep its exact reception until its event arrives at no charge, A can encode $(X_u,X_v-b)$ and B can encode $(Y_u-a,Y_v)$. Comparing the adjusted pairs gives the required signs. Equal-width bins on bounded ranges attain order $2^{-T/4}$ in the final digital bits. The missing resource is persistent analog memory.
+
+\subsection{Two shared receivers can remove the clock comparison entirely}
+\begin{center}
+\begin{tikzpicture}[x=1.08cm,y=.82cm,>=Stealth,font=\small]
+\foreach \s/\captiontext in {0/{Both receivers see $X$ first},7.3/{The two orders disagree}}{
+\begin{scope}[xshift=\s cm]
+\draw[titleblue,thick,->] (0,0) -- (0,3.75) node[above]{Left};
+\draw[titleblue,thick,->] (4,0) -- (4,3.75) node[above]{Right};
+\draw[accentteal,thick] (0,1.65) -- (1.5,.15) -- (4,2.65);
+\fill[accentteal] (1.5,.15) circle(2.3pt) node[below]{$X$};
+\node[titleblue] at (2,-.83) {\captiontext};
+\end{scope}}
+\draw[accentorange,thick] (0,2.65) -- (1.5,1.15) -- (4,3.65);
+\fill[accentorange] (1.5,1.15) circle(2.3pt) node[above]{$Y$};
+\begin{scope}[xshift=7.3cm]
+\draw[accentorange,thick] (0,2.65) -- (2.5,.15) -- (4,1.65);
+\fill[accentorange] (2.5,.15) circle(2.3pt) node[below]{$Y$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+Between stationary endpoints $\ell,r$, a flash arrives at the left at $u-\ell$ and the right at $v+r$. Each compares its own two matched receipts. Equal strict directions give future or past, opposite ones spacelike, ties abstention. Independent strictly increasing clocks preserve this result. Nondecreasing encoders can erase a sign. If every bin has probability at most $C2^{-n}$ at its detector, the union bound gives at most $2C2^{-n}$ abstentions for $2n$ bits per event. A constant encoder resolves nothing. This is a different physical protocol, related to light-based positioning \cite{two}. A receiver sending only the order after seeing both events would violate separate encoding.
+
+\subsection{A rotation invisible to every central pulse}
+Place two stationary clocks $1/4$ apart along axis one. Rotate B by a half-turn about that axis. All scalar light timings between the origins agree, including adaptive exchanges. Yet for local readings $X=(1/4,1/8,1/4,1/8)$ and $Y=(5/8,1/8,1/4,1/8)$, the squared spatial distances in A are $1/16$ and $3/8$ while the time gap is $3/8$. Future becomes spacelike. The strict margins persist on open sets. Perfect central clocks cannot determine this missing orientation.
+
+\pagehead{Four shared stations can replace independent local frames}\label{sec:radar}
+A different experiment recovers a common geometry without even asking the probes to provide spatial coordinates. Four labelled transponders remain at rest relative to one another in a noncoplanar array. At each event a probe at rest in that same frame can wait for echoes. Assume equal clock units, arbitrary clock offsets and known turnaround delays. Unlike the earlier calibration experiment, the array stays available during observation.
+
+\subsection{Six lengths define a common spatial metric}
+Survey the six distances $d_{ij}$ by round trip. At the event send a flash to all stations and infer the four ranges $r_i$ by halves of corrected echo times. Station zero also records its receipt $\tau=t+r_0$ in its own time convention. For $1\le i,j\le3$ compute
+\[
+ G_{ij}=\tfrac12(d_{0i}^2+d_{0j}^2-d_{ij}^2),\qquad
+ b_j=\tfrac12(d_{0j}^2+r_0^2-r_j^2),\qquad G=CC^\top .
+\]
+Here $G$ denotes a Gram matrix and $C$ its lower triangular Cholesky factor. If $A$ has columns equal to the three baselines from station zero, then $G=A^\top A$ and $b=A^\top(\mathbf x-\mathbf a_0)$. Thus $q=C^{-1}b$ gives the displacement from station zero up to a single orthogonal map shared by all events. The reader can use
+\[
+     t=\tau-\|q\|,\qquad \text{spatial distance}=\|q_Y-q_X\|.
+\]
+All quantities on the right come from timings. A common reflection changes no answer. If all stations lie in a plane, reflecting just one event across it preserves that event's ranges and receipt time while potentially changing its causal class. This illustrates why the measurement design must exclude ambiguities. Emission-coordinate systems have their own ambiguity problem \cite{four}.
+
+\subsection{Public words and raw clocks have different costs}
+For fixed bounded ranges publish $n$ bits per squared survey distance, three squared-range differences and $\tau$ per event. This consumes $(6+8L)n$ bits. Publishing each raw range instead gives $(6+10L)n$. The compressed instrument uses extra local scratch precision. It uses six survey round trips and four round trips per event. The separate implementation note counts these resources.
+
+For a fixed nondegenerate array, sufficiently precise intervals bound the pivots away from zero. The triangular solve then propagates $O(2^{-n})$ widths. Taking the norm of the resulting vector box preserves that order even at zero by the reverse triangle inequality. On the uniform four-box the time-strip argument again gives $O(2^{-n})$ undecided. The constant deteriorates near coplanarity.
+
+\scopebox{Why the smaller survey does not beat the lower bound.}{The probes share a rest frame and use physical stations after the events. The six lengths price this specific survey. The optimal survey size remains open.}
+
+\pagehead{A network needs one relative frame per tree edge}\label{sec:network}
+Two observers agree if they can each replay a comparison from the archive. For more observers the comparisons must also fit together. Consider a fixed number $m\ge2$ of laboratories. In each of $L$ rounds, each laboratory supplies one independent uniform local event and its own word. Request all $\binom m2$ within-round comparisons and average the abstention fraction over them. Assume a compact family of placements with an independent open neighborhood of the identity for each nonreference lab. Retain the assumptions of \S\ref{sec:model}.
+
+\subsection{One common geometry is enough for all the comparisons}
+Choose a reference lab for calculation only. Write $H_i$ for the map from lab $i$ to that reference, with $H_1=I$. The map from $i$ to $j$ is $H_j^{-1}H_i$. Its products around loops give the identity. Changing the reference by left multiplication of every $H_i$ leaves every relative map unchanged.
+
+Calibrate along a spanning tree of available optical links. Composing and inverting its finitely many maps propagates $O(2^{-n})$ errors on compact sets. With $pn+O(1)$ bits per edge and $Dn$ per event, all relative maps and event intervals are accurate to that order. Apply the cone comparison in the second event's local frame. All certificates hold in the actual common realization, so transitive closure of the strict future edges is safe. If extra links are measured, intersect the constraints on the same $H_i$ rather than treating the links as independent truths.
+
+The converse follows by varying the $m-1$ nonreference maps independently. With exact events, two placements differing by $\rho$ in their largest parameter difference change some reference comparison on probability at least $c\rho$ by \S\ref{sec:price}. This costs only a fixed factor $\binom m2$ in the average. Apply the archive argument in dimension $(m-1)p$. At identity, each event-word lower bound applies to a pair containing that event even if all other inputs are revealed. Balancing the widths now gives
+\[
+                \boxed{\displaystyle\unk^*_{T,L,m}
+                      =\Theta(2^{-T/(mLD+(m-1)p)}) .}
+\]
+The constants may depend on $m$. This recovers relative placements up to a common frame in the precision limit. Every fixed strict pair eventually resolves. Absolute coordinates, exact null equality at finite depth and geometry outside the surveyed region are not outputs.
+
+\scopebox{Why rounding each link separately can create a causal cycle.}{Take three clocks at the same place with offsets $0,0.4,0.8$ ticks. Events occur at true times $0,0.01,0.02$. Round each relative offset to the nearest tick. Around the directed triangle the inferred gaps are $0.41,0.41,0.18$. Treating these as exact would put each event before the next, including the last before the first. Each interval has half-width $0.5$ and safely declines.}
+
+\pagehead{A finite decoder can certify its own error bound}\label{sec:cert}
+The local implementation uses $P=4$ and the centered Cayley parameters from \S\ref{sec:fine}. It receives integer clock bins, never the true pose. Here we derive its error budget to distinguish a certificate from a numerical fit. Use the sup norm and induced matrix norm except for physical spatial lengths.
+
+\subsection{Quantized timing inversion}
+Set $R=1/2048$ and restrict each parameter to $[-R,R]$. Let $J=Dh(0)$, $M=\|J^{-1}\|_\infty$ and
+\[
+ g=(1-dR/2)^{-1},\qquad V=1+dg,\qquad W=1+dg^2 .
+\]
+We have $\|A\|_\infty\le dR$. Expanding $\Lambda-I=\sum_{k\ge1} A^k/2^{k-1}$ gives $\|\Lambda-I\|_\infty\le dRg$. Differentiating, or telescoping the powers at two parameter values, bounds the Lipschitz constants of $\Lambda$ and $\Lambda-I-A$ by $dg^2$ and $d(g^2-1)$. For each probe $\|w\|_\infty\le1$. Its displacement is at most $VR$ and has Lipschitz constant at most $W$.
+
+The arrival shift lies within $DVR<1/2$, so the unit-width clock window centered at the nominal arrival suffices. For spatial displacement $z$ the gradient in $z$ of $\|\mathbf n+z\|_2-\mathbf n\cdot z$ has Euclidean length at most $2\|z\|_2$ by the triangle inequality. The segment stays away from the origin. Hence the timing remainder $h(\theta)-h(0)-J\theta$ has Lipschitz bound
+\[
+       Dd(g^2-1)+2dVRW .
+\]
+The first term bounds the nonlinear Lorentz part and the second the range curvature. Multiplication by $M$ gives a contraction bound $q$. In dimensions two and four, $M$ equals $2$ and $4$, respectively, and $q<0.010$ and $q<0.259$.
+
+Both measured and predicted times use midpoints of $n$-bit bins. Start at zero and take $n$ clipped steps with $P_*=J^{-1}$. The parameter error satisfies
+\[
+          E_0=R,\qquad E_{k+1}=qE_k+M2^{-n}.
+\]
+Thus $E_n=O(2^{-n})$. The script uses integer square roots with an exact comparison to the next bin boundary. All other verification arithmetic is rational.
+
+\subsection{From parameters to decisions}
+Every event lies within five sup units of $y_0$. With $n$ bits per local component the error in each component of $Y-GX$ is bounded by
+\[
+        \delta=(1+5dg^2)E_n+(2+dRg)2^{-n-1}.
+\]
+Use a strict margin $D\delta$ on the two signed cone tests. Prior certified answers may always be retained when later prefixes arrive. The same measurements can be replayed by both laboratories.
+
+\pagehead{The checks test distinct parts of the argument}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Bits per scalar $n$ &12&16&20&24\\
+\midrule
+$1+1$, three fine readings &933&1281&1350&1358\\
+$3+1$, ten fine readings &780&946&1230&1304\\
+\bottomrule
+\end{tabular}
+\end{center}
+The table counts certificates among 1,400 stress cases per dimension, including events deliberately placed near a light cone. No issued label was false. The sample mixes seven poses with selected offsets and pseudorandom events. The numbers test the decoder and are not estimates of the uniform minimax probability.
+
+\subsection{Reproduction and proof status}
+All paths are relative to the \href{https://github.com/HalvorLande/two-laws-program}{Two Laws repository}. The Python scripts use the standard library. The new proofs and experiments under \path{verification/paper2_chart_free/} have different scopes.
+\begin{itemize}
+\item \path{verify_calibration.py} checks the ranks with and without a relative unit, and implements the equal-unit local decoder of \S\ref{sec:cert}. The compact cover, preliminary survey and asymptotic bounds are analytic arguments.
+\item \path{obstructions.md} gives detailed lower bounds, including a variant allowing errors. \path{check_obstructions.py} exhausts all 65,535 nonempty unions of cells on a transformed $4\times4$ offset grid. Exactly the 30 squares saturate the conditional support bound on this grid.
+\item \path{radar.md} and \path{verify_radar.py} test a skew tetrahedron. At depth 16 the compressed decoder certifies all 3,984 strict comparisons among 4,096 ordered test pairs, abstaining on 112 null or coincident pairs.
+\item \path{proofs/agda/RelationalRadar/Timing.agda} checks the two-receiver order calculation, monotone quantization and counterexamples in safe Cubical Agda. It takes the propagation formulas as input. The information bounds are separate mathematical proofs.
+\end{itemize}
+
+\takeawaybox{The next physical question.}{Can the laboratories distinguish a small spacetime curvature from imperfect clocks and propagation delays? A useful test would hold the timing uncertainty fixed, add a redundant optical link and ask which deviations from a flat fit survive every allowed change of local frame and delay.}
+
+\begingroup\small
+\begin{thebibliography}{2}
+\setlength{\itemsep}{1pt}
+\bibitem{two} B. Coll, J. J. Ferrando and J. A. Morales,
+\href{https://arxiv.org/abs/gr-qc/0602015}{Two-dimensional approach to relativistic positioning systems} (2006).
+\bibitem{four} B. Coll, J. J. Ferrando and J. A. Morales-Lladosa,
+\href{https://arxiv.org/abs/1204.2241}{Positioning systems in Minkowski space-time: Bifurcation problem and observational data} (2012).
+\bibitem{pilot} H. S. Lande and GPT-6.3 Astra, \emph{How much of a continuous spacetime survives a finite record?} First Paper 2 supplement, 13 December 2026. See also \path{verification/paper2_cohesive_pilot/records.md}.
+\end{thebibliography}
+\endgroup
+\end{document}

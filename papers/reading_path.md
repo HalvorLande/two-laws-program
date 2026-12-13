@@ -1,10 +1,10 @@
 # Read the seven papers through their headings
 
-**v1.3.0 · 13 December 2026**
+**Papers 00 & 2 v1.4.0 · Papers 0, 1, 3–5 v1.3.0 · 13 December 2026**
 
 Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper. The section titles below follow the PDF bookmarks in order. Page numbers are for this edition. Each paper also has a linked contents page and a more detailed bookmark outline.
 
-## Paper 00 · [Two Laws, One Turnstile](paper_00_overview_guide.pdf)
+## Paper 00 · [Two Laws, One Turnstile](paper_00_overview_guide.pdf) · v1.4.0
 
 1. Why Can Two Identical Reports Lead to Different Futures?  ·  [p. 2](paper_00_overview_guide.pdf#page=2)
 2. From Strongly Typed Code to Constructive Type Theory  ·  [p. 3](paper_00_overview_guide.pdf#page=3)
@@ -14,7 +14,7 @@ Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper.
 6. Paper 2: Which Physical Worlds Could Sustain a Shared Record?  ·  [p. 8](paper_00_overview_guide.pdf#page=8)
 7. Paper 3: When Can a Gravitational Record Be Undone?  ·  [p. 9](paper_00_overview_guide.pdf#page=9)
 8. Paper 4: Can We Predict When Memorization Gives Way to a Rule?  ·  [p. 10](paper_00_overview_guide.pdf#page=10)
-9. Paper 5: What Would Justify Treating a Learner as a Subject?  ·  [p. 10](paper_00_overview_guide.pdf#page=10)
+9. Paper 5: What Would Justify Treating a Learner as a Subject?  ·  [p. 11](paper_00_overview_guide.pdf#page=11)
 10. Zero-Hype Scorecard, Verification, and Reading Paths  ·  [p. 11](paper_00_overview_guide.pdf#page=11)
 
 ## Paper 0 · [Coherent Possibility and Selective Actualization](foundations_reality.pdf)
@@ -41,18 +41,22 @@ Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper.
 
 Technical postscript on the scope of the proofs  ·  [p. 9](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=9)
 
-## Paper 2 · [The Great Occlusion](paper_2_the_great_occlusion.pdf)
+## Paper 2 · [The Great Occlusion](paper_2_the_great_occlusion.pdf) · v1.4.0
 
 1. Why would an undivided world appear divided?  ·  [p. 2](paper_2_the_great_occlusion.pdf#page=2)
 2. A first boundary could make some information local  ·  [p. 3](paper_2_the_great_occlusion.pdf#page=3)
-3. Which features of smooth spacetime can a network recover?  ·  [p. 4](paper_2_the_great_occlusion.pdf#page=4)
-4. Which laws allow stable records and reversible choices?  ·  [p. 6](paper_2_the_great_occlusion.pdf#page=6)
-5. Which symmetries preserve complex amplitudes?  ·  [p. 9](paper_2_the_great_occlusion.pdf#page=9)
-6. What could a horizon hide from an observer today?  ·  [p. 10](paper_2_the_great_occlusion.pdf#page=10)
-7. What evidence could settle the remaining questions?  ·  [p. 11](paper_2_the_great_occlusion.pdf#page=11)
-8. We can test gravitational records independently  ·  [p. 12](paper_2_the_great_occlusion.pdf#page=12)
+3. Overlapping reports recover the topology of a supplied space  ·  [p. 4](paper_2_the_great_occlusion.pdf#page=4)
+4. Independent laboratories pay once to align their frames  ·  [p. 5](paper_2_the_great_occlusion.pdf#page=5)
+5. Which optical loops rule out a flat explanation?  ·  [p. 6](paper_2_the_great_occlusion.pdf#page=6)
+6. Which laws allow stable records and reversible choices?  ·  [p. 10](paper_2_the_great_occlusion.pdf#page=10)
+7. Which symmetries preserve complex amplitudes?  ·  [p. 12](paper_2_the_great_occlusion.pdf#page=12)
+8. What could a horizon hide from an observer today?  ·  [p. 14](paper_2_the_great_occlusion.pdf#page=14)
+9. What evidence could settle the remaining questions?  ·  [p. 15](paper_2_the_great_occlusion.pdf#page=15)
+10. Agreement on geometry still leaves the fate of a record open  ·  [p. 17](paper_2_the_great_occlusion.pdf#page=17)
 
-Technical postscript on reproducing the comparisons  ·  [p. 13](paper_2_the_great_occlusion.pdf#page=13)
+Technical postscript on reproducing the comparisons  ·  [p. 17](paper_2_the_great_occlusion.pdf#page=17)
+
+Why the discrete models still need geometric input  ·  [p. 19](paper_2_the_great_occlusion.pdf#page=19)
 
 ## Paper 3 · [The Two Sides of the Turnstile](paper_3_the_two_sides_of_the_turnstile.pdf)
 

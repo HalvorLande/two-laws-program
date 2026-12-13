@@ -1,0 +1,477 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[a4paper, margin=2.45cm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta, calc}
+\usepackage{hyperref}
+
+% --- Unified Monograph Visual Theme (Two Laws Program v1.3.0) ---
+\definecolor{titleblue}{HTML}{1B4F72}
+\definecolor{accentteal}{HTML}{117864}
+\definecolor{accentorange}{HTML}{A04000}
+\definecolor{accentred}{HTML}{922B21}
+\definecolor{softbg}{HTML}{F4F6F7}
+\definecolor{scopebg}{HTML}{FBF8F3}
+
+\hypersetup{
+  linktoc=all, bookmarksdepth=2, colorlinks=true,
+  linkcolor=titleblue,
+  citecolor=titleblue,
+  urlcolor=titleblue,
+  pdftitle={How much of a continuous spacetime survives a finite record?},
+  pdfauthor={Halvor S. Lande and GPT-6.3 Astra}
+}
+
+\titleformat{\section}{\large\bfseries\color{titleblue}}{\thesection}{0.75em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{titleblue!85!black}}{\thesubsection}{0.6em}{}
+\setlist[itemize]{leftmargin=1.45em, itemsep=0.25em, topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.65em, itemsep=0.25em, topsep=0.35em}
+\setlength{\parskip}{0.40em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+
+\newcommand{\takeawaybox}[2]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\tabcolsep}{0pt}%
+  \colorbox{softbg}{%
+    \begin{tabular}{@{}!{\color{titleblue}\vrule width 2.6pt}p{\dimexpr\linewidth-2.6pt\relax}@{}}
+      \hspace*{9pt}\begin{minipage}{\dimexpr\linewidth-22pt\relax}\vspace{6pt}%
+      \small\textbf{\color{titleblue}#1}\enspace #2%
+      \vspace{6pt}\end{minipage}%
+    \end{tabular}%
+  }%
+  \endgroup\par\medskip
+}
+
+\newcommand{\scopebox}[2]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\tabcolsep}{0pt}%
+  \colorbox{scopebg}{%
+    \begin{tabular}{@{}!{\color{accentorange}\vrule width 2.6pt}p{\dimexpr\linewidth-2.6pt\relax}@{}}
+      \hspace*{9pt}\begin{minipage}{\dimexpr\linewidth-22pt\relax}\vspace{6pt}%
+      \small\textbf{\color{accentorange}#1}\enspace #2%
+      \vspace{6pt}\end{minipage}%
+    \end{tabular}%
+  }%
+  \endgroup\par\medskip
+}
+
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\D}{\mathbb D}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\unk}{\mathrm{unknown}}
+\newcommand{\disp}{\mathrm{Disc}}
+\newcommand{\rk}{\mathrm{rank}}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\op}{\mathcal O}
+\newcommand{\trial}{\mathcal T}
+\newcommand{\cost}{K_{\mathrm{cap}}}
+\addto\captionsenglish{\renewcommand{\contentsname}{The argument}}
+\title{\textcolor{titleblue}{\Large\bfseries How much of a continuous spacetime\\[2pt] survives a finite record?}\\[4pt]
+\textcolor{accentteal}{\normalsize A mathematical supplement to \emph{The Great Occlusion} (Paper 2)}}
+\author{Halvor S. Lande \and GPT-6.3 Astra}
+\date{13 December 2026\quad\textbullet\quad Research draft}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Two laboratories each keep $B$ bits about a local event. How often can they tell whether one event could have influenced the other? We supply a smooth arena and demand that the laboratories never assert a false relation. On the uniform Minkowski regions specified below, the optimal fraction of unresolved pairs is of order $2^{-B/2}$ in two dimensions and $2^{-B/4}$ in four. A smooth family of probabilistic measurements attains these orders while keeping earlier answers. Given independent readings of the same point, the pattern of possible joint reports at all depths recovers the topology of the chart.
+
+We also test whether a guarded update rule selects the geometry. Univalence permits a Euclidean rotation to carry the assignment of roles to a different frame. Preserving that assignment is a stronger requirement. With a quadratic metric and a distinct, invariant choice of future for every timelike pair of opposite directions, one time dimension follows. The assumptions about the metric and the arrow remain physical inputs.
+\end{abstract}
+
+\takeawaybox{The change of question.}{A finite observer can record a partial order of events by keeping the comparisons that hold for every position allowed by the reports. This gives an operational explanation of discreteness compatible with continuity. It leaves the origin of the smooth arena open.}
+
+\begingroup\footnotesize
+\setlength{\parskip}{-2pt}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\endgroup
+\clearpage
+
+\section{What changes if the continuum comes first?}
+\label{sec:smooth}
+A flash occurs near the boundary of a detector cell. Two instruments calibrated a little differently may put it in different cells. As their resolution improves, what can they agree on without having to erase an earlier report?
+
+Paper~2, \S3, asks how geometry might emerge from a network. The alternative tested here starts with a space and asks how a finite network of records can represent it. Both directions matter. On a fixed split of $N$ labeled points into two levels there are $2^{\lfloor N^2/4\rfloor}$ choices of relations and no four-event diamonds. This family already challenges a cost based on diamonds. The typical Kleitman--Rothschild orders have \emph{three} layers \cite{surya}. The continuum theorem recovering conformal geometry assumes future and past distinguishing spacetimes. Poisson sampling is a separate input to a discrete reconstruction \cite{surya}.
+
+\subsection{The smooth model supplies local probes, not a detector}
+Work in the ordinary Cahiers topos of sheaves on formal smooth test spaces. A test space is locally a manifold with an infinitesimal thickening specified by a Weil algebra. We use the represented smooth line $R$, the dual-number locus $\D$ with coordinate $\epsilon^2=0$, and the tangent object $T X=X^{\D}$ \cite{cahiers}. At ordinary points, $T R$ records a position and a velocity.
+
+Let $\Gamma$ take global points and $\disp$ form the discrete sheaf. In this set-valued model we need only $\disp\dashv\Gamma$ and $\flat X=\disp\Gamma X$. The counit goes from $\flat X$ to $X$ \cite{cohesion}. A map in the reverse direction that sends each point to its own discrete name would be locally constant on an ordinary manifold. On a connected chart it would have to be constant. The same obstruction rules out a nonconstant internal deterministic map to a finite discrete alphabet.
+
+The distinction has a measurable consequence. The ordinary points of $\flat(T R)$ include different velocities at one position. An infinitesimal curve in the discrete sheaf $\flat R$ is constant along $\D$, so $T(\flat R)\simeq\flat R$. Flattening position first loses the velocity observable. Moreover $\Gamma R$ is infinite. Taking ordinary points sets no bit budget.
+
+\subsection{The observer supplies a question and an instrument}
+There are two legitimate readings of a finite output. One can bin ordinary points externally, using a calibrated chart, or specify smooth weights $k_i(x)\ge0$ with $\sum_i k_i(x)=1$ and sample an outcome. In the second reading the weights are smooth real functions. Positivity and sampling refer to ordinary points. The instrument commits a chosen label in $\disp\{1,\ldots,M\}$. The channel specifies its distribution. Neither the choice of apparatus nor the occurrence of an outcome follows from $\flat$.
+
+\clearpage
+\section{A clock can delay a tangent probe without becoming one}
+\label{sec:guard}
+A probe $T X$ describes an infinitesimal variation. A guard $N X$ delays access to a value. The proposed identification in the earlier theory \cite{old} has a decisive test. Suppose every $f:N A\to A$ supplies a point of $A$ (the existence part of unrestricted L\"ob recursion). Evaluation at $0:\D$ would turn even a map $N0\to 0^\D$ into $N0\to0$. Recursion would give $1\to0$ in a nondegenerate topos.
+
+\textbf{A stronger obstruction.} If $N$ preserves binary products, just one multiplication $\mu_0:N^2 0\to N0$ makes \emph{every} $N A$ terminal under this rule. Apply recursion at $N0$ to get $p:1\to N0$. Since $0\times A\to0$ is an isomorphism, so is $N0\times N A\to N0$. Pulling it back along $p$ gives $N A\simeq1$. Thus a useful product-preserving guard has to relinquish even this instance of merging two delays.
+
+\subsection{The earlier stage supplies the recursion argument}
+For a tower $X_0\leftarrow X_1\leftarrow\cdots$ of Cahiers objects with restrictions $r_n$, take the ordinary shift $\triangleright$ \cite{trees} after a levelwise tangent probe,
+\[
+ N X=\triangleright(T X),\quad (N X)_0=1,\quad (N X)_{n+1}=T X_n,
+ \quad \nu_{n+1}(x)=\mathrm{const}(r_n x).
+\]
+The first restriction is unique and the others are $T r_n$. Given a tower map $f:N A\to A$, solve $h=f(\nu h)$ by
+$h_0=f_0(*)$ and $h_{n+1}=f_{n+1}(\mathrm{const}(h_n))$.
+The restriction squares of $f$ give compatibility by induction. These formulas force every component, also with parameters restricted alongside $h$ \cite{pilot}. At stage one $N^2 0=1$ and $N0=0$, which directly excludes multiplication. Replacing $\D$ by a point leaves the recursion intact.
+
+\subsection{Taylor translation can expose the coefficient being solved for}
+Take $J_n X=X^{\D_n}$ with $\D_n$ dual to $\R[t]/(t^{n+1})$. The restrictions discard the highest coefficient. For $X=R$ there is also a geometric comparison
+\[
+ p(t+\epsilon)=p(t)+\epsilon p'(t)\pmod{t^{n+1}},\qquad p\in J_{n+1}R .
+\]
+Its derivative term contains $p_{n+1}$. Feed $a+\epsilon b$ to the compatible operation $\int_0^t(1+b(s))\,ds$ with zero initial value. The guarded equation gives $p=t$. Feeding the translation back instead requires $p_1=1+p_1$. The guard, the Taylor filtration and a differential equation are distinct inputs.
+
+\scopebox{Connection to Paper 1.}{Its fixed jet must have invertible unit at its own image. Here $T R\to T^2R$ adds zero outer slope, missing other slopes. Also $J_2 R$ has three coefficients, $T^2R$ four. Neither iteration nor this use of jets discharges the fixed-jet obligation.}
+
+\clearpage
+\section{Which smooth operation fits the fixed jet of Paper 1?}
+\label{sec:reduction}
+There is a better candidate than iterating tangent probes. Work with the operation $\Im$ on formal smooth sheaves given by
+\[
+ (\Im X)(U)=X(U_{\mathrm{red}}),\qquad
+ \eta_X:X(U)\longrightarrow X(U_{\mathrm{red}}).
+\]
+Here $U_{\mathrm{red}}$ is the ordinary manifold obtained by setting the nilpotent coordinates of the test space $U$ to zero. Restricting to it preserves covers and their open intersections, so the formula defines a sheaf. The map $\eta$ is restriction along the inclusion $U_{\mathrm{red}}\hookrightarrow U$. See \cite{jets} for the infinitesimal shape construction. This operation retains smooth variation in ordinary parameters, unlike taking a discrete set of points.
+
+\subsection{The unit forgets infinitesimal distinctions exactly once}
+Reduction twice agrees with reduction once. Hence $\eta_{\Im X}$ is invertible. The comparison bundle over a space $B$ is the pullback
+\[
+ B\times_{\Im B} B
+     =\{(x,y):\eta_B x=\eta_B y\},
+\]
+with first projection and diagonal section. These give the object-level data behind Paper~1's idempotence and bundle tests. A map $1\to B$ supplies its value and then its image under $\eta_B$. The construction acts on maps by restriction. It preserves pullbacks since these are computed on each test space. In context $S$, use $S\times_{\Im S}\Im X$ for $X\to S$ to make the same comparison stable under base change.
+
+\subsection{Two families on the same line give opposite answers}
+Fix $B=R$. Paper~1 asks whether each equality $\eta_B x=\eta_B y$ can act by an equivalence of the original fibers, equal to the identity on the trivial comparison. For a family pulled back from $\Im B$ ordinary transport supplies such an action, in particular for any constant family. For the family
+\[
+                       P(x)=(x=0)
+\]
+it is impossible. Test on $U=\D$ with $x=0$ and $y=\epsilon$, the universal nilpotent coordinate. Their restrictions coincide. But $P(0)$ has a section over $\D$, whereas $P(\epsilon)$ does not, since $\epsilon$ and zero are distinct in the dual numbers. An equivalence would send the first section to the missing second one. This uses generalized points. Looking only at ordinary points would miss the obstruction.
+
+\scopebox{What this proves.}{One fixed operation supports some uses and obstructs others. In this ordinary sheaf model equality in the base is proof-irrelevant, so the additional moving-loop test from Paper~1 cannot succeed. This is a semantic test of its interface, without a univalent realization of the full contract. The obstruction concerns the chosen family and cannot be repaired by silently changing the jet.}
+
+\clearpage
+\section{Which rotations preserve the role assigned to time?}
+\label{sec:roles}
+The smooth sheaf model and the Cubical Agda check have different jobs. The former supplies the differential calculation. The latter uses a univalent universe of types, inverse chains and pointed probes. We make no claim that the ordinary sheaf topos models all of univalent type theory.
+
+\subsection{A rotation can move the clock assignment with the frame}
+Let $V$ be a carrier of directions, $\tau:V\to\{\mathrm{clock},\mathrm{space}\}$ an assignment and $\op_\tau(v)$ respectively $N$ or $T$. These operations differ even on the empty tower at level zero, where the answers are $1$ and $0^\D\simeq0$. For an equivalence $e:V\simeq W$, univalence gives a path $\mathrm{ua}(e):V=W$. The checked criterion is
+\[
+\boxed{\ \op_\tau\ \text{transports to }\op_\sigma\text{ along }\mathrm{ua}(e)
+       \quad\Longleftrightarrow\quad
+       \forall v,\ \tau(v)=\sigma(e v).\ }
+\]
+Indeed a path of assignments evaluates to pointwise equality of the operations, which the empty example reflects back to their tags. Conversely those equalities supply the dependent path. The criterion concerns existence of a lift.
+
+Take $e(a,b,c,d)=(-b,a,c,d)$. It carries the first axis to the second. A clock independent of this carrier survives. So does a moving assignment $\sigma=\tau\circ e^{-1}$. If the two axes have different roles, insisting that $\sigma=\tau$ fails. This is the same distinction between moving a choice and fixing it that appears in Paper~1.
+
+In ordinary Euclidean geometry the endpoint lies on a smooth rotation. In the relevant plane, for $0\le s\le1$ use
+\[
+ R_s=\frac1{1+s^2}
+ \begin{pmatrix}1-s^2&-2s\\2s&1-s^2\end{pmatrix}.
+\]
+The script checks $R_s^\mathsf{T} g R_s=g$ by clearing denominators for the coordinate planes of each signature. It holds along this path exactly when the plane signs agree. A smooth curve of vectors does not in general supply an identity between its endpoints in a fixed type. Even a path of the \emph{carrier} can move a vector by transport. Assuming equality of the endpoint vectors themselves would already give the contradiction by congruence. Univalence alone supplies no such premise.
+
+\subsection{The light cone matters only after specifying the symmetry}
+For a nondegenerate quadratic form, sign is invariant on isometry orbits. On the open non-null directions it gives locally constant roles. Mixed signatures including $(2,2)$ pass this test. A continuous discrete assignment on \emph{all} nonzero vectors in dimension at least two would instead be constant by connectedness. We must leave the null boundary unresolved or change the output type. With just an independent stage clock, Euclidean geometry still works.
+
+\clearpage
+\section{One invariant future singles out one time dimension}
+\label{sec:arrow}
+Here is a stronger, separately testable premise. Supply a real quadratic tangent space of signature $(p,q)$, counting positive space directions first and negative time directions second. Require both signs to occur. Assume the identity component $G=\SO_0(p,q)$ is a symmetry of all the data used to assign time. For each timelike vector we require a future/past tag $a$ on its ray satisfying
+\[
+ a(gv)=a(v)\quad(g\in G),\qquad a(-v)=-a(v),\qquad a(v)\in\{-1,+1\}.
+\]
+This is a choice of an invariant \emph{side} of the timelike cone. It selects no preferred clock velocity.
+
+\takeawaybox{Conditional signature theorem.}{Such a tag exists exactly when $q=1$. In four dimensions, given both signs and the convention that negative vectors carry time, the allowed signature is $(3,1)$. These conditions do not fix $p$ on their own.}
+
+\textbf{Proof.} If $q\ge2$, rotate in a plane spanned by two negative orthonormal axes. Composing two of the quarter-turns above gives a path from the identity to a transformation sending a chosen negative unit vector to its negative. Invariance forces equal labels and reversal forces opposite ones. For $q=1$, write $v=(\mathbf x,t)$ with $t^2>\|\mathbf x\|^2$. Along any path of isometries from the identity the time component cannot pass through zero. Its sign is the required tag. The reverse choice works as well. For a tag on directions these exhaust the choices, since boosts connect all future unit vectors. \hfill$\square$
+
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Signature & Two metric roles & Negative two-plane & Invariant future\\
+\midrule
+$(4,0)$ & No & No & No time role\\
+$(3,1)$ & Yes & No & Two orientations\\
+$(2,2)$ & Yes & Yes & Impossible\\
+$(1,3)$ & Yes & Yes & Impossible with these signs\\
+$(0,4)$ & No & Yes & No space role\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A reversal of the overall metric convention exchanges the sign names. The theorem concerns the index of the chosen time sector. Adding a preferred vector to a Euclidean frame reduces its symmetry group and evades the premise. As Paper~1 emphasizes, a law can preserve the set of allowed frames while the realized frame breaks a symmetry. Including time reversal among the required symmetries would exclude even $(3,1)$. On a manifold the argument is pointwise. A global time orientation must still exist and by itself would not forbid closed timelike curves.
+
+\scopebox{What the guard fails to supply.}{A delay orders calculations. Why should every timelike direction admit an operational delay, its opposite the opposite role, and the assignment be invariant under all of $G$? Nothing in the tower proves this identification. The theorem isolates the extra premise and supplies no general ban on Lorentz violation.}
+\clearpage
+\section{Keeping earlier answers requires room for overlap}
+\label{sec:overlap}
+We now fix an ordinary observer chart. Resolution depth $n$ counts bits per coordinate, while $j$ counts Taylor order. Keeping these independent will let us ask exactly which operations commute.
+
+\subsection{A persistent sharp first bit obstructs smooth sampling}
+Consider $x\in[0,1]$. Suppose a sequence of finite records keeps its earlier bits. In particular the probability $p(x)$ of a right first bit is the same at every finer depth. Require each decoded position to stay within its named dyadic half, up to an error tending to zero. If the estimate tends to $x$ in probability, for $x<1/2$ a right bit would keep the error bounded away from zero. Thus $p(x)=0$. Likewise $p(x)=1$ for $x>1/2$. Neither choice at the midpoint restores continuity. Randomness alone cannot fix a persistent sharp partition.
+
+\subsection{A smooth branching rule leaves old reports intact}
+Set $c=1/16$, let the empty word represent $[0,1]$, and prescribe closed intervals of width
+\[
+ w_n=2^{-n}(1+c-c\,2^{-n}),\qquad
+ \delta_n=2w_{n+1}-w_n=c\,2^{-2n-1}>0.
+\]
+Align the two children with opposite ends of the parent. If $a$ is the start of the right child, use right probability $H((x-a)/\delta_n)$, left probability its complement, where
+\[
+ b(s)=\begin{cases}\exp(-1/s)&s>0,\\0&s\le0,\end{cases}\qquad
+ H(s)=\frac{b(s)}{b(s)+b(1-s)} .
+\]
+\begin{center}
+\begin{tikzpicture}[x=11.5cm,y=1cm,font=\small]
+ \fill[accentorange!15] (.484375,-.15) rectangle (.515625,1.44);
+ \draw[thick,titleblue] (0,1.35)--(1,1.35);
+ \node[above,titleblue] at (.5,1.36) {One input, two possible reports near the cut};
+ \draw[line width=3pt,accentteal] (0,.85)--(.515625,.85);
+ \draw[line width=3pt,titleblue] (.484375,.38)--(1,.38);
+ \node[above,accentteal] at (.215,.87) {Left support};
+ \node[above,titleblue] at (.79,.40) {Right support};
+ \node[below] at (0,0) {$0$};
+ \node[below,accentorange] at (.5,0) {overlap $1/32$};
+ \node[below] at (1,0) {$1$};
+\end{tikzpicture}
+\end{center}
+Multiply probabilities down the tree. For word $s$, the smooth weight $k_s$ is supported in its interval and
+$k_{s0}+k_{s1}=k_s$. A sequential instrument draws just the next bit. Forgetting it recovers the very same earlier word. The output alphabet at each depth is finite and copyable. The smooth map specifies probabilities. Sampling supplies the discrete outcome.
+
+For every finite $j$, the jet of the parent weight is the sum of the jets of the children. For a smooth event curve, truncating at order $j$ and summing over new bits commute. At the first cut the right weight has value $1/2$ and derivative $64$. Its slope is visible to the tangent probe. The canonical guarded update alone inserts zero slope. More formally, at each resolution we have $J_j X\to\prod_{|s|=n}J_j R$ by composing with $k_s$. The maps in $n$ sum sibling jets. The maps in $j$ discard the highest Taylor coefficient. There is no need to identify these indices with one another or with physical time.
+
+\clearpage
+\section{Which causal comparisons survive a finite record?}
+\label{sec:records}
+Two laboratories each observe one event using only its own position, with independent local randomness. Give each laboratory at most $M$ possible messages. The decoder sees both reports and either certifies chronological future, chronological past or spacelike separation, or answers \emph{unknown}. False certificates must have probability zero. Let $U$ be the probability of declining. The operational cost is per event. A joint device that saw both inputs before encoding could send the answer directly.
+
+\subsection{Two six-bit observers can learn completely different things}
+Draw two independent uniform events from the null square $[0,1)^2$, $u=t+x$, $v=t-x$, with $ds^2=-du\,dv$. In this paragraph use an external binning instrument. If the second event's indices increase on both axes it is strictly in the future, and if both decrease it is in the past. Opposite strict signs certify spacelike separation. A tie permits different answers. Retaining the first $a,b$ digits gives
+\[
+                 1-U=(1-2^{-a})(1-2^{-b}).
+\]
+Each coordinate collision is at least the reciprocal of its alphabet size for any separate coordinate code, by the sum of squared probabilities. Independent equal bins attain the bound. A balanced bit split is best in this class.
+
+Take the first six digits per coordinate as 4,096 equiprobable fine labels. Compare encodings that retain only some of the twelve digits. Orthogonal states carry the retained words. Measuring in that basis reads the word exactly. The best guess of the whole fine label succeeds once per word.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Kept per axis & Words & Fine-label success & Certified pairs\\
+\midrule
+Leading 2 and 3 & 32 & $1/128$ & $21/32$\\
+Leading 3 and 3 & 64 & $1/64$ & $\mathbf{49/64}$\\
+Trailing 3 and 3 & 64 & $1/64$ & $\mathbf{0}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last two codes have identical occupancy and Gram spectra. With trailing digits, each label is spread across the window and either order remains possible. Exhausting the $\binom{12}{6}=924$ six-digit selectors gives one optimum, the balanced prefix. Of the 792 five-digit selectors, two achieve $21/32$. A $75\%$ coverage target separates the budgets in this experiment.
+
+\subsection{Consistency has a storage cost}
+We can ask for both six-bit codes of the same event. A joint refinement must recover both words, so it needs all 4,096 messages. A 64-word register can hold either word exactly but cannot guarantee both. This is a concrete instance of the older public confluence question. An unavailable joint record does not license two incompatible answers. A record copied from a single transcript and an independent repeat of a noisy measurement also carry different promises.
+
+\clearpage
+\section{How does the cost of resolution scale with dimension?}
+\label{sec:rate}
+\textbf{Resolution theorem.} Write $U^*(M)$ for the infimum of the unknown fraction over the local protocols of Section~\ref{sec:records}. Use independent uniform events in the indicated charts. In the four-dimensional case the chart is $[0,1)^4$ with metric $-dt^2+|d\mathbf x|^2$. Then
+\[
+ \boxed{\ U^*_{1+1}(M)=\Theta(M^{-1/2}),\qquad
+          U^*_{3+1}(M)=\Theta(M^{-1/4}).\ }
+\]
+The constants depend on the chart, distribution and task. The rates hold even if the upper bound must come from one smooth sequence preserving all earlier words.
+
+\subsection{One ambiguous label obstructs every decoder}
+Give the decoder the second point $Y$ exactly. This can only help. For a first label $i$ with kernel $k_i$, write $m_i=\int k_i$. Take the subset $A_i$ of its positive support where the decoder makes no errors for almost every $Y$. By nonnegativity and Fubini it has full $k_i$-mass, hence volume at least $m_i$. For any two fixed $x,x'\in A_i$ the decoder must abstain almost everywhere their answers differ. Its input $(i,Y)$ has the same law in either case.
+
+In the null square some quadrant contains at least $m_i/4$ area of $A_i$, hence has occupied sup-norm diameter at least $\sqrt{m_i}/2$. For two points there with coordinate gaps $d,e\le1/2$, exactly one sign changes on strips of total area $d+e-2de\ge\max(d,e)$. Taking the supremum over the pair, then summing, gives
+$U\ge\frac12\sum_i m_i^{3/2}\ge1/(2\sqrt M)$.
+
+In four dimensions restrict to $I=[1/4,3/4]^4$. Write $q_i=\int_I k_i$. Then $\sum_i q_i=1/16$ and the occupied diameter in $I$ is at least $q_i^{1/4}$. Choose $x=(t,\mathbf x),x'=(t',\mathbf x')$ there with $t'\ge t$, sup-norm separation $\rho$ and $\Delta=\mathbf x'-\mathbf x$. Consider second points $(s,\mathbf y)$ with
+\[
+\begin{gathered}
+ \mathbf y=\mathbf x+r\mathbf n,\quad 1/16<r<1/8,\quad
+ |\mathbf n|=1,\quad \mathbf n\cdot\Delta\le-|\Delta|/2,\\
+                   t+r<s<t+r+\rho/4 .
+\end{gathered}
+\]
+This region stays inside the window. It lies in the first future, while the second future starts at
+$t'+|r\mathbf n-\Delta|\ge t'+r-\mathbf n\cdot\Delta\ge t+r+\rho/2$.
+At least a quarter of the solid angle contributes. The disagreement volume is at least $c_0\rho$, with $c_0=\pi[(1/8)^3-(1/16)^3]/12$. Therefore
+\[
+ U\ge c_0\sum_i m_i q_i^{1/4}\ge c_0\sum_i q_i^{5/4}
+ \ge (c_0/32) M^{-1/4}.
+\]
+This proof permits arbitrary stochastic local encoders, including ones that mix the coordinates.
+
+\clearpage
+\subsection{Overlapping cells attain both exponents}
+Apply the smooth binary instrument independently on each of $D$ coordinates. At depth $n$ there are $2^{Dn}$ words per event. Certify only what holds on the product of the two closed support boxes. Descendants retain all certificates. An unresolved pair in the null square has at least one coordinate gap at most $2w_n$, giving $U\le8w_n$.
+
+In four dimensions both $(s-t)\pm|\mathbf y-\mathbf x|$ vary by at most $2(1+\sqrt3)w_n$ on a pair of support boxes. Ambiguity puts at least one expression within this distance of zero. At fixed spatial positions and first time, the second time lies in intervals of total length at most $8(1+\sqrt3)w_n$. Choose $n=\lfloor(\log_2 M)/D\rfloor$. Since $w_n\le(1+c)2^{-n}$, these are the required upper bounds. \hfill$\square$
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Null square} & \multicolumn{2}{c}{Four-dimensional box}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Depth & Bits/event & Certified & Bits/event & Certified\\
+\midrule
+1 & 2 & $0$ & 4 & $0$\\
+2 & 4 & $14.65\%$ & 8 & $19.46\%$\\
+3 & 6 & $43.39\%$ & 12 & $54.55\%$\\
+4 & 8 & $67.33\%$ & 16 & $77.16\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are exact integrals rounded for display, for the smooth instrument with $c=1/16$ and the conservative decoder. Through depth four, each transition lies in a region where the parent weight is one. By symmetry its integral equals that of a sharp switch at its midpoint. The code checks this condition before integrating. It uses sums of squared distance bounds to test all four-dimensional box pairs. The sharp prefix and smooth figures use different permissions near a cut.
+
+\subsection{What if the observer reads a quantum memory?}
+Encode the first point in a state $\rho_x$ on a common $r$-dimensional support and read it once with a fixed finite measurement $\{E_i\}$ independent of $Y$. Only the outcome survives. Put $t_i=\operatorname{tr}E_i$ on that support. Then $k_i(x)=\operatorname{tr}(E_i\rho_x)\le t_i$ and $\sum_i t_i=r$. The support bounds use $m_i/t_i$ and $q_i/t_i$ in place of $m_i,q_i$. Weighted convexity with weights $t_i/r$ yields the same lower bounds with $r$ in place of $M$. Orthogonal word codes attain the upper exponents. A collective measurement after both states arrive is a different experiment.
+
+\scopebox{Errors change the problem.}{Full-support label noise forces $U=1$ at zero error. For unconditional error probability $E$, the proof in \cite{pilot} retains the better half of each conditional distribution. The previous lower bounds hold for $U+4E$ with $2M$ or $2r$ in place of $M$. At fixed positive tolerance this inequality may become vacuous.}
+\clearpage
+\section{What is recovered when the record grows without bound?}
+\label{sec:limit}
+Each infinite word determines one point in the nested closed intervals of Section~\ref{sec:overlap}, since $w_n\to0$. Conversely the two children cover their parent, so every point has an address. The map from infinite words to $[0,1]$ is continuous, because sharing a prefix gives distance at most $w_n$. Two words name the same point exactly when their intervals intersect at \emph{every} depth. This relation is closed. The continuous surjection from compact binary sequence space to the Hausdorff interval induces a homeomorphism from the quotient. Products give the closed coordinate boxes. Omitting the right endpoints in the sampling law changes no probabilities.
+
+\begin{center}
+\begin{tikzpicture}[x=10.2cm,y=.59cm,font=\small]
+\foreach \y/\label in {0/0,-1/1,-2/2,-3/3}{
+ \node[anchor=east] at (-.04,\y) {depth \label};
+}
+\draw[titleblue,very thick] (0,0)--(1,0);
+\foreach \k/\a/\b in {1/0/.515625,1/.484375/1,2/0/.26171875,2/.25390625/.515625,2/.484375/.74609375,2/.73828125/1}{
+ \draw[titleblue!90,thick] (\a,-\k)--(\b,-\k);
+ \draw[titleblue!85] (\a,-\k+.14)--(\a,-\k-.14) (\b,-\k+.14)--(\b,-\k-.14);
+}
+\foreach \a in {0,.1298828125,.25390625,.3837890625,.484375,.6142578125,.73828125,.8681640625}{
+ \draw[titleblue!85] (\a,-2.86)--(\a,-3.14) (\a,-3)--(\a+.1318359375,-3) (\a+.1318359375,-2.86)--(\a+.1318359375,-3.14);
+}
+\draw[accentorange,dashed] (.5,.28)--(.5,-3.35);
+\foreach \y in {0,-1,-2,-3}{\fill[accentorange] (.5,\y) circle (1.7pt);}
+\node[below,accentorange] at (.5,-3.28) {Two first reports can represent the same midpoint.};
+\end{tikzpicture}
+\end{center}
+
+Prefix relations alone describe a totally disconnected space. Taking the transitive closure of contact separately at each finite depth instead joins the entire chain. Both procedures lose information. Can an observer obtain the required contact relation without being handed the endpoints of the intervals?
+
+\subsection{Two independent readings reveal which cells meet}
+This is a second experiment. Draw \emph{one} position from a full-support prior $\mu$ and read it twice without disturbing it, with independent instrument randomness conditional on the position. The two reports carry instrument identifiers. For words $s,t$ of the same length, let
+\[
+      C_n(s,t)\quad\Longleftrightarrow\quad
+      \Pr(s,t)=\int k_s(x)k_t(x)\,d\mu(x)>0 .
+\]
+A copy of the first report would give no such information. Disjoint intervals cannot produce a joint report. An overlap with nonempty interior always can, because both weights are positive there. Could two intervals meet at a single point that this experiment misses?
+
+\textbf{No invisible contact for this sampler.} All starts at depth $n$ are multiples of $h_n=2^{-2n-4}$. Indeed the endpoints are on this lattice since $w_n=(17\cdot2^n-1)h_n$, and $h_n=4h_{n+1}$. If two child intervals touch only at an endpoint, their starts differ by $w_{n+1}$. Each child start differs from its parent start by zero or $w_n-w_{n+1}$. The parent starts must therefore differ in absolute value by one of
+\[
+               w_n,\qquad w_{n+1},\qquad 2w_{n+1}-w_n .
+\]
+The first is a parent endpoint contact. The other two are off the parent lattice, respectively an odd quarter multiple and half a unit of $h_n$. Induction from the single root excludes all three. Products give the same result for boxes.
+
+\takeawaybox{What the reports determine.}{For this instrument the prefix maps and the relations $C_n$ suffice to reconstruct the compact chart up to homeomorphism. Identify two infinite words precisely when their prefixes can be reported together at every depth. Actual endpoints, lengths and coordinates are unnecessary for this quotient.}
+
+\clearpage
+\subsection{Why finite evidence cannot certify the whole continuum}
+The theorem uses the exact support of the repeated-readout law at every depth. At fixed depth let $L$ pairs have positive probability and let the least such probability be $p_*>0$. For $N$ independent two-readout trials, the chance of missing some positive pair is at most $L\exp(-Np_*)$ by the union bound. Neither a known $p_*$ nor unlimited trials are implicit in the memory budget. An unobserved pair need not be impossible.
+
+Any finite joint table can instead be sampled from a finite list of pairs. Conversely, even very weak noise giving every word positive probability makes all contacts possible. Almost sure support alone then loses its geometric meaning. A noise model and an error tolerance must be part of any empirical reconstruction. The repeated-readout experiment also assumes the same classical event can be probed twice. It does not grant a second copy of a general unknown quantum state.
+
+\subsection{Position can survive even when every finite derivative vanishes}
+For the smooth sampler, at level $n$ the $2^n$ transition regions have combined length at most $2^n\delta_n$. Over all levels their union has length at most $\sum_{n\ge0}2^n\delta_n=c$. Outside that union all positive-order derivatives of every finite word probability vanish, since each factor is constant or flat at an endpoint. This holds on at least $15/16$ of the interval. Yet an infinite transcript still determines the point.
+
+At finite depth the probability law varies smoothly. At infinite depth distinct inputs give mutually singular laws, since eventually no supported prefix is shared. The total variation distance is then one. The infinite law is still weakly continuous, since continuous functions on the compact word space can be uniformly approximated by functions of finitely many digits. No uniform bound on the instrument's resolving power was assumed.
+
+\subsection{Which event pairs eventually receive a decision?}
+Every strictly timelike or spacelike pair eventually receives a certificate, by shrinking widths and openness of the strict tests. Thus any fixed finite sample avoiding null pairs eventually has its true strict order. A null pair remains unresolved under this rule. This step uses the order of the coordinate bins and the supplied metric. Symmetric contact alone cannot distinguish past from future. The quotient recovers chart topology, leaving its smooth atlas, choice of metric and gravitational dynamics undetermined.
+
+\scopebox{What is discrete in this model?}{At any one resolution the public data are finite words and certified relations between them. Strict future on the reported boxes is transitive and irreflexive. This provides a finite partially ordered record of the sampled events. It makes no claim that all finite orders have appeared with equal weight, or that the records are elementary constituents of spacetime.}
+
+\clearpage
+\section{What does this leave for an observer in quantum gravity?}
+\label{sec:limits}
+\subsection{An entropy crossover does not set the decoder's resolution}
+The closed-universe code of Harlow, Usatyuk and Zhao \cite{huz} motivates a leading ensemble purity estimate. For $2^K$ equiprobable fine labels, let $n_p,n_g$ be the pointer and gravitational R\'enyi-2 scales in bits. Dropping products and higher-order terms in their equation~(4.18) gives the proxy
+\[
+ C_2(K)=-\log_2(2^{-K}+2^{-n_p}+2^{-n_g}),\qquad
+ \cost=-\log_2(2^{-n_p}+2^{-n_g}).
+\]
+At $K=\cost$ the slope is $1/2$. This is an ensemble estimate. An entropy alone does not bound the rank from above. With an actual common support of dimension $r$, summing measurement-effect traces gives the operational bound
+$P_{\rm fine}^{\rm opt}\le\min(1,r/2^K)$.
+For pure codewords factoring linearly through spaces of dimensions $2^{n_p},2^{n_g}$ we further have $r\le2^{\min(n_p,n_g)}$ in the corresponding code.
+
+With $n_p=n_g=6$ the proxy gives five bits. A separately specified 64-dimensional channel can carry six orthogonal bits. Section~\ref{sec:records} shows just how little even that capacity says about causal resolution. These examples are explicit encodings, not realizations sampled from the gravitational ensemble. No gravitational sealing threshold or permanent loss of coherence follows.
+
+\subsection{Which parts of the older theory survive?}
+\textbf{Public descent.} In this example, forgetting bits recovers an earlier report. Agreement on overlapping reports is a different demand from reconstructing all joint states from independent local products. Even with no edge variables, compatible classical marginals can have different correlations. Two fair bits can be identical or opposite. This example concerns marginals. A tomography test also measures correlations of local products. Additional separation and composition assumptions are needed to recover Paper~2's tomography test. Spectral and filter structure, a central compositional phase, purification and public descent remain distinct reconstruction problems.
+
+\textbf{Continuous amplitudes.} If already given $\psi_n\to\psi$ in $L^2$, then
+\[
+ \big\||\psi_n|^2-|\psi|^2\big\|_1
+ \le(\|\psi_n\|_2+\|\psi\|_2)\|\psi_n-\psi\|_2 .
+\]
+For $\psi\ne0$ normalized outcome measures converge in total variation. Replacing $d\mu$ by $f\,d\mu$, $0<f<\infty$ almost everywhere, preserves the measure under $\psi\mapsto\psi/\sqrt f$. The finite example in \cite{pilot} checks both statements. Refinement alone gives no such convergence without an approximation hypothesis. Complex amplitudes and the pairing have been supplied.
+
+\scopebox{The next test.}{Remove the shared coordinate grid. Give each laboratory only its proper-time readings, exchanged light signals and calibrated uncertainty. Can it still issue invariant certificates under changes of local frame, at the same rate once the bits needed to align the records are charged? The present construction makes no such guarantee.}
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{What was checked, and where}
+\section*{What was checked, and where}
+All paths start at the root of the \href{https://github.com/HalvorLande/two-laws-program}{Two Laws repository}. Reproduction commands and detailed proofs accompany the experiment.
+\begin{itemize}
+\item \path{proofs/agda/CohesivePilot/} contains three safe Cubical Agda modules. \texttt{Guard} checks the tower recursion, no-go results and product-collapse argument. \texttt{Separation} checks the lift criterion, the moving frame and an integer-lattice endpoint. \texttt{Arrow} checks the half-turn and reversal obstruction. The checks use Agda~2.8.0 and \texttt{cubical-0.9}. Smooth isometries and the interpretation in Cahiers are mathematical arguments, outside these checked modules.
+\item \path{verification/paper2_cohesive_pilot/} contains \texttt{check\_jet\_tower.py} for Taylor coefficients and the feedback counterexample, \texttt{verify\_records.py} for the digit comparison, dimension controls and amplitude example, and \texttt{check\_smooth.py} for plane rotations, nested supports, integrated coverage and derivatives. The derivatives are numerical checks. The all-level rate and quotient proofs are analytic.
+\item \path{verification/paper2_public_ledger_capacity/} gives the ensemble calculation separately. Paper~1's \path{proofs/agda/Wall1/FixedJet.agda} specifies the idempotence condition. No new cosmological dynamics, gravitational code or law selecting an instrument is assumed to have been derived.
+\end{itemize}
+\begingroup\small
+\pdfbookmark[1]{References}{refs}
+\begin{thebibliography}{8}
+\setlength{\itemsep}{3pt}
+\bibitem{old} H.~S. Lande, \emph{The Answer Is Two}, short theory draft, passages on cohesive modalities, the dynamical cohesive topos, Lorentzian modal separation and public measurement. See also \emph{The Dynamical Cohesive Topos}, companion model note, 5 July 2026. Historical hypotheses tested here.
+\bibitem{surya} S.~Surya, \href{https://doi.org/10.1007/s41114-019-0023-1}{The causal set approach to quantum gravity}, \emph{Living Reviews in Relativity} 22 (2019), 5. See the discussion of causal reconstruction and of three-layer orders.
+\bibitem{cahiers} M.~Benini and A.~Schenkel, \href{https://arxiv.org/abs/1602.00708}{Poisson algebras for non-linear field theories in the Cahiers topos} (2016), \S2, especially the construction of $X^\D$.
+\bibitem{cohesion} M.~Shulman, \href{https://arxiv.org/abs/1509.07584}{Brouwer's fixed-point theorem in real-cohesive homotopy type theory}, \S4, for the direction of the flat counit. We use the ordinary sheaf instance for smooth calculations.
+\bibitem{jets} I.~Khavkine and U.~Schreiber, \href{https://arxiv.org/abs/1701.06238}{Synthetic geometry of differential equations, I. Jets and comonad structure}, \S2, for reduction and infinitesimal shape.
+\bibitem{trees} L.~Birkedal, R.~E. M{\o}gelberg, J.~Schwinghammer and K.~St{\o}vring, \href{https://arxiv.org/abs/1208.3596}{First steps in synthetic guarded domain theory}, Theorem~2.4.
+\bibitem{huz} D.~Harlow, M.~Usatyuk and Y.~Zhao, \href{https://arxiv.org/abs/2501.02359}{Quantum mechanics and observers for gravity in a closed universe}, \emph{JHEP} 02 (2026), 108, \S4 and Appendix~B.
+\bibitem{pilot} Supplementary arguments in \path{verification/paper2_cohesive_pilot/jet_tower.md} and \path{records.md}, in the same directory.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,6 +1,6 @@
 # The Two Laws & Constructive Idealism Program
 
-**v1.3.0 · 13 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
+**Papers 00 & 2 v1.4.0 · Papers 0, 1, 3–5 v1.3.0 · 13 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
 
 Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series and GPT-6.3 Astra on Papers 00, 1, 2 and 3.
 
@@ -22,10 +22,10 @@ All seven papers share a unified monograph layout with prose-first main narrativ
 
 | Paper | Title | Pages | What the paper investigates |
 |---|---|---:|---|
-| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws, One Turnstile: An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind* | 14 | A guided tour of the program: from typed code and the Curry–Howard trinity to physics, grokking, and agency. |
+| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws, One Turnstile: An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind* | 14 | **v1.4.0** · A guided tour of the program: from typed code and the Curry–Howard trinity to operational geometry, gravity, grokking, and agency. |
 | **[Paper 0](papers/foundations_reality.pdf)** · [Source](papers/foundations_reality.tex) | *Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation* | 24 | Why an account of possible continuations still needs a rule for eligibility. Ties may remain. |
 | **[Paper 1](papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf)** · [Source](papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) | *Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective* | 17 | [Formal results](proofs/agda/Wall1/README.md) on public access, symmetry breaking, comparison paths and the proposed fixed-jet test. |
-| **[Paper 2](papers/paper_2_the_great_occlusion.pdf)** · [Source](papers/paper_2_the_great_occlusion.tex) | *The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws* | 19 | [Three tests](verification/paper2_parity_and_continuum/DERIVATION.md) leave one survivor among 35 candidates. The origin of the physical assumptions and the continuum limit remain open. |
+| **[Paper 2](papers/paper_2_the_great_occlusion.pdf)** · [Source](papers/paper_2_the_great_occlusion.tex) | *The Great Occlusion: How Finite Records Reveal Shared Geometry and Constrain Physical Law* | 26 | **v1.4.0** · [Optical tests](verification/paper2_curvature/README.md) distinguish some curved and flat records at bounded delay. [Three tests](verification/paper2_parity_and_continuum/DERIVATION.md) leave one of 35 kinematic candidates. |
 | **[Paper 3](papers/paper_3_the_two_sides_of_the_turnstile.pdf)** · [Source](papers/paper_3_the_two_sides_of_the_turnstile.tex) | *The Two Sides of the Turnstile: Quantum Alternatives, Gravitational Records, and Horizon Irreversibility* | 11 | [Decoder audit](output/pdf/paper_3_decoder_audit.pdf) · [Tidal readout](output/pdf/paper_3_tidal_recovery.pdf) · [Recovery and horizons](output/pdf/paper_3_horizon_access.pdf) · [Derivations and checks](verification/paper3_horizon_turnstile/README.md) |
 | **[Paper 4](papers/paper_4_the_ladder_and_the_loss.pdf)** · [Source](papers/paper_4_the_ladder_and_the_loss.tex) | *The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity* | 10 | Can a fall in effective rank help forecast delayed generalization? [Prospective study](research_proposal_liam_grokking.pdf). |
 | **[Paper 5](papers/paper_5_compression_is_not_a_witness.pdf)** · [Source](papers/paper_5_compression_is_not_a_witness.tex) | *Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind* | 10 | What a booking assistant can promise and why its commitments leave subjective experience unsettled. |
@@ -41,6 +41,14 @@ The three founding acts supply a universe, Unit and a point. The selective law p
 | 3b, p. 13 | All uniform readers of the abstract object factor through its visible coordinate. Full public cases already supply every scored reading. | [Opaque access](proofs/agda/Wall1/Opaque.md), [set closure](proofs/agda/Wall1/SetBarrier.agda) and [relative halt](proofs/agda/Wall1/CovariantCL5.agda#L183) |
 | 3c, p. 14 | Eight named winners form two orbits. Each has trivial stabilizer, while the selection law respects every old symmetry. | [Covariant integration](proofs/agda/Wall1/Covariant.md) |
 | 3d, p. 15 | Distinguishable alignments require distinct paths when both must be realized by transport in one family. | [Reconciliation criterion](proofs/agda/Wall1/OriginSites.agda) and [transport proof](proofs/agda/Wall1/ReconciliationTransport.agda) |
+
+### Paper 2 tests shared geometry using finite public records
+
+[Sections 3–5](papers/paper_2_the_great_occlusion.pdf#page=4) follow one question from overlapping reports through frame calibration to optical loops. The [curvature experiment](verification/paper2_curvature/README.md) gives exact flat imitations at small scales and a 252-bit timing certificate excluding every inertial Minkowski placement under a specified one-way delay bound. A [spatial rotation can coexist with zero static tidal signal](papers/paper_2_the_great_occlusion.pdf#page=14). The origins of the geometry and the clocks remain open. See the [discrete-model controls](papers/paper_2_the_great_occlusion.pdf#page=19).
+
+The [first proof supplement](output/pdf/paper_2_continuity_and_finite_records.pdf) starts with a smooth chart and tests the causal order visible from finite records. In a supplied four-dimensional box, the optimal fraction of undecided pairs scales as $2^{-B/4}$ for $B$ bits per event under the stated independent sampling and zero-error assumptions. Recovering the topology also requires information about which reports can occur together, across all resolutions. [Three Cubical Agda modules](proofs/agda/CohesivePilot/README.md) test the guarded clock and the extra assumption needed to preserve a time assignment under rotation. [Reproduction guide](verification/paper2_cohesive_pilot/README.md).
+
+[What does it cost two laboratories to agree on causality?](output/pdf/paper_2_relational_radar.pdf) removes the shared coordinate system and charges for the stored calibration. For $L$ independent pairs in two stable four-dimensional inertial frames, $T$ retained bits give an optimal undecided fraction of order $2^{-T/(8L+10)}$ under the specified zero-error model. The ten additional parameters describe one relative frame. A separate test uses four shared transponders during observation. [Derivations, exact checks and Agda proof](verification/paper2_chart_free/README.md).
 
 ### Paper 3 separates reading a path from recovering a phase
 
@@ -63,6 +71,9 @@ two-laws-program/
 │   └── agda/Wall1/                            # 127 research modules on public use, selection and transport
 ├── verification/
 │   ├── paper1_two_regimes/                   # Bounded generation, branch census and Agda replay
+│   ├── paper2_cohesive_pilot/                # Overlap, finite records and time orientation
+│   ├── paper2_chart_free/                     # Optical calibration and shared radar stations
+│   ├── paper2_curvature/                      # Bearings, dispersion, range and motion controls
 │   ├── paper2_parity_and_continuum/           # 7 core labs, 5 JSON receipts, DERIVATION.md
 │   │   ├── lemmas_astra/                      # Independent adversarial audit #1 (Lemmas A-C)
 │   │   ├── lemmas_gemini/                     # Independent adversarial audit #2 (Lemmas A-C)
@@ -79,7 +90,7 @@ two-laws-program/
 
 ### 1. Python Verification Suites (Papers 2 & 3)
 
-The default runner checks eight Paper 2 scripts or suites and sixteen Paper 3 scripts. Use Python 3.10+ with `numpy`, `scipy`, `sympy` and `mpmath`.
+Run `python verify_all.py --geometry-only` for the nine standard-library checks of Paper 2 §§3–5. The default runner includes those nine checks, eight more Paper 2 scripts or suites and sixteen Paper 3 scripts. Use Python 3.10+ with `numpy`, `scipy`, `sympy` and `mpmath`.
 
 ```bash
 pip install -r requirements.txt

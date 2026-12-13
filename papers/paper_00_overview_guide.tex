@@ -32,7 +32,7 @@
 
 \hypersetup{
   linktoc=all, bookmarksdepth=2, colorlinks=true,
-  pdfsubject={Version 1.3.0. Guide to Papers 0 through 5},
+  pdfsubject={Version 1.4.0. Guide to Papers 0 through 5},
   linkcolor=titleblue,
   citecolor=titleblue,
   urlcolor=titleblue,
@@ -85,7 +85,7 @@
 \title{\textcolor{titleblue}{\Large\bfseries Two Laws, One Turnstile:}\\[0.3em]
 \textcolor{titleblue!85!black}{\large An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
-\date{13 December 2026\quad\textbullet\quad v1.3.0}
+\date{13 December 2026\quad\textbullet\quad v1.4.0}
 
 \begin{document}
 
@@ -94,7 +94,7 @@
 \begin{abstract}
 Two laboratories agree that a detector flashed. One still holds the raw waveform that produced the flash; the other kept only a single line in a log. Do they know the same thing? Can they do the same things next? And what would it take for either laboratory to contain someone who actually \emph{experienced} the flash?
 
-This guide introduces a six-paper research program (\textbf{Papers~0--5}, backed by 140 machine-checked Agda modules, 24 Python verification suites, and a prospective neural-network forecasting study) exploring a bold unifying wager: that puzzles spanning mathematical logic, quantum gravity, emergence, neural grokking, and artificial minds are different faces of \textbf{two irreducible explanatory roles} governing coherent possibility and selective commitment. Written for an inquisitive undergraduate in mathematics, physics, computer science, or philosophy---requiring no prior background in homotopy type theory, general relativity, or renormalization---we build the formal intuition straight from strongly vs.\ weakly typed programming languages and the Curry--Howard correspondence, contrast the framework with Tegmark's Mathematical Universe Hypothesis, map the program's epistemic firewalls, and keep a zero-hype ledger separating machine-checked theorems from open frontiers.
+This guide introduces a six-paper research program (\textbf{Papers~0--5}, backed by 144 machine-checked Agda modules, 33 Python verification checks, and a prospective neural-network forecasting study) exploring a bold unifying wager: that puzzles spanning mathematical logic, quantum gravity, emergence, neural grokking, and artificial minds are different faces of \textbf{two irreducible explanatory roles} governing coherent possibility and selective commitment. Written for an inquisitive undergraduate in mathematics, physics, computer science, or philosophy---requiring no prior background in homotopy type theory, general relativity, or renormalization---we build the formal intuition straight from strongly vs.\ weakly typed programming languages and the Curry--Howard correspondence, contrast the framework with Tegmark's Mathematical Universe Hypothesis, map the program's epistemic firewalls, and keep a zero-hype ledger separating machine-checked theorems from open frontiers.
 \end{abstract}
 
 \takeawaybox{Where to begin.}{This is \textbf{Paper~00}, the reader's guide. The six research papers run from 0 through 5 and are modular: you can read the learning and AI-mind wing (Papers~4--5) without buying a single cosmological claim from the physics wing (Papers~2--3). See Figure~\ref{fig:architecture} for the full map and Section~\ref{sec:reading-paths} for four tailored reading tracks.}
@@ -295,8 +295,8 @@ A deliberate architectural rule protects the entire series: \textbf{speculative 
 
     \node[phys, below=0.45cm of w1] (p2) {%
         \textbf{Paper~2: The Great Occlusion} \\
-        \footnotesize First Cut, 35-world kinematic corridor \\
-        \footnotesize $(3,1)\times\mathbb{C}$ \& open continuum lemmas%
+        \footnotesize Overlapping topology, radar \& curvature loops \\
+        \footnotesize 35-world $(3,1)\times\mathbb{C}$ corridor \& gauge audits%
     };
     \node[phys, below=0.72cm of p2] (p3) {%
         \textbf{Paper~3: Two Sides of the Turnstile} \\
@@ -350,17 +350,20 @@ Across 140 Agda modules, four sharp structural theorems emerge:
 
 \section{Paper 2: Which Physical Worlds Could Sustain a Shared Record?}
 
-Paper~2 \cite{lande2026occlusion} asks whether limits on access and rules for comparing local records can help explain why we inhabit a four-dimensional spacetime governed by complex quantum mechanics and specific gauge forces.
+Paper~2 \cite{lande2026occlusion} asks two tightly connected questions: \emph{how much shared spacetime geometry can finite-memory laboratories recover from public records alone}, and \emph{which laws of physics sustain durable records and reversible comparisons}?
 
-It opens with a provocative cosmological hypothesis---the \textbf{First Cut}---inspired by closed-universe quantum gravity models \cite{harlow2025} where an observer-free universe collapses to a one-dimensional Hilbert space ($\dim \mathcal{H} = 1$, zero internal distinctions) until a bounded observer subsystem restores an effective state space of dimension $e^{S_{\mathrm{Ob}}}$. Paper~2 proposes that an initial restriction of access turns sterile transparency into overlapping Tier~2 horizons.
-
-Even if a reader declines that cosmological story entirely, Paper~2 isolates two concrete computational audits that stand on their own:
+It opens with a cosmological framing---the \textbf{First Cut}---inspired by closed-universe quantum gravity models \cite{harlow2025} where an observer-free universe collapses to a one-dimensional Hilbert space ($\dim \mathcal{H} = 1$) until a bounded observer restores an effective state space of dimension $e^{S_{\mathrm{Ob}}}$. Independent of that cosmological framing, Paper~2 establishes two self-contained, executable bodies of results:
 \begin{itemize}
-    \item \textbf{Three Tests Among 35 Candidate Worlds:} Cross 7 spacetime signatures---$(4,0), (2,2)$, and $(d,1)$ for $1 \le d \le 5$---with 5 probability rules (classical simplex, real/complex/quaternionic quantum theory, and a fourth-power $L_4$ generalized probabilistic theory). Across 8 scored criteria, \textbf{just three together uniquely isolate $(3,1)$ Lorentzian spacetime paired with complex quantum mechanics ($p = 2$)}: (1) one time direction with stable, isolable bound systems under the Green's potential; (2) continuous reversible transformations between pure states (ruling out classical switches and $L_4$); and (3) exact local tomography with zero parameter surplus ($\Delta = 0$, ruling out real quantum mechanics at rank $9/10$ and quaternions at $\Delta = -8$). Dropping any one of the three lets rivals back in.
-    \item \textbf{Network-to-Continuum and Gauge Audits:} Discrete $SU(2)$ Wilson plaquettes and triangulated Regge spheres recover curvature cleanly on supplied geometric inputs; pure Einstein--Hilbert functional renormalization group (FRG) fixed points exist for $D = 3..6$ and coincide with nonzero Weyl curvature and classically marginal Yang--Mills couplings at $D = 4$; and fixing a complex structure inside the octonions isolates $\operatorname{Der}(\mathbb{O}; e_1) \cong \mathfrak{su}(3)$ alongside anomaly cancellation for $S(U(3)\times U(2))$.
+    \item \textbf{Operational Geometry From Finite Records (A Three-Stage Trilogy):}
+    \begin{enumerate}
+        \item \emph{Topology \& One Time Direction:} On a supplied smooth chart, binding overlapping observation cells recover the continuous topology from joint reports across refinement depths, with optimal undecided causal fraction $U^*_{3+1}(B) = \Theta(2^{-B/4})$ for $B$ bits per event (while two equal-capacity 6-bit codes certify $76.56\%$ vs.\ $0\%$, proving the measurement interface matters). Imposing an invariant future/past orientation kills multi-time signatures like $(2,2)$ and isolates exactly one time dimension ($q=1$).
+        \item \emph{Coordinate-Free Relational Radar:} Removing shared coordinates, $m$ independent laboratories exchanging optical signals pay an upfront frame-calibration cost of $(m-1)p$ parameters ($p = 10$ Poincaré parameters in $3+1$D) that amortizes over $L$ event pairs as $U^* = \Theta\!\left(2^{-T/(mLD + (m-1)p)}\right)$---echoing Paper~4's compression amortization inside relativity. Independently rounded three-clock links can yield an impossible cycle ($A \prec B \prec C \prec A$) unless uncertainty intervals are retained.
+        \item \emph{Closed-Loop Curvature vs.\ Propagation Delay:} Beyond a flat spanning tree, closed optical loops detect curvature directly. On a symmetric ring, curved and delayed-flat records overlap if and only if the range gap obeys $g \le (1+\sqrt{2})\eta$ under delay bound $\eta$, while an explicit \textbf{252-bit moving-laboratory protocol} produces a strictly positive geometric contradiction ($\frac{25609}{4194304} > 0$) excluding \emph{every} inertial Minkowski placement with arbitrary velocities and clock zeros. Crucially, an ultrastatic spherical spacetime exhibits nonzero optical holonomy even where static tidal curvature vanishes ($R_{0i0j} = 0$), proving that optical loops and Paper~3's tidal probes access distinct curvature faces.
+    \end{enumerate}
+    \item \textbf{Kinematic Corridor \& Gauge Audits:} Crossing 7 spacetime signatures with 5 probability rules (35 candidate worlds), \textbf{just three criteria uniquely isolate $(3,1)$ Lorentzian spacetime with complex quantum mechanics ($p = 2$)}: stable bound systems under the Green's potential, continuous reversible pure-state transformations (ruling out classical switches and $L_4$), and exact local tomography ($\Delta = 0$, ruling out real and quaternionic models). Fixing a complex structure inside the octonions isolates $\operatorname{Der}(\mathbb{O}; e_1) \cong \mathfrak{su}(3)$ alongside anomaly cancellation for $S(U(3)\times U(2))$.
 \end{itemize}
 
-\scopebox{Paper 2 --- Verified vs.\ Open (Lemmas A--C \& SM Wall).}{Reproducible scripts confirm the 35-world isolation, exhaustiveness against nonlinear/Ostrogradsky/octonionic-$H_4(\mathbb{O})$ rivals, and algebraic gauge/anomaly checks. \textbf{Genuinely open:} three independent adversarial audits proved that local Euclidean poset weights suffer a two-layer $2^{N^2/4}$ loophole and a $\Theta(N\ln N)$ sparse-bipartite barrier, leaving non-perturbative 4D continuum existence open across three field-wide lemmas (truncation-free FRG + spin-2 unitarity, full $(3+1)$D fluctuating triangulations, and unfoliated emergence). Equally open: why internal $\mathbb{H}, \mathbb{O}$ carriers activate from $M_{10}$, why there are 3 fermion families and 1 Higgs, and the 19 Standard Model numerical constants.}
+\scopebox{Paper 2 --- Verified vs.\ Open.}{Backed by 17 Python checks and 4 safe Cubical Agda modules (\texttt{CohesivePilot} and \texttt{RelationalRadar}): overlapping-cell topology, $U^*$ calibration amortization, the exact delay threshold $g \le (1+\sqrt{2})\eta$, the 252-bit moving-lab curvature certificate, the 35-world isolation, and algebraic gauge/anomaly checks. Earlier discrete causal-set, Regge, and Einstein--Hilbert FRG experiments remain in Paper~2's technical postscript as honest controls (documenting the $2^{N^2/4}$ two-layer poset loophole and $\Theta(N\ln N)$ sparse-bipartite barrier). \textbf{Genuinely open:} why an underlying locally geometric arena exists at all, non-perturbative 4D continuum existence (Lemmas~A--C), $\mathbb{H}/\mathbb{O}$ carrier activation, 3 fermion families / 1 Higgs, and the 19 Standard Model numerical constants.}
 
 \section{Paper 3: When Can a Gravitational Record Be Undone?}
 
@@ -423,13 +426,13 @@ Every claim in this series answers to a specific standard of evidence. Table~\re
 \midrule
 \textbf{Paper~0} \newline (Neutral Base) & Two-role explanatory architecture (Theorems~1--2), localizability, worked register model. & Formal completeness of ``no third role''; domain-specific valuation and tie-breaking rules.\\
 \textbf{Paper~1} \newline (Hub \& $M_{10}$) & 140 Agda modules (\texttt{LawV2} + \texttt{Wall1}): Split Thm, covariant symmetry breaking (8/8), opaque access, reconciliation $\to$ paths, fixed-jet $M_{10}$ criterion; companion $d_{\mathrm{obl}} = 2$ artifact. & \textbf{Wall~1:} Deriving opaque interfaces, universal CL5 activation, and inevitable climbing to $M_{10}$ from the three founding acts alone.\\
-\textbf{Paper~2} \newline (Cosmogenesis) & 35-world audit (3 tests uniquely isolate $(3,1)\times\mathbb{C}$); exhaustiveness checks; $\operatorname{Der}(\mathbb{O};e_1)=\mathfrak{su}(3)$ and anomaly checks; proved 2-layer $2^{N^2/4}$ poset obstruction. & \textbf{Wall~2 (Lemmas~A--C) \& Wall~3:} Non-perturbative 4D continuum existence; $\mathbb{H}, \mathbb{O}$ carrier activation; 3 families / 1 Higgs; 19 SM constants.\\
+\textbf{Paper~2} \newline (Geometry \& Law) & 17 Python checks + 4 Agda modules: overlapping-cell topology, $q=1$ invariant-future theorem, radar amortization $U^*$, exact $g\le(1+\sqrt{2})\eta$ delay threshold, 252-bit moving-lab curvature certificate, 35-world $(3,1)\times\mathbb{C}$ audit, and $\mathfrak{su}(3)$ / anomaly checks. & \textbf{Origin Wall \& SM Wall:} Why an underlying geometric arena exists; non-perturbative 4D continuum existence (Lemmas~A--C); $\mathbb{H}/\mathbb{O}$ carrier activation; 3 families / 1 Higgs; 19 SM constants.\\
 \textbf{Paper~3} \newline (QM / GR) & 16 Python checks: logarithmic diamond shear law $(\pi/2)\ln(\Delta x/2a)$ and receiver-dependent POVM bounds; exact $F_{\mathrm{rec}}$ recovery theorem; 4-environment rates ($9/37$ ratio); bounded recovery $\sup_H \Delta N_{\mathrm{opt}}<\infty$; causal locality. & Nonlinear strong-field extension; no universal tabletop sealing mass in linearized GR; whether any non-teleological physical sealing rule exists.\\
 \textbf{Paper~4} \newline (Grokking) & Static coding break-even $n\Delta D > \Delta K$; preregistered prospective Brier-score forecast protocol (\texttt{v1.1}). & \textbf{Active Pilot:} Running the held-out neural grokking sweep; unifying RG, assembly cost, and neural rank into one quantitative law.\\
 \textbf{Paper~5} \newline (AI Minds) & Fork-invariance vs.\ external-log separation; 4 coupled agency indicators; graduated precautionary framework. & Mechanistic diagnostics separating genuinely integrated online contexts from external memory wrappers; third-person limit on qualia.\\
 \bottomrule
 \end{tabular}
-\caption{Zero-hype epistemic scorecard across Papers~0--5 (\texttt{v1.3.0}). Every item in the middle column is backed by reproducible proofs or scripts; every open frontier is stated plainly.}
+\caption{Zero-hype epistemic scorecard across Papers~0--5 (\texttt{v1.4.0}). Every item in the middle column is backed by reproducible proofs or scripts; every open frontier is stated plainly.}
 \label{tab:scorecard}
 \end{table}
 
@@ -437,7 +440,7 @@ Every claim in this series answers to a specific standard of evidence. Table~\re
 Do not take any calculation on trust. The public \href{https://github.com/HalvorLande/two-laws-program}{\texttt{two-laws-program} repository} separates machine-checked proofs, finite comparisons, and prospective protocols:
 \begin{itemize}
     \item \textbf{Paper~1 (Agda + Finite Checks):} Run \path{verification/paper1_two_regimes/verify.ps1} from the repository root (Agda~2.8.0, \texttt{cubical-0.9}, Node.js~24). It verifies all 140 local Agda modules (13 \texttt{LawV2} + 127 \texttt{Wall1}), generated replays, and finite diagnostics. The companion $d_{\mathrm{obl}} = 2$ artifact is archived at \href{https://doi.org/10.5281/zenodo.20235005}{\texttt{doi:10.5281/zenodo.20235005}}.
-    \item \textbf{Papers~2 and 3 (Python Suites):} Install \texttt{requirements.txt} and run \texttt{python verify\_all.py}. Of the 24 default checks, 8 cover Paper~2 (\path{verification/paper2_parity_and_continuum/} plus the ledger companion) and 16 cover Paper~3 (\path{verification/paper3_horizon_turnstile/}; start with \path{record_recovery.md}, \path{horizon_cut.md}, and \path{verify_causal_locality.py}).
+    \item \textbf{Papers~2 and 3 (Python Suites + Geometry Agda):} Install \texttt{requirements.txt} and run \texttt{python verify\_all.py}. All 33 default checks cover Paper~2 (17 checks across \path{verification/paper2_cohesive_pilot/}, \path{paper2_chart_free/}, \path{paper2_curvature/}, and \path{paper2_parity_and_continuum/}, plus 4 Cubical Agda modules in \path{proofs/agda/CohesivePilot/} and \path{RelationalRadar/}) and Paper~3 (16 checks in \path{verification/paper3_horizon_turnstile/}; start with \path{record_recovery.md}, \path{horizon_cut.md}, and \path{verify_causal_locality.py}).
     \item \textbf{Paper~4 (Prospective ML Study):} Read the complete 12-week experimental design in \path{research_proposal_liam_grokking.pdf} and \path{research_priorities.md}.
 \end{itemize}
 
@@ -446,7 +449,7 @@ Do not take any calculation on trust. The public \href{https://github.com/Halvor
 You do not need to read the series sequentially. Choose the track that matches your curiosity and skepticism:
 \begin{itemize}
     \item \textbf{The Logician / Mathematician Track:} Read \textbf{Paper~0} (zero idealism required) $\to$ \textbf{Paper~1} (\S3 and Technical Postscript on Split Theorem, opaque access, covariant symmetry breaking, and fixed-jet $M_{10}$).
-    \item \textbf{The Physicist Track:} Start with \textbf{Paper~3} (the cleanest standalone mathematical-physics paper: tidal readout, $F_{\mathrm{rec}}$, $9/37$ horizon rate ratio, bounded recovery) $\to$ \textbf{Paper~2} (35-world corridor, gauge/anomaly audits, and Lemmas~A--C).
+    \item \textbf{The Physicist Track:} Start with \textbf{Paper~3} (tidal readout, $F_{\mathrm{rec}}$, $9/37$ horizon rate ratio, bounded recovery) $\to$ \textbf{Paper~2} (overlapping-record topology, coordinate-free relational radar, 252-bit curvature loops, ultrastatic $R_{0i0j}=0$ separation, and the 35-world kinematic corridor).
     \item \textbf{The CS / Machine Learning / AI Safety Track:} Jump straight to \textbf{Paper~4} (coding threshold, grokking forecast, emergence) $\to$ \textbf{Paper~5} (fork-invariance, laboratory booking, four agency indicators). Thanks to the Epistemic Firewall, both stand completely independent of Wing~I.
     \item \textbf{The Full Arc:} Read \textbf{Papers~0 $\to$ 1 $\to$ 2 $\to$ 3 $\to$ 4 $\to$ 5} in order to see how one turnstile ($\Gamma \vdash a : A$) and two explanatory roles connect our two laboratories across logic, gravity, learning, and mind.
 \end{itemize}
@@ -470,7 +473,7 @@ H.~S. Lande, ``Toward Coherence Depth Two for Cubical Sealed Extensions,'' LMCS 
 Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, 2026.
 
 \bibitem{lande2026occlusion}
-Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws,'' Paper~2, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``The Great Occlusion: How Finite Records Reveal Shared Geometry and Constrain Physical Law,'' Paper~2, 2026.
 
 \bibitem{lande2026turnstile}
 Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``The Two Sides of the Turnstile: Quantum Alternatives, Gravitational Records, and Horizon Irreversibility,'' Paper~3, 2026.
