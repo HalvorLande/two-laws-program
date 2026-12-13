@@ -1,6 +1,6 @@
 # The Two Laws & Constructive Idealism Program
 
-**v1.4.0 · 13 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
+**v1.5.0 · 13 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
 
 Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series and GPT-6.3 Astra on Papers 00, 1, 2 and 3.
 
@@ -54,7 +54,7 @@ The [first proof supplement](output/pdf/paper_2_continuity_and_finite_records.pd
 
 [When is a backup a new public capability?](verification/paper2_geometry_origin/public_replay.md) tests whether a read can still be answered after a signer leaves. With independent local copies, a binding one-loss guarantee can close the line into a ring for six additional bits. A collective code can deliver the same public answers under weaker local duties. [What can each party do alone after signing?](verification/paper2_geometry_origin/local_right.md) shows why a reciprocal claim can require help to exercise, and how a local comparison can select a ring even when no individual entry is readable offline. [Forward preservation](verification/paper2_geometry_origin/release.md) removes the need for an explicit withdrawal operation, and [joint exercise of independent rights](verification/paper2_geometry_origin/pending.md) over a 1-bit reply bottleneck forces relational storage automatically—yielding a dynamic Law~2 construction theorem ($b + a/2 \le v < 2b$) in which every completed connected installation is a 1D ring.
 
-[When does a ring acquire another spatial direction?](verification/paper2_geometry_origin/routing.md) Three or five simultaneous losses still permit thin networks at minimum cost. A separate promise lets a scheduler interchange a new delivery with one ring step. When the value of faster delivery covers the cost of another call, successive optimal additions give square and cubic lattice neighborhoods at growing scales. The geometry investigation now includes 11 Python checks and 10 [safe Cubical Agda modules](proofs/agda/RecordGeometry/README.md).
+[When does a ring acquire another spatial direction?](verification/paper2_geometry_origin/routing.md) Three or five simultaneous losses still permit thin 1D rings at minimum cost. Requiring order-independence between a new delivery and a ring step forces commuting shifts (`Routing.agda`); under latency minimization, successive optimal additions generate exact 2D square ($\Theta(r^2)$) and 3D cubic ($\Theta(r^3)$) lattice neighborhoods across a positive fraction of the diameter. [What makes order worth preserving?](verification/paper2_geometry_origin/order_replay.md) Allowing every reversible permutation without assuming commutativity, preserving execution order costs exactly $B(G) = \lceil\log_2|[G,G]|\rceil$ bits and yields three Law 2 regimes: commuting flat lattices ($\lambda > 7/589$ or a $0$--$3$ hop correction deadline), an intermediate one-bit central commutator ($5/1783 < \lambda < 7/589$) with area-dependent $\mathbb{Z}_2$ holonomy $A^i B^j A^{-i} B^{-j} = Z^{ij}$ (`OrderReplay.agda`), and fast noncentral expanders ($\lambda < 5/1783$ or $\ge 4$ hops). The geometry-origin investigation spans 12 Python scripts and 11 [safe Cubical Agda modules](proofs/agda/RecordGeometry/README.md).
 
 ### Paper 3 separates reading a path from recovering a phase
 
@@ -77,13 +77,13 @@ two-laws-program/
 │   ├── agda/Wall1/                            # 127 research modules on public use, selection and transport
 │   ├── agda/CohesivePilot/                    # 3 Cubical Agda modules on guarded clocks and time orientation
 │   ├── agda/RelationalRadar/                  # 1 Cubical Agda module on clock-free 1+1 causal order
-│   └── agda/RecordGeometry/                   # 9 Cubical Agda modules on emergent locality from commitments
+│   └── agda/RecordGeometry/                   # 11 Cubical Agda modules on emergent locality, lattices, and holonomy
 ├── verification/
 │   ├── paper1_two_regimes/                   # Bounded generation, branch census and Agda replay
 │   ├── paper2_cohesive_pilot/                # Overlap, finite records and time orientation
 │   ├── paper2_chart_free/                     # Optical calibration and shared radar stations
 │   ├── paper2_curvature/                      # Bearings, dispersion, range and motion controls
-│   ├── paper2_geometry_origin/                # 11 checks on standby storage, concurrency, and routing geometry
+│   ├── paper2_geometry_origin/                # 12 checks on standby storage, routing geometry, and order replay
 │   ├── paper2_parity_and_continuum/           # 7 core labs, 5 JSON receipts, DERIVATION.md
 │   │   ├── lemmas_astra/                      # Independent adversarial audit #1 (Lemmas A-C)
 │   │   ├── lemmas_gemini/                     # Independent adversarial audit #2 (Lemmas A-C)

@@ -1,4 +1,4 @@
-# The seven papers · v1.4.0
+# The seven papers · v1.5.0
 
 [Paper 2 §§3–5](paper_2_the_great_occlusion.pdf#page=5) now bring the two mathematical supplements and the [curvature tests](../verification/paper2_curvature/README.md) into one argument. The discrete models and their limitations appear in the [technical postscript](paper_2_the_great_occlusion.pdf#page=21).
 

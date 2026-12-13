@@ -113,3 +113,31 @@ agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs
 ~~~powershell
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Pending.agda
 ~~~
+
+## When does a local handoff have to work everywhere?
+
+[Routing.agda](Routing.agda) starts with a successor operation whose finite forward powers can take any site to any other. A new call may be partial. It must have at least one successful input and a unique output wherever it succeeds.
+
+* `Orbit.Delivery.common` turns successful delivery with the same public test results in either order into a local interchange rule, assuming those tests distinguish recipients.
+* `Orbit.Cyclic.classify` propagates one successful call around the old route. The call is total and behaves everywhere as a single power of the successor. `Orbit.converse` checks functionality and interchange in the reverse direction.
+* `Orbit.Cyclic.Two.square` and `commute` show that any two such calls can be taken in either order with a common endpoint. No equality of call witnesses or uniqueness of the exponent is required.
+
+The [latency and failure investigation](../../../verification/paper2_geometry_origin/routing.md) uses this lemma on a finite ring. Prices, diameters and lattice growth are outside the Agda proof.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Routing.agda
+~~~
+
+## How much of an execution order has to survive?
+
+[OrderReplay.agda](OrderReplay.agda) allows the two orders to have different effects. A holder must reproduce the realized operation on an input chosen after encoding.
+
+* `Detached.agree`, `distinguish` and `same-effect` test whether schedules with the same public summary can use the same code. The last step requires observations that separate sites.
+* `Calls.necessary` and `sufficient` prove counts-only replay of all two-letter words exactly when the calls commute.
+* `Calls.Central.normal` computes the remaining effect from a crossing count when exchanging the calls introduces a central operation. `rectangle` computes its exponent as the product of side lengths.
+
+The word proofs use nonnegative counts. The [economic comparison](../../../verification/paper2_geometry_origin/order_replay.md) gives separate proofs for signed words, record sizes and competing delivery networks.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/OrderReplay.agda
+~~~

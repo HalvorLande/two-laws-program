@@ -28,6 +28,8 @@ Symmetry of the initial state leaves room for a covariantly selected history to 
 | What each party can do on its own | [Reciprocal commitments](local_right.md). A binding handle need not let its holder recover a value offline. A weaker ability to check relationships after one agreement is set aside already selects a ring under the one-loss requirement. |
 | What remains valid when a signer is disputed | [Release and continuing rights](release.md). Commuting additions need not be locally reversible. One earlier audit still exercisable on the same entries can suffice for the ring minimum. |
 | What an entry must enable before closure | [Pending commitments](pending.md). A gain can be immediate and continuing while the entry stays opaque. Having to honor two reads together changes which networks can finish connected. |
+| Which deliveries must survive reordering | [From a ring to a lattice](routing.md). If a scheduler may swap each new call with a single old step, paying for lower worst-case latency gives square and cubic lattice neighborhoods in successive stages. |
+| Which effects of ordering must survive | [Order receipts and holonomy](order_replay.md). Exact replay on a fresh input can favor either commuting calls or a one-bit return action, depending on the cost of preserving the extra record. |
 
 ### Patterns of use can exceed the capacity of flat causal pasts
 
@@ -67,14 +69,22 @@ For $n\ge6$ the unique cheapest repair of a line with the earlier two-round copi
 
 [The pending register](pending.md) opens a binding instruction immediately without exposing the hidden entry. Even a payload-sensitive online read need not supply a local audit. With separate reply slots, a ring and a two-hub network can grow under identical open rules. Requiring even one pair of claims to be answerable together over one remaining bit leaves only rings among completed connected graphs in a specified price interval. Some runs still halt early or finish disconnected.
 
+### A scheduler's right to reorder deliveries can select more spatial directions
+
+Three or five simultaneous failures still allow networks with linear growth at the lowest reserve cost. [The routing experiment](routing.md) asks how fast a fresh message can reach any recipient. If a scheduler can interchange each new handoff with one old ring step, a successful deterministic call must work as the same shift everywhere. Ranking additions by the reduction in worst delay per call gives square and then cubic lattice neighborhoods on every tied history for sufficiently large populations, conditional on clearing the price. A general reversible shortcut can beat both if execution order is allowed to matter. The [Agda proof](../../proofs/agda/RecordGeometry/Routing.agda) checks the interchange argument. The geometric scaling and selection theorems are analytic.
+
+### A one-bit order record can make a shorter route worth keeping
+
+[Order replay](order_replay.md) allows all permutations, including ones that deliver different results in either order. The scheduler can use a fixed priority for free if the service permits it. Replaying a privately ordered batch on a late input instead requires enough bits to distinguish the effects of reordering. At 1,228 sites, higher prices select commuting calls, intermediate prices select a central two-valued return action, and lower prices select noncentral operations. In the middle case, a rectangular loop returns to the same projected site and flips its sheet exactly when its area is odd. The [Agda proof](../../proofs/agda/RecordGeometry/OrderReplay.agda) checks the rectangle identity and the condition for replay from counts alone.
+
 ## Plan of attack
 
 1. **Recover the order of occurrences without a coordinate system.** The first pass is complete. The cut reconstruction gives a conditional positive theorem. The three obstructions identify conditions it cannot supply.
 2. **Test access by intervention.** The [late query test](standby.md) gives a conditional reserve theorem and two channels indistinguishable by singleton challenges. It leaves the origin of guaranteed isolation and of a physical deadline open.
-3. **Test whether access has a stable dimension.** [The first positive case](locality.md) gives linear growth in relay depth for every tie resolution. The contrast with stars and dense graphs identifies the service comparison as a necessary subject of investigation. A line by itself cannot account for three spatial dimensions.
+3. **Test whether access has a stable dimension.** [Local standby duties](locality.md) can give linear growth. [Interchange and latency](routing.md) can give quadratic and cubic growth. [Order replay](order_replay.md) can select interchange economically or leave a measurable return action on closed loops.
 4. **Test continuity and clocks only after access is identified.** Seek an operational reason why neighboring records admit joint reports at arbitrarily fine resolution. Exact prefixes alone fail. Compare independently composed clock counts and the surviving comparison order against the [flat calibration](../paper2_chart_free/README.md) and [curvature](../paper2_curvature/README.md) controls. Keep the physical assumptions of those experiments explicit.
 
-**Next priority.** Determine when independently held rights must be jointly exercisable. Test whether serving one can defer another under the same public deadlines, information budget and authenticated calls.
+**Next priority.** With immediate execution on a single packet, [the live repair test](order_replay.md) already selects commuting operations through three extra hops and admits faster noncommuting winners at four. Allow controlled waiting and compare the cheapest fixed priority, acknowledgement and buffering protocols under the same delivery deadline.
 
 ## Reproduce the investigation
 
@@ -91,6 +101,8 @@ python verification/paper2_geometry_origin/verify_local_right.py
 python verification/paper2_geometry_origin/verify_release.py
 python verification/paper2_geometry_origin/verify_pending.py
 python verification/paper2_geometry_origin/verify_open_rosters.py
+python verification/paper2_geometry_origin/verify_routing.py
+python verification/paper2_geometry_origin/verify_order_replay.py
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PairCharge.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Interpolation.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Standby.agda
@@ -100,6 +112,8 @@ agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/LocalRestriction.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Release.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Pending.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Routing.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/OrderReplay.agda
 ~~~
 
-The Agda proofs check the separate charge client's minimal state, the integer interpolation obstruction, the information required by late readers, the local cost comparison for substitutes, adaptive replay, local receipt rights, cancellation, the separation forced by live prefix checks, opaque registration and a joint delivery bound. The real-valued error margin, finite cardinality arguments, network selection proofs and causal-past bounds are analytic. Python checks finite cases and controls. This investigation is separate from the published papers and their default verification runner.
+The Agda proofs check the separate charge client's minimal state, the integer interpolation obstruction, the information required by late readers, the local cost comparison for substitutes, adaptive replay, local receipt rights, cancellation, the separation forced by live prefix checks, opaque registration, a joint delivery bound, the effect of interchanging two calls and the central rectangle identity. The real-valued error margin, finite cardinality arguments, network selection proofs and causal-past bounds are analytic. Python checks finite cases and controls. This investigation is separate from the published papers and their default verification runner.

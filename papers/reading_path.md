@@ -1,6 +1,6 @@
 # Read the seven papers through their headings
 
-**v1.4.0 · 13 December 2026**
+**v1.5.0 · 13 December 2026**
 
 Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper. The section titles below follow the PDF bookmarks in order. Page numbers are for this edition. Each paper also has a linked contents page and a more detailed bookmark outline.
 
