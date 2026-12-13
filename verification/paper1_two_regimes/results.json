@@ -1,0 +1,6675 @@
+{
+  "schema": 1,
+  "boundary": [
+    {
+      "sort": 0,
+      "in": 1
+    },
+    {
+      "typeIn": 0
+    },
+    {
+      "introductionOf": 1,
+      "arguments": []
+    }
+  ],
+  "catalog": {
+    "origin": {
+      "level": 0,
+      "arities": [
+        0
+      ]
+    },
+    "raw": 160,
+    "list": [
+      {
+        "kind": "prefix",
+        "id": "D0",
+        "keep": 0,
+        "cost": 4
+      },
+      {
+        "kind": "prefix",
+        "id": "D1",
+        "keep": 1,
+        "cost": 3
+      },
+      {
+        "kind": "repair",
+        "id": "E",
+        "arities": [
+          0
+        ],
+        "cost": 1
+      },
+      {
+        "kind": "finite",
+        "id": "F0",
+        "size": 0,
+        "cost": 1
+      },
+      {
+        "kind": "finite",
+        "id": "F2",
+        "size": 2,
+        "cost": 3
+      },
+      {
+        "kind": "finite",
+        "id": "F3",
+        "size": 3,
+        "cost": 4
+      },
+      {
+        "kind": "finite",
+        "id": "F4",
+        "size": 4,
+        "cost": 5
+      },
+      {
+        "kind": "finite",
+        "id": "F5",
+        "size": 5,
+        "cost": 6
+      },
+      {
+        "kind": "finite",
+        "id": "F6",
+        "size": 6,
+        "cost": 7
+      },
+      {
+        "kind": "finite",
+        "id": "F7",
+        "size": 7,
+        "cost": 8
+      },
+      {
+        "kind": "graph",
+        "id": "G(0,0,0,0,1)",
+        "ranks": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "graph",
+        "id": "G(0,0,0,1)",
+        "ranks": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "graph",
+        "id": "G(0,0,1)",
+        "ranks": [
+          0,
+          0,
+          1
+        ],
+        "cost": 6
+      },
+      {
+        "kind": "graph",
+        "id": "G(0,0,2)",
+        "ranks": [
+          0,
+          0,
+          2
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "graph",
+        "id": "G(0,1)",
+        "ranks": [
+          0,
+          1
+        ],
+        "cost": 5
+      },
+      {
+        "kind": "graph",
+        "id": "G(0,1,1)",
+        "ranks": [
+          0,
+          1,
+          1
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "graph",
+        "id": "G(0,2)",
+        "ranks": [
+          0,
+          2
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "graph",
+        "id": "G(1)",
+        "ranks": [
+          1
+        ],
+        "cost": 4
+      },
+      {
+        "kind": "graph",
+        "id": "G(1,1)",
+        "ranks": [
+          1,
+          1
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "graph",
+        "id": "G(2)",
+        "ranks": [
+          2
+        ],
+        "cost": 6
+      },
+      {
+        "kind": "graph",
+        "id": "G(3)",
+        "ranks": [
+          3
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,0,0,0,1)",
+        "arities": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,0,0,1)",
+        "arities": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,0,0,2)",
+        "arities": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,0,1)",
+        "arities": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "cost": 6
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,0,1,1)",
+        "arities": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,0,2)",
+        "arities": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,0,3)",
+        "arities": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,1)",
+        "arities": [
+          0,
+          0,
+          1
+        ],
+        "cost": 5
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,1,1)",
+        "arities": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,1,2)",
+        "arities": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,2)",
+        "arities": [
+          0,
+          0,
+          2
+        ],
+        "cost": 6
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,3)",
+        "arities": [
+          0,
+          0,
+          3
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,0,4)",
+        "arities": [
+          0,
+          0,
+          4
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,1)",
+        "arities": [
+          0,
+          1
+        ],
+        "cost": 4
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,1,1)",
+        "arities": [
+          0,
+          1,
+          1
+        ],
+        "cost": 6
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,1,1,1)",
+        "arities": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,1,2)",
+        "arities": [
+          0,
+          1,
+          2
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,1,3)",
+        "arities": [
+          0,
+          1,
+          3
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,2)",
+        "arities": [
+          0,
+          2
+        ],
+        "cost": 5
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,2,2)",
+        "arities": [
+          0,
+          2,
+          2
+        ],
+        "cost": 8
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,3)",
+        "arities": [
+          0,
+          3
+        ],
+        "cost": 6
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,4)",
+        "arities": [
+          0,
+          4
+        ],
+        "cost": 7
+      },
+      {
+        "kind": "tree",
+        "id": "T(0,5)",
+        "arities": [
+          0,
+          5
+        ],
+        "cost": 8
+      }
+    ]
+  },
+  "agda": {
+    "sourceSHA256": "739b6860e099a01ed4f717ddd728e6d0586ea11b5db2245fe82cd7a352a0b837",
+    "payments": 66
+  },
+  "runs": {
+    "prefixes-only": {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 5,
+        "denominator": 1,
+        "prefixes": true,
+        "data": false,
+        "cells": false,
+        "separate": false,
+        "univalence": false,
+        "regroup": false,
+        "compiler": false
+      },
+      "raw": 3,
+      "atoms": 3,
+      "offers": 5,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0",
+        "D1"
+      ],
+      "nodes": 5,
+      "edges": 5,
+      "assessments": 9,
+      "primePackages": 0,
+      "pruned": 2,
+      "dominated": 0,
+      "pairs": 1,
+      "squares": 1,
+      "unjoinable": 0,
+      "histories": "2",
+      "terminalBases": 1,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "D1",
+        "F1"
+      ],
+      "censusSHA256": "9fb7e0016ef2b1862c274f421e1fe3240a43a742fe4a70a92647991dc2cfc503",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F1"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0",
+            "D1"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "2",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "1",
+          "D1 < D0": "1"
+        }
+      }
+    },
+    "ordinary": {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 5,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": false,
+        "separate": false,
+        "univalence": false,
+        "regroup": false,
+        "compiler": false
+      },
+      "raw": 15,
+      "atoms": 10,
+      "offers": 23,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0",
+        "D1",
+        "F0",
+        "F2",
+        "F3",
+        "F4",
+        "T(0,0,1)",
+        "T(0,1)",
+        "T(0,2)"
+      ],
+      "nodes": 513,
+      "edges": 1769,
+      "assessments": 2967,
+      "primePackages": 0,
+      "pruned": 648,
+      "dominated": 296,
+      "pairs": 2812,
+      "squares": 2516,
+      "unjoinable": 0,
+      "histories": "39312",
+      "terminalBases": 7,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "T(0,0,1)",
+        "T(0,1)",
+        "T(0,2)"
+      ],
+      "censusSHA256": "4731531dbcc1de794f12ebfc2bcfbc77ac394412083eda64a18c25e129e3d408",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ],
+          "bases": 7,
+          "witness": [
+            "E",
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "39312",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "13608",
+          "D0 < T(0,1)": "11694",
+          "D0 < T(0,2)": "11694",
+          "D0 < F2": "6342",
+          "D1 < D0": "25704",
+          "D1 < T(0,1)": "16978",
+          "D1 < T(0,2)": "16978",
+          "D1 < F2": "19404",
+          "T(0,1) < D0": "27618",
+          "T(0,1) < D1": "22334",
+          "T(0,1) < T(0,2)": "19656",
+          "T(0,1) < F2": "22308",
+          "T(0,2) < D0": "27618",
+          "T(0,2) < D1": "22334",
+          "T(0,2) < T(0,1)": "19656",
+          "T(0,2) < F2": "22308",
+          "F2 < D0": "27888",
+          "F2 < D1": "19908",
+          "F2 < T(0,1)": "17004",
+          "F2 < T(0,2)": "17004"
+        }
+      }
+    },
+    "free-paths": {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 5,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": false,
+        "regroup": false,
+        "compiler": false
+      },
+      "raw": 20,
+      "atoms": 12,
+      "offers": 27,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0",
+        "D1",
+        "F0",
+        "F2",
+        "F3",
+        "F4",
+        "G(0,1)",
+        "G(1)",
+        "T(0,0,1)",
+        "T(0,1)",
+        "T(0,2)"
+      ],
+      "nodes": 2049,
+      "edges": 9121,
+      "assessments": 14363,
+      "primePackages": 0,
+      "pruned": 3081,
+      "dominated": 1184,
+      "pairs": 18832,
+      "squares": 17648,
+      "unjoinable": 0,
+      "histories": "3643920",
+      "terminalBases": 7,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,1)",
+        "G(1)",
+        "T(0,0,1)",
+        "T(0,1)",
+        "T(0,2)"
+      ],
+      "censusSHA256": "addbb936137069d4eb2e7f766988d4ac187967d7767332cc5638c819a885eb13",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,1)",
+            "G(1)",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ],
+          "bases": 7,
+          "witness": [
+            "E",
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "G(0,1)",
+            "G(1)",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "3643920",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "1229760",
+          "D0 < T(0,1)": "1044000",
+          "D0 < T(0,2)": "1044000",
+          "D0 < F2": "498960",
+          "D0 < G(1)": "1044000",
+          "D1 < D0": "2414160",
+          "D1 < T(0,1)": "1556640",
+          "D1 < T(0,2)": "1556640",
+          "D1 < F2": "1758960",
+          "D1 < G(1)": "1556640",
+          "T(0,1) < D0": "2599920",
+          "T(0,1) < D1": "2087280",
+          "T(0,1) < T(0,2)": "1821960",
+          "T(0,1) < F2": "2051856",
+          "T(0,1) < G(1)": "1821960",
+          "T(0,2) < D0": "2599920",
+          "T(0,2) < D1": "2087280",
+          "T(0,2) < T(0,1)": "1821960",
+          "T(0,2) < F2": "2051856",
+          "T(0,2) < G(1)": "1821960",
+          "F2 < D0": "2736720",
+          "F2 < D1": "1884960",
+          "F2 < T(0,1)": "1592064",
+          "F2 < T(0,2)": "1592064",
+          "F2 < G(1)": "1592064",
+          "G(1) < D0": "2599920",
+          "G(1) < D1": "2087280",
+          "G(1) < T(0,1)": "1821960",
+          "G(1) < T(0,2)": "1821960",
+          "G(1) < F2": "2051856"
+        }
+      }
+    },
+    "univalent-direct": {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 3,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": false,
+        "compiler": false
+      },
+      "raw": 20,
+      "atoms": 12,
+      "offers": 27,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D1",
+        "F0",
+        "F2"
+      ],
+      "nodes": 29,
+      "edges": 61,
+      "assessments": 310,
+      "primePackages": 0,
+      "pruned": 58,
+      "dominated": 6,
+      "pairs": 55,
+      "squares": 47,
+      "unjoinable": 8,
+      "histories": "80",
+      "terminalBases": 2,
+      "profiles": 2,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "motion"
+      ],
+      "censusSHA256": "01ecb519845beb09aa3e4d1fa82666444efc18268bd8b29ee15e5e77704f12e0",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1",
+            "F0",
+            "F2",
+            "D0",
+            "G(0,1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1",
+            "F0",
+            "F2",
+            "D0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "80",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "30",
+          "D0 < F2": "0",
+          "D0 < motion": "40",
+          "D1 < D0": "50",
+          "D1 < F2": "20",
+          "D1 < motion": "50",
+          "F2 < D0": "80",
+          "F2 < D1": "60",
+          "F2 < motion": "80",
+          "motion < D0": "40",
+          "motion < D1": "30",
+          "motion < F2": "0"
+        }
+      }
+    },
+    "restrict-and-reassemble": {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 3,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 20,
+      "atoms": 12,
+      "offers": 27,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D1",
+        "F0",
+        "F2"
+      ],
+      "nodes": 29,
+      "edges": 59,
+      "assessments": 310,
+      "primePackages": 0,
+      "pruned": 62,
+      "dominated": 8,
+      "pairs": 52,
+      "squares": 42,
+      "unjoinable": 0,
+      "histories": "65",
+      "terminalBases": 2,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,1)",
+        "G(1)",
+        "motion"
+      ],
+      "censusSHA256": "7a5b0d02c5699313c2a8b188ea5640f71f16c93df63848393aa70792e2f15f75",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,1)",
+            "G(1)",
+            "motion"
+          ],
+          "bases": 2,
+          "witness": [
+            "E",
+            "D1",
+            "F0",
+            "F2",
+            "D0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "65",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "23",
+          "D0 < F2": "0",
+          "D0 < G(1)": "30",
+          "D0 < motion": "25",
+          "D1 < D0": "42",
+          "D1 < F2": "16",
+          "D1 < G(1)": "45",
+          "D1 < motion": "38",
+          "F2 < D0": "65",
+          "F2 < D1": "49",
+          "F2 < G(1)": "65",
+          "F2 < motion": "65",
+          "G(1) < D0": "20",
+          "G(1) < D1": "20",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "40",
+          "motion < D1": "27",
+          "motion < F2": "0",
+          "motion < G(1)": "25"
+        }
+      }
+    },
+    "full-budget-5": {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 5,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 20,
+      "atoms": 12,
+      "offers": 27,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0",
+        "D1",
+        "F0",
+        "F2",
+        "F3",
+        "F4",
+        "G(0,1)",
+        "G(1)",
+        "T(0,0,1)",
+        "T(0,1)",
+        "T(0,2)"
+      ],
+      "nodes": 2049,
+      "edges": 8273,
+      "assessments": 14363,
+      "primePackages": 0,
+      "pruned": 3081,
+      "dominated": 1792,
+      "pairs": 16360,
+      "squares": 14096,
+      "unjoinable": 0,
+      "histories": "1839672",
+      "terminalBases": 21,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,1)",
+        "G(1)",
+        "T(0,0,1)",
+        "T(0,1)",
+        "T(0,2)",
+        "motion"
+      ],
+      "censusSHA256": "c90f713ad90983084ced62a1481d77961cd668e997c2432cd0738a61601e27bd",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,1)",
+            "G(1)",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)",
+            "motion"
+          ],
+          "bases": 21,
+          "witness": [
+            "E",
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "G(1)",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ]
+        }
+      ],
+      "frontiers": {
+        "debt": [
+          {
+            "id": "D0",
+            "cost": 4,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+E",
+            "cost": 5,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D0+F0",
+            "cost": 5,
+            "gain": [
+              "D0",
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1",
+            "cost": 3,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+E",
+            "cost": 4,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+E+F0",
+            "cost": 5,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+F0",
+            "cost": 4,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "E",
+            "cost": 1,
+            "gain": [],
+            "verdict": "eligible"
+          },
+          {
+            "id": "E+F0",
+            "cost": 2,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+F2",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F2",
+            "cost": 4,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F3",
+            "cost": 5,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(1)",
+            "cost": 5,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0",
+            "cost": 1,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F2",
+            "cost": 4,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F3",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2",
+            "cost": 3,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F3",
+            "cost": 4,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F4",
+            "cost": 5,
+            "gain": [
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,1)",
+            "cost": 5,
+            "gain": [
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1)",
+            "cost": 4,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1)",
+            "cost": 4,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,2)",
+            "cost": 5,
+            "gain": [
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          }
+        ],
+        "open": [
+          {
+            "id": "D0",
+            "cost": 4,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "D0+F0",
+            "cost": 5,
+            "gain": [
+              "D0",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1",
+            "cost": 3,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "D1+F0",
+            "cost": 4,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0",
+            "cost": 1,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "F0+F2",
+            "cost": 4,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+F3",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F3"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+G(1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "G(1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "T(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F2",
+            "cost": 3,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "F3",
+            "cost": 4,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "F4",
+            "cost": 5,
+            "gain": [
+              "F4"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "G(0,1)",
+            "cost": 5,
+            "gain": [
+              "G(0,1)"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "G(1)",
+            "cost": 4,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "T(0,0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,0,1)"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "T(0,1)",
+            "cost": 4,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "T(0,2)",
+            "cost": 5,
+            "gain": [
+              "T(0,2)"
+            ],
+            "verdict": "eligible"
+          }
+        ]
+      },
+      "assessment": {
+        "historyCount": "1839672",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "522720",
+          "D0 < T(0,1)": "427062",
+          "D0 < T(0,2)": "427062",
+          "D0 < F2": "237864",
+          "D0 < G(1)": "211752",
+          "D0 < motion": "185256",
+          "D1 < D0": "1316952",
+          "D1 < T(0,1)": "765320",
+          "D1 < T(0,2)": "765320",
+          "D1 < F2": "949608",
+          "D1 < G(1)": "658248",
+          "D1 < motion": "500724",
+          "T(0,1) < D0": "1412610",
+          "T(0,1) < D1": "1074352",
+          "T(0,1) < T(0,2)": "919836",
+          "T(0,1) < F2": "1111334",
+          "T(0,1) < G(1)": "819728",
+          "T(0,1) < motion": "731426",
+          "T(0,2) < D0": "1412610",
+          "T(0,2) < D1": "1074352",
+          "T(0,2) < T(0,1)": "919836",
+          "T(0,2) < F2": "1111334",
+          "T(0,2) < G(1)": "819728",
+          "T(0,2) < motion": "731426",
+          "F2 < D0": "1401912",
+          "F2 < D1": "890064",
+          "F2 < T(0,1)": "728338",
+          "F2 < T(0,2)": "728338",
+          "F2 < G(1)": "586752",
+          "F2 < motion": "339216",
+          "G(1) < D0": "1444344",
+          "G(1) < D1": "1181424",
+          "G(1) < T(0,1)": "1019944",
+          "G(1) < T(0,2)": "1019944",
+          "G(1) < F2": "1194792",
+          "G(1) < motion": "503658",
+          "motion < D0": "1654416",
+          "motion < D1": "1338948",
+          "motion < T(0,1)": "1108246",
+          "motion < T(0,2)": "1108246",
+          "motion < F2": "1387560",
+          "motion < G(1)": "750750"
+        }
+      }
+    },
+    "cost-6-scale-1": {
+      "config": {
+        "budget": 6,
+        "width": 8,
+        "scale": 1,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 37,
+      "atoms": 19,
+      "offers": 47,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "F0"
+      ],
+      "nodes": 3,
+      "edges": 2,
+      "assessments": 94,
+      "primePackages": 0,
+      "pruned": 17,
+      "dominated": 0,
+      "pairs": 0,
+      "squares": 0,
+      "unjoinable": 0,
+      "histories": "1",
+      "terminalBases": 1,
+      "profiles": 1,
+      "common": [
+        "F0",
+        "F1"
+      ],
+      "censusSHA256": "c1a7bbb64d2ac37896d408b8005eac6c0bdfbea034af6b612d99b3dfd464c59c",
+      "endpoints": [
+        {
+          "profile": [
+            "F0",
+            "F1"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "F0"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "1",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {}
+      }
+    },
+    "cost-6-scale-2": {
+      "config": {
+        "budget": 6,
+        "width": 8,
+        "scale": 2,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 37,
+      "atoms": 19,
+      "offers": 47,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D1+F2",
+        "F0"
+      ],
+      "nodes": 11,
+      "edges": 16,
+      "assessments": 238,
+      "primePackages": 2,
+      "pruned": 33,
+      "dominated": 6,
+      "pairs": 7,
+      "squares": 7,
+      "unjoinable": 0,
+      "histories": "8",
+      "terminalBases": 1,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "motion"
+      ],
+      "censusSHA256": "0def6d7a96950f7acf871fb37627391c3410ec884aa2475bd8a83fb2a82abc48",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "8",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "0",
+          "D0 < F2": "0",
+          "D0 < G(1)": "4",
+          "D0 < motion": "4",
+          "D1 < D0": "8",
+          "D1 < F2": "0",
+          "D1 < G(1)": "8",
+          "D1 < motion": "8",
+          "F2 < D0": "8",
+          "F2 < D1": "0",
+          "F2 < G(1)": "8",
+          "F2 < motion": "8",
+          "G(1) < D0": "4",
+          "G(1) < D1": "0",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "4",
+          "motion < D1": "0",
+          "motion < F2": "0",
+          "motion < G(1)": "0"
+        }
+      }
+    },
+    "cost-6-scale-3": {
+      "config": {
+        "budget": 6,
+        "width": 8,
+        "scale": 3,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 37,
+      "atoms": 19,
+      "offers": 47,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D1",
+        "F0",
+        "F2"
+      ],
+      "nodes": 47,
+      "edges": 100,
+      "assessments": 901,
+      "primePackages": 0,
+      "pruned": 177,
+      "dominated": 18,
+      "pairs": 120,
+      "squares": 74,
+      "unjoinable": 20,
+      "histories": "138",
+      "terminalBases": 4,
+      "profiles": 2,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "motion"
+      ],
+      "censusSHA256": "a3102573aa8dad427d30eda77971feb0f62ff8058015c5c6923acd0888c86c94",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1",
+            "F0",
+            "F2",
+            "D0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "motion"
+          ],
+          "bases": 3,
+          "witness": [
+            "E",
+            "D1",
+            "F0",
+            "F2",
+            "D0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "138",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "54",
+          "D0 < F2": "0",
+          "D0 < G(1)": "88",
+          "D0 < motion": "54",
+          "D1 < D0": "84",
+          "D1 < F2": "32",
+          "D1 < G(1)": "105",
+          "D1 < motion": "76",
+          "F2 < D0": "138",
+          "F2 < D1": "106",
+          "F2 < G(1)": "138",
+          "F2 < motion": "138",
+          "G(1) < D0": "20",
+          "G(1) < D1": "33",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "84",
+          "motion < D1": "62",
+          "motion < F2": "0",
+          "motion < G(1)": "98"
+        }
+      }
+    },
+    "cost-7-scale-1": {
+      "config": {
+        "budget": 7,
+        "width": 8,
+        "scale": 1,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 74,
+      "atoms": 29,
+      "offers": 85,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+F2",
+        "F0"
+      ],
+      "nodes": 6,
+      "edges": 6,
+      "assessments": 274,
+      "primePackages": 2,
+      "pruned": 33,
+      "dominated": 2,
+      "pairs": 1,
+      "squares": 1,
+      "unjoinable": 0,
+      "histories": "2",
+      "terminalBases": 1,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "G(1,1)",
+        "motion"
+      ],
+      "censusSHA256": "d2bd83dbe4bda097f28470d1f0ab5237f3862fd52dcecb9fe953df2bf588763e",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "2",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < F2": "0",
+          "D0 < G(1)": "2",
+          "D0 < motion": "2",
+          "F2 < D0": "0",
+          "F2 < G(1)": "2",
+          "F2 < motion": "2",
+          "G(1) < D0": "0",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "0",
+          "motion < F2": "0",
+          "motion < G(1)": "0"
+        }
+      }
+    },
+    "cost-7-scale-2": {
+      "config": {
+        "budget": 7,
+        "width": 8,
+        "scale": 2,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 74,
+      "atoms": 29,
+      "offers": 85,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+F2",
+        "D1+F2",
+        "F0"
+      ],
+      "nodes": 19,
+      "edges": 26,
+      "assessments": 664,
+      "primePackages": 4,
+      "pruned": 76,
+      "dominated": 20,
+      "pairs": 13,
+      "squares": 9,
+      "unjoinable": 4,
+      "histories": "16",
+      "terminalBases": 4,
+      "profiles": 4,
+      "common": [
+        "D0",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "G(1,1)",
+        "motion"
+      ],
+      "censusSHA256": "9d6e1b46c68c491cbf7e1eebc22233c92adb92a73bd5b7cc8e7fd416563755ad",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "16",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < F2": "0",
+          "D0 < G(1)": "12",
+          "D0 < motion": "12",
+          "F2 < D0": "11",
+          "F2 < G(1)": "16",
+          "F2 < motion": "16",
+          "G(1) < D0": "4",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "4",
+          "motion < F2": "0",
+          "motion < G(1)": "5"
+        }
+      }
+    },
+    "cost-7-scale-3": {
+      "config": {
+        "budget": 7,
+        "width": 8,
+        "scale": 3,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 74,
+      "atoms": 29,
+      "offers": 85,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D1",
+        "F0",
+        "F2"
+      ],
+      "nodes": 51,
+      "edges": 108,
+      "assessments": 1734,
+      "primePackages": 0,
+      "pruned": 305,
+      "dominated": 28,
+      "pairs": 123,
+      "squares": 79,
+      "unjoinable": 0,
+      "histories": "156",
+      "terminalBases": 3,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(0,2)",
+        "G(1)",
+        "G(1,1)",
+        "G(2)",
+        "motion"
+      ],
+      "censusSHA256": "031b63afb1048b2a146014d282df3f872e81f4f031058ead74cc4b87c8c7baca",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 3,
+          "witness": [
+            "E",
+            "D1",
+            "F0",
+            "F2",
+            "D0",
+            "G(1)",
+            "G(2)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "156",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "72",
+          "D0 < F2": "0",
+          "D0 < G(1)": "96",
+          "D0 < motion": "60",
+          "D1 < D0": "84",
+          "D1 < F2": "32",
+          "D1 < G(1)": "105",
+          "D1 < motion": "76",
+          "F2 < D0": "156",
+          "F2 < D1": "124",
+          "F2 < G(1)": "156",
+          "F2 < motion": "156",
+          "G(1) < D0": "24",
+          "G(1) < D1": "51",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "96",
+          "motion < D1": "80",
+          "motion < F2": "0",
+          "motion < G(1)": "108"
+        }
+      }
+    },
+    "cost-8-scale-1": {
+      "config": {
+        "budget": 8,
+        "width": 8,
+        "scale": 1,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 160,
+      "atoms": 44,
+      "offers": 158,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+F2",
+        "F0"
+      ],
+      "nodes": 6,
+      "edges": 6,
+      "assessments": 500,
+      "primePackages": 3,
+      "pruned": 66,
+      "dominated": 7,
+      "pairs": 1,
+      "squares": 1,
+      "unjoinable": 0,
+      "histories": "2",
+      "terminalBases": 1,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,0,1)",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(0,1,1)",
+        "G(1)",
+        "G(1,1)",
+        "motion"
+      ],
+      "censusSHA256": "efcdabfd638b705a1e3c0cdac3ed1b6edd43c629504fb4d5966853bf4529bb2a",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,0,1)",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,1,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "2",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < F2": "0",
+          "D0 < G(1)": "2",
+          "D0 < motion": "2",
+          "F2 < D0": "0",
+          "F2 < G(1)": "2",
+          "F2 < motion": "2",
+          "G(1) < D0": "0",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "0",
+          "motion < F2": "0",
+          "motion < G(1)": "0"
+        }
+      }
+    },
+    "cost-8-scale-2": {
+      "config": {
+        "budget": 8,
+        "width": 8,
+        "scale": 2,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 160,
+      "atoms": 44,
+      "offers": 158,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+F2",
+        "D1+F2",
+        "F0"
+      ],
+      "nodes": 19,
+      "edges": 28,
+      "assessments": 1184,
+      "primePackages": 6,
+      "pruned": 155,
+      "dominated": 34,
+      "pairs": 13,
+      "squares": 11,
+      "unjoinable": 2,
+      "histories": "16",
+      "terminalBases": 2,
+      "profiles": 2,
+      "common": [
+        "D0",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,0,1)",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,0,2)",
+        "G(0,1)",
+        "G(0,1,1)",
+        "G(0,2)",
+        "G(1)",
+        "G(1,1)",
+        "G(2)",
+        "motion"
+      ],
+      "censusSHA256": "c5162197eeacaf235bf027b64a8a2d9b7c355a4cc1c1bc641ec7fab1becc4734",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,0,1)",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,0,2)",
+            "G(0,1)",
+            "G(0,1,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(1)",
+            "G(2)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,0,1)",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,0,2)",
+            "G(0,1)",
+            "G(0,1,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(1)",
+            "G(2)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "16",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < F2": "0",
+          "D0 < G(1)": "12",
+          "D0 < motion": "12",
+          "F2 < D0": "11",
+          "F2 < G(1)": "16",
+          "F2 < motion": "16",
+          "G(1) < D0": "4",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "4",
+          "motion < F2": "0",
+          "motion < G(1)": "5"
+        }
+      }
+    },
+    "cost-8-scale-3": {
+      "config": {
+        "budget": 8,
+        "width": 8,
+        "scale": 3,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 160,
+      "atoms": 44,
+      "offers": 158,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+F3",
+        "D1",
+        "F0",
+        "F2",
+        "F3+G(1)"
+      ],
+      "nodes": 91,
+      "edges": 186,
+      "assessments": 5423,
+      "primePackages": 8,
+      "pruned": 1085,
+      "dominated": 114,
+      "pairs": 200,
+      "squares": 124,
+      "unjoinable": 0,
+      "histories": "235",
+      "terminalBases": 7,
+      "profiles": 1,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,0,1)",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,0,2)",
+        "G(0,1)",
+        "G(0,1,1)",
+        "G(0,2)",
+        "G(1)",
+        "G(1,1)",
+        "G(2)",
+        "motion"
+      ],
+      "censusSHA256": "b6a1cd81bbb0a56dcbefe4041bc590a35f9c34159e67a323ec6d5e882bb1b182",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,0,1)",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,0,2)",
+            "G(0,1)",
+            "G(0,1,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 7,
+          "witness": [
+            "E",
+            "D0+F3",
+            "D1",
+            "F0",
+            "G(1)",
+            "G(2)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "235",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < D1": "118",
+          "D0 < F2": "35",
+          "D0 < G(1)": "136",
+          "D0 < motion": "100",
+          "D1 < D0": "117",
+          "D1 < F2": "71",
+          "D1 < G(1)": "140",
+          "D1 < motion": "105",
+          "F2 < D0": "180",
+          "F2 < D1": "164",
+          "F2 < G(1)": "181",
+          "F2 < motion": "176",
+          "G(1) < D0": "63",
+          "G(1) < D1": "95",
+          "G(1) < F2": "44",
+          "G(1) < motion": "0",
+          "motion < D0": "135",
+          "motion < D1": "130",
+          "motion < F2": "59",
+          "motion < G(1)": "133"
+        }
+      }
+    },
+    "table-bound-6": {
+      "config": {
+        "budget": 7,
+        "width": 6,
+        "scale": 2,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 74,
+      "atoms": 29,
+      "offers": 85,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+F2",
+        "D1+F2",
+        "F0"
+      ],
+      "nodes": 19,
+      "edges": 26,
+      "assessments": 664,
+      "primePackages": 4,
+      "pruned": 76,
+      "dominated": 20,
+      "pairs": 13,
+      "squares": 9,
+      "unjoinable": 4,
+      "histories": "16",
+      "terminalBases": 4,
+      "profiles": 4,
+      "common": [
+        "D0",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "G(1,1)",
+        "motion"
+      ],
+      "censusSHA256": "4ceb07d3813ea793ad3438f7510c2c009cb2a7d535e7f8a277c92af01451668f",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "16",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < F2": "0",
+          "D0 < G(1)": "12",
+          "D0 < motion": "12",
+          "F2 < D0": "11",
+          "F2 < G(1)": "16",
+          "F2 < motion": "16",
+          "G(1) < D0": "4",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "4",
+          "motion < F2": "0",
+          "motion < G(1)": "5"
+        }
+      }
+    },
+    "table-bound-12": {
+      "config": {
+        "budget": 7,
+        "width": 12,
+        "scale": 2,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 74,
+      "atoms": 29,
+      "offers": 85,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+F2",
+        "D1+F2",
+        "F0"
+      ],
+      "nodes": 19,
+      "edges": 26,
+      "assessments": 664,
+      "primePackages": 4,
+      "pruned": 76,
+      "dominated": 20,
+      "pairs": 13,
+      "squares": 9,
+      "unjoinable": 4,
+      "histories": "16",
+      "terminalBases": 4,
+      "profiles": 4,
+      "common": [
+        "D0",
+        "F0",
+        "F1",
+        "F10",
+        "F11",
+        "F12",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "G(1,1)",
+        "motion"
+      ],
+      "censusSHA256": "3bc98c9e030b2a3de6819ade03aaa82c83c3f1e5513e30ea1b705ab60df76b4f",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F10",
+            "F11",
+            "F12",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "F9",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F10",
+            "F11",
+            "F12",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "F9",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F10",
+            "F11",
+            "F12",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "F9",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F10",
+            "F11",
+            "F12",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "F9",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "16",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < F2": "0",
+          "D0 < G(1)": "12",
+          "D0 < motion": "12",
+          "F2 < D0": "11",
+          "F2 < G(1)": "16",
+          "F2 < motion": "16",
+          "G(1) < D0": "4",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "4",
+          "motion < F2": "0",
+          "motion < G(1)": "5"
+        }
+      }
+    },
+    "more-table-tests": {
+      "config": {
+        "budget": 7,
+        "width": 8,
+        "scale": 2,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": true,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 74,
+      "atoms": 29,
+      "offers": 85,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "F0",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "nodes": 111,
+      "edges": 178,
+      "assessments": 3643,
+      "primePackages": 20,
+      "pruned": 401,
+      "dominated": 142,
+      "pairs": 137,
+      "squares": 81,
+      "unjoinable": 32,
+      "histories": "150",
+      "terminalBases": 24,
+      "profiles": 4,
+      "common": [
+        "D0",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "G(1,1)",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "motion"
+      ],
+      "censusSHA256": "b82448ac993271dde0218573d3f0ee890d921d2b980d009df759b392bd37105b",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "motion"
+          ],
+          "bases": 5,
+          "witness": [
+            "E",
+            "F0",
+            "F2",
+            "D1",
+            "D0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "motion"
+          ],
+          "bases": 5,
+          "witness": [
+            "E",
+            "F0",
+            "F2",
+            "D1",
+            "D0",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "motion"
+          ],
+          "bases": 7,
+          "witness": [
+            "E",
+            "F0",
+            "F2",
+            "D0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "motion"
+          ],
+          "bases": 7,
+          "witness": [
+            "E",
+            "F0",
+            "F2",
+            "D0",
+            "G(1)"
+          ]
+        }
+      ],
+      "assessment": {
+        "historyCount": "150",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < F2": "8",
+          "D0 < G(1)": "80",
+          "D0 < motion": "80",
+          "F2 < D0": "106",
+          "F2 < G(1)": "112",
+          "F2 < motion": "112",
+          "G(1) < D0": "70",
+          "G(1) < F2": "38",
+          "G(1) < motion": "0",
+          "motion < D0": "70",
+          "motion < F2": "38",
+          "motion < G(1)": "35"
+        }
+      }
+    },
+    "compiler-false": {
+      "config": {
+        "budget": 7,
+        "width": 8,
+        "scale": 5,
+        "denominator": 2,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "raw": 74,
+      "atoms": 29,
+      "offers": 85,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+F2",
+        "D1+F2",
+        "F0",
+        "F2+G(1)"
+      ],
+      "nodes": 27,
+      "edges": 42,
+      "assessments": 928,
+      "primePackages": 6,
+      "pruned": 128,
+      "dominated": 24,
+      "pairs": 32,
+      "squares": 15,
+      "unjoinable": 6,
+      "histories": "29",
+      "terminalBases": 6,
+      "profiles": 4,
+      "common": [
+        "D0",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "G(1,1)",
+        "motion"
+      ],
+      "censusSHA256": "3210805714ff9f3021ff654353dd2cc802872cd42a3f53c59a6ad19a1b4706b2",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 2,
+          "witness": [
+            "E",
+            "D1+F2",
+            "D0",
+            "F0",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion"
+          ],
+          "bases": 2,
+          "witness": [
+            "E",
+            "D0+F2",
+            "F0",
+            "G(1)"
+          ]
+        }
+      ],
+      "frontiers": {
+        "debt": [
+          {
+            "id": "D0",
+            "cost": 4,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+D1",
+            "cost": 7,
+            "gain": [
+              "D0",
+              "D1"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+E",
+            "cost": 5,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D0+E+F0",
+            "cost": 6,
+            "gain": [
+              "D0",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D0+F0",
+            "cost": 5,
+            "gain": [
+              "D0",
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+F2",
+            "cost": 7,
+            "gain": [
+              "D0",
+              "F2",
+              "F3",
+              "F4",
+              "F5",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1",
+            "cost": 3,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+E",
+            "cost": 4,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+E+F0",
+            "cost": 5,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+E+F2",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+F0",
+            "cost": 4,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+F0+F2",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F0",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+F2",
+            "cost": 6,
+            "gain": [
+              "D1",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+F3",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+G(1)",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+T(0,1)",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "E",
+            "cost": 1,
+            "gain": [],
+            "verdict": "eligible"
+          },
+          {
+            "id": "E+F0",
+            "cost": 2,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+F2",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+F3",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "F3"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+F4",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "F4"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+G(0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+G(1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "G(1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+T(0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+T(0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+T(0,2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,2)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F2",
+            "cost": 4,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F3",
+            "cost": 5,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F4",
+            "cost": 6,
+            "gain": [
+              "F4"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F5",
+            "cost": 7,
+            "gain": [
+              "F5"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(0,0,1)",
+            "cost": 7,
+            "gain": [
+              "G(0,0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(0,1)",
+            "cost": 6,
+            "gain": [
+              "G(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(1)",
+            "cost": 5,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(2)",
+            "cost": 7,
+            "gain": [
+              "G(2)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,0,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,2)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,1,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,1,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,2)",
+            "cost": 6,
+            "gain": [
+              "T(0,2)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,3)",
+            "cost": 7,
+            "gain": [
+              "T(0,3)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0",
+            "cost": 1,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F2",
+            "cost": 4,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F3",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F4",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F5",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "F5"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,1,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,2)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,3)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2",
+            "cost": 3,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+F3",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+G(1)",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "G(1)",
+              "motion"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+T(0,1)",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F3",
+            "cost": 4,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F4",
+            "cost": 5,
+            "gain": [
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F5",
+            "cost": 6,
+            "gain": [
+              "F5"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F6",
+            "cost": 7,
+            "gain": [
+              "F6"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "G(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "G(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,1)",
+            "cost": 5,
+            "gain": [
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,2)",
+            "cost": 7,
+            "gain": [
+              "G(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1)",
+            "cost": 4,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1,1)",
+            "cost": 7,
+            "gain": [
+              "G(1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(2)",
+            "cost": 6,
+            "gain": [
+              "G(2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,2)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,3)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1)",
+            "cost": 4,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,1,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,2)",
+            "cost": 5,
+            "gain": [
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,3)",
+            "cost": 6,
+            "gain": [
+              "T(0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,4)",
+            "cost": 7,
+            "gain": [
+              "T(0,4)"
+            ],
+            "verdict": "insufficient"
+          }
+        ],
+        "open": [
+          {
+            "id": "D0",
+            "cost": 4,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+D1",
+            "cost": 7,
+            "gain": [
+              "D0",
+              "D1"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+F0",
+            "cost": 5,
+            "gain": [
+              "D0",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D0+F2",
+            "cost": 7,
+            "gain": [
+              "D0",
+              "F2",
+              "F3",
+              "F4",
+              "F5",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "D1",
+            "cost": 3,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+F0",
+            "cost": 4,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+F0+F2",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F0",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+F2",
+            "cost": 6,
+            "gain": [
+              "D1",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "D1+F3",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+G(1)",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+T(0,1)",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0",
+            "cost": 1,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "F0+F2",
+            "cost": 4,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+F3",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F3"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+F4",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F5",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "F5"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "G(1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+G(2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "T(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+T(0,1,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,2)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,3)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2",
+            "cost": 3,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+F3",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+G(1)",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "G(1)",
+              "motion"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "F2+T(0,1)",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F3",
+            "cost": 4,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F4",
+            "cost": 5,
+            "gain": [
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F5",
+            "cost": 6,
+            "gain": [
+              "F5"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F6",
+            "cost": 7,
+            "gain": [
+              "F6"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "G(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "G(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,1)",
+            "cost": 5,
+            "gain": [
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,2)",
+            "cost": 7,
+            "gain": [
+              "G(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1)",
+            "cost": 4,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1,1)",
+            "cost": 7,
+            "gain": [
+              "G(1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(2)",
+            "cost": 6,
+            "gain": [
+              "G(2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,2)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,3)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1)",
+            "cost": 4,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,1,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,2)",
+            "cost": 5,
+            "gain": [
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,3)",
+            "cost": 6,
+            "gain": [
+              "T(0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,4)",
+            "cost": 7,
+            "gain": [
+              "T(0,4)"
+            ],
+            "verdict": "insufficient"
+          }
+        ]
+      },
+      "assessment": {
+        "historyCount": "29",
+        "firstOpenJoint": "0",
+        "gainedJointly": "0",
+        "strictBefore": {
+          "D0 < F2": "0",
+          "D0 < G(1)": "15",
+          "D0 < motion": "14",
+          "F2 < D0": "23",
+          "F2 < G(1)": "22",
+          "F2 < motion": "22",
+          "G(1) < D0": "11",
+          "G(1) < F2": "0",
+          "G(1) < motion": "0",
+          "motion < D0": "15",
+          "motion < F2": "0",
+          "motion < G(1)": "11"
+        }
+      }
+    },
+    "compiler-true": {
+      "config": {
+        "budget": 7,
+        "width": 8,
+        "scale": 5,
+        "denominator": 2,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": true
+      },
+      "raw": 74,
+      "atoms": 29,
+      "offers": 85,
+      "debtChoices": [
+        "E"
+      ],
+      "firstOpen": [
+        "D0+D1",
+        "D0+F2",
+        "D1+F2",
+        "F0",
+        "F2+G(1)"
+      ],
+      "nodes": 30,
+      "edges": 57,
+      "assessments": 1027,
+      "primePackages": 8,
+      "pruned": 154,
+      "dominated": 34,
+      "pairs": 49,
+      "squares": 27,
+      "unjoinable": 2,
+      "histories": "52",
+      "terminalBases": 3,
+      "profiles": 2,
+      "common": [
+        "D0",
+        "D1",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "G(0,0,0,1)",
+        "G(0,0,1)",
+        "G(0,1)",
+        "G(1)",
+        "G(1,1)",
+        "motion",
+        "over"
+      ],
+      "censusSHA256": "6293fbe073dab60050b0d9f2207ed66550b0e9e56267e305100d2ee17cd3d69b",
+      "endpoints": [
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(0,2)",
+            "G(1)",
+            "G(1,1)",
+            "G(2)",
+            "motion",
+            "over"
+          ],
+          "bases": 1,
+          "witness": [
+            "E",
+            "D0+D1",
+            "F0",
+            "F2",
+            "G(2)",
+            "G(1)"
+          ]
+        },
+        {
+          "profile": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,0,0,1)",
+            "G(0,0,1)",
+            "G(0,1)",
+            "G(1)",
+            "G(1,1)",
+            "motion",
+            "over"
+          ],
+          "bases": 2,
+          "witness": [
+            "E",
+            "D0+D1",
+            "F0",
+            "F2",
+            "G(1)"
+          ]
+        }
+      ],
+      "frontiers": {
+        "debt": [
+          {
+            "id": "D0",
+            "cost": 4,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+D1",
+            "cost": 7,
+            "gain": [
+              "D0",
+              "D1",
+              "over"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+E",
+            "cost": 5,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D0+E+F0",
+            "cost": 6,
+            "gain": [
+              "D0",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D0+F0",
+            "cost": 5,
+            "gain": [
+              "D0",
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+F2",
+            "cost": 7,
+            "gain": [
+              "D0",
+              "F2",
+              "F3",
+              "F4",
+              "F5",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1",
+            "cost": 3,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+E",
+            "cost": 4,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+E+F0",
+            "cost": 5,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+E+F2",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+F0",
+            "cost": 4,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+F0+F2",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F0",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+F2",
+            "cost": 6,
+            "gain": [
+              "D1",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+F3",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+G(1)",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+T(0,1)",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "E",
+            "cost": 1,
+            "gain": [],
+            "verdict": "eligible"
+          },
+          {
+            "id": "E+F0",
+            "cost": 2,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+F2",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+F3",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "F3"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+F4",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "F4"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+G(0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+G(1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "G(1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+T(0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+T(0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F0+T(0,2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,2)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F2",
+            "cost": 4,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F3",
+            "cost": 5,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F4",
+            "cost": 6,
+            "gain": [
+              "F4"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+F5",
+            "cost": 7,
+            "gain": [
+              "F5"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(0,0,1)",
+            "cost": 7,
+            "gain": [
+              "G(0,0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(0,1)",
+            "cost": 6,
+            "gain": [
+              "G(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(1)",
+            "cost": 5,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+G(2)",
+            "cost": 7,
+            "gain": [
+              "G(2)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,0,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,2)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,1,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,1,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,2)",
+            "cost": 6,
+            "gain": [
+              "T(0,2)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "E+T(0,3)",
+            "cost": 7,
+            "gain": [
+              "T(0,3)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0",
+            "cost": 1,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F2",
+            "cost": 4,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F3",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F4",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F5",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "F5"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,1,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,2)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,3)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2",
+            "cost": 3,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+F3",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+G(1)",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "G(1)",
+              "motion"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+T(0,1)",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F3",
+            "cost": 4,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F4",
+            "cost": 5,
+            "gain": [
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F5",
+            "cost": 6,
+            "gain": [
+              "F5"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F6",
+            "cost": 7,
+            "gain": [
+              "F6"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "G(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "G(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,1)",
+            "cost": 5,
+            "gain": [
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,2)",
+            "cost": 7,
+            "gain": [
+              "G(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1)",
+            "cost": 4,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1,1)",
+            "cost": 7,
+            "gain": [
+              "G(1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(2)",
+            "cost": 6,
+            "gain": [
+              "G(2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,2)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,3)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1)",
+            "cost": 4,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,1,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,2)",
+            "cost": 5,
+            "gain": [
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,3)",
+            "cost": 6,
+            "gain": [
+              "T(0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,4)",
+            "cost": 7,
+            "gain": [
+              "T(0,4)"
+            ],
+            "verdict": "insufficient"
+          }
+        ],
+        "open": [
+          {
+            "id": "D0",
+            "cost": 4,
+            "gain": [
+              "D0"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D0+D1",
+            "cost": 7,
+            "gain": [
+              "D0",
+              "D1",
+              "over"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "D0+F0",
+            "cost": 5,
+            "gain": [
+              "D0",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D0+F2",
+            "cost": 7,
+            "gain": [
+              "D0",
+              "F2",
+              "F3",
+              "F4",
+              "F5",
+              "F6",
+              "F7",
+              "F8"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "D1",
+            "cost": 3,
+            "gain": [
+              "D1"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+F0",
+            "cost": 4,
+            "gain": [
+              "D1",
+              "F0"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+F0+F2",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F0",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "D1+F2",
+            "cost": 6,
+            "gain": [
+              "D1",
+              "F2",
+              "F4",
+              "F8"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "D1+F3",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+G(1)",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "D1+T(0,1)",
+            "cost": 7,
+            "gain": [
+              "D1",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0",
+            "cost": 1,
+            "gain": [
+              "F0"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "F0+F2",
+            "cost": 4,
+            "gain": [
+              "F0",
+              "F2"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+F3",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "F3"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+F4",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+F5",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "F5"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+G(1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "G(1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+G(2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "G(2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,0,2)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,1)",
+            "cost": 5,
+            "gain": [
+              "F0",
+              "T(0,1)"
+            ],
+            "verdict": "not-prime-or-connected"
+          },
+          {
+            "id": "F0+T(0,1,1)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,2)",
+            "cost": 6,
+            "gain": [
+              "F0",
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F0+T(0,3)",
+            "cost": 7,
+            "gain": [
+              "F0",
+              "T(0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2",
+            "cost": 3,
+            "gain": [
+              "F2"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+F3",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F2+G(1)",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "G(1)",
+              "motion"
+            ],
+            "verdict": "eligible"
+          },
+          {
+            "id": "F2+T(0,1)",
+            "cost": 7,
+            "gain": [
+              "F2",
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F3",
+            "cost": 4,
+            "gain": [
+              "F3"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F4",
+            "cost": 5,
+            "gain": [
+              "F4"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F5",
+            "cost": 6,
+            "gain": [
+              "F5"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "F6",
+            "cost": 7,
+            "gain": [
+              "F6"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "G(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,0,1)",
+            "cost": 6,
+            "gain": [
+              "G(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,1)",
+            "cost": 5,
+            "gain": [
+              "G(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(0,2)",
+            "cost": 7,
+            "gain": [
+              "G(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1)",
+            "cost": 4,
+            "gain": [
+              "G(1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(1,1)",
+            "cost": 7,
+            "gain": [
+              "G(1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "G(2)",
+            "cost": 6,
+            "gain": [
+              "G(2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,0,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,0,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1)",
+            "cost": 5,
+            "gain": [
+              "T(0,0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,1,1)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,2)",
+            "cost": 6,
+            "gain": [
+              "T(0,0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,0,3)",
+            "cost": 7,
+            "gain": [
+              "T(0,0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1)",
+            "cost": 4,
+            "gain": [
+              "T(0,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1,1)",
+            "cost": 6,
+            "gain": [
+              "T(0,1,1)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,1,2)",
+            "cost": 7,
+            "gain": [
+              "T(0,1,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,2)",
+            "cost": 5,
+            "gain": [
+              "T(0,2)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,3)",
+            "cost": 6,
+            "gain": [
+              "T(0,3)"
+            ],
+            "verdict": "insufficient"
+          },
+          {
+            "id": "T(0,4)",
+            "cost": 7,
+            "gain": [
+              "T(0,4)"
+            ],
+            "verdict": "insufficient"
+          }
+        ]
+      },
+      "assessment": {
+        "historyCount": "52",
+        "firstOpenJoint": "7",
+        "gainedJointly": "10",
+        "strictBefore": {
+          "D0 < D1": "22",
+          "D0 < F2": "10",
+          "D0 < G(1)": "37",
+          "D0 < motion": "36",
+          "D1 < D0": "20",
+          "D1 < F2": "10",
+          "D1 < G(1)": "37",
+          "D1 < motion": "34",
+          "F2 < D0": "24",
+          "F2 < D1": "26",
+          "F2 < G(1)": "42",
+          "F2 < motion": "42",
+          "G(1) < D0": "12",
+          "G(1) < D1": "15",
+          "G(1) < F2": "2",
+          "G(1) < motion": "2",
+          "motion < D0": "16",
+          "motion < D1": "18",
+          "motion < F2": "0",
+          "motion < G(1)": "22"
+        }
+      }
+    }
+  },
+  "sweeps": [
+    {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 5,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": false,
+        "separate": false,
+        "univalence": false,
+        "regroup": false,
+        "compiler": false
+      },
+      "cutCount": 48,
+      "rows": [
+        {
+          "at": [
+            0,
+            1
+          ],
+          "nodes": 2,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F1"
+          ],
+          "firstOpen": [],
+          "censusSHA256": "788389450d1674642299a1619e3ebf4ae57da0eea1cd9a781625e3d7c0b9ec8c"
+        },
+        {
+          "at": [
+            1,
+            1
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "7207dc95224625ae7d5908f3c2d6d865e9ce92bb3ac2611d99ad2e178c4eb0f0"
+        },
+        {
+          "at": [
+            2,
+            1
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "7cdcfd1efcf06761b4b8a3f55869a78d5efdf520b4a436bc2c79e88b7f8ad0c4"
+        },
+        {
+          "at": [
+            5,
+            2
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "18ca3e90c443359e5c01df0b7ce3e1c8a1a7c49a722684ab91c1cd8bfa198055"
+        },
+        {
+          "at": [
+            3,
+            1
+          ],
+          "nodes": 13,
+          "histories": "12",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8"
+          ],
+          "firstOpen": [
+            "D1",
+            "F0",
+            "F2"
+          ],
+          "censusSHA256": "5f807a72ca59de046b6232b94e18fc96647ad552ad9dedc44b907d2e8fec4c02"
+        },
+        {
+          "at": [
+            4,
+            1
+          ],
+          "nodes": 65,
+          "histories": "300",
+          "bases": 3,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "T(0,1)"
+          ],
+          "firstOpen": [
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "F3",
+            "T(0,1)"
+          ],
+          "censusSHA256": "61fe193066f0186d35d3605ede767db96e844e9626ac135a5c55f805d9684c3f"
+        },
+        {
+          "at": [
+            5,
+            1
+          ],
+          "nodes": 513,
+          "histories": "39312",
+          "bases": 7,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ],
+          "firstOpen": [
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "F3",
+            "F4",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ],
+          "censusSHA256": "4731531dbcc1de794f12ebfc2bcfbc77ac394412083eda64a18c25e129e3d408"
+        }
+      ]
+    },
+    {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 5,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": false,
+        "compiler": false
+      },
+      "cutCount": 57,
+      "rows": [
+        {
+          "at": [
+            0,
+            1
+          ],
+          "nodes": 2,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F1"
+          ],
+          "firstOpen": [],
+          "censusSHA256": "92f9056d78e44708c2785bf1d3b457e43d1fff778fe7a7b9151a3d1b7ef2b28b"
+        },
+        {
+          "at": [
+            1,
+            1
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "8eb99d5fed6c93d01829b5f32f093d13f8f4bedb10971e194cf58dd7bde05aad"
+        },
+        {
+          "at": [
+            2,
+            1
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "d405b0977b3736f94695f4655af7437ddea92394ef813deb34e9a5c3625cff4c"
+        },
+        {
+          "at": [
+            5,
+            2
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "c4cebc9cbc9c4094afe86ca2f3f22ae15d2df7346dea0037245dacc95c5541f0"
+        },
+        {
+          "at": [
+            3,
+            1
+          ],
+          "nodes": 29,
+          "histories": "80",
+          "bases": 2,
+          "profiles": 2,
+          "unjoinable": 8,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "motion"
+          ],
+          "firstOpen": [
+            "D1",
+            "F0",
+            "F2"
+          ],
+          "censusSHA256": "01ecb519845beb09aa3e4d1fa82666444efc18268bd8b29ee15e5e77704f12e0"
+        },
+        {
+          "at": [
+            4,
+            1
+          ],
+          "nodes": 289,
+          "histories": "5768",
+          "bases": 10,
+          "profiles": 2,
+          "unjoinable": 48,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(1)",
+            "T(0,1)",
+            "motion"
+          ],
+          "firstOpen": [
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "F3",
+            "G(1)",
+            "T(0,1)"
+          ],
+          "censusSHA256": "697754ceea1decb8fa3db8d8aad51f2a9c05af37c1c1efc6d74b4744b9086416"
+        },
+        {
+          "at": [
+            5,
+            1
+          ],
+          "nodes": 2049,
+          "histories": "3643920",
+          "bases": 7,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,1)",
+            "G(1)",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)",
+            "motion"
+          ],
+          "firstOpen": [
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "F3",
+            "F4",
+            "G(0,1)",
+            "G(1)",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ],
+          "censusSHA256": "18f4cd9cc1ff31aab74f1ef637f97f975ac7e753a0bec63a97b5fa8ac76069f5"
+        }
+      ]
+    },
+    {
+      "config": {
+        "budget": 5,
+        "width": 8,
+        "scale": 5,
+        "denominator": 1,
+        "prefixes": true,
+        "data": true,
+        "cells": true,
+        "separate": false,
+        "univalence": true,
+        "regroup": true,
+        "compiler": false
+      },
+      "cutCount": 57,
+      "rows": [
+        {
+          "at": [
+            0,
+            1
+          ],
+          "nodes": 2,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F1"
+          ],
+          "firstOpen": [],
+          "censusSHA256": "92f9056d78e44708c2785bf1d3b457e43d1fff778fe7a7b9151a3d1b7ef2b28b"
+        },
+        {
+          "at": [
+            1,
+            1
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "8eb99d5fed6c93d01829b5f32f093d13f8f4bedb10971e194cf58dd7bde05aad"
+        },
+        {
+          "at": [
+            2,
+            1
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "d405b0977b3736f94695f4655af7437ddea92394ef813deb34e9a5c3625cff4c"
+        },
+        {
+          "at": [
+            5,
+            2
+          ],
+          "nodes": 3,
+          "histories": "1",
+          "bases": 1,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "F0",
+            "F1"
+          ],
+          "firstOpen": [
+            "F0"
+          ],
+          "censusSHA256": "c4cebc9cbc9c4094afe86ca2f3f22ae15d2df7346dea0037245dacc95c5541f0"
+        },
+        {
+          "at": [
+            3,
+            1
+          ],
+          "nodes": 29,
+          "histories": "65",
+          "bases": 2,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,1)",
+            "G(1)",
+            "motion"
+          ],
+          "firstOpen": [
+            "D1",
+            "F0",
+            "F2"
+          ],
+          "censusSHA256": "7a5b0d02c5699313c2a8b188ea5640f71f16c93df63848393aa70792e2f15f75"
+        },
+        {
+          "at": [
+            4,
+            1
+          ],
+          "nodes": 293,
+          "histories": "3694",
+          "bases": 13,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,1)",
+            "G(1)",
+            "T(0,1)",
+            "motion"
+          ],
+          "firstOpen": [
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "F3",
+            "G(1)",
+            "T(0,1)"
+          ],
+          "censusSHA256": "a367abfd10acb55df7a72632e3be72822dd5088a609cc3ed9b403b211198db65"
+        },
+        {
+          "at": [
+            5,
+            1
+          ],
+          "nodes": 2049,
+          "histories": "1839672",
+          "bases": 21,
+          "profiles": 1,
+          "unjoinable": 0,
+          "common": [
+            "D0",
+            "D1",
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "G(0,1)",
+            "G(1)",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)",
+            "motion"
+          ],
+          "firstOpen": [
+            "D0",
+            "D1",
+            "F0",
+            "F2",
+            "F3",
+            "F4",
+            "G(0,1)",
+            "G(1)",
+            "T(0,0,1)",
+            "T(0,1)",
+            "T(0,2)"
+          ],
+          "censusSHA256": "c90f713ad90983084ced62a1481d77961cd668e997c2432cd0738a61601e27bd"
+        }
+      ]
+    }
+  ]
+}
