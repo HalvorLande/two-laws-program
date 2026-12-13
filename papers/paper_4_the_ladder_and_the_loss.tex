@@ -94,18 +94,24 @@
 \maketitle
 
 \begin{abstract}
-A learner can remember every sum it has seen and still fail on the next pair of numbers. When does it pay to learn a reusable rule, and when will training find one? We separate these questions. A coding comparison gives the number of fresh predictions needed to repay the cost of a rule. To study training time, we propose a forecast of delayed generalization on modular addition. Does a recent decline in the effective rank of a network's activations improve the forecast beyond what its losses, margins and emerging arithmetic structure already tell us? The study is prospective. We then ask whether a similar pattern of reuse can explain why molecules and cells behave as units. Comparing a physical unit with a learned representation of it reveals what a common explanation would have to measure. Finally, an agent can use a model to rehearse an action before committing to it. The question of whether the agent has a point of view remains open.
+Two of the most intriguing phase transitions in science sit in completely different disciplines. In deep learning, a small neural network trained on modular addition can memorize every training sum to near-perfect accuracy while failing completely on unseen pairs---and then, thousands of gradient updates later, abruptly \emph{grok} the underlying arithmetic rule and generalize to near-$100\%$. In physics and biology, as Philip Anderson argued in \emph{More Is Different}, nature repeatedly organizes microscopic chaos into durable, reusable building blocks---atoms, molecules, cells---that higher scales treat as autonomous units.
+
+This paper explores a bold unifying wager: that both intelligence and multi-scale emergence climb a \textbf{ladder of efficient compression}, governed by Paper~0's Selective Law instantiated under finite capacity as the \emph{Principle of Efficient Novelty} (useful predictive leverage per unit representational burden). We decompose that climb into four structural movements---\emph{saturation} (memorization stops paying on fresh inputs), \emph{sealing} (a compact rule stabilizes behind a reusable interface), \emph{opening} (the sealed operation can be invoked on composite tasks), and \emph{lock-in} (ablating the circuit breaks downstream competence).
+
+Critically, we separate static coding theory from live learning dynamics. A two-part minimum description length comparison gives an exact break-even threshold ($n\Delta D > \Delta K$) telling us how many fresh predictions a compact rule needs to repay its upfront specification cost---yet repeating epochs on a fixed dataset supplies no new samples and cannot by itself explain \emph{when} optimization discovers the rule. To make the thesis genuinely vulnerable to empirical evidence, we design a preregistered, strictly out-of-sample forecasting study on modular addition: testing whether trailing drops in activation \emph{effective rank} improve forecasts of imminent generalization beyond a strong joint baseline of losses, norms, margins, and emerging Fourier structure, while tracking representation onset, compression, and native accuracy as three separate events.
+
+Finally, we compare learned abstractions with physical units (molecules and renormalization-group fixed points) and trace how reusable internal models enable deliberative rehearsal before public commitment. The neural forecasting study is strictly prospective---no training results are claimed yet---and even a successful forecast leaves the deeper question of whether a deliberative learner possesses a lived point of view to Paper~5.
 \end{abstract}
 
 \takeawaybox{How to read this paper.}{This paper opens \textbf{Wing~II (Learning \& Mind)} and stands completely firewalled from the cosmology and gravity hypotheses of Papers~2--3. Sections~1--4 develop the coding threshold ($n\Delta D > \Delta K$), the four-movement abstraction operator, and the prospective grokking forecast test (Figure~\ref{fig:grokking-ladder}). Sections~5--6 test how far the same pattern carries into physical emergence and deliberative agency.}
 
-\vspace{-0.4em}
+\clearpage
 {\footnotesize
 \setlength{\parskip}{-1pt}
 \renewcommand\contentsname{Contents}
 \tableofcontents
 }
-\clearpage
+\medskip
 
 \section{A learner can remember every example and miss the rule}
 \label{sec:two-mysteries}
