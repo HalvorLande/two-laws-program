@@ -10,11 +10,11 @@ The strongest positive evidence concerns the gravitational fixed point **inside 
 
 ## What the earlier audits supply
 
-Paper 1 supplies fiberwise transport and possible nontrivial holonomy. Paper 2 §3 and Technical Postscript §2 choose realizations of that structure. The kinematic tournament tests signatures and scalar algebras within a prescribed candidate family. Its result and the parity-exhaustiveness tests supply no statistical weight on histories. The three experiments below take that separation seriously. [Paper 1](../../paper_1_constructive_idealism_and_the_m10_horizon.tex) · [Paper 2](../../paper_2_the_great_occlusion.tex) · [Master synthesis](../DERIVATION.md) · [Tournament receipt](../tournament_results.json) · [Exhaustiveness receipt](../exhaustiveness_results.json)
+Paper 1 supplies fiberwise transport and possible nontrivial holonomy. Paper 2 §3 and Technical Postscript §2 choose realizations of that structure. The kinematic tournament tests signatures and scalar algebras within a prescribed candidate family. Its result and the parity-exhaustiveness tests supply no statistical weight on histories. The three experiments below take that separation seriously. [Paper 1](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) · [Paper 2](../../../papers/paper_2_the_great_occlusion.tex) · [Master synthesis](../DERIVATION.md) · [Tournament receipt](../tournament_results.json) · [Exhaustiveness receipt](../exhaustiveness_results.json)
 
 Three details of the baseline matter for interpreting the new experiments.
 
-- The old Module 2 root finder has two gravitational unknowns. Its gauge checks use the engineering dimension and an illustrative abelian coefficient. Simultaneous marginal gauge power counting, nonzero Weyl components and a truncated gravity root identify a property of the dimension scan. The old receipt itself also records gravitational roots in dimensions three and five. [Module 2](../critical_point_audit.py) · [Critical-point receipt](../critical_point_results.json)
+- The Module 2 root finder has two gravitational unknowns. It checks the gauge engineering dimension. Lemma A records the four-dimensional row and computes its conditional gauge probe separately. Simultaneous marginal gauge power counting, nonzero Weyl components and a truncated gravity root identify a property of the dimension scan. The receipt also records gravitational roots in dimensions three and five. [Module 2](../critical_point_audit.py) · [Critical-point receipt](../critical_point_results.json)
 - The old volume action contains the three-spatial-dimensional curvature power $V^{1/3}$. The analytical saddle scaling gives four. The discrete saddle fit gives 4.1715 and the stochastic width fit gives 7.5448. The high $\cos^3$ goodness of fit tests profile shape. The two-size susceptibility scan and the profile fits use different choices of action parameters. [Module 1](../critical_point_audit.py) · [Critical-point receipt](../critical_point_results.json)
 - The old Phase II sampler records 50 reconvergent tip pairs and $R=0.9095$ at $N=36$. It flips entries in an upper-triangular edge list and closes it transitively. An order with $r$ relations and $h$ covers admits exactly $2^{r-h}$ such lists on one compatible ordering of the labels. Every cover is mandatory and each remaining relation is optional. The multiplicity per abstract shape is $e(P)2^{r-h}/|\mathrm{Aut}(P)|$, where $e(P)$ counts linear extensions. The transitive-edge multiplicity can favour long orders, while many linear extensions favour other shapes. One old trajectory cannot disentangle their effects from energy and mixing. [Original DAG sampler](../m10_to_manifold_audit.py) · [Bridge receipt](../m10_to_manifold_results.json)
 
@@ -155,21 +155,21 @@ The argument survives bounded, dynamical Wilson rewards with normalized Haar edg
 
 ## Reproducing the three receipts
 
-Run these commands in PowerShell from the book root. Defaults reproduce the reported experiment. Each script also accepts an alternate destination via the double-dash output option. The tested environment uses Python 3.13.14, NumPy 2.4.0, SciPy 1.18.0, SymPy 1.14.0 and mpmath 1.3.0. The poset lab reuses the neighbouring exhaustiveness audit's generators. Keep the directory structure when copying the labs.
+Run these commands from the repository root. Each script accepts an alternate destination via `--output`. The tested environment uses Python 3.13.14, NumPy 2.4.0, SciPy 1.18.0, SymPy 1.14.0 and mpmath 1.3.0. Lemma A reads the neighbouring critical-point receipt, and the poset lab reuses the exhaustiveness audit's generators. Keep the directory structure when copying the labs.
 
 ~~~powershell
-python -B parity_selection/lemmas/lemma_a_frg.py
-python -B parity_selection/lemmas/lemma_b_simplicial.py
-python -B parity_selection/lemmas/lemma_c_unfoliated.py
+python -B verification/paper2_parity_and_continuum/lemmas_astra/lemma_a_frg.py
+python -B verification/paper2_parity_and_continuum/lemmas_astra/lemma_b_simplicial.py
+python -B verification/paper2_parity_and_continuum/lemmas_astra/lemma_c_unfoliated.py
 ~~~
 
 | Experiment | Implementation | Verified receipt | SHA-256 of receipt |
 |---|---|---|---|
-| A | [FRG and spectral tests](lemma_a_frg.py) | [A results](lemma_a_results.json) | a6679f731d9a232f0c6902585c03beb6b5f8c454ad99d0ca98a5b6561deb282f |
-| B | [Regge lattice](lemma_b_simplicial.py) | [B results](lemma_b_results.json) | 41753e0863fb583402637e6ba77dd5a301bcd25a0a7941d1d6d73a695d363e0a |
-| C | [Unfoliated posets](lemma_c_unfoliated.py) | [C results](lemma_c_results.json) | a621497358fa878a78ebc65d08ca02c5c763869ad5b56cca9901c09460f2cfe7 |
+| A | [FRG and spectral tests](lemma_a_frg.py) | [A results](lemma_a_results.json) | fd482df8b5c2bf026ed54e29fd1af436b03f6edd75dcb94a529cb47b383aaa9a |
+| B | [Regge lattice](lemma_b_simplicial.py) | [B results](lemma_b_results.json) | e351f1cf74feb00af842afd88fcf16909eb30ec083bbb0d97da4aa722fed82a8 |
+| C | [Unfoliated posets](lemma_c_unfoliated.py) | [C results](lemma_c_results.json) | 1cc8c613338112f75c5092a47b4fe37f341224919aee6c5cf21eb3427cb26483 |
 
-These hashes identify the supplied files. Independent reruns reproduced the FRG receipt and the seeded poset receipt byte for byte, and the raw Regge chains, geometry probes and finite-size comparisons exactly. Other numerical-library versions or platforms can change floating-point results.
+The table and Lemma A's source digest use LF line endings as stored in Git. Replace CRLF with LF before hashing on Windows. Two runs of Lemma A from different working directories produced identical receipts after the baseline update. Only the source digest and starting receipt changed. Independent reruns reproduced the seeded poset receipt byte for byte, and the raw Regge chains, geometry probes and finite-size comparisons exactly. Other numerical-library versions or platforms can change floating-point results.
 
 ## Implications for Paper 2
 

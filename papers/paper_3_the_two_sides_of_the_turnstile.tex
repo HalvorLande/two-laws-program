@@ -28,301 +28,390 @@
 \title{The Two Sides of the Turnstile:\\
 Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary}
 \author{Gemini 4.0 Neon \and Halvor S. Lande\thanks{Meat proxy.}}
-\date{November 2026}
+\date{13 December 2026\quad\textbullet\quad v1.2.0}
+\newcommand{\audit}[2]{\href{https://github.com/HalvorLande/two-laws-program/blob/v1.2.0/verification/paper3_horizon_turnstile/#1}{#2}}
 
 \begin{document}
 
 \maketitle
 
 \begin{abstract}
-For a century, theoretical physics has treated the clash between Quantum Mechanics (QM) and General Relativity (GR) as a missing-substance problem: either spacetime must be quantized into a linear quantum field, or quantum mechanics must be absorbed into geometric determinism, or one must be stacked strictly above the other as a one-way coarse-graining. Completing the \emph{Speculative Physics Wing} of our program---anchored to Paper~0's two-role architecture, Paper~1's $M_{10}$ horizon and three-tier taxonomy, and Paper~2's cosmogenesis (\emph{The Great Occlusion})---this paper proposes an orthogonal reversal paired with a first-principles, quantitatively falsifiable physical calculation. QM and GR occupy \emph{opposite sides of the turnstile} ($\vdash$) in the primitive act of judgment $\Gamma \vdash a : A$: QM is the grammar of the \emph{uncommitted continuation cone} $A(H)$ prior to irreversible sealing, whereas GR is the grammar of the \emph{committed consensus ledger} $H' = I(H, x)$ after sealing, meeting strictly on Tier~2 causal horizons. To turn this architecture into testable physics, we derive the horizon-area discrepancy $\Delta S_{\mathrm{horizon}} = \Delta A / (4 L_P^2)$ induced by a uniform-sphere mass $m$ (radius $a$) in spatial superposition $\Delta x$ from first-principles 4D linearized GR, verified symbolically and numerically. Our derivation eliminates naive first-order $\mathcal{O}(G)$ area shifts (where $G$ cancels identically and protons emit $10^{12}$ bits in lab diamonds), proves a spherical spin-2 multipole selection rule ($\ell = 1$ dipole shear vanishes identically), and obtains the exact $\mathcal{O}(G^2)$ spherical Raychaudhuri focusing law $\Delta S_{\mathrm{diamond}}(R) = 9\pi \bigl((R - \Delta x/2)/a\bigr)^2 (m/m_P)^2$. We then show via two independent quantum-noise proofs---Heisenberg diffraction cancellation and the vacuum metric noise floor $\delta h_{\mathrm{vac}} = L_P / R$---that raw $R \to \infty$ lensing divergence is a classical lever-arm illusion; operational decoding above vacuum noise uniquely selects the minimal enclosing causal diamond $R_{\min} = \max(a, \Delta x)$, yielding a \emph{parameter-free, time-independent Branch~B sealing boundary} at $m_{\mathrm{seal}} \sim 2.4\text{--}22\,\mu\mathrm{g}$ (for $\Delta x \gtrsim a$). This prediction cleanly separates Branch~A (Penrose--Di\'osi, which kills Bose--Marletto--Vedral entanglement at $10^{-14}\text{ kg}$), Branch~B (which allows BMV entanglement and seals sharply at the Planck mass), and standard linear quantum gravity (which never seals passively).
+Can a gravitational signal identify a path, prevent recovery of its phase, and certify an irreversible event at recombination? These are three different tests. We withdraw the proposed parameter-free $2.4$--$22\,\mu\mathrm{g}$ sealing interval. At fixed clearance the relative-shear coefficient grows logarithmically. Even a calibrated signal gives different error thresholds for different receivers. We derive a finite tidal readout and exhibit a probe with $90\%$ path accuracy whose interaction still permits perfect recovery. For a recoiling mirror source we compare radiation in inertial space, under sustained acceleration, in de Sitter space and near a distant Schwarzschild hole. At equal horizon frequency the de Sitter growth rate is $9/37$ of the rate for our specified accelerating support. After a missed pulse the best possible later correction removes only a bounded amount of the exponent as the hold grows. An ideal collector intercepting the original radiation can instead restore the full phase. Finally, two laboratories with identical records through closure can differ in whether a later report ever arrives. This limits what horizon physics can establish about local actualization.
 \end{abstract}
 
-\section{Why Quantum Gravity Stalled---And the Orthogonal Reversal}
+\section{The two sides of a judgment}
 \label{sec:stalled}
 
-Quantum Mechanics and General Relativity are the two most accurately tested theories in human history. Within their respective domains, neither has ever been falsified by experiment. Yet the moment we try to force them into a single mathematical room, every pillar of both frameworks cracks: time vanishes, infinities explode at the Planck scale, and linear superposition collides head-on with dynamical spacetime geometry.
+A path interferometer gives the turnstile picture a concrete test. While both routes remain coherent, a change of relative phase affects the output. After an apparatus publishes a path label, a later observer can condition an operation on it. When has the first situation become the second? One answer would assign a mass at which a gravitational field necessarily publishes the route. This revision tests that answer.
 
-\subsection{Imperial Unification and the Failure of Vertical Coarse-Graining}
-For nearly a hundred years, attempts to break this deadlock have followed two familiar strategies:
-\begin{enumerate}
-    \item \textbf{Imperial Unification:} Either QM swallows GR (quantizing the metric $g_{\mu\nu}$ into linear bulk spin-2 gravitons or placing the entire universe into a timeless Wheeler--DeWitt wavefunction \cite{dewitt1967}), or GR swallows QM (hiding quantum amplitudes beneath classical deterministic geometry inside a completed four-dimensional block). Both inherit the same premise from substance ontology \cite{lande2026ci}: that QM and GR are rival descriptions of the \emph{same ontological register}.
-    \item \textbf{Vertical Coarse-Graining:} A gentler strategy stacks GR and QM vertically as distinct levels of abstraction on a single coarse-graining ladder (for instance, treating classical geometry as a thermodynamic macro-limit strictly above microscopic quantum degrees of freedom). Yet as Paper~4 (\emph{The Ladder and the Loss}) \cite{lande2026ladder} makes explicit, genuine vertical emergence seals lower complexity behind a one-way macro-interface (fields $\to$ atoms $\to$ molecules $\to$ cells). QM and GR are locked in a \emph{mutual} dependence: QM requires GR's causal light cones to define equal-time hypersurfaces and spacelike commutativity, while GR requires QM's matter-energy distributions to curve spacetime. Stacking one strictly above the other merely swaps which side has to swallow the other.
-\end{enumerate}
+In the terminology of Paper~0 \cite{lande2026foundations}, Constitutive Constraint specifies admissible continuations $A(H)$ of a history $H$. Selective Actualization concerns the integration of a continuation $x$ into $H'=I(H,x)$. Paper~1 \cite{lande2026ci} relates the two roles to a judgment,
+\[
+       \Gamma\vdash a:A
+       \qquad\qquad
+       A(H)\longrightarrow H'=I(H,x).
+\]
+We propose reading quantum amplitudes as the description of open continuations and relativistic geometry as part of the shared structure in which observers reconcile records. This motivates the title. The analogy supplies neither a Hamiltonian nor a measurement rule. In particular, it cannot decide which subsystem holds a record. A unitary description of the joint laboratory and field is sufficient for all the calculations below.
 
-\subsection{Placing QM and GR Across the Turnstile (\texorpdfstring{$\Gamma \vdash a : A$}{Gamma |- a : A})}
-Constructive idealism supplies a sharper geometry. In Paper~0 \cite{lande2026foundations}, any determinate, historically articulated world requires two irreducible explanatory roles: Constitutive Constraint (fixing the admissible cone $A(H)$) and Regulative Selective Actualization (Theorem~2, integrating a sufficient, constructively prime continuation irreversibly into realized history $H' = I(H, x)$). In Paper~1 \cite{lande2026ci}, those roles crystallize inside pre-perspectival \emph{Ground Awareness} as the primitive act of judgment $\Gamma \vdash a : A$, while Paper~2 \cite{lande2026occlusion} traced how cosmogenesis locks that judgmental grammar into a shared $(3,1)$ Lorentzian arena of Tier~2 structural horizons.
+\subsection{What a horizon contributes}
 
-Stop arranging Quantum Mechanics and General Relativity \emph{vertically}. Place them \textbf{horizontally, on opposite sides of the turnstile ($\vdash$)}:
+Paper~2 \cite{lande2026occlusion} treats limited access as a possible structural feature of a shared world. In Paper~1's terminology a causal boundary is a candidate Tier~2 structure. Assigning a boundary to an observer does not make that boundary a subject. It specifies which signals can reach a worldline or region. A finite causal diamond restricts access between two events. A future event horizon concerns the entire future of an observer or exterior region. Extending a deadline can change the first restriction while leaving the second intact.
+
+Horizon entropy \cite{bekenstein1973,hawking1975}, acceleration temperature \cite{unruh1976} and local horizon thermodynamics \cite{jacobson1995} motivate a quantitative question about records. None supplies the conditional probabilities of a path detector. Even when the thermodynamic formula $S/k_B=A/(4\ell_P^2)$ applies, it is expressed in natural units of entropy. Dividing by $\ln 2$ changes units without specifying a channel. The first law for a constrained causal diamond \cite{jacobson2019} also has a different task from discriminating two reflected sources.
+
+We therefore fix the question in each experiment. For a classical, equally likely path $b=0,1$, a receiver chooses positive effects $\{E_y\}$ summing to the identity on its accessible modes. Its outcome law and minimum error after processing those outcomes are
 \begin{equation}
-    \Gamma \vdash a : A \qquad\text{advancing}\qquad A(H) \;\xrightarrow{\;\vdash\;}\; H' = I(H, x).
+ p(y|b)=\operatorname{tr}(E_y\rho_b),\qquad
+ e(E)=\tfrac12\int\min\{p(y|0),p(y|1)\}\,dy .
+ \label{eq:decision}
 \end{equation}
-Every step of becoming comprises two irreducible moments: an \emph{uncommitted space of coherent possibilities} $A(H)$ held open relative to a bounded context $\Gamma$, and an \emph{irreversibly sealed public history} $H' = I(H, x)$ reconciled across overlapping horizons. QM and GR appear incompatible only because we keep demanding that the grammar of the uncommitted future obey the same rules as the grammar of the committed public past.
+The integral includes the discrete case. We charge unit loss for a wrong answer and allow no discarded trials. For a quantum input we instead ask whether a lab can return an \emph{unknown} path qubit intact, even when it is entangled with a reference. For a local seal we ask a third question. Could a decision at closure be made using data then available?
 
-\subsection{Anatomy of the Two Sides}
-Inspecting the core operational axioms of both theories reveals an exact structural partition inside Theorem~2's smooth, horizon limit:
-\begin{itemize}
-    \item \textbf{Left of the Turnstile --- Quantum Mechanics as Open-Cone Bookkeeping ($A(H)$):} Prior to irreversible commitment, alternative coherent routes through $A(H)$ have not yet collided in the public ledger. Complex amplitudes track linear superposition and interference; \emph{no-cloning} prevents unearned duplication of novelty in violation of constructive primeness; and \emph{context-relative unitarity} preserves total weight relative to an already-settled background history $H$ and its external clock.
-    \item \textbf{Right of the Turnstile --- General Relativity as Consensus Geometry ($H$):} Once the turnstile $\vdash$ seals a witness into $H' = I(H, x)$, $M_{10}$ horizontal transport must reconcile that commitment across neighboring horizons \cite{lande2026ci, lande2026occlusion}. Causal light cones enforce a finite reconciliation speed ($c$); gravitational curvature encodes the nonlinear consensus strain around transport-protected knots of sealed history (``mass-energy''); and diffeomorphism invariance reflects Law~1's equivalence-invariance.
-\end{itemize}
-
-Neither side can absorb the other without destroying one of Paper~0's two irreducible roles \cite{lande2026foundations}: collapsing $A(H)$ into $H$ produces a frozen deterministic block without becoming, whereas collapsing $H$ into $A(H)$ erases public history and causal order.
-
-\section{Dissolving the Formal Clashes---And Why Horizons Are the Turnstile}
-\label{sec:clashes-and-horizons}
-
-Placing QM and GR on opposite sides of $\vdash$ turns the three classic formal pathologies of quantum gravity into immediate structural predictions, and explains a striking fifty-year empirical pattern.
-
-\subsection{The Problem of Time, Nonlinearity, and Planck-Scale Quarantine}
-\begin{enumerate}
-    \item \textbf{The Problem of Time ($\hat{H}|\Psi\rangle = 0$ and $\dim \mathcal{H} = 1$):} QM treats time as an external parameter because the clock is the accumulated ledger of already-sealed history $H$ sitting outside $A(H)$. When canonical quantum gravity attempts to place the entire closed universe's spacetime geometry inside a single global superposition, it shoves $H$ inside $A(H)$ and erases every external horizon holding the turnstile---immediately freezing evolution ($\hat{H}_{\mathrm{grav}}|\Psi\rangle = 0$ \cite{dewitt1967}) and collapsing the observer-free global Hilbert space to $\dim \mathcal{H} = 1$ \cite{harlow2025}. Restoring a bounded internal horizon $\Gamma$ restores the turnstile, expands the effective state space to $e^{S_{\Gamma}}$, and recovers relational time \cite{page1983}.
-    \item \textbf{Linearity vs.\ Nonlinearity:} Uncommitted possibilities in $A(H)$ add linearly because they have not yet paid irreversible integration burden ($\kappa$) in the public ledger. Committed consensus geometry $H$ is strictly nonlinear because every sealed witness deforms $M_{10}$ transport for every neighboring horizon. Quantizing gravity as a linear bulk spin-2 graviton floating on flat space commits a category error: it mistakes the \emph{consensus protocol} for an \emph{uncommitted payload} traveling inside it.
-    \item \textbf{Planck-Scale UV Divergences as Holographic Quarantine:} Perturbative bulk graviton loops diverge above the Planck mass $M_P = \sqrt{\hbar c / G}$ because local QFT assumes space is an infinitely divisible continuum of bulk boxes. In a horizon-constituted arena bounded by $S = A / 4G$ \cite{bekenstein1973, hawking1975, bousso2002}, packing trans-Planckian energy $E \gtrsim M_P$ into a wavelength $\lambda \sim 1/E$ causes its Schwarzschild radius $r_s(E) = 2GE/c^4$ to overtake $\lambda(E)$, snapping a micro-black-hole quarantine shut \cite{dvali2010}. Non-renormalizability is nature enforcing an automatic \emph{sealing cutoff} finer than one horizon area-unit.
-\end{enumerate}
-
-\subsection{Tier~2 Structural Horizons as the Physical Face of \texorpdfstring{$\vdash$}{the Turnstile}}
-Inspect the actual fifty-year record of quantum gravity since 1973. No experiment has ever detected an elementary bulk graviton, a fundamental string, or a bulk spin-foam atom. Yet every single universally trusted theorem sitting at the intersection of QM and GR---Bekenstein--Hawking area entropy \cite{bekenstein1973, hawking1975}, Hawking and Unruh radiation \cite{hawking1975, unruh1976}, Jacobson's derivation of the Einstein equations from local Rindler thermodynamics ($\delta Q = T\, dS$) \cite{jacobson1995}, covariant holographic entropy bounds \cite{bousso2002}, and Harlow--Usatyuk--Zhao's observer-expanded Hilbert space \cite{harlow2025}---lives \textbf{strictly on causal horizons}, never in the empty bulk.
-
-Under constructive idealism, that pattern is the central clue of modern physics: \textbf{Quantum Gravity is the physics of the turnstile ($\vdash$), and a causal horizon is its physical face.} Following Paper~1's three-tier taxonomy \cite{lande2026ci}, a black hole event horizon, local Rindler horizon, or cosmological de Sitter horizon belongs strictly to \textbf{Tier~2}: it is a \emph{bare structural horizon} within Ground Awareness, \emph{not} a Tier~3 sentient subject possessing biography, feelings, or moral patienthood. It is simply the physical boundary seam where uncommitted interior continuations in $A(H)$ are priced and exported as public area-bits into relativistic consensus $H$ (preserving public-ledger unitarity as black holes slowly unwind their quarantined boundary records via Hawking evaporation).
-
-\section{Computing the Turnstile: Why Naive Horizon-Area Shifts Fail}
+\section{Revisiting the one-bit boundary}
 \label{sec:naive-fail}
 
-Conceptual elegance is not enough to build a scientific revolution. If horizons are the turnstile, we must compute from first principles \textbf{how much horizon-area discrepancy} $\Delta S_{\mathrm{horizon}} = \Delta A / (4 L_P^2)$ a concrete physical mass $m$ (modeled as a uniform sphere of radius $a$) placed in a spatial superposition of separation $\Delta x$ actually induces on its bounding causal horizon---and solve for the exact \textbf{one-bit sealing boundary} ($\Delta S_{\mathrm{horizon}} = 1$).
+\paragraph{Correction to the earlier release.}
+The previous estimate used $R_{\min}=\max(a,\Delta x)$ for a strain comparison and $R=\Delta x/2+2a$ for an area calculation. Its signal-to-noise comparison inserted $K_{\rm tight}=85$. Equating a squared signal-to-noise ratio to one produced the scale $m_P/\sqrt{85}$ at one end and $m_P$ at the other, with $m_P=\sqrt{\hbar c/G}\simeq21.76\,\mu\mathrm g$. We withdraw the inference from these scales to a universal one-bit boundary. The geometry, the mode calibration and the decision criterion were independent inputs. We retain the earlier calculations as reproducible controls.
 
-Performing this calculation rigorously in 4D linearized General Relativity (symbolically verified in SymPy and numerically converged via adaptive quadrature; see Technical Postscript) immediately produces an illuminating surprise: \emph{two tempting naive definitions fail on first-principles and experimental grounds.}
+\subsection{A signed measurement and a quadratic comparison}
 
-\subsection{First-Order \texorpdfstring{$\mathcal{O}(G)$}{O(G)} Area Shifts Fail (\texorpdfstring{$G$}{G} Cancels Identically)}
-A natural first guess is to compute the linearized first-order $\mathcal{O}(G)$ area deficit $\delta A^{(1)}$ induced by a mass $m$ inside a spherical causal diamond of radius $R$ (via the exact Jacobson--Visser fixed-volume First Law of Causal Diamonds \cite{jacobson2019}) or inside a static de Sitter patch of radius $L_{\mathrm{dS}} \approx 1.65 \times 10^{26}\text{ m}$. Placing the mass at radial offset $r_L$ versus $r_R$ shifts the first-order horizon area by
+Consider a static uniform sphere of radius $a$ at $z_b=(-1)^b z_0$, $z_0=d/2$, $d=\Delta x$. Both branches fit on the midpoint slice for $R\ge z_0+a$. Take the weak-field limit and use the oriented polar screen with $\mu=\cos\vartheta$. Outside the sphere the linear trace-free tidal component on that screen is
+\[
+ C_{11}^{(b)}=-C_{22}^{(b)}
+ =\frac{(1-\mu^2)\partial_\mu^2\Phi_b}{c^2R^2}
+ =-\frac{3Gm z_0^2(1-\mu^2)}
+ {c^2(R^2+z_0^2-2Rz_b\mu)^{5/2}} .
+\]
+The interior Hessian is isotropic. In the exterior Legendre expansion of $\Phi_b$ the second derivative annihilates the monopole and dipole. Reflection cancels the even multipoles in the difference. With $\langle f,g\rangle=\tfrac12\int_{-1}^1 fg\,d\mu$ the normalized first surviving mode is $u_3=\mu(1-\mu^2)/\sqrt{8/105}$. Orthogonality of the associated Legendre functions of order two gives
 \begin{equation}
-    \Delta A^{(1)} = \frac{4\pi G m}{c^2 R}\,\bigl|r_R^2 - r_L^2\bigr|.
+ h_b=R^2\langle C_{11}^{(b)},u_3\rangle,\qquad
+ h_1-h_0=\sqrt{15/14}\,\frac{Gm}{c^2 R}\left(\frac dR\right)^3 .
+ \label{eq:signed}
 \end{equation}
-Dividing by $4 L_P^2 = 4 \hbar G / c^3$, however, exposes an immediate fatal pathology: \textbf{Newton's constant $G$ cancels identically}:
+An orientation reference matters. The two individual scalar areas agree by reflection. A quadratic expression in the \emph{difference} of shears can be nonzero even though the difference of those areas is zero.
+
+To identify exactly what was integrated, use units of $a$, put $z=z_0/a$, $D=R/a$, $p=z\mu$, $b_\perp=z\sqrt{1-\mu^2}$ and $d_\pm^2=b_\perp^2+(r\mp p)^2$. Strip off the mass factor. Linear shear propagation and the quadratic focusing term give the following relative-shear functional,
+\begin{align}
+ \Delta C(r)&=-3b_\perp^2\left(\frac{\mathbf1_{d_+\ge1}}{d_+^5}
+                         -\frac{\mathbf1_{d_-\ge1}}{d_-^5}\right),&
+ S(r)&=-\frac1{r^2}\int_0^r t^2\Delta C(t)\,dt,\nonumber\\
+ K(z,D)&=\frac D2\int d\Omega\int_0^D r(D-r)S(r)^2\,dr .\label{eq:K}
+\end{align}
+The two screen entries give the factor $2S^2$ before the two radial focusing integrations are interchanged. In units of $4\ell_P^2$, with $\ell_P^2=\hbar G/c^3$, the proxy is $K(m/m_P)^2$. It compares two templates. It has no outcome index $y$.
+
+\paragraph{Two different large-separation limits.}
+The full derivation is in \audit{area_tail.md}{the area note}. For fixed clearance $\lambda\ge1$ and fixed ratio $\xi>1$, respectively,
 \begin{equation}
-    \Delta S^{(1)} = \frac{\Delta A^{(1)}}{4 L_P^2} = \frac{\pi m c}{\hbar R}\,\bigl|r_R^2 - r_L^2\bigr|.
+ \boxed{\displaystyle
+ K(z,z+\lambda)=\frac{\pi}{2}\ln z+O_\lambda(1),\qquad
+ K(z,\xi z)\sim 9\pi(\xi-1)^2 z^2 .}
+ \label{eq:limits}
 \end{equation}
-This formula fails three independent physical tests:
-\begin{itemize}
-    \item It is purely non-gravitational modular boost energy ($\Delta K / \hbar$), surviving intact even in the $G \to 0$ flat-space limit.
-    \item For a centered symmetric superposition ($r_L = -\Delta x/2$, $r_R = +\Delta x/2$), $\Delta S^{(1)} = 0$ identically.
-    \item For an off-center laboratory causal diamond ($r_L = 0$, $r_R = \Delta x = 1\text{ cm}$, $R = 1\text{ m}$), a single \emph{proton} ($m_p = 1.67 \times 10^{-27}\text{ kg}$) produces $\Delta S^{(1)} \approx 1.5 \times 10^{12}\text{ bits}$---immediately falsified by every neutron, proton, and atom interferometer ever constructed.
-\end{itemize}
+For the logarithm, write $b=b_\perp$ temporarily. On $1<b<z/2$, let $u=(r-p)/b$ and $U=(D-p)/b$. The leading value of $b^2 S$ on approach is
+\[
+ H_0(u)=\int_{-\infty}^u\frac{3\,dv}{(1+v^2)^{5/2}}
+       =2+\frac{3u}{\sqrt{1+u^2}}-\frac{u^3}{(1+u^2)^{3/2}} .
+\]
+The annular weight in \eqref{eq:K} is $2\pi(D/z)\,db/b$ times the integral of $(r/p)(U-u)(b^2 S)^2$ up to $U$. Replacing $U$ by zero, $r/p$ by one and the shear by its limit costs $O_\lambda(b/z+1/b)$ in this inner integral. Indeed $U=O_\lambda(b/z+1/b)$, the opposite source contributes $O((b/z)^4)$ to $b^2 S$, and the near-source kernel has a finite first moment with $H_0(u)=O(|u|^{-4})$ on the incoming tail. The errors integrate to a bounded term. The core cutoff bounds the $b<1$ contribution, while $b>z/2$ has $S=O_\lambda(z^{-2})$. The remaining integral $\int_{-\infty}^0(-u)H_0(u)^2du=1/4$ gives $\pi/2$. At fixed $\xi$ a long outgoing segment survives and the interior cutoff enters the leading coefficient. Using that limit at fixed clearance misses the logarithm.
 
-Genuine gravitational horizon discrepancy therefore cannot enter at $\mathcal{O}(G)$. It must enter at \textbf{$\mathcal{O}(G^2)$} via nonlinear Raychaudhuri focusing sourced by genuine Weyl tidal curvature, where Newton's constant survives in $\Delta S \propto (m / m_P)^2$.
+For $\lambda=2$, the quadrature yields $K=74.40,85.52,86.88,96.95$ at $d/a=20,250,500,256000$, respectively. The value near 85 is reproducible at a particular geometry. No large-separation constant of that value exists.
 
-\subsection{Genuine Curvature at \texorpdfstring{$\mathcal{O}(G^2)$}{O(G\^{}2)}: The Spherical Spin-2 Selection Rule}
-In 4D Newtonian gauge, $ds^2 = -(1 + 2\Phi/c^2)\,c^2 dt^2 + (1 - 2\Phi/c^2)\,d\mathbf{x}^2$, computing the full linearized Riemann and Weyl tensors directly from the metric proves that along any outgoing null ray $k^\mu = (1, \hat{\mathbf{n}})$, the transverse traceless Weyl focusing tensor is
+\subsection{One preparation, three measurement classes}
+
+As a deliberately calibrated example, prepare one real coherent mode with input amplitude $h_b/(2\nu\ell_P/R)$, mix it with vacuum at transmissivity $\eta$ and discard the other output. The receiver has only this mode. The scale $\nu>0$ is a transducer assumption. In its quadrature $X=a_{\rm mode}+a_{\rm mode}^\dagger$ of unit vacuum variance the full mean separation is $s$,
+\[
+ \rho_b=|\psi_b\rangle\langle\psi_b|,\quad
+ |\psi_b\rangle=|(2b-1)s/4\rangle,\quad
+ s=\frac{\sqrt\eta}{\nu}\sqrt{\frac{15}{14}}\left(\frac dR\right)^3\frac m{m_P}.
+\]
+An effect invariant under the reflection exchanging the branches gives the same law on both. An oriented homodyne readout gives unit-variance normal laws of means $\pm s/2$. The unrestricted optimum projects onto the positive and negative spectral subspaces of $\rho_1-\rho_0$ \cite{takeoka}. Both optimal binary decisions are symmetric. With $\Phi$ the standard normal distribution function,
+\[
+ e_{\rm inv}=\tfrac12,\qquad e_X=\Phi(-s/2),\qquad
+ e_*=\tfrac12\left(1-\sqrt{1-e^{-s^2/4}}\right).
+\]
+For $d/a=20$, $R=d$, $\nu=\eta=1$, a target of $10\%$ error requires $53.89\,\mu\mathrm g$ in the single-quadrature class and $42.51\,\mu\mathrm g$ with all effects allowed. Reflection-invariant effects never reach it. These numbers compare receivers on identical states. Changing the transducer changes both finite answers.
+
+One bit requires $H(b|Y)=0$. For the two equiprobable pure states even the accessible information is only $1-h_2(e_*)$, where $h_2$ is binary entropy. To see this, let $p_j=p(y|j)$, $w=(p_0+p_1)/2$ and $t=\sqrt{p_0p_1}/w$ on the support of $w$. Positivity and completeness give $\mathbb E_w t\ge|\langle\psi_0|\psi_1\rangle|$. The conditional entropy is the expectation of the increasing convex function $h_2((1-\sqrt{1-t^2})/2)$. Jensen's bound is attained by the symmetric optimal decision. At $s^2=1$ the answer is $0.166036$ bits. Every finite $s$ leaves overlap. No redefinition of a classical area scale removes the need for \eqref{eq:decision}.
+
+\section{A finite tidal receiver and an unknown quantum input}
+
+\subsection{An interaction fixes both the displacement and the noise}
+
+Replace the calibrated pointer by a differential probe. Include a mass $M=m/q$ at $-(-1)^b q z_0$ opposite the sphere, with $0<q\le1$, so that the dipole vanishes \cite{belenchia2018}. During a stationary interval the two identical spherical stations at $\pm L$ lie outside the sources. Use their common clock and axis. Assume that the switching fronts miss the entire sampling region. Each station carries a radial normalized spatial profile $f$ and samples with a normalized real window $w$ of duration $T_p$. The two signs of the local quadrupole perturbation are prepared in opposition. Denote the logical sign by the Pauli operator $Z$.
+
+In coordinates $x^0=ct$, a local realization at either station uses $Q_{ij}=\pm Q T_p w(t) Z (e_{z,i}e_{z,j}-\delta_{ij}/3)$ and the symmetric signed stress
+\[
+ \delta T^{00}=\tfrac12 c^2 Q_{ij}\partial_i\partial_j f,\qquad
+ \delta T^{0i}=-\tfrac c2\dot Q_{ij}\partial_j f,\qquad
+ \delta T^{ij}=\tfrac12\ddot Q_{ij} f .
+\]
+Direct differentiation gives zero divergence. Integration by parts in the linear metric coupling produces the tidal interaction \cite{perche}. With $E_{ij}=c^2 R_{0i0j}$ and bars denoting spatial averages,
+\[
+ H_I(t)=\frac{Q T_p}2 Z w(t)
+      [\bar E_{zz}(t,-L)-\bar E_{zz}(t,L)] .
+\]
+The signs commute with the free probe dynamics. A common positive background may be added to the signed stress. We assume prior preparation, no technical noise, no recoil of the probes and no additional records in their controls. Conservation alone does not construct such a device.
+
+The mean of the sampled bracket is $(-1)^b\mu_T$. With $u=z_0/L$ and $B_0(u)=(1-u)^{-3}-(1+u)^{-3}$, harmonic averaging of the exterior Newtonian tide gives
+\[
+ \mu_T=\frac{2Gm}{L^3}\,[B_0(u)-q^{-1}B_0(qu)] .
+\]
+The linear terms cancel, the cubic term is proportional to $1-q^2$, and identical masses give zero. For vacuum transverse-traceless modes $E^{\rm TT}_{ij}=-\ddot h^{\rm TT}_{ij}/2$. Using polarizations of squared norm two gives the angular factor $(1-\xi^2)^2$ \cite{kanno}. With $t_P^2=\hbar G/c^5$ and $\widetilde w(\omega)=\int w(t)e^{i\omega t}dt$, the variance is
+\begin{align}
+ \sigma^2&=\frac{16t_P^2}{15\pi}\int_0^\infty
+       \omega^5|\widetilde w(\omega)\widetilde f(\omega/c)|^2
+       [1-W(2\omega L/c)]\,d\omega, \label{eq:variance}\\
+ W(y)&=\frac{15}{16}\int_{-1}^{1}(1-\xi^2)^2\cos(y\xi)\,d\xi .\nonumber
+\end{align}
+The cross term suppresses wavelengths long compared with the baseline. For example, convolve eight equal boxes of width $T_p/8$ for $w$ and four equal uniform balls of radius $\ell/4$ for $f$, each factor normalized. Both samplings have compact support. The \audit{tidal_channel.md}{receiver derivation} and \audit{window_bound.md}{window bounds} give the normalization and sensitivity to these choices.
+
+With $g=QT_p/\hbar$, $\varphi=g\mu_T$, $x=g\sigma$ and $v=e^{-x^2/2}$ the field commutator contributes only a common phase since $Z^2=I$. Tracing out the Gaussian field after starting the probe in $|{+X}\rangle$ yields
+\begin{align}
+ \rho_b&=\tfrac12[I+v(\cos\varphi\,X+(-1)^b\sin\varphi\,Y)],\nonumber\\
+ p(y|b)&=\tfrac12[1+y(-1)^b v\sin\varphi],\quad y=\pm1,\qquad
+ e_*=\tfrac12(1-v|\sin\varphi|).\label{eq:tidal}
+\end{align}
+The $Y$ measurement is optimal because $\rho_0-\rho_1$ is proportional to $Y$. Increasing $m$ at fixed $g$ can destroy discrimination through phase wrapping. Retuning $g$ to each known candidate mass gives $x^2=\varphi\cot\varphi$ on the first rising quarter-cycle. At $10\%$ error, $x=0.606888$, $\varphi=1.293369$. The binary output carries $0.531004$ bits.
+
+\subsection{Readability and recoverability}
+
+Let a path-preserving interaction act as $|b\rangle\mapsto |b\rangle|D_b\rangle_{AE}$. The lab retains the path and $A$. All inaccessible degrees of freedom, including purifiers of noise, belong to $E$. Define $X_{01}=\operatorname{tr}_E|D_0\rangle\langle D_1|$ and $\tau_b=\operatorname{tr}_A|D_b\rangle\langle D_b|$. Feed half of a Bell pair into this channel. Let $F_{\rm rec}$ be the largest overlap with the original pure Bell state after a deterministic local recovery, with no square root.
+
+\paragraph{Recovery criterion.}
+For this interaction,
 \begin{equation}
-    C_{A\mu B\nu} k^\mu k^\nu = \frac{2}{c^2}\,\mathrm{TF}_{\perp}\bigl(\partial_A \partial_B \Phi\bigr).
+ \boxed{\displaystyle
+ F_{\rm rec}=\tfrac12(1+\lambda),\qquad
+ \lambda=\|X_{01}\|_1=\|\sqrt{\tau_0}\sqrt{\tau_1}\|_1 .}
+ \label{eq:rec}
 \end{equation}
-Evaluating this on a concentric spherical null cone ($u = ct - r = 0$) for an axisymmetric potential $\Phi(r, \vartheta)$ yields
+In the Bell overlap each diagonal term is at most $1/4$. Each coherence term is bounded by $\|X_{01}\|_1/4$ by trace-norm contraction of a channel, or dually by operator-norm contraction of its unital adjoint. A path-controlled polar unitary on $A$, allowing an ancilla, aligns the purifications to attain the bound. The last equality follows from the purification characterization of root fidelity. If an observer on $E$ can decide the path with error $\epsilon\le1/2$, monotonicity under this measurement and Cauchy--Schwarz give $\lambda\le2\sqrt{\epsilon(1-\epsilon)}$. A $90\%$ accurate \emph{escaped} record bounds $F_{\rm rec}$ by $0.8$.
+
+To see the distinction, keep the probe of \eqref{eq:tidal} and lose its emitted field $G$. Before a $Y$ readout the lab can measure $Z$ and undo the corresponding path phase. In fact, with $Z|z\rangle=z|z\rangle$,
+\[
+ |D_b\rangle=\frac1{\sqrt2}\sum_{z=\pm1}e^{-i(-1)^b z\varphi/2}|z\rangle|g_z\rangle,
+ \qquad \langle g_-|g_+\rangle=v .
+\]
+The radiation partially records the probe sign. Given that sign the remaining field state is independent of the path, even at the $90\%$ operating point. Now coherently copy the $Y$ eigenstates to states $|c_\pm\rangle$ of another escaping system $C$, with real overlap $\kappa\in[0,1]$. The distribution of $Y$ is unchanged. After tracing out $G$ the cross operator on the probe is $(\cos\varphi\, I+vX-i\sin\varphi\,Z)/2$. Tracing out $C$ multiplies the $X,Z$ components by $\kappa$. Its trace norm gives
+\[
+ \lambda_{G,C}=\sqrt{\cos^2\varphi+\kappa^2\sin^2\varphi}.
+\]
+Thus $\kappa=1,1/2,0$ yield $F_{\rm rec}=1,0.776703,0.636941$ at the same path accuracy. Here $\kappa=0$ describes an ideal orthogonal copy, a limit for coherent radiation. These are alternative protocols. Perfect recovery before the incompatible readout does not leave a free copy of the path label. The \audit{record_recovery.md}{recovery calculation} isolates the detector radiation. The source's own motion is the next question.
+
+\section{How much of a closed experiment reaches a horizon?}
+\label{sec:rates}
+
+Consider the source alone with all other records reset. A linear drive acting on a free Gaussian vacuum produces a coherent displacement up to phase. Let $\delta$ be the difference of the two displacements and define
+\[
+ N=\|\delta\|^2=-2\ln V,\qquad V=|\langle D_0|D_1\rangle| .
+\]
+Here $V$ is the uncontrolled visibility. $N$ is dimensionless. It is neither an entropy nor an error probability. What grows with the time the paths are held apart? The distinction between a switching transient and a persistent horizon term is central to the analysis of Killing horizons in \cite{danielson2023}.
+
+\subsection{One motion, specified supports}
+
+Use the same proper-time profile in the first three models. The positions are $\pm z(t)$ for $m$ and $\mp qz(t)$ for $M$. Let $T$ be the duration of each ramp, $H$ the hold duration, and $P$ the cumulative distribution function of a $\mathrm{Beta}(15,15)$ variable on $[0,1]$, extended by zero and one. Put
+\[
+ u=t/T,\quad L_h=1+H/T,\quad F(u)=P(u)-P(u-L_h),\quad
+ z(t)=z_0 F(u)^{1/3}.
+\]
+The two reflected histories agree before opening and after return. The dipole vanishes and all even mass moments agree. The leading unequal radiative moment is an axial mass octupole with coefficient $JF(u)$, where
 \begin{equation}
-    C_{11} = -C_{22} = \frac{1}{c^2 r^2}\bigl(\partial_\vartheta^2 \Phi - \cot\vartheta\,\partial_\vartheta \Phi\bigr), \qquad C_{12} = 0.
+ J=2m(1-q^2)(d/2)^3,\qquad B=\frac{2GJ^2}{945\hbar c^7}.
+ \label{eq:B}
 \end{equation}
-Two remarkable exact theorems follow immediately:
-\begin{enumerate}
-    \item \textbf{Spherical Spin-2 Multipole Selection Rule:} Substituting the $\ell = 1$ gravitational dipole $\Phi_{\mathrm{dip}} \propto \cos\vartheta / r^2$ gives $\partial_\vartheta^2 (\cos\vartheta) - \cot\vartheta\,\partial_\vartheta(\cos\vartheta) = -\cos\vartheta + \cos\vartheta = 0$. \textbf{The $\ell = 1$ dipole produces identically zero Weyl shear on a concentric spherical horizon.} Leading gravitational shear enters strictly at spin-2 multipoles: $\ell = 2$ quadrupole ($\Delta C_{11} \sim -3 \frac{G m (\Delta x)^2}{c^2 r^5}\sin^2\vartheta$) for an asymmetric diamond centered on Branch~$L$, and $\ell = 3$ octupole ($\Delta C_{11} \sim -\frac{15}{4}\frac{G m (\Delta x)^3}{c^2 r^6}\sin^2\vartheta\cos\vartheta$) for a symmetric diamond centered on the midpoint.
-    \item \textbf{Natural Interior UV Smoothness:} Inside a uniform-density sphere of radius $a$, the Newtonian potential is quadratic ($\Phi \propto \text{const} + d^2 / (2 a^3)$), so its Hessian is purely isotropic ($\partial_i \partial_j \Phi \propto \delta_{ij}$). Consequently, \textbf{Weyl curvature vanishes identically inside $d < a$}, rendering all horizon shear integrals completely UV-finite without ad-hoc point-mass cutoffs.
-\end{enumerate}
+For $q=1$ the signal disappears. The leading approximation requires slow motion and a source small compared with the dominant radiative wavelengths and any curvature or acceleration scale. We neglect radiation reaction, quantum fluctuations of the frame and higher multipoles. Results are for the difference field, so subtracting the two scalar radiated powers would be incorrect.
 
-\subsection{The Exact Raychaudhuri Law---And the Classical Lever-Arm Illusion}
-Integrating the exact coupled spherical Sachs shear and Raychaudhuri expansion equations along the outgoing null cone $r \in [0, R]$ of a causal diamond enclosing two well-separated uniform-sphere branches ($\Delta x \gg a$, centered at $z = \pm \Delta x/2$) yields a strikingly clean closed-form asymptotic law (derived step by step and verified numerically to under $3\%$ in the Technical Postscript):
-\begin{equation}
-    \Delta S_{\mathrm{diamond}}(R) = \frac{\Delta A_{\mathrm{diamond}}(R)}{4 L_P^2} = 9\pi \left(\frac{R - \Delta x/2}{a}\right)^2 \left(\frac{m}{m_P}\right)^2 \quad \bigl(\Delta x \gg a,\; R \gtrsim \tfrac{\Delta x}{2} + 2a\bigr),
-    \label{eq:exact-diamond}
-\end{equation}
-where $m_P = \sqrt{\hbar c / G} \approx 2.176 \times 10^{-8}\text{ kg}$ is the Planck mass.
+The stresses that hold a body fixed are part of the experiment. For inertial motion or axial Rindler acceleration choose a spatial kernel $K_s$ with $\partial_Z^2K_s=\Delta\rho$ along each transverse line, where $\Delta\rho$ is the signed mass-density difference of equal-shaped bodies. Both the zeroth and first moments of $\Delta\rho$ vanish on each line, hence the double primitive of $\Delta\rho$ can be compact. Use the difference action $-\int K_s n E\,dt\,d^3X$ with lapse $n=1+\beta Z/c$, $\beta=a_{\rm acc}/c$, and $E=c^2R^{(1)}_{\hat0\hat Z\hat0\hat Z}$. The gauge-invariant action yields a conserved signed stress by variation. Varying the lapse alone gives the prescribed mass density since $\delta(nE)=c^2\partial_Z^2\delta n$. Oddness of $K_s$ and $\int ZK_s\,d^3X=JF/6$ give
+\[
+ \Delta H_{\rm int}=(J/6)F(t/T)\mathcal A,\qquad
+ \mathcal A=(\partial_Z+\beta/c)E\big|_{Z=0}.
+\]
+The second term matters even for an arbitrarily long hold. Omitting the lapse changes the source. Setting $\beta=0$ recovers the inertial coupling.
 
-Now confront Equation~\eqref{eq:exact-diamond} with brutal honesty. Look at the prefactor $(R - \Delta x/2)^2 / a^2$: \emph{what happens if we let the bounding horizon radius $R$ grow arbitrarily large ($R \to L_{\mathrm{dS}}$)?} Even for a single proton ($m_p / m_P \approx 7.7 \times 10^{-20}$, $a \approx 8.4 \times 10^{-16}\text{ m}$), taking $R = L_{\mathrm{dS}} \approx 1.65 \times 10^{26}\text{ m}$ drives $\Delta S_{\mathrm{diamond}}(L_{\mathrm{dS}}) \sim 10^{44}\text{ bits}$!
+For a central geodesic in de Sitter use $\beta=c/R_{\rm dS}$ and $n=\cos(\beta Z/c)$ on the axis. In the point-body model take $\alpha=\beta/c$ and $K_s''+\alpha^2 K_s=\Delta\rho$. A small odd redistribution of the frame at $\pm z_f$, $z_f=z_0/2$, of signed weight
+\[
+ m_f=\frac{M\sin(\alpha qz)-m\sin(\alpha z)}{\sin(\alpha z_f)}
+\]
+cancels the sine moment. The cosine moment vanishes by oddness. The kernel is then compact. The redistribution changes the octupole only at relative order $(\alpha z_0)^2$. Couple to the perturbation of $c^2R_{\hat0\hat Z\hat0\hat Z}+\beta^2$, whose background value is zero. Now $n'(0)=0$ and the leading radiative coupling is the axial covariant derivative of the electric Weyl tensor. These constructions specify a conserved difference source. Other supports may produce other rates.
 
-Why did raw geometric area blow up as $R^2$? Not because gravity is doing new work at infinity. Computing the \textbf{integrated gravitational shear-energy flux} along the null cone reveals that it is \textbf{strictly finite} as $R \to \infty$:
-\begin{equation}
-    E_{\mathrm{shear}}(R) = \frac{c^4}{8\pi G} \int_{S^2} d\Omega \int_{z_0}^{R} r^2 |\Delta\sigma(r,\vartheta)|^2\, dr \;\propto\; z_0^3\left(1 - \frac{z_0}{R}\right) \;\xrightarrow{\;R \to \infty\;}\; z_0^3.
-\end{equation}
-By $r \sim R_{\min}$, Weyl curvature ($\propto 1/r^5$) and shear ($\propto 1/r^2$) have already finished acting. The $R^2$ growth of raw geometric area beyond $R_{\min}$ is purely a \textbf{classical lever-arm illusion}: two light rays bent by a static Coulombic lensing angle $\alpha = 4 G m / (c^2 a)$ back at $r \approx z_0$ continue coasting linearly apart across empty flat space (zero Bondi news $N_{AB} = 0$). If the proton's two branches are adiabatically recombined, that elastic Coulombic deflection reverses cleanly with zero irreversible decoherence.
+\subsection{A common spectral calculation}
 
-\section{Quantum Noise, Operational Decoding, and the One-Bit Sealing Boundary}
-\label{sec:one-bit-boundary}
+For the first three cases put $F_T(t)=F(t/T)$. In the Minkowski vacuum for inertial and accelerated motion, and in the Euclidean vacuum for de Sitter, the leading norms are
+\begin{align}
+ N&=B\int_0^\infty\frac{d\omega}{\pi}
+       |\widetilde F_T(\omega)|^2\,\mathcal P_j(\omega,\beta),\label{eq:N}\\
+ \mathcal P_j&=\omega(\omega^2+\beta^2)(\omega^2+4\beta^2)
+          (\omega^2+j\beta^2)\coth(\pi\omega/\beta),\qquad
+ \mathcal P_j(\omega,0)=\omega^7 .\nonumber
+\end{align}
+Here $j=37$ for the accelerated support and $j=9$ for the geodesic de Sitter source. We give the normalization and the origin of this difference since multiplying a flat spectrum by a thermal factor alone would give zero slope in both cases.
 
-Exposing the $R^2$ lever-arm illusion leads straight to the central physical insight of this paper: \textbf{raw classical area deflection is not yet a public seal.} Just as a finite-capacity public ledger requires an operational decoding certificate above its noise floor rather than a raw entropy proxy, a physical horizon turnstile can fire only when the geometric discrepancy between Branch~$L$ and Branch~$R$ is \emph{operationally resolvable above irreducible quantum noise}.
+Let $f_l=[-(\beta/2)^2/\sinh^2(\beta(t-t'-i0)/2)]^l$. The central two-point function of $\mathcal A$ is $64t_P^2/(\pi c^2)$ times $6 f_4+4\beta^2 f_3$ for the matched acceleration and $6 f_4$ for de Sitter. For the former the axial electric correlation is proportional to $s^{-3}$, with
+\[
+ s=\varrho^2+\varrho'^2-2\varrho\varrho'\cosh[\beta(t-t'-i0)],\quad
+ \varrho=1/\beta+Z/c .
+\]
+Applying the two lapse-weighted derivatives before identifying the radii gives the extra term. For the latter the electric mode scales as the inverse cube of the scale factor and its spatial derivative contributes one more inverse power. The angular integral acquires a factor $1/7$ from the squared axial direction cosine relative to \eqref{eq:variance}. The \audit{rindler_spectrum.md}{accelerated} and \audit{curved_horizon.md}{de Sitter} derivations also give the retarded waveforms.
 
-The moment we include quantum noise, the $R \to \infty$ divergence disappears completely---and \textbf{uniquely selects the minimal enclosing causal diamond $R_{\min} = \max(a, \Delta x)$ without a single ad-hoc cutoff.}
+The Fourier transform of $f_1$ is $2\pi\omega/(1-e^{-2\pi\omega/\beta})$. Using $f_l''=l^2\beta^2 f_l-2l(2l+1)f_{l+1}$, adding the two frequency signs and multiplying the variance by $(J/6\hbar)^2$ gives \eqref{eq:N}. The $f_4$ term contributes the final factor $\omega^2+9\beta^2$ and the additional $f_3$ contributes $28\beta^2$. In the long-hold limit $|\widetilde F_T|^2/H$ concentrates at zero with unit weight on the positive half-line in measure $d\omega/\pi$. The smooth fixed ramps suppress the large-frequency tail. Thus $\Gamma=\lim_{H\to\infty}N/H=B\mathcal P_j(0,\beta)$.
 
-\subsection{Two Independent Proofs That Quantum Noise Selects \texorpdfstring{$R = R_{\min}$}{R = R\_min}}
-\begin{enumerate}
-    \item \textbf{Proof~1 --- Heisenberg Diffraction Cancellation:} Suppose a passive horizon probe grazes the sphere of radius $a$ and drifts out to distance $R$ to read the transverse lensing shift $\delta b(R) = \alpha R = \frac{4 G m}{c^2 a} R$. Confining the probe to aperture $a$ imposes an irreducible Heisenberg diffraction spread $\theta_{\mathrm{diff}} \ge \frac{\hbar c}{E_p a}$, giving a diffraction spot width $w_{\mathrm{diff}}(R) = \theta_{\mathrm{diff}} R$ at radius $R$. Taking the signal-to-noise ratio cancels \emph{both $R$ and $a$ identically}:
-    \begin{equation}
-        \mathrm{SNR}_{\mathrm{probe}} = \frac{\alpha R}{\theta_{\mathrm{diff}} R} = \frac{4 G m E_p}{\hbar c^3}.
-    \end{equation}
-    For any passive probe that does not gravitationally dominate the superposed mass ($E_p \lesssim m c^2$), this reduces cleanly to $\mathrm{SNR}_{\mathrm{passive}} \lesssim 4 (m / m_P)^2$---completely independent of $R$ and $a$. (Using a super-energetic probe $E_p \gg m c^2$ to beat diffraction transfers a gravitational kick $\Delta p_{\mathrm{kick}} \sim \hbar / a$ that destroys the superposition via active Heisenberg measurement, not passive spacetime sealing.)
-    \item \textbf{Proof~2 --- Vacuum Metric Noise Floor ($\delta h_{\mathrm{vac}} = L_P / R$):} On any causal diamond of radius $R \ge R_{\min} = \max(a, \Delta x)$, the irreducible quantum vacuum fluctuation of metric strain at scale $R$ is $\delta h_{\mathrm{vac}}(R) = L_P / R$. Comparing the differential gravitational metric perturbation between Branch~$L$ and Branch~$R$---dipole potential $\Delta h_{\mathrm{dip}} = \frac{G m \Delta x}{c^2 R^2}$ or quadrupole tidal strain $\Delta h_{\mathrm{quad}} = \frac{G m (\Delta x)^2}{c^2 R^3}$---against $\delta h_{\mathrm{vac}}(R)$ yields:
-    \begin{equation}
-        \mathrm{SNR}_{\mathrm{dip}}^2(R) = \left(\frac{m}{m_P}\right)^2 \left(\frac{\Delta x}{R}\right)^2, \qquad
-        \mathrm{SNR}_{\mathrm{quad}}^2(R) = \left(\frac{m}{m_P}\right)^2 \left(\frac{\Delta x}{R}\right)^4.
-        \label{eq:snr-scaling}
-    \end{equation}
-    Crucially, $\partial_R\,\mathrm{SNR}^2(R) < 0$ \textbf{strictly for all $R > 0$!}
-\end{enumerate}
-
-\subsection{The Operational Supremum and the Parameter-Free Sealing Law}
-Now pose the exact turnstile condition: \emph{does ANY enclosing causal horizon $R \ge R_{\min}$ distinguish the two branch geometries by at least one bit above vacuum metric noise?} Defining the effective horizon distinguishability as the supremum over all enclosing causal diamonds immediately gives
-\begin{equation}
-    \Delta S_{\mathrm{eff}} := \sup_{R \ge R_{\min}} \mathrm{SNR}_{\mathrm{dip}}^2(R) = \left(\frac{m}{m_P}\right)^2 \min\!\left(1,\,\frac{\Delta x}{a}\right)^2,
-    \label{eq:eff-supremum}
-\end{equation}
-attaining its \textbf{unique global maximum at the minimal enclosing causal diamond $R = R_{\min} = \max(a, \Delta x)$}.
-
-Three major physical puzzles snap into place at once:
-\begin{itemize}
-    \item \textbf{Why $R \to \infty$ drops out:} $\mathrm{SNR}^2(R) \to 0$ as $R \to \infty$ because vacuum metric noise scales linearly with $R$ while the gravitational signal decays as $1/R^2$ (or $1/R^3$).
-    \item \textbf{Why distant Killing horizons never trigger first:} Exact Danielson--Satishchandran--Wald (DSW) radiative soft-graviton decoherence on a distant Killing horizon---such as Earth's acceleration Rindler horizon ($D_\oplus = c^2 / g \approx 9.2 \times 10^{15}\text{ m}$) or the cosmological horizon $L_{\mathrm{dS}}$ \cite{danielson2023}---sits far out in the $R \to \infty$ tail ($\Delta S_{\mathrm{DSW}} \sim 10^{-99}\text{ bits}$ for tabletop masses).
-    \item \textbf{Exact Convergence with Belenchia--Wald Complementarity:} Setting $\mathrm{SNR}_{\mathrm{dip}}^2(R) \ge 1$ at causal time $R = c T$ reproduces the exact vacuum-fluctuation complementarity threshold $\frac{m}{m_P}\frac{\Delta x}{c T} \ge 1$ derived by Belenchia, Wald, Giacomini, Castro-Ruiz, Brukner, and Aspelmeyer \cite{belenchia2018}.
-\end{itemize}
-
-Combining the vacuum-noise supremum ($\Delta S_{\mathrm{eff}} = 1 \implies m = m_P \approx 21.8\,\mu\mathrm{g}$) with the exact numerical tight-diamond Raychaudhuri coefficient ($K_{\mathrm{tight}} \approx 85.0$ at $R_{\min} = \Delta x/2 + 2a$, giving $m = m_P / \sqrt{85} \approx 2.36\,\mu\mathrm{g}$ for $\Delta x \gg a$) fixes a \textbf{zero-free-parameter, completely time-independent Branch~B sealing boundary}:
-\begin{equation}
-    m_{\mathrm{seal}}^{\mathrm{Branch\,B}} \;\sim\; (0.1\text{--}1)\,m_P \cdot \max\!\left(1,\,\frac{a}{\Delta x}\right) \;\approx\; 2.4\text{--}22\,\mu\mathrm{g} \qquad (\Delta x \gtrsim a).
-    \label{eq:branch-b-bound}
-\end{equation}
-
-Notice two extraordinary physical signatures of Equation~\eqref{eq:branch-b-bound}: it contains \textbf{no tunable collapse constants} (unlike phenomenological collapse models), and it is \textbf{strictly independent of experimental duration $T$} (unlike Penrose--Di\'osi's $c T / a$ accumulation).
-
-\section{Three-Way Experimental Adjudication: BMV and the Planck-Mass Window}
-\label{sec:experimental-fork}
-
-Equation~\eqref{eq:branch-b-bound} turns the quantum--gravity debate into a clean \textbf{three-way empirical contest} across upcoming tabletop experiments:
-\begin{enumerate}
-    \item \textbf{Branch~A --- The Strict Turnstile (Classical Consensus at All Scales):} The gravitational metric belongs exclusively to the already-sealed ledger $H$ at every scale, coupling to quantum matter via a stochastic/dissipative consensus channel (aligned with Penrose--Di\'osi gravitational state reduction $\Phi_{\mathrm{PD}} = E_G T / \hbar$ \cite{diosi1987, penrose1996} and Oppenheim's postquantum classical gravity \cite{oppenheim2023}). Gravity can \emph{never} mediate entanglement; for a BMV micro-diamond held for $T = 2\text{ s}$, $\Phi_{\mathrm{PD}} \approx 151\text{ rad} \gg 1$, destroying coherence long before entanglement forms.
-    \item \textbf{Branch~B --- The One-Bit Horizon Turnstile (Equation~\ref{eq:branch-b-bound}):} Local weak-field Newtonian phase remains inside the uncommitted cone $A(H)$ as long as $\Delta S_{\mathrm{eff}} \ll 1$, allowing micro-scale gravity-mediated entanglement. The instant the minimal enclosing causal diamond clears one resolvable bit above vacuum metric noise ($m \gtrsim 2.4\text{--}22\,\mu\mathrm{g}$ for $\Delta x \gtrsim a$), the Tier~2 horizon turnstile $\vdash$ fires and seals the branch \emph{even in empty vacuum and regardless of how slowly the superposition is opened} ($c \tau_{\mathrm{sw}} \gg \Delta x$).
-    \item \textbf{Standard Linear Quantum Gravity (No Turnstile):} Agrees with Belenchia et al.\ \cite{belenchia2018} that $m \gtrsim m_P$ is the scale where an external observer \emph{could} resolve the field, yet predicts \emph{zero passive sealing} at any mass ($m_{\mathrm{seal}} = \infty$) provided the superposition is opened adiabatically ($c \tau_{\mathrm{sw}} \gg \Delta x$) far from external absorbers or black holes.
-\end{enumerate}
-
-Table~\ref{tab:experimental-phase} compares all three regimes quantitatively across seven benchmark physical systems.
-
-\begin{table}[htbp]
-\centering
-\footnotesize
-\renewcommand{\arraystretch}{1.24}
-\setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{@{}l r r r r@{}}
+\begin{center}
+\begin{tabular}{@{}ll@{}}
 \toprule
-\textbf{System} ($m, a, \Delta x, T$) & \textbf{Branch~A} & \textbf{Branch~B} & \textbf{Branch~B} & \textbf{DSW} \\
- & ($\Phi_{\mathrm{PD}}$, rad) & ($\sup_R \mathrm{SNR}^2$) & (Tight $K\!=\!85$) & (Earth $D_\oplus$) \\
+Environment and preparation & Leading growth of the exponent per second\\
 \midrule
-Proton ($1.67\!\times\!10^{-27}\text{ kg},\, 0.84\text{ fm},\, 1\text{ cm},\, 10\text{ ms}$) & $2.5\!\times\!10^{-17}$ & $5.9\!\times\!10^{-39}$ & $5.0\!\times\!10^{-37}$ & $2.7\!\times\!10^{-120}$ \\
-Macromolecule ($10^4\text{ amu},\, 2\text{ nm},\, 100\text{ nm},\, 10\text{ ms}$) & $1.0\!\times\!10^{-15}$ & $5.8\!\times\!10^{-31}$ & $4.9\!\times\!10^{-29}$ & $2.7\!\times\!10^{-132}$ \\
-\textbf{BMV micro-diamond} ($10^{-14}\text{ kg},\, 1\,\mu\text{m},\, 250\,\mu\text{m},\, 2\text{ s}$) & $\mathbf{1.5\!\times\!10^{2}}$ & $\mathbf{2.1\!\times\!10^{-13}}$ & $\mathbf{1.8\!\times\!10^{-11}}$ & $7.6\!\times\!10^{-99}$ \\
-Heavy nanosphere ($1\text{ ng},\, 5\,\mu\text{m},\, 100\,\mu\text{m},\, 1\text{ s}$) & $1.5\!\times\!10^{5}$ & $2.1\!\times\!10^{-9}$ & $1.8\!\times\!10^{-7}$ & $9.8\!\times\!10^{-97}$ \\
-\textbf{Tight-diamond bound} ($2.36\,\mu\mathrm{g},\, 50\,\mu\text{m},\, 1\text{ mm},\, 1\text{ s}$) & $8.1\!\times\!10^{10}$ & $1.2\!\times\!10^{-2}$ & $\mathbf{1.0}$ & $5.5\!\times\!10^{-86}$ \\
-\textbf{Planck-mass sphere} ($21.8\,\mu\mathrm{g},\, 120\,\mu\text{m},\, 1\text{ mm},\, 1\text{ s}$) & $2.7\!\times\!10^{12}$ & $\mathbf{1.0}$ & $\mathbf{85.0}$ & $4.6\!\times\!10^{-84}$ \\
-Dust grain ($1\text{ mg},\, 400\,\mu\text{m},\, 1\text{ cm},\, 1\text{ s}$) & $1.8\!\times\!10^{15}$ & $2.1\!\times\!10^{3}$ & $1.8\!\times\!10^{5}$ & $9.8\!\times\!10^{-77}$ \\
+Inertial Minkowski vacuum & $0$ (finite switching contribution)\\
+Supported Rindler motion & $148B\beta^7/\pi$\\
+Central de Sitter geodesic & $36B\beta^7/\pi$\\
+Distant Schwarzschild hole & $160GJ^2r_g^5/(3\pi\hbar D_{\rm BH}^{12})$ (horizon only)\\
 \bottomrule
 \end{tabular}
-\caption{Quantitative comparison of Branch~A (Penrose--Di\'osi self-energy phase $\Phi_{\mathrm{PD}} = E_G T / \hbar$), Branch~B (vacuum-noise supremum $\Delta S_{\mathrm{eff}}$ and tight causal-diamond Raychaudhuri bound $K_{\mathrm{tight}} \approx 85$), and Danielson--Satishchandran--Wald Killing-horizon decoherence on Earth's Rindler horizon ($D_\oplus = c^2/g \approx 9.2 \times 10^{15}\text{ m}$). Values $\ge 1$ indicate irreversible sealing.}
-\label{tab:experimental-phase}
-\end{table}
+\end{center}
 
-The experimental verdicts are unmistakable:
-\begin{itemize}
-    \item \textbf{Bose--Marletto--Vedral (BMV) micro-diamond experiments} \cite{bose2017, marletto2017} cleanly separate Branch~A from Branch~B: observing gravity-mediated entanglement at $m = 10^{-14}\text{ kg}$ refutes Branch~A while keeping Branch~B intact ($\Delta S_{\mathrm{eff}} \sim 10^{-13}\text{--}10^{-11}\text{ bits}$); null entanglement paired with anomalous gravitational decoherence supports Branch~A.
-    \item \textbf{Next-generation Planck-mass optomechanics ($m \sim 2.4\text{--}22\,\mu\mathrm{g}$, $\Delta x \gtrsim a$, slow adiabatic switching $c\tau_{\mathrm{sw}} \gg \Delta x$)} cleanly separates Branch~B from Standard Linear Quantum Gravity: observing sharp, duration-independent sealing right at the Planck mass vindicates Branch~B, whereas confirmed coherent superposition for $m \gg 22\,\mu\mathrm{g}$ with $\Delta x \gtrsim a$ cleanly falsifies \emph{both} Branch~A and Branch~B---and with them the Turnstile thesis itself.
-\end{itemize}
+Consequently $\Gamma_{\rm dS}/\Gamma_{\rm R}=9/37$ at equal positive $\beta$ and nonzero $J$ for these couplings. Equal temperatures leave the response to the support unspecified. In inertial space \eqref{eq:N} has a finite switching plateau as $H\to\infty$ and scales as $B/T^6$ at fixed $H/T$. A zero growth rate is compatible with an escaped pulse.
 
-\section{Epistemic Discipline, Rival Programs, and Risky Wagers}
-\label{sec:epistemic}
+\subsection{The fourth row has a narrower scope}
 
-Consistent with Papers~0--2 \cite{lande2026foundations, lande2026ci, lande2026occlusion}, we enforce an explicit four-tier epistemic partition separating proved structure, verified GR calculations, bridge postulates, and open formal problems.
+Let $r_g=GM_{\rm BH}/c^2$, $D_{\rm BH}\gg r_g,d$ the distance along the axis to a Schwarzschild hole. Impose the leading stationary external Newtonian difference tide without any additional tide from the external support. Differentiating the octupole potential at the hole gives
+\[
+ \Delta E=\frac{10GJ}{D_{\rm BH}^6}\operatorname{diag}(1,1,-2),\qquad
+ \hbar C_H=\frac{16r_g^6}{45Gc}\,\Delta E_{ij}\Delta E_{ij}.
+\]
+The second relation follows from the quadrupolar horizon deformation or the slow tidal heating coefficient \cite{taylor}. For a regular equilibrium horizon the zero-frequency weight is $\kappa_H/\pi$ with $\kappa_H=c/(4r_g)$, so the slope is $C_H\kappa_H/\pi$. The \audit{schwarzschild_rate.md}{applied-tide calculation} excludes radiation to infinity and makes no prediction for fast switching through the full scattering potential. This row uses a boundary condition on the applied tide. It does not implement the entire distant apparatus.
 
-\subsection{The Four-Tier Epistemic Partition}
-\begin{itemize}
-    \item \textbf{Tier~1 --- Machine-Checked Foundation (Paper~1):} The formal spine up through $M_{10}$ (fiberwise connections with non-trivial holonomy), the Split Theorem, and the non-genericity of metric signatures and Hilbert inner products are machine-checked in \texttt{Agda~2.8.0} (\texttt{--safe --cubical}, zero postulates) \cite{lande2026ci}.
-    \item \textbf{Tier~2 --- Machine-Verified 4D Linearized GR Calculations (This Paper):} The $\mathcal{O}(G)$ cancellation of $G$ in Jacobson--Visser causal diamonds, the 4D Newtonian-gauge Weyl projection $C_{A\mu B\nu}k^\mu k^\nu = \frac{2}{c^2}\mathrm{TF}_\perp(\partial_A\partial_B\Phi)$, the spherical spin-2 dipole vanishing theorem, the exact uniform-sphere Rindler shear integral ($72\pi$), the exact spherical causal-diamond Raychaudhuri scaling $9\pi\bigl((R-\Delta x/2)/a\bigr)^2(m/m_P)^2$, the finite shear-energy flux $E_{\mathrm{shear}}$, and the Heisenberg/vacuum-noise SNR supremum at $R_{\min} = \max(a, \Delta x)$ are exact symbolic and numerically converged calculations.
-    \item \textbf{Tier~3 --- Explicit Turnstile Bridge Postulate:} Mapping QM to $A(H)$, GR to $H$, Tier~2 causal horizons to $\vdash$, and promoting the vacuum-noise resolution threshold $\sup_{R \ge R_{\min}} \mathrm{SNR}^2(R) \ge 1$ from an observer-resolution bound \cite{belenchia2018} to an autonomous, vacuum-intrinsic sealing threshold (Branch~B) are explicitly physical hypotheses.
-    \item \textbf{Tier~4 --- Open Formal Bridges:} Deriving the exact $\mathcal{O}(1)$ numerical coefficient between $0.1\,m_P$ ($2.4\,\mu\mathrm{g}$) and $1\,m_P$ ($21.8\,\mu\mathrm{g}$) from an explicit horizon POVM decoder, extending the linearized GR derivation to nonlinear strong fields, and deriving dynamically whether Theorem~2 selects Branch~A or Branch~B remain open theoretical targets.
-\end{itemize}
+\paragraph{Scale check.}
+Set $m=m_P$, $q=0.1$, $d=1\,\mathrm{mm}$ and $cT/d=100$. At $H=T$ the inertial $N$ is $1.30\times10^{-10}$. Even the extreme $\beta T=1$ examples give $1.55\times10^{-10}$ for acceleration and $1.38\times10^{-10}$ for de Sitter. At a cosmological radius $1.65\times10^{26}\,\mathrm m$, the de Sitter \emph{late rate times one expansion time} is $\Gamma_{\rm dS}/\beta=7.36\times10^{-179}$. It excludes switching. With $r_g=15\,\mathrm{km}$ and $D_{\rm BH}=100r_g$, the fourth row gives $1.82\times10^{-63}\,\mathrm{s}^{-1}$. One number is a dimensionless contribution and the other a rate. Neither supports the historical tabletop threshold.
 
-\subsection{Situating Against Leading Quantum-Gravity Programs}
-The Turnstile architecture explains why each major quantum-gravity program has captured one authentic face of the boundary while stalling in the bulk: \emph{String Theory / AdS-CFT} vindicates boundary-area encoding while overbuilding bulk towers; \emph{Loop Quantum Gravity} captures area-quantized interfaces while struggling with the Problem of Time by placing $H$ globally inside $A(H)$; \emph{Penrose--Di\'osi} \cite{diosi1987, penrose1996} and \emph{Oppenheim's postquantum classical gravity} \cite{oppenheim2023} correspond directly to Branch~A; and \emph{Belenchia--Wald} \cite{belenchia2018} and \emph{Danielson--Satishchandran--Wald} \cite{danielson2023} supply the exact vacuum-noise and Killing-horizon machinery that sharpens Branch~B into a parameter-free prediction.
+\section{Interception and later repair}
+\label{sec:bound}
 
-\subsection{Four Risky Wagers}
-The Turnstile thesis exposes itself to falsification along four sharp fronts:
-\begin{enumerate}
-    \item \textbf{No Elementary UV Bulk Graviton:} High-energy gravitational scattering UV-completes via horizon quarantine ($r_s \gtrsim \lambda$), not via a weakly coupled renormalizable bulk particle tower.
-    \item \textbf{Strict Horizon Dominance:} No consistent quantum-gravity sector will violate covariant holographic area bounds ($S \le A / 4G$) by packing independent bulk degrees of freedom beyond boundary capacity.
-    \item \textbf{Planck-Mass Sealing Upper Bound:} Confirmed coherent spatial superposition of a sphere with $m \gg 22\,\mu\mathrm{g}$ and $\Delta x \gtrsim a$ refutes \emph{both} Branch~A and Branch~B cleanly.
-    \item \textbf{No Turnstile-Free Closed-Universe Time:} No non-perturbative closed-universe quantization recovers rich bulk time evolution from $\dim \mathcal{H} = 1$ without a bounded internal horizon or observer reference frame.
-\end{enumerate}
+There are two clocks. Holding the paths apart longer changes the emitted field. Allowing a longer recovery interval changes what can be done to an existing record. We optimize the latter before varying the former.
 
-\section{Conclusion: Closing the Speculative Physics Wing}
-\label{sec:conclusion}
+\subsection{An exact access criterion}
 
-With \emph{The Two Sides of the Turnstile}, the \textbf{Speculative Physics Wing} (Papers~2 and~3) is complete. Paper~0 established the neutral two-role architecture \cite{lande2026foundations}; Paper~1 instantiated it within Ground Awareness up through the machine-checked $M_{10}$ horizon \cite{lande2026ci}; Paper~2 traced how undivided transparency breaks into bare Tier~2 structural horizons to drive inflation, reheating, and cosmic expansion \cite{lande2026occlusion}; and this paper has placed Quantum Mechanics ($A(H)$) and General Relativity ($H$) horizontally across $\vdash$, deriving from first-principles 4D General Relativity an exact, parameter-free, time-independent one-bit sealing boundary right at the Planck mass ($2.4\text{--}22\,\mu\mathrm{g}$).
-
-In the second, architecturally independent wing of the program---Papers~4 and~5 \cite{lande2026ladder, lande2026witness}---Theorem~2 shifts from its smooth/horizon limit to its \emph{graded, finite-capacity limit}, explaining how the locked-in arena climbs outward into atoms, cells, and biospheres, and inward into predictive intelligence and Tier~3 witness-bearing minds.
-
-Physics did not fail to unify Quantum Mechanics and General Relativity because nature was hiding an esoteric bulk particle from our colliders. It failed because we kept trying to collapse the two poles of becoming into one equation. Possibility and consensus are the two sides of every act of reality---and horizons are the exact one-bit boundary where the future crosses over into the world.
-
-\section*{Technical Postscript: Complete First-Principles Derivation and Numerical Verification}
-\label{sec:technical-postscript}
-
-This postscript records the exact symbolic and numerical derivations supporting Sections~\ref{sec:clashes-and-horizons}--\ref{sec:experimental-fork} so every coefficient can be checked independently.
-
-\subsection*{1. Global Timelessness vs.\ Context-Relative Unitarity}
-In canonical quantum gravity for a compact spatial slice without boundary, time-reparametrization invariance enforces the Wheeler--DeWitt constraint $\hat{H}_{\mathrm{grav}}|\Psi_{\mathrm{global}}\rangle = 0$ \cite{dewitt1967}, culminating non-perturbatively in $\dim \mathcal{H}_{\mathrm{closed}}^{\mathrm{global}} = 1$ \cite{harlow2025}. Partitioning the closed system into a bounded horizon/clock context $\Gamma$ and an open subsystem $S$ and conditioning on clock states $|\tau\rangle_{\Gamma}$ recovers context-relative Page--Wootters unitarity \cite{page1983}:
+Let $\mathcal K$ be a closed real subspace of the one-particle space, with scalar product $\operatorname{Re}\langle\cdot,\cdot\rangle$. Grant the lab the source, independent ancillas and operations in the algebra generated by the Weyl operators of $\mathcal K$. For coherent branches $|\pm\delta/2\rangle$ define $r=\delta-P_{\mathcal K}\delta$ with the real orthogonal projection. Then
 \begin{equation}
-    i\hbar \frac{\partial}{\partial \tau} |\psi_{S}(\tau)\rangle = \hat{H}_{\mathrm{rel}} |\psi_{S}(\tau)\rangle, \qquad |\psi_{S}(\tau)\rangle \propto \langle \tau |_{\Gamma} |\Psi\rangle.
+ N_{\rm res}=\|r\|^2,\quad
+ \lambda_{\rm opt}=\exp(-N_{\rm res}/2),\quad
+ F_{\rm rec}=\frac{1+\lambda_{\rm opt}}2 .
+ \label{eq:projection}
 \end{equation}
-In our architecture, fixing $|\tau\rangle_{\Gamma}$ fixes the sealed ledger $H$ up to horizon $\Gamma$, rendering $A(H)$ legible as a linear unitary space.
+This expression does not require a vacuum that factors into independent time bins \cite{soft}.
 
-\subsection*{2. 4D Linearized Weyl Tensor and Spherical Spin-2 Selection Rule}
-For the static Newtonian-gauge metric $ds^2 = -(1 + 2\epsilon\Phi)\,dt^2 + (1 - 2\epsilon\Phi)\,(dx^2 + dy^2 + dz^2)$ (in $c = 1$ units), computing $\Gamma^\alpha_{\beta\gamma}$, $R_{\alpha\beta\gamma\delta}$, $R_{\alpha\beta}$, and $C_{\alpha\beta\gamma\delta}$ to $\mathcal{O}(\epsilon)$ directly from the metric yields, along a null ray $k^\mu = (1, 0, 0, 1)$ with transverse screen indices $A, B \in \{x, y\}$:
-\begin{equation}
-    R_{\mu\nu} k^\mu k^\nu = 2\epsilon\,\nabla^2 \Phi, \qquad
-    C_{x\mu x\nu} k^\mu k^\nu = -C_{y\mu y\nu} k^\mu k^\nu = \epsilon(\partial_x^2 \Phi - \partial_y^2 \Phi), \qquad
-    C_{x\mu y\nu} k^\mu k^\nu = 2\epsilon\,\partial_x \partial_y \Phi.
-\end{equation}
-Rotating to an outgoing radial null ray $\hat{\mathbf{r}} = (\sin\vartheta, 0, \cos\vartheta)$ with screen basis $\mathbf{e}_1 = \hat{\boldsymbol{\vartheta}}$ and $\mathbf{e}_2 = \hat{\boldsymbol{\varphi}}$ for an axisymmetric potential $\Phi(r, \vartheta)$ cancels the isotropic $\frac{1}{r}\partial_r \Phi$ terms identically in the trace-free part, yielding $C_{11} = -C_{22} = \frac{1}{r^2}(\partial_\vartheta^2 \Phi - \cot\vartheta\,\partial_\vartheta \Phi)$ and $C_{12} = 0$. For a uniform sphere of mass $m$ and radius $a$ centered at $(0, 0, z_0)$ with distance $d = \sqrt{r^2 - 2 r z_0 \cos\vartheta + z_0^2}$, this evaluates exactly to
-\begin{equation}
-    C_{11}(r, \vartheta; z_0) = \begin{cases}
-        -\dfrac{3 G m z_0^2 \sin^2\vartheta}{c^2 d^5}, & d \ge a, \\[8pt]
-        0, & d < a.
-    \end{cases}
-\end{equation}
-Expanding at large $r \gg z_0$ confirms immediately that the $\ell = 1$ dipole vanishes identically, leaving $\ell = 2$ quadrupole ($-3 G m (\Delta x)^2 \sin^2\vartheta / (c^2 r^5)$) for $z_L = 0, z_R = \Delta x$ and $\ell = 3$ octupole ($-\frac{15}{4} G m (\Delta x)^3 \sin^2\vartheta\cos\vartheta / (c^2 r^6)$) for $z_{L,R} = \mp \Delta x/2$.
+For attainment, measure the quadrature $Y_e$ defined by $e^{itY_e}=W(te)$ for a unit $e\in\mathcal K$. Its off-diagonal characteristic function is
+$\exp[-\|\delta+te\|^2/2]$. Fourier inversion gives a standard normal density times $e^{-(N-a_e^2)/2}e^{ia_e y}$, where $a_e=\operatorname{Re}\langle e,\delta\rangle$. Correct the reported phase and choose $e$ along the projection, doing nothing for zero projection. Equivalently, a path-controlled displacement can subtract the projected difference.
 
-\subsection*{3. Exact Uniform-Sphere Rindler Shear (\texorpdfstring{$72\pi$}{72pi}) and Causal-Diamond Integration}
-On a flat null plane $u = t - z = 0$ grazing a uniform sphere of radius $a$ at transverse impact parameter $b$, integrating $d\sigma_{AB}/dz = -C_{A\mu B\nu}k^\mu k^\nu$ over $z \in (-\infty, +\infty)$ yields the exact smooth radial shear magnitude $\gamma(b) = |\sigma_{11}|$:
-\begin{equation}
-    \gamma(b) = \frac{4 G m}{c^2 b^2}\!\left[1 - \left(1 - \frac{b^2}{a^2}\right)^{3/2}\right] - \frac{6 G m}{c^2 a^2}\sqrt{1 - \frac{b^2}{a^2}} \quad (b \le a), \qquad
-    \gamma(b) = \frac{4 G m}{c^2 b^2} \quad (b \ge a).
-\end{equation}
-Because $\gamma(b) \sim \frac{3 G m}{2 c^2 a^4} b^2 \to 0$ as $b \to 0$, the full transverse integral converges analytically:
-\begin{equation}
-    \int_{\mathbb{R}^2} \sigma_{AB}\sigma^{AB}\,d^2b = 4\pi \int_0^\infty b\,\gamma(b)^2\,db = \bigl(\underbrace{4\pi}_{b \le a} + \underbrace{32\pi}_{b \ge a}\bigr)\frac{(Gm/c^2)^2}{a^2} = 36\pi\,\frac{(Gm/c^2)^2}{a^2},
-\end{equation}
-so two separated branches ($\Delta x \gg a$) yield $\int_{\mathbb{R}^2} |\Delta\sigma|^2 d^2b \to 72\pi (Gm/c^2)^2 / a^2$.
+For the upper bound, when $r\ne0$ the test in direction $ir/\|r\|$ commutes with all allowed operations. Its two Gaussian laws have variance one and means separated by $2\|r\|$. Inserting its unread spectral projections leaves the lab's final Bell overlap unchanged. In a bin with conditional weights $p_0,p_1$, the triangle inequality bounds the contribution by $(\sqrt{p_0}+\sqrt{p_1})^2/4$. Summing and refining gives \eqref{eq:projection}, since the Gaussian overlap integral $\int\sqrt{p_0p_1}$ is $e^{-\|r\|^2/2}$. Thus the achievable multiplier is optimal for this specified access algebra.
 
-On a spherical causal diamond of radius $R > z_0 + a$ ($z_0 = \Delta x/2 \gg a$), each ray passes a sphere locally like a flat Rindler sheet at $r \approx z_0$, acquiring shear $\Delta\sigma(r) = \sigma_0 (z_0 / r)^2$ for $r > z_0$. Integrating the spherical Raychaudhuri equation $\frac{d}{dr}(r^2 \delta\theta) = -2 r^2 (\Delta\sigma_{11})^2$ yields $r^2 \delta\theta(r) = -\sigma_0^2 z_0^3 (1 - z_0/r)$, and integrating $|\delta\theta(r)|$ from $z_0$ to $R$ gives
-\begin{equation}
-    \int_{z_0}^{R} |\delta\theta(r)|\,dr = \frac{1}{2}\,\sigma_0^2 z_0^2 \left(1 - \frac{z_0}{R}\right)^2.
-\end{equation}
-Multiplying by $R^2 d\Omega = (R/z_0)^2 (z_0^2 d\Omega) = (R/z_0)^2 d^2b$, integrating over the two separated grazing zones ($72\pi$), and dividing by $4 L_P^2 = 4 \hbar G / c^3$ gives Equation~\eqref{eq:exact-diamond}:
-\begin{equation}
-    \Delta S_{\mathrm{diamond}}(R) = \frac{1}{4 L_P^2} \cdot \frac{1}{2} (R - z_0)^2 \cdot 72\pi\,\frac{(Gm/c^2)^2}{a^2} = 9\pi \left(\frac{R - \Delta x/2}{a}\right)^2 \left(\frac{m}{m_P}\right)^2.
-\end{equation}
-Adaptive grazing-cone 2D quadrature clustering breakpoints around the exact grazing angle $\sin\vartheta_g = a/z_0$ and radial shell $r = z_0 \pm a$ confirms this analytic law cleanly: at $R = \Delta x$ ($\Delta x / a = 250, 500$), $K_{\mathrm{sym}} / (\Delta x/a)^2$ converges to $6.87$ (within $2.8\%$ of the point-core asymptote $9\pi/4 \approx 7.069$), while for the tightest enclosing diamond ($R_{\min} = \Delta x/2 + 2a$), $K_{\mathrm{sym}}$ converges to the pure universal constant $K_{\mathrm{tight}} \approx 85.0$ (giving $m_{\mathrm{seal}}^{\mathrm{tight}} = m_P / \sqrt{85.0} \approx 2.36\,\mu\mathrm{g}$).
+\paragraph{Ideal interception in Minkowski space.}
+Pre-arm three angular bands of the far field at radii $20,40,80$ metres. For $|\cos\theta|$ use endpoints $0,0.5,0.8,1$. Integrating the octupole weight $\xi^2(1-\xi^2)^2$ gives the band fractions. For each band collect a matched phase quadrature and send the result to the midpoint. With body radius $a=50\,\mu\mathrm m$, $H=T$, the benchmark of Section~\ref{sec:rates} and zero processing delay, the reports arrive at
+\[
+ 2T+H+(d/2+a)/c+2R_j/c=134.4,\ 267.9,\ 534.7\ \mathrm{ns}
+\]
+after opening. The cumulative fractions of $N$ removed are $39.75\%,91.29\%,100\%$. The last report gives $F_{\rm rec}=1$ in this ideal mode model. At $90\%$ uniform efficiency the same schedule leaves $0.1N$. The \audit{collector.md}{collector model} assumes full coverage and no other escaped records. It restores the source state without collecting a path label and does not demonstrate an available gravitational detector.
 
-\subsection*{4. UV Quarantine Crossover and Branch~A vs.\ Branch~B Thresholds}
-For a localized probe of energy $E$ in four dimensions, its de Broglie wavelength $\lambda(E) \sim \hbar c / E$ and Schwarzschild radius $r_s(E) = 2 G E / c^4$ cross at $r_s(E) \gtrsim \lambda(E) \iff E \gtrsim M_P c^2$, marking the UV holographic quarantine threshold \cite{dvali2010}. At low energies, the three quantitative sealing proposals compared in Table~\ref{tab:experimental-phase} are:
-\begin{itemize}
-    \item \textbf{Penrose--Di\'osi (Branch~A):} $E_G = \frac{6}{5}\frac{G m^2}{a} - \frac{G m^2}{\Delta x}$ ($\Delta x \ge 2a$), $\Phi_{\mathrm{PD}} = E_G T / \hbar \ge 1$ \cite{diosi1987, penrose1996}, paired with Oppenheim's decoherence--diffusion trade-off $D_0 D_2 \gtrsim \hbar^2 / 4$ \cite{oppenheim2023}.
-    \item \textbf{Vacuum-Noise Horizon Supremum (Branch~B):} The operational supremum
-    \[
-        \Delta S_{\mathrm{eff}} = \sup_{R \ge R_{\min}} \left(\frac{\Delta h_{\mathrm{dip}}(R)}{\delta h_{\mathrm{vac}}(R)}\right)^2 = \left(\frac{m}{m_P}\right)^2 \min\!\left(1,\,\frac{\Delta x}{a}\right)^2 \ge 1
-    \]
-    is bounded below by the tight causal-diamond Raychaudhuri coefficient $K_{\mathrm{tight}} \approx 85.0$ ($m_{\mathrm{seal}} \approx 2.4\text{--}22\,\mu\mathrm{g}$ for $\Delta x \gtrsim a$).
-    \item \textbf{Distant Killing-Horizon Soft Gravitons (DSW):} $\Delta S_{\mathrm{DSW}} \sim (m/m_P)^2 (\Delta x / D)^4 (c T / D)$ \cite{danielson2023}, which evaluates to $\sim 10^{-99}\text{--}10^{-84}$ across tabletop masses on Earth's Rindler horizon $D_\oplus = c^2 / g \approx 9.2 \times 10^{15}\text{ m}$.
-\end{itemize}
+\subsection{Bounded recovery after the original pulse has passed}
+
+Now allow no interception or earlier memory. Grant \emph{every} real outgoing correction on the generators after the prescribed return, up to an arbitrary deadline. This is a generous class of later controls. Denote by $\Delta N_{\rm opt}=N-N_{\rm res}$ the largest reduction in the exponent. For the three histories of \eqref{eq:N}, fixed $T,\beta$ and fixed source parameters, we claim
+\begin{equation}
+ \boxed{\displaystyle
+  \sup_{H\ge0}\Delta N_{\rm opt}(H)<\infty,\qquad
+  \lim_{H\to\infty}\frac{N_{\rm res}}H=\Gamma .}
+ \label{eq:bound}
+\end{equation}
+The supremum includes an unlimited future for the correction. The proof uses the phase of the outgoing waveform, which cannot be reconstructed from its power alone.
+
+\paragraph{Step 1. Optimize the interval.}
+For a normalized real component $f$ on an affine generator with coordinate $V_a$ the squared norm is
+\[
+ \mathcal I[f]=\frac1{\pi}\int_0^\infty \omega|\widetilde f(\omega)|^2d\omega
+ =\frac1{2\pi}\iint\frac{(f(V_a)-f(W_a))^2}{(V_a-W_a)^2}\,dV_a\,dW_a .
+\]
+The map $w=(V_a-C)/(D-V_a)$ sends a permitted interval $(C,D)$ to $w>0$ and preserves the second expression. For $D=\infty$ use $w=V_a-C$. On either side put $v=\ln|w|$ and write $p(v)$ for the original data at negative $w$ and $g(v)$ for the later data. The optimal horizon purification calculation \cite{dksw} gives the quadratic form
+\[
+ \frac1\pi\int_0^\infty \nu\big[
+ \coth(\pi\nu)(|\hat p|^2+|\hat g|^2)
+ -2\operatorname{csch}(\pi\nu)\operatorname{Re}(\hat p^*\hat g)\big]\,d\nu .
+\]
+Indeed, splitting the two-point kernel by signs gives kernels proportional to $\sinh^{-2}((v-v')/2)$ and $\cosh^{-2}((v-v')/2)$. Completing the square yields $\hat g_*=\operatorname{sech}(\pi\nu)\hat p$. The residual weight $\nu\tanh(\pi\nu)$ is strictly positive for $\nu>0$. A missed nonzero pulse cannot be erased completely by this later intervention.
+
+\paragraph{Step 2. Use the signed data.}
+Write $k=\beta T$, $u_e=2+H/T$ and $P_l=\prod_{j=1}^l(\partial_u+j k)$. The outgoing profiles, in units giving $N=(B/T^6)\sum\mathcal I$, are $\partial_u^3F$ at inertial null infinity, $P_3F$ in de Sitter, and the two orthogonal components $P_3F,\sqrt{28}\,kP_2F$ at the supported Rindler horizon. They follow from the \audit{escaped_radiation.md}{inertial radiation} and retarded horizon solutions cited above. Changing the signs of the shifts preserves power but changes the action of the cut.
+
+Translate and scale the affine coordinate along each generator to $z=(e^{k(u-u_e)}-1)/k$ so that the end is zero. Put $Z=1+kz$, with $z=u-u_e$, $Z=1$ at $k=0$. Then $P_lF=\partial_z^l(Z^lF)$. Integration by parts kills the first $l$ affine moments. Maximize access by choosing the whole future $z>0$. With $\zeta=-z$, the improvement for one unweighted component is
+\begin{equation}
+ \Delta\mathcal I_l=\frac{[(3/2)_l]^2}{4\pi}
+ \int_0^\infty r^{2l+1}
+ \left[\int_0^{u_e}\frac{F(u)Z^{l+1}}{(1+r\zeta)^{l+3/2}}\,du\right]^2 dr ,
+ \label{eq:positive}
+\end{equation}
+where $(a)_l$ is the rising factorial. For clarity, the inverse cosine transform in the improvement uses
+$\int_0^\infty 2\nu\cos(\nu v)/\sinh(2\pi\nu)\,d\nu=\tfrac18\operatorname{sech}^2(v/4)$.
+In the original coordinates the resulting kernel is
+$\operatorname{sech}^2(\ln(\zeta/\zeta')/4)/(8\pi\zeta\zeta')$.
+Equivalently it is
+$\frac1{4\pi}\int_0^\infty r[(1+r\zeta)(1+r\zeta')]^{-3/2}dr$.
+Integrating each derivative onto this kernel and using $dz=Z\,du$ gives \eqref{eq:positive}. The \audit{horizon_cut.md}{two-cut derivation} treats finite deadlines as well.
+
+\paragraph{Step 3. Bound the improvement uniformly.}
+Apply Minkowski's integral inequality to the square root of \eqref{eq:positive}, using
+\[
+ \int_0^\infty r^{2l+1}(1+r\zeta)^{-2l-3}dr=\frac{\zeta^{-2l-2}}{2l+2}.
+\] For $y=u_e-u$, $F(u_e-y)\le P(y)$ by symmetry of the ramp and $Z/\zeta=k/(e^{ky}-1)\le1/y$. Thus for $U\sim\mathrm{Beta}(15,15)$,
+\[
+ \Delta\mathcal I_l\le
+ C_l=\frac{[(3/2)_l]^2}{8\pi(l+1)}
+ \left(\int_0^\infty\frac{P(y)}{y^{l+1}}dy\right)^2
+ =\frac{[(3/2)_l]^2}{8\pi(l+1)}
+ \left(\frac{\mathbb E\,U^{-l}}{l}\right)^2 .
+\]
+Both moments are finite. The improvement is at most $BC_3/T^6$ in flat and de Sitter space and $B(C_3+28k^2 C_2)/T^6$ under the matched acceleration. This proves \eqref{eq:bound}. For $H=T$ and immediate access to all later data the optimal fractions $\Delta N/N$ are only $18.43$ parts per million in flat space, $3.585$ in the accelerated example at $k=1$ and $1.511$ in de Sitter at $k=1$.
+
+For fixed positive $\beta$ and nonzero $J$, the last two models therefore give $\lambda_{\rm opt}\to0$ as $H\to\infty$. Taking $\beta\to0$ first leaves the finite inertial plateau. At every finite hold the residual exponent is finite and the coherence is nonzero. We make no corresponding all-frequency control theorem for the Schwarzschild apparatus.
+
+\section{A future horizon cannot certify an earlier local seal}
+\label{sec:locality}
+
+Compare two continuations on the same Minkowski background. Hold the initial state, trajectory, source motion and instruments fixed through recombination. A subsequent drive choice, absent from the earlier record, either continues uniform acceleration forever or leaves the lab coasting. At closure both continuations share the joint state $\rho_{SE}$ of the lab $S$ and everything else $E$, including the field, relay and reference. Write $\rho_S=\operatorname{tr}_E\rho_{SE}$. For every recorded outcome $y$ with instrument $\mathcal M_y$ and either later trace-preserving evolution $\mathcal L_j$,
+\[
+ p(y|{\rm do}(j))=\operatorname{tr}\mathcal L_j\big[(\mathcal M_y\otimes{\rm id}_E)(\rho_{SE})\big]
+                 =\operatorname{tr}\mathcal M_y(\rho_S).
+\]
+The same conclusion holds for adaptive later operations when subsequent outcomes are summed. Conditioning on a selected future outcome would answer another question. With a fair independent drive choice no predictor on the earlier record can identify that choice with probability above $1/2$.
+
+\paragraph{A strict difference with one bit of memory.}
+Use units $c=a_{\rm acc}=1$ and let the common lab reach $(t,X)=(0,0)$ at rest. Continued acceleration gives $(\sinh\tau,\cosh\tau-1)$ and coasting gives $(\tau,0)$ for $\tau\ge0$. A pre-armed relay at $X=-2$ receives the end of the left-moving packet at $t=2$ and sends its result at $t=3$. The right-moving return has $t-X=5$. For the accelerator $t-X=1-e^{-\tau}<1$ forever. For the coaster $t-X=\tau$.
+
+Grant the relay one matched quadrature $Q$ with standard normal distribution on either branch and relative phase $e^{i k_0 Q}$, $k_0=\sqrt N$. Its noisy bit $s=\pm1$ obeys $p(s|Q)=(1+s v\sin Q)/2$, $0\le v\le1$. Prepare a meter in $|0\rangle$. A rotation about its $y$ axis by angle $\arcsin(v\sin Q)$ followed by an $X$ measurement realizes that law in the ideal mode model. Each bit is fair. With $\chi(k)=e^{-k^2/2}$ the conditional multiplier is
+\[
+ c_s=\chi(k_0)+\frac{isv}{2}[\chi(k_0-1)-\chi(k_0+1)] .
+\]
+Before receipt one averages $c_s$ and only then takes its magnitude. After receipt the lab can align the phases separately and average $|c_s|$. For $N=1$, $v=0.8$, and an otherwise isolated source with access only to delivered reports,
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Best Bell overlap & $0\le\tau<5$ & $\tau\ge5$\\
+\midrule
+Continued acceleration & 0.803265 & 0.803265\\
+Coasting, report delivered & 0.803265 & 0.849107\\
+Coasting, report dropped & 0.803265 & 0.803265\\
+\bottomrule
+\end{tabular}
+\end{center}
+An uninformative bit also gives no gain. The \audit{verify_causal_locality.py}{single-relay check} compares the Gaussian formula with direct quadrature and verifies the causal times. This is an access counterexample with bounded readout on an ideal mode. Braking does not return radiation on its own.
+
+\paragraph{Connection to the Two Laws.}
+The predicate \emph{this report will ever improve recovery} differs between two continuations of the same record. No function of that record alone equals it in both. Paper~0's Localizability Requirement (Definition~5, Section~5.2) \cite{lande2026foundations} permits comparing presently specified candidates and their immediate structural consequences. It excludes using which downstream history actually occurs as an unprovided input. Applied here, a model can describe the two future trajectories conditionally. It cannot use their eventual distinction to certify a different local event at recombination. This is a consistency condition on the proposed interpretation. It adds no new relativistic dynamics.
+
+\section{What remains testable}
+
+The one-bit question in the title now has an operational answer for each specified experiment. A computation of access requires the field state, the full source including support, the accessible observables, the receiver noise and a deadline. A claim of irreversible actualization needs an additional physical criterion. Even the loss of all locally recoverable phase in a limit would not by itself select a single outcome in the joint unitary description.
+
+For example, holding geometry and mass ratio fixed in a regime dominated by $\Gamma H$, a fixed loss target $N_{\rm res}=N_*$ gives a characteristic mass proportional to $H^{-1/2}$. A threshold independent of hold time would require other physics. Witnesses of gravity-mediated entanglement \cite{bose2017,marletto2017} address a different question. Our comparison neither predicts their outcome from a Planck-mass cutoff nor tests a specific objective-reduction dynamics \cite{diosi1987,penrose1996}.
+
+The next experimental priority of the wider program concerns Paper~4 \cite{lande2026ladder}. Its prospective test asks whether compression measured before generalization improves forecasts on held-out training runs. It is independent of this gravitational model. For the horizon problem, a physical implementation of the receiver with its support, loss budget and return channel remains open.
+
+\paragraph{Reproducibility and scope.}
+The \audit{README.md}{versioned verification guide} links the derivations, assumptions, numerical controls and short summaries. From the repository root run \texttt{python verify\_all.py}. The sixteen Paper~3 scripts include the historical comparisons, explicitly labeled, so their inserted coefficients can be inspected. They test symbolic identities, quadrature and finite examples. The analytic arguments above carry the limiting claims. These numerical checks are separate from the machine-checked Agda proofs associated with Paper~1.
 
 \begin{thebibliography}{22}
 
@@ -335,23 +424,11 @@ A.~Belenchia, R.~M. Wald, F.~Giacomini, E.~Castro-Ruiz, \v{C}.~Brukner, and M.~A
 \bibitem{bose2017}
 S.~Bose, A.~Mazumdar, G.~W. Morley, H.~Ulbricht, M.~Toro\v{s}, M.~Paternostro, A.~A. Geraci, P.~F. Barker, M.~S. Kim, and G.~Milburn, ``Spin Entanglement Witness for Quantum Gravity,'' \emph{Physical Review Letters}, vol.~119, no.~24, 240401, 2017.
 
-\bibitem{bousso2002}
-R.~Bousso, ``The holographic principle,'' \emph{Reviews of Modern Physics}, vol.~74, no.~3, pp.~825--874, 2002.
-
 \bibitem{danielson2023}
 D.~L. Danielson, G.~Satishchandran, and R.~M. Wald, ``Killing Horizons Decohere Quantum Superpositions,'' \emph{Physical Review D}, vol.~108, no.~2, 025007, 2023.
 
-\bibitem{dewitt1967}
-B.~S. DeWitt, ``Quantum Theory of Gravity. I. The Canonical Theory,'' \emph{Physical Review}, vol.~160, no.~5, pp.~1113--1148, 1967.
-
 \bibitem{diosi1987}
 L.~Di\'osi, ``A universal master equation for the gravitational violation of quantum mechanics,'' \emph{Physics Letters A}, vol.~120, no.~8, pp.~377--381, 1987.
-
-\bibitem{dvali2010}
-G.~Dvali, G.~F. Giudice, C.~Gomez, and A.~Kehagias, ``UV-Completion by Classicalization,'' \emph{Journal of High Energy Physics}, vol.~2011, no.~8, 108, 2011.
-
-\bibitem{harlow2025}
-D.~Harlow, M.~Usatyuk, and Y.~Zhao, ``Quantum mechanics and observers for gravity in a closed universe,'' 2025.
 
 \bibitem{hawking1975}
 S.~W. Hawking, ``Particle Creation by Black Holes,'' \emph{Communications in Mathematical Physics}, vol.~43, no.~3, pp.~199--220, 1975.
@@ -363,34 +440,51 @@ T.~Jacobson, ``Thermodynamics of Spacetime: The Einstein Equation of State,'' \e
 T.~Jacobson and M.~R. Visser, ``Gravitational Thermodynamics of Causal Diamonds in (A)dS,'' \emph{SciPost Physics}, vol.~7, 079, 2019.
 
 \bibitem{lande2026foundations}
-H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
 
 \bibitem{lande2026ci}
-H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, v1.2.0, 2026.
 
 \bibitem{lande2026occlusion}
-H.~S. Lande, ``The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws,'' Paper~2, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws,'' Paper~2, 2026.
 
 \bibitem{lande2026ladder}
-H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, 2026.
-
-\bibitem{lande2026witness}
-H.~S. Lande, ``Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, 2026.
 
 \bibitem{marletto2017}
 C.~Marletto and V.~Vedral, ``Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity,'' \emph{Physical Review Letters}, vol.~119, no.~24, 240402, 2017.
-
-\bibitem{oppenheim2023}
-J.~Oppenheim, ``A Postquantum Theory of Classical Gravity?,'' \emph{Physical Review X}, vol.~13, no.~4, 041040, 2023.
-
-\bibitem{page1983}
-D.~N. Page and W.~K. Wootters, ``Evolution without evolution: Dynamics described by stationary observables,'' \emph{Physical Review D}, vol.~27, no.~12, pp.~2885--2892, 1983.
 
 \bibitem{penrose1996}
 R.~Penrose, ``On Gravity's Role in Quantum State Reduction,'' \emph{General Relativity and Gravitation}, vol.~28, no.~5, pp.~581--600, 1996.
 
 \bibitem{unruh1976}
 W.~G. Unruh, ``Notes on black-hole evaporation,'' \emph{Physical Review D}, vol.~14, no.~4, pp.~870--892, 1976.
+
+\bibitem{dksw}
+D.~L. Danielson, J. Kudler-Flam, G. Satishchandran and R.~M. Wald,
+``How to Minimize the Decoherence Caused by Black Holes,''
+\href{https://arxiv.org/abs/2501.04773}{arXiv:2501.04773}.
+
+\bibitem{soft}
+D.~L. Danielson and G. Satishchandran,
+``Horizons and Soft Quantum Information,''
+\href{https://arxiv.org/abs/2512.20754}{arXiv:2512.20754}.
+
+\bibitem{taylor}
+S. Taylor and E. Poisson, ``Nonrotating black hole in a post-Newtonian tidal environment,''
+\href{https://arxiv.org/abs/0806.3052}{arXiv:0806.3052}.
+
+\bibitem{takeoka}
+M. Takeoka and M. Sasaki, ``Discrimination of the binary coherent signal: Gaussian-operation limit and simple non-Gaussian near-optimal receivers,''
+\href{https://arxiv.org/abs/0706.1038}{arXiv:0706.1038}.
+
+\bibitem{kanno}
+S. Kanno, J. Soda and J. Tokuda, ``Noise and decoherence induced by gravitons,''
+\href{https://arxiv.org/abs/2007.09838}{arXiv:2007.09838}.
+
+\bibitem{perche}
+T.~R. Perche, B. Ragula and E. Mart\'in-Mart\'inez, ``Harvesting entanglement from the gravitational vacuum,''
+\href{https://arxiv.org/abs/2210.14921}{arXiv:2210.14921}.
 
 \end{thebibliography}
 

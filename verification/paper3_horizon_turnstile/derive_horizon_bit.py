@@ -1,19 +1,9 @@
-"""
-First-principles derivation and numerical evaluation of the horizon-area
-discrepancy Delta S_horizon = Delta A / (4 L_P^2) induced by a mass m in a
-spatial superposition of separation Delta x across three bounding causal horizons:
+"""Historical area proxies and linearized null-plane shear checks.
 
-  1. Linearized O(G) First-Law area shift (Causal Diamond & de Sitter horizon)
-  2. Exact O(G^2) Raychaudhuri Weyl-shear focusing on a Local Rindler Horizon
-     (null plane u = t - z = 0) -- verified symbolically from the 4D metric!
-  3. Exact O(G^2) Raychaudhuri Weyl-shear focusing on a Bounding Causal Diamond
-     of radius R enclosing a uniform-sphere mass m (radius a) in superposition.
-  4. Comparison with Penrose-Diosi self-energy, BMV entanglement, and
-     Danielson-Satishchandran-Wald (DSW) Killing-horizon decoherence.
-
-Zero hand-waving: every tensor coefficient is computed symbolically in SymPy
-directly from the 4D linearized Schwarzschild metric, and every numerical
-integral is converged and checked against analytic asymptotics.
+The plane has a transverse separation, unlike the spherical screen in
+causal_diamond_exact.py.  The final table repeats assumed lever arms and
+approximate source-size scalings.  No decoder or bit count follows from
+these quantities.  See verify_rindler_spectrum.py for the supported source.
 """
 
 import math
@@ -150,19 +140,15 @@ def verify_4d_weyl_null_projection():
     c_xx_axis = sp.simplify(c_xx_axis.subs({x_sym: b, y_sym: 0}))
     int_c_xx = sp.integrate(c_xx_axis, (z_sym, -sp.oo, sp.oo))
     print("Integral_{-oo}^{oo} (d_xx - d_yy)(-1/r) dz at (b,0) =", sp.simplify(int_c_xx))
-    # Therefore sigma_xx = -(Gm/c^2) * int_c_xx = -(Gm/c^2) * (-2/b^2) = +2 Gm / (c^2 b^2)
-    # Wait: check sign & norm!
-    # sigma_AB sigma^AB = sigma_xx^2 + sigma_yy^2 + 2 sigma_xy^2 = 2 * (sigma_xx^2 + sigma_xy^2)
-    # At (b, 0), sigma_xy = 0, sigma_xx = -sigma_yy = (2 G m / c^2) / b^2
-    # So sigma_{AB} sigma^{AB} = 2 * (2 G m / (c^2 b^2))^2 = 8 (G m / c^2)^2 / b^4!
-    print("Exact asymptotic Rindler shear norm: sigma_{AB} sigma^{AB} = 8 (G m / c^2)^2 / b^4")
+    # The trace-free projected component is the full difference of
+    # transverse Hessians.  The two diagonal components have opposite signs.
+    amplitude = sp.simplify(-b**2 * int_c_xx)
+    assert amplitude == 4
+    print("Asymptotic plane shear norm: sigma_AB sigma^AB =", 2 * amplitude**2, "(G m / c^2)^2 / b^4")
 
-    # Now compute the EXACT differential shear integral for a transverse dipole
-    # separation dx along x (b >> dx):
-    # sigma_xx(x,y) = (2 Gm/c^2) * (x^2 - y^2) / (x^2 + y^2)^2
-    # sigma_xy(x,y) = (2 Gm/c^2) * (2 x y) / (x^2 + y^2)^2
-    sig_xx = 2 * (x_sym**2 - y_sym**2) / (x_sym**2 + y_sym**2)**2
-    sig_xy = 2 * (2 * x_sym * y_sym) / (x_sym**2 + y_sym**2)**2
+    # Differentiate this same shear for a transverse shift dx << b.
+    sig_xx = amplitude * (x_sym**2 - y_sym**2) / (x_sym**2 + y_sym**2)**2
+    sig_xy = amplitude * (2 * x_sym * y_sym) / (x_sym**2 + y_sym**2)**2
     dsig_xx = sp.simplify(sp.diff(sig_xx, x_sym))
     dsig_xy = sp.simplify(sp.diff(sig_xy, x_sym))
     # Delta sigma_AB Delta sigma^AB = 2 * (dsig_xx^2 + dsig_xy^2) * (Gm dx / c^2)^2
@@ -179,81 +165,17 @@ def verify_4d_weyl_null_projection():
     int_plane = sp.integrate(norm_dip_polar * b, (b, b_min, sp.oo)) * 2 * sp.pi
     print("Integral_{b >= b_min} |Delta sigma|^2 d^2b =", sp.simplify(int_plane), "* (G m dx / c^2)^2")
 
-    # Also compute the exact integral of sigma^2 over finite-z vs infinite-z along the ray!
-    # Specifically, for a Raychaudhuri ray traversing from z = -L to z = +L (passing mass at z=0),
-    # let's compute the exact z-integral of [int_{-oo}^z C(z') dz']^2!
-    # Notice: for z >> b, sigma(z) -> sigma_inf (constant!), so int_0^{cT} (cT - z) sigma(z)^2 dz
-    # = (1/2) (cT)^2 sigma_inf^2 for cT >> b!
-    # Wait: what about the EXACT Raychaudhuri area shift of a single-pass null plane over [0, cT]?
-    # d(theta)/dz = -sigma^2 => theta(z) = -int_{-oo}^z sigma(z')^2 dz'
-    # => Delta A(cT) = int d^2b int_{-oo}^{cT} theta(z) dz = -int d^2b int_{-oo}^{cT} (cT - z') sigma(z')^2 dz'
-    # For cT >> b_min, the leading growth is:
-    # |Delta A_Rindler(T)| = (1/2) (cT)^2 * int |Delta sigma_inf|^2 d^2b
-    # Wait: let's check BOTH:
-    # (a) Local Rindler horizon passing at distance b_min (e.g. b_min = D or sphere radius a) for duration T,
-    # (b) Exact Causal Diamond of radius R enclosing the superposition!
+    assert sp.simplify(norm_dip_polar * b**6) == 128
+    assert sp.simplify(int_plane * b_min**4) == 64 * sp.pi
     return int_plane
 
 
-def compute_exact_sphere_rindler_integral(dx_over_a_list):
-    """
-    Exact 2D integral of |Delta sigma_inf(b)|^2 over the entire transverse Rindler
-    horizon plane (0 <= b < oo) for a UNIFORM SPHERE of mass m and radius a
-    in spatial superposition of separation dx (NO point-mass UV divergence!).
-
-    For a uniform sphere of radius a, the exact Newtonian potential is:
-      Phi(r) = -Gm/(2a) * (3 - r^2/a^2)   for r <= a
-      Phi(r) = -Gm / r                     for r >= a
-    Let's compute the exact projected shear integral sigma_AB(b) = -(1) int_{-oo}^{oo} 2 TF(d_A d_B Phi) dz!
-    By Gauss's law / 2D lensing potential psi(b) = int_{-oo}^{oo} 2 Phi(b, z) dz:
-      sigma_AB(b) = -TF(d_A d_B psi(b)) = -(d^2 psi / db^2 - (1/b) d psi / db) * (hat{b}_A hat{b}_B - 1/2 delta_AB)
-    Let's derive psi'(b) analytically for a uniform sphere of radius a!
-    By 2D Gauss's law: (1/b) d/db (b psi'(b)) = 2 * int_{-oo}^{oo} nabla_perp^2 Phi dz = 8 pi G Sigma(b),
-    where Sigma(b) is the projected surface mass density of the sphere:
-      Sigma(b) = (3 m / (2 pi a^3)) * sqrt(a^2 - b^2)   for b <= a
-      Sigma(b) = 0                                      for b > a
-    Therefore, the enclosed projected mass within impact parameter b is:
-      M_enc(b) = int_0^b 2 pi b' Sigma(b') db' = m * [1 - (1 - b^2/a^2)^(3/2)]  for b <= a
-      M_enc(b) = m                                                               for b > a
-    Hence (in units where G m / c^2 = 1 and a = 1):
-      psi'(b) = 4 M_enc(b) / b   (check: outside a, psi'(b) = 4/b => psi'' - psi'/b = -8/b^2 -> WAIT check factor of 2!)
-    Let's check carefully:
-      Outside a: Phi = -1/r => int_{-L}^{L} Phi dz = -2 ln(2L/b) = +2 ln(b) + const.
-      So psi_1(b) = int Phi dz = +2 ln(b), and C_proj = 2 TF(d_A d_B Phi) => sigma_AB = -2 TF(d_A d_B psi_1).
-      For radial f(b) = 2 ln(b): f'(b) = 2/b, f''(b) = -2/b^2.
-      Then f'' - f'/b = -4/b^2.
-      And TF(d_A d_B f) = (f'' - f'/b) * (hat{b}_A hat{b}_B - 1/2 delta_AB) / ... WAIT:
-      For f(b) = ln(b), d_x^2 f = (y^2 - x^2)/b^4. At (b,0), d_x^2 f = -1/b^2, d_y^2 f = +1/b^2.
-      So d_x^2 f - d_y^2 f = -2/b^2 = f'' - f'/b!
-      And C_{xx} = (d_x^2 - d_y^2) Phi => sigma_xx = -int C_{xx} dz = -(f'' - f'/b) with f = int Phi dz!
-      Wait: for f(b) = 2 ln(b), -(f'' - f'/b) = -(-4/b^2) = +4/b^2? NO! Wait:
-      Earlier SymPy gave: int_{-oo}^{oo} (d_xx - d_yy)(-1/r) dz at (b,0) = ? Let's check SymPy's printout!
-    """
-    pass
-
-
 def compute_exact_causal_diamond_and_rindler():
-    """Run exact symbolic + numerical integrals and print comparison table."""
-    int_plane_coeff = verify_4d_weyl_null_projection()
+    """Check the symbolic projection and evaluate finite-grid comparisons."""
+    verify_4d_weyl_null_projection()
 
-    # Exact uniform-sphere projected shear (verified against SymPy point-mass limit):
-    # From SymPy: for Phi = -Gm/r, int (d_xx - d_yy) Phi dz = +2 Gm/b^2 (let's use exact formula from f(b)):
-    # Since nabla_perp^2 (int Phi dz) = 4 pi G Sigma(b) (because d_z^2 Phi integrates to 0!),
-    # (1/b) d/db (b f'(b)) = 4 pi G Sigma(b) => f'(b) = (2 G / b) M_enc(b).
-    # Check outside a: M_enc(b) = m => f'(b) = 2 G m / b => f''(b) = -2 G m / b^2.
-    # Therefore (d_x^2 - d_y^2) f at (b, 0) = f''(b) - f'(b)/b = -4 G m / b^2?
-    # WAIT: Let's check directly why f'' - f'/b = -4/b^2 vs SymPy's int_c_xx!
-    # Because for a radial function f(b):
-    #   d_x f = f' * x/b
-    #   d_x^2 f = f'' * x^2/b^2 + f' * y^2/b^3
-    #   d_y^2 f = f'' * y^2/b^2 + f' * x^2/b^3
-    #   d_x^2 f - d_y^2 f = (f'' - f'/b) * (x^2 - y^2)/b^2.
-    # For f = +2 ln(b): f' = 2/b, f'' = -2/b^2 => f'' - f'/b = -4/b^2.
-    # And earlier C_{xx} = (d_x^2 - d_y^2) Phi (NOT 2*(d_x^2 - d_y^2) Phi! Look: 2*TF(d_A d_B Phi) has
-    # xx component = 2 * (d_x^2 - 1/2(d_x^2 + d_y^2)) = d_x^2 - d_y^2!).
-    # So at (b, 0), int C_{xx} dz = -4/b^2 (with G m / c^2 = 1)!
-    # Let's check what SymPy actually printed above and assert consistency!
-
+    # If f is the line integral of the potential, f'(b)=2 M_enc(b)/b
+    # in these units. The projected shear on the axis is -(f'' - f'/b).
     b_s = sp.symbols("b_s", positive=True)
     # Uniform sphere a = 1: M_enc(b) = 1 - (1 - b^2)^(3/2) for b <= 1, else 1
     M_in = 1 - (1 - b_s**2)**sp.Rational(3, 2)
@@ -297,7 +219,7 @@ def compute_exact_causal_diamond_and_rindler():
 
     # Compute exact 2D integral I(dx/a) = int_{R^2} |Delta sigma|^2 d^2b (in units of (G m / c^2)^2 / a^2)
     # where |Delta sigma|^2 = 2 * [(s_xx(x-dx/2,y) - s_xx(x+dx/2,y))^2 + (s_xy(x-dx/2,y) - s_xy(x+dx/2,y))^2]
-    print("\n=== EXACT UNIFORM-SPHERE RINDLER DIFFERENTIAL SHEAR INTEGRAL I(dx/a) ===")
+    print("\n=== FINITE-GRID UNIFORM-SPHERE DIFFERENTIAL SHEAR INTEGRAL I(dx/a) ===")
     print("I(dx/a) := a^2 / (Gm/c^2)^2 * int_{R^2} |Delta sigma_inf|^2 d^2b")
     for dx_a in [0.01, 0.1, 0.5, 1.0, 2.0, 5.0, 20.0, 100.0]:
         # Integrate in polar coords (r, theta) around origin using refined radial grid
@@ -338,14 +260,14 @@ def compute_exact_causal_diamond_and_rindler():
     I_in, _ = integrate.quad(single_sphere_integrand, 0.0, 1.0)
     I_out, _ = integrate.quad(single_sphere_integrand, 1.0, np.inf)
     I_single = I_in + I_out
-    print(f"\nSingle sphere integral: I_in = {I_in:.6f}, I_out = {I_out:.6f} (exact 16*pi = {16*np.pi:.6f})")
-    print(f"2 * I_single (exact dx/a -> oo asymptote) = {2 * I_single:.6f} (exact = {2*I_single/np.pi:.6f} * pi)")
+    # The same transverse integral yields the long-arm coefficient in area_tail.md.
+    assert math.isclose(I_in, 4 * math.pi, rel_tol=1e-9)
+    assert math.isclose(I_out, 32 * math.pi, rel_tol=1e-9)
+    print(f"\nSingle sphere integral: I_in = {I_in:.6f} (4 pi), I_out = {I_out:.6f} (32 pi)")
+    print(f"2 * I_single (large separation) = {2 * I_single:.6f} (72 pi)")
 
-    # -----------------------------------------------------------------------
-    # NOW COMPUTE EXACT EXPERIMENTAL NUMBERS FOR ALL THREE HORIZON MODELS!
-    # -----------------------------------------------------------------------
     print("\n" + "=" * 78)
-    print("EXACT EXPERIMENTAL PREDICTIONS ACROSS BENCHMARK QUANTUM SUPERPOSITIONS")
+    print("HISTORICAL AREA PROXIES ONLY | No decoder or path probabilities")
     print("=" * 78)
 
     benchmarks = [
@@ -366,38 +288,25 @@ def compute_exact_causal_diamond_and_rindler():
         # 1b. Linearized O(G) Cosmological de Sitter Horizon (r_L=0, r_R=dx):
         dS_1_dS = math.pi * m * C_SI * dx**2 / (HBAR_SI * L_DS)
 
-        # 2. Exact O(G^2) Causal-Diamond Single-Crossing Tidal Area Focusing:
-        #    Minimal enclosing causal diamond has R_min = max(dx, a).
-        #    Wait: for grazing Rindler ray over single light-crossing time cT_cross ~ a (no T amplification),
-        #    Delta A_single ~ (1/2) * a^2 * I(dx/a) * (Gm/c^2)^2 / a^2 = (1/2) * I(dx/a) * (Gm/c^2)^2
-        #    => Delta S_single = Delta A / (4 L_P^2) = (I(dx/a) / 8) * (m / m_P)^2!
-        #    (Notice: when dx >> a, I(dx/a) -> 2 * I_single = 114.67, so I/8 = 14.33 * (m/m_P)^2!)
-        #    For Rindler horizon held open for duration T (cT >> a):
-        #    Delta A_Rindler(T) = (1/2) * (cT)^2 * (Gm/c^2)^2 / a^2 * I(dx/a)
-        #    => Delta S_Rindler(T) = (I(dx/a) / 8) * (m / m_P)^2 * (cT / a)^2 !
-        #    WAIT A SECOND! Check DSW / Penrose-Diosi scaling too!
-        #    Penrose-Diosi phase: Phi_PD = E_G * T / hbar
-        #    For uniform sphere of radius a, E_G = (6/5) G m^2 / a (when dx >> a)
-        #    or E_G ~ G m^2 dx^2 / a^3 (when dx << a):
+        # Approximate the plane integral by its large-separation limit.
+        # For overlap retain the old interpolation and leading self-energy term.
         if dx >= 2 * a:
             E_G = (6.0 / 5.0) * G_SI * m**2 / a - G_SI * m**2 / dx
             I_val = 2.0 * I_single
         else:
-            # Uniform-sphere Penrose-Diosi exact small-dx formula: E_G = G m^2 (dx/a)^2 / a * (1/2)
             E_G = 0.5 * G_SI * m**2 * (dx**2) / (a**3)
             # Small dx/a asymptote of I(dx/a):
             I_val = 2.0 * I_single * min(1.0, (dx / a)**2 / 4.0)  # approximate for print
 
         Phi_PD = E_G * T / HBAR_SI
 
-        # Single-crossing minimal causal diamond tidal entropy (cT_cross = a):
+        # Single-crossing plane estimate (cT_cross = a):
         dS_tidal_static = (I_val / 8.0) * (m / M_P)**2
 
-        # Rindler horizon accumulated over duration T (Wait: check whether Raychaudhuri integrates
-        # over cT or over the affine crossing time ~ a! Let's print BOTH carefully!)
+        # Historical plane lever arm, distinct from the radiative exponent N.
         dS_rindler_T = dS_tidal_static * (C_SI * T / a)**2
 
-        # DSW / causal-diamond at fixed horizon distance D = R_lab (dipole regime D >> dx):
+        # Far-plane proxy at fixed distance D = R_lab (dipole regime D >> dx):
         # int_{b >= D} |Delta sigma|^2 d^2b = 64 pi (Gm dx / c^2)^2 / D^4
         # Single-crossing (affine length ~ D): Delta A ~ (1/2) D^2 * 64 pi (Gm dx/c^2)^2 / D^4 = 32 pi (Gm dx/c^2)^2 / D^2
         # => Delta S_diamond(R_lab) = 8 pi * (m / m_P)^2 * (dx / R_lab)^2
@@ -406,11 +315,11 @@ def compute_exact_causal_diamond_and_rindler():
         print(f"{name}:")
         print(f"  m = {m:.2e} kg, a = {a:.1e} m, dx = {dx:.1e} m, T = {T:.1e} s")
         print(f"  (m/m_P)^2                  = {(m/M_P)**2:.3e}")
-        print(f"  O(G)  dS_diamond (R_lab)   = {dS_1_lab:.3e} bits  [G cancels! FALSIFIED for proton]")
-        print(f"  O(G)  dS_dS (L_dS)         = {dS_1_dS:.3e} bits  [G cancels, off-center only]")
-        print(f"  O(G^2) dS_tidal (static)   = {dS_tidal_static:.3e} bits  [minimal horizon R ~ a,cT~a]")
-        print(f"  O(G^2) dS_diamond (R_lab)  = {dS_diamond_R:.3e} bits  [far horizon R = R_lab]")
-        print(f"  O(G^2) dS_Rindler (dur T)  = {dS_rindler_T:.3e} bits  [free null plane over cT]")
+        print(f"  O(G)  dS_diamond (R_lab)   = {dS_1_lab:.3e}  [G cancels, off-center only]")
+        print(f"  O(G)  dS_dS (L_dS)         = {dS_1_dS:.3e}  [G cancels, off-center only]")
+        print(f"  O(G^2) dS_tidal (static)   = {dS_tidal_static:.3e}  [assume cT ~ a]")
+        print(f"  O(G^2) dS_far_plane       = {dS_diamond_R:.3e}  [assume transverse cutoff R_lab]")
+        print(f"  O(G^2) dS_Rindler (dur T)  = {dS_rindler_T:.3e}  [free null plane over cT]")
         print(f"  Penrose-Diosi Phi_PD (T)   = {Phi_PD:.3e} rad   [E_G T / hbar]")
         print()
 

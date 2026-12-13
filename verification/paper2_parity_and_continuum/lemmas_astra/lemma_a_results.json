@@ -4,7 +4,7 @@
   "numpy": "2.4.0",
   "scipy": "1.18.0",
   "sympy": "1.14.0",
-  "script_sha256": "0753f16650bf72eb49be2de6d65d888bfbaa02caae5bb195724fe026a0203aad",
+  "script_sha256": "9c78ca350e1ab7d1cec9599fb6e0221a9a4d64ff9d85cfa69f36e22108953491",
   "sources": {
     "FLNR": "https://arxiv.org/pdf/1410.4815",
     "AS": "https://arxiv.org/pdf/1802.00498",
@@ -29,13 +29,9 @@
       ],
       "uv_attractive": true,
       "ym_dim": 0,
-      "verdict": "UNIQUE MATCH"
+      "verdict": "MATCHES ALL 3"
     },
-    "U1_benchmark": {
-      "f_g": 0.03,
-      "alpha_Y_inv_star": 25.63
-    },
-    "scope": "Module 2 solves two vacuum EH beta functions and tests the canonical gauge dimension. Its U(1) anti-screening coefficient is an external benchmark."
+    "scope": "Module 2 solves two vacuum EH beta functions and tests the canonical gauge dimension. Lemma A computes its conditional gauge probe separately."
   },
   "method": {
     "polynomial": "F(u,beta)=0 coefficientwise through r^K, neglected coefficients zero. At each simultaneous F(u,0)=0 root compute theta=eig(F_beta^-1 F_u). Residuals refer to the displayed projected equations (denominator-cleared for FLNR). The expansion dimension D=4 is an input across these tests.",

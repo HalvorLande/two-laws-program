@@ -5,7 +5,7 @@ Standalone verification runner for the Two Laws & Constructive Idealism Program.
 Default run executes:
   - Paper 2 core verification suite (7 scripts)
   - Paper 2 public ledger capacity unit tests
-  - Paper 3 horizon turnstile verification suite (4 scripts)
+  - Paper 3 horizon turnstile verification suite (16 scripts)
 
 Optional flags:
   --agda            Also type-check all 13 --safe --without-K Agda modules (requires `agda` on PATH)
@@ -34,11 +34,25 @@ CORE_SCRIPTS: list[tuple[str, Path]] = [
     ("Paper 2 | critical_point_audit", ROOT / "verification/paper2_parity_and_continuum/critical_point_audit.py"),
     # Paper 2 companion: Public ledger capacity tests
     ("Paper 2 | ledger_capacity_tests", ROOT / "verification/paper2_public_ledger_capacity/tests/test_ledger_capacity.py"),
-    # Paper 3: Horizon turnstile & one-bit causal diamond derivations
+    # Paper 3: Legacy geometric proxies and independent area and decoder audits
     ("Paper 3 | derive_horizon_bit", ROOT / "verification/paper3_horizon_turnstile/derive_horizon_bit.py"),
     ("Paper 3 | verify_convergence", ROOT / "verification/paper3_horizon_turnstile/verify_convergence.py"),
     ("Paper 3 | verify_snr_cutoff", ROOT / "verification/paper3_horizon_turnstile/verify_snr_cutoff.py"),
     ("Paper 3 | causal_diamond_exact", ROOT / "verification/paper3_horizon_turnstile/causal_diamond_exact.py"),
+    ("Paper 3 | verify_area_tail", ROOT / "verification/paper3_horizon_turnstile/verify_area_tail.py"),
+    ("Paper 3 | verify_decoder", ROOT / "verification/paper3_horizon_turnstile/verify_decoder.py"),
+    # Paper 3: Finite tidal readout, resource bounds and escaped records
+    ("Paper 3 | verify_tidal_channel", ROOT / "verification/paper3_horizon_turnstile/verify_tidal_channel.py"),
+    ("Paper 3 | verify_window_bound", ROOT / "verification/paper3_horizon_turnstile/verify_window_bound.py"),
+    ("Paper 3 | verify_record_recovery", ROOT / "verification/paper3_horizon_turnstile/verify_record_recovery.py"),
+    ("Paper 3 | verify_escaped_radiation", ROOT / "verification/paper3_horizon_turnstile/verify_escaped_radiation.py"),
+    # Paper 3: Collection, horizon spectra and causal recovery windows
+    ("Paper 3 | verify_collector", ROOT / "verification/paper3_horizon_turnstile/verify_collector.py"),
+    ("Paper 3 | verify_rindler_spectrum", ROOT / "verification/paper3_horizon_turnstile/verify_rindler_spectrum.py"),
+    ("Paper 3 | verify_curved_horizon", ROOT / "verification/paper3_horizon_turnstile/verify_curved_horizon.py"),
+    ("Paper 3 | verify_horizon_cut", ROOT / "verification/paper3_horizon_turnstile/verify_horizon_cut.py"),
+    ("Paper 3 | verify_schwarzschild_rate", ROOT / "verification/paper3_horizon_turnstile/verify_schwarzschild_rate.py"),
+    ("Paper 3 | verify_causal_locality", ROOT / "verification/paper3_horizon_turnstile/verify_causal_locality.py"),
 ]
 
 LEMMA_SCRIPTS: list[tuple[str, Path]] = [

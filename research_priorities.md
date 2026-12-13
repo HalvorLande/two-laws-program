@@ -1,4 +1,4 @@
-# Research priorities after Paper 1 v1.2.0
+# Research priorities after v1.2.0
 
 **13 December 2026 · Recommendation for the next four weeks**
 
@@ -9,10 +9,10 @@ This is a research decision and pilot design. No training or preregistration has
 | Direction | Credible one-month result | What would change our assessment? |
 |---|---|---|
 | 1. Paper 4 | A reproducible modular-addition baseline, a precise coding comparison and an out-of-sample forecast pilot | Compression improves predictions over the strongest rival on unseen settings, or fails a prespecified improvement test. |
-| 2. Paper 3 | A common geometry and a decoder audit for the two threshold estimates | Either the coefficient is stable under the justified measurement choices or two admissible choices give different thresholds. |
+| 2. Paper 3 | [Horizon comparison and one-bit causal test complete](verification/paper3_horizon_turnstile/README.md). Keep the engineering question separate. | A concrete receiver, with a loss budget and causal return path, attains a quantified fraction of the ideal recovery. |
 | 3. Wall 1 | A proof or countermodel for one verified, universe-polymorphic public use | Every equivalent verification needs an unrepresented grammatical operation, or a licensed alternative eliminates the proposed debt. |
 
-The ranking weights the chance of resolving a consequential question in one month, the clarity of the negative result and the ease of independent reproduction. Paper 3 offers the sharpest potential physical prediction, with the greatest dependence on an unchosen measurement model. Wall 1 remains the most direct foundational test, with a substantial proof obligation even for one client.
+The ranking weights the chance of resolving a consequential question in one month, the clarity of the negative result and the ease of independent reproduction. Paper 3 now gives model-dependent rates and bounds. A physical detector proposal would be needed to assess experimental feasibility. Wall 1 remains the most direct foundational test, with a substantial proof obligation even for one client.
 
 ## 1. Paper 4
 
@@ -41,9 +41,13 @@ The decision is whether the added feature improves the held-out score by a pract
 
 ## 2. Paper 3
 
-The [horizon calculation](papers/paper_3_the_two_sides_of_the_turnstile.tex#L155) uses $R_{\min}=\max(a,\Delta x)$ for the strain proxy and $R=\Delta x/2+2a$ for a tight-diamond area estimate. The [SNR script](verification/paper3_horizon_turnstile/verify_snr_cutoff.py#L83) inserts 85 into its comparison. It does not infer that number from a decoder. These are different assumptions about what is measured.
+The [fixed-state audit](verification/paper3_horizon_turnstile/decoder.md) meets the comparison criterion. For one calibrated coherent pointer at $R=\Delta x$, the optimal single-quadrature receiver needs 26.79% more mass than the optimal unrestricted measurement at 10% error. With only reflection-invariant effects, the label is inaccessible at every mass. The [area calculation](verification/paper3_horizon_turnstile/area_tail.md) independently rules out 85 as a universal limit. The [two-page summary](output/pdf/paper_3_decoder_audit.pdf) explains the correction to Paper 3.
 
-Fix the geometry, the two branch states $\rho_0,\rho_1$, their priors, the accessible modes and the noise channel first. For each allowed measurement $\{E_y\}$ compute the actual channel $p(y\mid b)=\operatorname{tr}(E_y\rho_b)$. Choose the decision loss or target error explicitly. For equally likely binary labels, one full bit of mutual information requires zero conditional entropy. A squared signal-to-noise ratio of one alone supplies no such implication. Test sensitivity to the admissible measurement class before quoting a unique mass. Two justified choices with different optimal thresholds would expose the missing physical premise.
+The [tidal readout](verification/paper3_horizon_turnstile/tidal_channel.md) now derives the signal and vacuum covariance for a prescribed detector with a recoiling source. The [pulse bounds](verification/paper3_horizon_turnstile/window_bound.md) show the dependence on finite sampling time. With the same 90% readout accuracy the source can be restored perfectly during the hold, or recovery can be limited by a [lost copy](verification/paper3_horizon_turnstile/record_recovery.md). [Radiation from opening and return](verification/paper3_horizon_turnstile/escaped_radiation.md) gives a separate switching-dependent loss. See the [two-page recording brief](output/pdf/paper_3_tidal_recovery.pdf).
+
+The [collector](verification/paper3_horizon_turnstile/collector.md) and [finite-cut calculation](verification/paper3_horizon_turnstile/horizon_cut.md) answer two different access questions. Previously intercepted radiation can restore the source phase. Once the original pulse is missed, even unlimited later control removes only a bounded amount of the exponent for these histories. [Uniform acceleration](verification/paper3_horizon_turnstile/rindler_spectrum.md) and [de Sitter](verification/paper3_horizon_turnstile/curved_horizon.md) have positive late rates. The [Schwarzschild result](verification/paper3_horizon_turnstile/schwarzschild_rate.md) covers a specified external tide at low frequency. See the [two-page comparison](output/pdf/paper_3_horizon_access.pdf).
+
+The [one-bit causal check](verification/paper3_horizon_turnstile/verify_causal_locality.py) matches histories through recombination. Only the lab that receives a useful report later improves from 0.803265 to 0.849107 in recovered Bell overlap. The ideal relay does not establish a material detector or a local collapse criterion. This closes the planned comparison for [Paper 3 v1.2.0](papers/paper_3_the_two_sides_of_the_turnstile.pdf). Prioritize the prospective Paper 4 pilot before extending this model.
 
 ## 3. Wall 1, if resumed
 

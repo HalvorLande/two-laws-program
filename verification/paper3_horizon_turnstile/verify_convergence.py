@@ -1,10 +1,8 @@
-"""
-High-precision convergence verification and exact phase-diagram computation
-for the one-bit horizon sealing boundary Delta S_horizon = Delta A / (4 L_P^2) = 1.
+"""Historical finite-grid estimate of the quadratic relative-shear proxy.
 
-Fixes angular resolution around the sphere grazing cones (theta ~ 0, pi) when
-dx >> a by splitting the mu = cos(theta) integral around the exact grazing angle
-sin(theta_graze) = a / z0, plus adaptive radial clustering around r = z0 +/- a.
+For large dx/a the angular panel beyond 5a can underresolve the logarithmic
+tail. Use verify_area_tail.py to test convergence. The masses below set the
+proxy to one and carry no decoding or sealing interpretation.
 """
 
 import math
@@ -129,9 +127,9 @@ def main():
         ks = compute_converged_K(250.0, 300.0, "symmetric", n_r, n_mu)
         print(f"  n_r={n_r:3d}, n_mu={n_mu:2d}  -->  K_asym = {ka:.6e},  K_sym = {ks:.6e}")
 
-    print("\n=== CONVERGED MINIMAL-ENCLOSING CAUSAL DIAMOND TABLE ===")
-    print("Minimal enclosing diamond: R_min = dx/2 + 2a (sym) or R_min = dx + 2a (asym)")
-    print(f"{'dx/a':>7} {'R_sym/a':>8} | {'K_sym':>12} {'K_sym/(R/a)^2':>14} {'m_seal_sym (kg)':>16} | {'K_asym(R=dx+2a)':>15} {'m_seal_asym (kg)':>16}")
+    print("\n=== FINITE-GRID AREA PROXIES ===")
+    print("Chosen clearance: R = dx/2 + 2a (sym) or R = dx + 2a (asym)")
+    print(f"{'dx/a':>7} {'R_sym/a':>8} | {'K_sym':>12} {'K_sym/(R/a)^2':>14} {'m_unit_sym (kg)':>16} | {'K_asym(R=dx+2a)':>15} {'m_unit_asym (kg)':>16}")
     print("-" * 102)
     for dx_a in [0.1, 0.5, 1.0, 2.0, 5.0, 10.0, 25.0, 50.0, 100.0, 250.0]:
         R_sym = 0.5 * dx_a + 2.0
@@ -142,12 +140,9 @@ def main():
         ma = M_P / math.sqrt(ka)
         print(f"{dx_a:7.1f} {R_sym:8.1f} | {ks:12.4e} {ks/R_sym**2:14.5f} {ms:16.4e} | {ka:15.4e} {ma:16.4e}")
 
-    # Notice something INSANELY CLEAN in K_sym / (R_sym / a)^2 as dx/a -> infinity!!
-    # Check what constant K_sym / (R_sym / a)^2 converges to!
-    print("\n=== EXACT LARGE-(dx/a) ANALYTIC ASYMPTOTIC ===")
+    print("\n=== COMPARISON OF TWO RADIUS PRESCRIPTIONS ===")
     # When dx >> a, the two spheres sit at r = dx/2 >> a. Near each sphere (b ~ a),
     # the radial null cone looks locally like a flat Rindler null plane grazing a sphere of radius a!
-    # Wait: let's check the EXACT ratio between K_sym / (R_sym / a)^2 and our exact Rindler constant 72*pi!
     for dx_a in [50.0, 100.0, 250.0, 500.0]:
         R_sym = 0.5 * dx_a + 2.0
         R_sym2 = dx_a  # R = dx (twice the sphere distance!)

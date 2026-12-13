@@ -1,16 +1,10 @@
-"""
-Verify the exact physical mechanism that eliminates the R -> infinity
-Raychaudhuri lensing divergence and uniquely selects the minimal enclosing
-causal diamond R = R_min = max(a, dx):
+"""Reproduce the original Paper 3 proxy scalings and historical table.
 
-  1. Finite integrated shear-energy flux E_shear as R -> oo (no R^2 blowup).
-  2. Heisenberg diffraction cancellation of BOTH R and a for any passive probe
-     measuring the grazing lensing deflection alpha = 4 G m / (c^2 a).
-  3. Quantum vacuum metric noise floor delta h_vac(R) ~ L_P / R on a causal
-     diamond of radius R: SNR^2(R) = (Delta h(R) / delta h_vac(R))^2 strictly
-     DECREASES with R, attaining its unique global maximum at R = R_min!
-  4. Exact numerical comparison across proton, macromolecule, BMV, Planck-mass,
-     and dust-grain superpositions.
+The diffraction ratio uses equality at the assumed diffraction limit and
+cancels R. The potential proxies decrease on the domain imposed here.
+Neither selects a physical receiver. The quadrupole is illustrative: the
+symmetric spin-2 branch difference starts at l=3. K=85 is a historical
+input only. See verify_area_tail.py and verify_decoder.py for the tests.
 """
 
 import math
@@ -40,7 +34,7 @@ def verify_symbolic_identities():
     print("For passive probe (E_p = m c^2): SNR = ", snr_passive, "* (m / m_P)^2  (R and a CANCEL IDENTICALLY!)")
 
     print("\n=== 2. VACUUM METRIC NOISE SNR ON CAUSAL DIAMOND OF RADIUS R ===")
-    dh_vac = L_p / R                        # irreducible vacuum metric strain noise at scale R
+    dh_vac = L_p / R                        # assumed strain scale for this proxy
     dh_dip = G * m * dx / (c**2 * R**2)     # differential dipole potential at radius R >= max(a, dx)
     dh_quad = G * m * dx**2 / (c**2 * R**3) # differential quadrupole strain at radius R >= max(a, dx)
 
@@ -60,17 +54,17 @@ def verify_symbolic_identities():
 
 
 def print_phase_table():
-    print("\n=== 4. UNIFIED EXPERIMENTAL COMPARISON (EXACT SUPREMUM AT R = R_min = max(a, dx)) ===")
+    print("\n=== 4. HISTORICAL PROXIES ONLY (assume R >= max(a, dx) for the dipole) ===")
     benchmarks = [
         ("Proton interferometer",     1.6726e-27, 8.4e-16, 1.0e-2,  1.0e-2),
         ("Macromolecule (10^4 amu)",  1.66e-23,   2.0e-9,  1.0e-7,  1.0e-2),
         ("BMV micro-diamond (2017)",  1.0e-14,    1.0e-6,  2.5e-4,  2.0),
         ("Heavy nanosphere (1 ng)",   1.0e-12,    5.0e-6,  1.0e-4,  1.0),
-        ("Tight-diamond bound",       2.36e-9,    5.0e-5,  1.0e-3,  1.0),
+        ("Reference mass (2.36 ug)",       2.36e-9,    5.0e-5,  1.0e-3,  1.0),
         ("Planck-mass sphere (m_P)",  M_P,        1.2e-4,  1.0e-3,  1.0),
         ("Dust grain (1 mg)",         1.0e-6,     4.0e-4,  1.0e-2,  1.0),
     ]
-    print(f"{'System':<28} | {'Branch A (PD)':>12} | {'Branch B: sup SNR^2':>19} | {'Branch B: Tight K=85':>20} | {'DSW (Earth D_R)':>15}")
+    print(f"{'System':<28} | {'Branch A (PD)':>12} | {'Dipole proxy SNR^2':>19} | {'Assumed K=85 proxy':>20} | {'DSW (Earth D_R)':>15}")
     print("-" * 106)
     D_earth = C_SI**2 / 9.80665  # Earth's acceleration Rindler horizon ~ 9.16e15 m
     for name, m, a, dx, T in benchmarks:
@@ -80,11 +74,12 @@ def print_phase_table():
             E_G = 0.5 * G_SI * m**2 * dx**2 / a**3
         phi_pd = E_G * T / HBAR_SI
 
-        R_min = max(a, dx)
-        snr2_sup = (m / M_P)**2 * (dx / R_min)**2
-        dS_tight = 85.0 * (m / M_P)**2 * min(1.0, (dx / a)**2)
+        R_proxy = max(a, dx)
+        snr2_sup = (m / M_P)**2 * (dx / R_proxy)**2
+        # Reproduce the old table. This is neither a measured K nor a bit count.
+        legacy_area = 85.0 * (m / M_P)**2 * min(1.0, (dx / a)**2)
         dS_dsw = (m / M_P)**2 * (dx / D_earth)**4 * (C_SI * T / D_earth)
-        print(f"{name:<28} | {phi_pd:12.3e} | {snr2_sup:19.3e} | {dS_tight:20.3e} | {dS_dsw:15.3e}")
+        print(f"{name:<28} | {phi_pd:12.3e} | {snr2_sup:19.3e} | {legacy_area:20.3e} | {dS_dsw:15.3e}")
 
 
 if __name__ == "__main__":

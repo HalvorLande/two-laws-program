@@ -1,10 +1,10 @@
 """
-Exact first-principles derivation of the O(G^2) Raychaudhuri horizon-area
-discrepancy Delta S_horizon = Delta A / (4 L_P^2) on a SPHERICAL CAUSAL DIAMOND
+Historical linearized O(G^2) relative-shear area proxy
+Delta A / (4 L_P^2) on a SPHERICAL CAUSAL DIAMOND
 of radius R enclosing a uniform-sphere mass m (radius a) in spatial superposition
 at z_L = -dx/2 and z_R = +dx/2.
 
-Method (zero approximations, full 4D GR):
+Method (weak field, static sources and finite numerical grids):
 1. Verify symbolically in SymPy the exact linearized Weyl projection
    C_{A mu B nu} k^mu k^nu along an outgoing radial null ray k^mu = (1, hat{r})
    for any axisymmetric static potential Phi(r, theta).
@@ -16,13 +16,8 @@ Method (zero approximations, full 4D GR):
        d/dr (r^2 delta_theta) = - r^2 (Delta sigma_{AB} Delta sigma^{AB})
    and integrate delta_theta(r') from 0 to R to obtain the exact fractional area
    focusing Delta A_diamond = int_{S^2} R^2 dOmega * |int_0^R delta_theta(r') dr'|.
-4. Solve for the exact one-bit sealing boundary Delta S_horizon = Delta A / (4 L_P^2) = 1
-   and compare directly with:
-   - Proton & macromolecule interferometry (known coherent)
-   - Bose-Marletto-Vedral (BMV) tabletop micro-diamond target
-   - Penrose-Diosi gravitational self-energy boundary (Phi_PD = 1)
-   - Cosmological de Sitter O(G) off-center modular shift
-   - Danielson-Satishchandran-Wald (DSW) Killing-horizon soft-graviton bound
+4. Set the proxy to one to report a reference mass. This calculation
+   gives no path readout. See decoder.md for that separate decision problem.
 """
 
 import math
@@ -221,14 +216,14 @@ def compute_exact_causal_diamond_entropy(a, dx, R, mode="asymmetric", nr=600, nt
 def run_all():
     verify_spherical_weyl_projection()
 
-    print("\n=== EXACT SPHERICAL CAUSAL DIAMOND COEFFICIENT K(dx/a, R/a) ===")
-    print("Where Delta S_diamond = Delta A / (4 L_P^2) = K * (m / m_P)^2")
+    print("\n=== FINITE-GRID RELATIVE-SHEAR COEFFICIENT K(dx/a, R/a) ===")
+    print("Area proxy = K * (m / m_P)^2. Unit proxy masses are not decoder thresholds.")
     print("(Independent of G*m/c^2 once normalized by m_P!)")
-    print(f"{'dx/a':>6} {'R/a':>7} | {'K_asym':>12} {'m_seal_asym (ug)':>18} | {'K_sym':>12} {'m_seal_sym (ug)':>18}")
+    print(f"{'dx/a':>6} {'R/a':>7} | {'K_asym':>12} {'m_unit_asym (ug)':>18} | {'K_sym':>12} {'m_unit_sym (ug)':>18}")
     print("-" * 86)
 
     configs = [
-        # Minimal enclosing diamond (R = dx + 2a) vs larger diamonds
+        # Chosen clearance (R = dx + 2a) vs larger diamonds
         (0.5,  3.0),
         (1.0,  3.0),
         (2.0,  4.0),

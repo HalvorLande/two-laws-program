@@ -485,7 +485,7 @@ def spectrum_report(scans):
 def run():
     script = Path(__file__).resolve()
     older = script.parents[1]/"critical_point_results.json"
-    old = json.loads(older.read_text(encoding="utf-8"))["module_2_coupled_frg"]
+    d4 = json.loads(older.read_text(encoding="utf-8"))["module_2_coupled_frg"]["D=4"]
     scans = polynomial_scan()
     # Another valid polynomial root has the opposite sign of the Newton
     # coupling. Preserve it to document the importance of Reuter-branch matching.
@@ -494,13 +494,12 @@ def run():
     return {
         "lab": "A: four-dimensional truncations and local TT spectral positivity",
         "python":platform.python_version(), "numpy":np.__version__, "scipy":scipy.__version__,
-        "sympy":sp.__version__, "script_sha256": hashlib.sha256(script.read_bytes()).hexdigest(),
+        "sympy":sp.__version__, "script_sha256": hashlib.sha256(script.read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
         "sources": SOURCES,
-        "starting_receipt": {"path":"../critical_point_results.json","D4":old["D=4"],
-                             "U1_benchmark":old["D4_U1_benchmark"],
+        "starting_receipt": {"path":"../critical_point_results.json","D4":d4,
                              "scope":"Module 2 solves two vacuum EH beta functions and tests the "
-                                     "canonical gauge dimension. Its U(1) anti-screening coefficient "
-                                     "is an external benchmark."},
+                                     "canonical gauge dimension. Lemma A computes its conditional "
+                                     "gauge probe separately."},
         "method": {
             "polynomial": "F(u,beta)=0 coefficientwise through r^K, neglected coefficients zero. "
                           "At each simultaneous F(u,0)=0 root compute theta=eig(F_beta^-1 F_u). "
@@ -543,7 +542,7 @@ def main():
     args = parser.parse_args()
     receipt = run()
     encoded = json.dumps(receipt, indent=2, allow_nan=False, ensure_ascii=True) + "\n"
-    with NamedTemporaryFile("w", encoding="utf-8", dir=args.output.parent, delete=False) as tmp:
+    with NamedTemporaryFile("w", encoding="utf-8", newline="\n", dir=args.output.parent, delete=False) as tmp:
         tmp.write(encoded)
     try:
         os.replace(tmp.name,args.output)
