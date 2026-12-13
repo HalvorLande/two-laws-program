@@ -562,6 +562,12 @@ H' = I(H,x).
 
 This schema is minimal but already clarifying. It says what an adequate implementation must integrate: an admissible continuation satisfying sufficiency, primeness, and non-dominance in context. It says what counts as better: comparative eligibility under the history-indexed preorder $\preceq_H$. It says how context enters: every condition is indexed to the realized history $H$ being extended. And it says how actuality advances: not by cataloguing possible worlds, but by integrating one locally admissible, sufficient, and prime continuation into the next history. That is enough structure to make the framework assessable without importing a full technical implementation.
 
+\begin{remark}[When coherence forces a choice]
+The Cubical Agda formalization \texttt{SelectionDepth}\footnote{Formal note and proofs in \path{two-laws-program/proofs/agda/SelectionDepth/}.} gives a case in which a coherence check removes every presentation-independent way to choose a continuation. Let $U$ be an unmarked two-point type with swap $s$. Among maps $f:U\to\{0,1\}$, prefer the constant zero map whenever available. It wins uniquely under unary checking. A binary comparison along the univalent swap paths requires $f(sx)=1-f(x)$. The two surviving maps tie, and exchanging the inputs exchanges them. Committing to one therefore breaks the symmetry by marking the unique input sent to zero. The admissible pair alone supplies no such mark.
+
+The formalization also shows how the depth result cited in Section~4.4 \citep{Lande2026CoherenceDepth} bears on cumulative actualization. Suppose restriction to binary trace preserves the exact space of realizations up to equivalence at every history, and the eligibility tests, ranking and integration use that same public information. Then $\mathrm{Runs}_k\simeq\mathrm{Runs}_2$ for $k\geq 2$ at every finite length and fixed endpoints. The key is that every rival lifts as well as every candidate, so non-dominance survives each step. The equivalence preserves the possible histories while leaving open which one is realized.
+\end{remark}
+
 \section{A Toy Branching Model}
 
 A small branching example makes the division of explanatory labor fully explicit. Let $H$ be realized history, and consider four candidate continuations:
