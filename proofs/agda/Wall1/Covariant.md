@@ -6,7 +6,7 @@ There are two obstacles to using this result as an autonomous step from the thre
 
 ## 1. Integrating a parameter
 
-[Paper 0](../../../papers/foundations_reality.tex#L253) excludes counting mere changes of presentation as differences in being. Its [selective law](../../../papers/foundations_reality.tex#L453) leaves the choice among unbeaten continuations open. To test a precise implementation, take a history $H$ with states, named operations and a public readout. A change $a:H\simeq J$ preserves the readout and intertwines the operations. Integration adjoins a named endomap $g$ and retains the old data. The witness is recoverable up to its action. No claim about retaining the original syntax or its proof term is needed.
+[Paper 0](../../../papers/foundations_reality.tex#L251) excludes counting mere changes of presentation as differences in being. Its [selective law](../../../papers/foundations_reality.tex#L416) leaves the choice among unbeaten continuations open. To test a precise implementation, take a history $H$ with states, named operations and a public readout. A change $a:H\simeq J$ preserves the readout and intertwines the operations. Integration adjoins a named endomap $g$ and retains the old data. The witness is recoverable up to its action. No claim about retaining the original syntax or its proof term is needed.
 
 [CovariantSeal](CovariantSeal.agda) proves the following equivalences pointwise.
 
@@ -48,7 +48,7 @@ There are two classes under precisely these recodings. Counting eight ontologica
 
 ### Why commutation sometimes is mandatory
 
-A global operation on the **old unmarked family** must transport to itself around an internal old loop. In that problem the square has $k=g$. [Paper 1 on binary trace](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L147) explicitly tests this requirement. For a family of **extensions carrying a chosen parameter** the square instead relates two parameter values. This is the distinction between a section and the total family of choices. The second construction by itself gives no section of the first.
+A global operation on the **old unmarked family** must transport to itself around an internal old loop. In that problem the square has $k=g$. [Paper 1 on binary trace](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L136) explicitly tests this requirement. For a family of **extensions carrying a chosen parameter** the square instead relates two parameter values. This is the distinction between a section and the total family of choices. The second construction by itself gives no section of the first.
 
 `CovariantFour.Rigid` restricts the offers before selecting again. The visible flip wins. Every word remains invariant under the hidden flip, so no such word exposes the pair. Growth in the visible coordinate survives. The [frontier criterion](RetainFrontier.agda) still applies, and its exposure premise fails. The stronger restriction is additional to equivariance of the eligible set. Whether it is required depends on the declared domain of the new operation.
 

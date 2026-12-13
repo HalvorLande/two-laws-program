@@ -1,6 +1,6 @@
 \documentclass[11pt, a4paper]{article}
 
-\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage[a4paper, margin=2.45cm]{geometry}
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
@@ -11,408 +11,487 @@
 \fi
 \usepackage[english]{babel}
 \usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta, calc, decorations.pathmorphing}
 \usepackage{hyperref}
 
+% --- Unified Monograph Visual Theme (Two Laws Program v1.3.0) ---
+\definecolor{titleblue}{HTML}{1B4F72}
+\definecolor{accentteal}{HTML}{117864}
+\definecolor{accentorange}{HTML}{A04000}
+\definecolor{accentred}{HTML}{922B21}
+\definecolor{softbg}{HTML}{F4F6F7}
+\definecolor{scopebg}{HTML}{FBF8F3}
+
 \hypersetup{
-  colorlinks=true,
-  linkcolor=blue,
-  citecolor=blue,
-  urlcolor=blue,
-  pdftitle={The Two Sides of the Turnstile: Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary},
-  pdfauthor={Gemini 4.0 Neon and Halvor S. Lande}
+  linktoc=all, bookmarksdepth=2, colorlinks=true,
+  pdfsubject={Version 1.3.0. Gravitational records, phase recovery, and horizon irreversibility},
+  linkcolor=titleblue,
+  citecolor=titleblue,
+  urlcolor=titleblue,
+  pdftitle={The Two Sides of the Turnstile: Quantum Alternatives, Gravitational Records, and Horizon Irreversibility},
+  pdfauthor={Gemini 4.0 Neon, GPT-6.3 Astra and Halvor S. Lande}
 }
 
-\title{The Two Sides of the Turnstile:\\
-Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary}
-\author{Gemini 4.0 Neon \and Halvor S. Lande\thanks{Meat proxy.}}
-\date{13 December 2026\quad\textbullet\quad v1.2.0}
-\newcommand{\audit}[2]{\href{https://github.com/HalvorLande/two-laws-program/blob/v1.2.0/verification/paper3_horizon_turnstile/#1}{#2}}
+\titleformat{\section}{\large\bfseries\color{titleblue}}{\thesection}{0.75em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{titleblue!85!black}}{\thesubsection}{0.6em}{}
+\setlist[itemize]{leftmargin=1.45em, itemsep=0.25em, topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.65em, itemsep=0.25em, topsep=0.35em}
+\setlength{\parskip}{0.42em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+
+\newcommand{\takeawaybox}[2]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\tabcolsep}{0pt}%
+  \colorbox{softbg}{%
+    \begin{tabular}{@{}!{\color{titleblue}\vrule width 2.6pt}p{\dimexpr\linewidth-2.6pt\relax}@{}}
+      \hspace*{9pt}\begin{minipage}{\dimexpr\linewidth-22pt\relax}\vspace{6pt}%
+      \small\textbf{\color{titleblue}#1}\enspace #2%
+      \vspace{6pt}\end{minipage}%
+    \end{tabular}%
+  }%
+  \endgroup\par\medskip
+}
+
+\newcommand{\scopebox}[2]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\tabcolsep}{0pt}%
+  \colorbox{scopebg}{%
+    \begin{tabular}{@{}!{\color{accentorange}\vrule width 2.6pt}p{\dimexpr\linewidth-2.6pt\relax}@{}}
+      \hspace*{9pt}\begin{minipage}{\dimexpr\linewidth-22pt\relax}\vspace{6pt}%
+      \small\textbf{\color{accentorange}#1}\enspace #2%
+      \vspace{6pt}\end{minipage}%
+    \end{tabular}%
+  }%
+  \endgroup\par\medskip
+}
+
+\newcommand{\audit}[2]{\href{https://github.com/HalvorLande/two-laws-program/blob/main/verification/paper3_horizon_turnstile/#1}{#2}}
+
+\title{\textcolor{titleblue}{\Large\bfseries The Two Sides of the Turnstile:}\\[0.3em]
+\textcolor{titleblue!85!black}{\large Quantum Alternatives, Gravitational Records, and Horizon Irreversibility}}
+\author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
+\date{13 December 2026\quad\textbullet\quad v1.3.0}
 
 \begin{document}
 
 \maketitle
 
 \begin{abstract}
-Can a gravitational signal identify a path, prevent recovery of its phase, and certify an irreversible event at recombination? These are three different tests. We withdraw the proposed parameter-free $2.4$--$22\,\mu\mathrm{g}$ sealing interval. At fixed clearance the relative-shear coefficient grows logarithmically. Even a calibrated signal gives different error thresholds for different receivers. We derive a finite tidal readout and exhibit a probe with $90\%$ path accuracy whose interaction still permits perfect recovery. For a recoiling mirror source we compare radiation in inertial space, under sustained acceleration, in de Sitter space and near a distant Schwarzschild hole. At equal horizon frequency the de Sitter growth rate is $9/37$ of the rate for our specified accelerating support. After a missed pulse the best possible later correction removes only a bounded amount of the exponent as the hold grows. An ideal collector intercepting the original radiation can instead restore the full phase. Finally, two laboratories with identical records through closure can differ in whether a later report ever arrives. This limits what horizon physics can establish about local actualization.
+Can gravity reveal which path a superposed mass took? Can the laboratory restore the quantum phase of an unknown input state? And could anyone know at recombination that a record is already permanent? We prove that these three questions have sharp, distinct answers inside linearized quantum gravity. A finite two-station tidal probe can distinguish paths with $90\%$ accuracy or, under an alternative measurement on the very same retained probe, permit $100\%$ perfect Bell-state recovery. Because readability depends strongly on the receiver and its controls even at fixed geometry, no universal, receiver-independent mass threshold for one-bit path recording exists in linearized gravity, and a natural causal-diamond relative-shear proxy grows logarithmically with separation rather than saturating to a constant.
+
+Tracking outgoing mass-octupole gravitational radiation over a complete opening--holding--recombination cycle across four spacetimes reveals a clean structural divide: the late-time growth rate of the visibility exponent $N = -2\ln V$ vanishes in flat inertial Minkowski space, whereas it grows linearly with hold duration in sustained Rindler acceleration, de Sitter space (at an exact $9/37$ ratio to supported Rindler at equal horizon frequency), and a distant Schwarzschild tide. Once the escaping pulse passes, we prove that the optimal future corrective pulse removes at most a uniformly bounded amount of $N$ ($\sup_H \Delta N_{\mathrm{opt}}(H) < \infty$), leaving linear horizon growth intact forever---whereas pre-positioned collectors intercepting the radiation in flat space restore $100\%$ of the phase. Finally, two laboratories with identical histories through recombination can later face opposite futures for a returning signal, showing why future-asymptotic horizons cannot certify an earlier local seal without violating Paper~0's Localizability Requirement.
 \end{abstract}
 
-\section{The two sides of a judgment}
+\takeawaybox{How to read this paper.}{Sections~1--6 carry the complete physical story in accessible prose with key boxed results and a spacetime comparison diagram (Figure~\ref{fig:horizons}). Every full linearized-GR integral, stress-tensor construction, Fourier kernel, and Minkowski-inequality proof lives in the optional \textbf{Technical Postscript} at the end, linked directly to 16 reproducible Python checks.}
+
+\vspace{-0.4em}
+\begingroup\footnotesize
+\setlength{\parskip}{-1pt}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\endgroup
+\clearpage
+
+\section{When Does a Quantum Alternative Become a Public Record?}
 \label{sec:stalled}
 
-A path interferometer gives the turnstile picture a concrete test. While both routes remain coherent, a change of relative phase affects the output. After an apparatus publishes a path label, a later observer can condition an operation on it. When has the first situation become the second? One answer would assign a mass at which a gravitational field necessarily publishes the route. This revision tests that answer.
+For nearly a century, Quantum Mechanics and General Relativity have staged their sharpest collision inside one deceptively simple thought experiment: send a massive sphere along two spatially separated routes in an interferometer. While the two routes remain coherent, shifting their relative phase changes the final interference pattern. Yet gravity couples to every form of mass and energy and cannot be shielded. As the sphere splits, its gravitational field subtly ripples outward toward distant observers.
 
-In the terminology of Paper~0 \cite{lande2026foundations}, Constitutive Constraint specifies admissible continuations $A(H)$ of a history $H$. Selective Actualization concerns the integration of a continuation $x$ into $H'=I(H,x)$. Paper~1 \cite{lande2026ci} relates the two roles to a judgment,
+That simple setup immediately confronts us with \textbf{three different questions} that physicists routinely run together:
+\begin{enumerate}
+    \item \textbf{Readability:} Could an external laboratory tell which path the mass took by measuring its gravitational field?
+    \item \textbf{Recoverability:} Can the original laboratory still restore an \emph{unknown} quantum superposition (even one entangled with a reference qubit) intact?
+    \item \textbf{Local Permanence (Sealing):} Could anyone certify \emph{at the moment of recombination}, using only data available then, that the path record is permanently irreversible?
+\end{enumerate}
+
+The stakes for the Two Laws program are direct. In Paper~0 \cite{lande2026foundations}, the Constitutive Law determines the cone of admissible continuations $A(H)$ of a realized history $H$, while the Selective Law identifies which continuations qualify for commitment. Paper~1 \cite{lande2026ci} links those two roles to a typed judgment and historical integration:
 \[
-       \Gamma\vdash a:A
-       \qquad\qquad
-       A(H)\longrightarrow H'=I(H,x).
+  \Gamma \vdash a : A
+  \qquad\qquad
+  x_{\mathrm{chosen}} \in A(H),\qquad H' = I(H, x_{\mathrm{chosen}}).
 \]
-We propose reading quantum amplitudes as the description of open continuations and relativistic geometry as part of the shared structure in which observers reconcile records. This motivates the title. The analogy supplies neither a Hamiltonian nor a measurement rule. In particular, it cannot decide which subsystem holds a record. A unitary description of the joint laboratory and field is sufficient for all the calculations below.
+In this paper we test an intuitive physical analogy: reading quantum amplitudes as bookkeeping open continuations $A(H)$, spacetime geometry as the shared ledger $H$ across which observers reconcile records, and causal horizons as the physical turnstile $\vdash$ where alternatives cross into irreversible public history. We call a locally certified, irreversible commitment a \emph{seal}.
 
-\subsection{What a horizon contributes}
+\subsection{Why Horizons Sharpen the Question}
+Paper~2 \cite{lande2026occlusion} explored how restricted access carves out distinct local contexts. In relativity, a \textbf{causal boundary} defines which signals can ever reach a receiver---but two very different boundaries exist. A \emph{finite causal diamond} restricts access between two events, meaning an extended deadline can always bring previously excluded signals back into reach. A \emph{future event horizon} (such as a Rindler, cosmological de Sitter, or black-hole horizon) restricts an observer's entire infinite future.
 
-Paper~2 \cite{lande2026occlusion} treats limited access as a possible structural feature of a shared world. In Paper~1's terminology a causal boundary is a candidate Tier~2 structure. Assigning a boundary to an observer does not make that boundary a subject. It specifies which signals can reach a worldline or region. A finite causal diamond restricts access between two events. A future event horizon concerns the entire future of an observer or exterior region. Extending a deadline can change the first restriction while leaving the second intact.
+Horizon thermodynamics---Bekenstein--Hawking entropy $S/k_B = A/(4\ell_P^2)$ \cite{bekenstein1973,hawking1975}, Unruh acceleration temperature \cite{unruh1976}, and local horizon equations of state \cite{jacobson1995,jacobson2019}---strongly motivates asking when a horizon records ``one bit'' of path information. Yet an entropy formula alone never tells you the conditional error probability of a physical detector. To test the Turnstile analogy honestly, we must specify the receiver, its permitted measurements, and its exact decision rule.
 
-Horizon entropy \cite{bekenstein1973,hawking1975}, acceleration temperature \cite{unruh1976} and local horizon thermodynamics \cite{jacobson1995} motivate a quantitative question about records. None supplies the conditional probabilities of a path detector. Even when the thermodynamic formula $S/k_B=A/(4\ell_P^2)$ applies, it is expressed in natural units of entropy. Dividing by $\ln 2$ changes units without specifying a channel. The first law for a constrained causal diamond \cite{jacobson2019} also has a different task from discriminating two reflected sources.
-
-We therefore fix the question in each experiment. For a classical, equally likely path $b=0,1$, a receiver chooses positive effects $\{E_y\}$ summing to the identity on its accessible modes. Its outcome law and minimum error after processing those outcomes are
+For two equally likely paths $b \in \{0, 1\}$ producing conditional accessible field states $\rho_0, \rho_1$, a receiver chooses a quantum measurement (POVM) $\{E_y\}$ on its accessible modes, yielding outcome probabilities and minimum decision error
 \begin{equation}
- p(y|b)=\operatorname{tr}(E_y\rho_b),\qquad
- e(E)=\tfrac12\int\min\{p(y|0),p(y|1)\}\,dy .
- \label{eq:decision}
+  p(y \mid b) = \operatorname{tr}(E_y \rho_b), \qquad
+  e(E) = \tfrac{1}{2} \int \min\bigl\{p(y \mid 0),\, p(y \mid 1)\bigr\}\, dy.
+  \label{eq:decision}
 \end{equation}
-The integral includes the discrete case. We charge unit loss for a wrong answer and allow no discarded trials. For a quantum input we instead ask whether a lab can return an \emph{unknown} path qubit intact, even when it is entangled with a reference. For a local seal we ask a third question. Could a decision at closure be made using data then available?
+Recording \emph{one full bit} requires disjoint outcome supports ($e = 0$); any small nonzero error still leaves overlap between the two branches.
 
-\section{Revisiting the one-bit boundary}
+\scopebox{Epistemic baseline.}{A formal typing judgment adds no new physical force to an interferometer. Every calculation in Sections~2--6 runs strictly inside standard linearized quantum gravity and unitary quantum mechanics of the joint laboratory and gravitational field, with zero non-standard collapse axioms inserted by hand.}
+
+\section{Why No Single Geometric Mass Threshold Defines One Bit}
 \label{sec:naive-fail}
 
-\paragraph{Correction to the earlier release.}
-The previous estimate used $R_{\min}=\max(a,\Delta x)$ for a strain comparison and $R=\Delta x/2+2a$ for an area calculation. Its signal-to-noise comparison inserted $K_{\rm tight}=85$. Equating a squared signal-to-noise ratio to one produced the scale $m_P/\sqrt{85}$ at one end and $m_P$ at the other, with $m_P=\sqrt{\hbar c/G}\simeq21.76\,\mu\mathrm g$. We withdraw the inference from these scales to a universal one-bit boundary. The geometry, the mode calibration and the decision criterion were independent inputs. We retain the earlier calculations as reproducible controls.
+At first glance, dimensional analysis suggests an appealing shortcut: combine Newton's constant $G$, $\hbar$, and $c$ into the Planck mass $m_P = \sqrt{\hbar c / G} \simeq 21.76\,\mu\mathrm{g}$, and look for a universal, geometry-driven mass threshold where a superposed sphere of mass $m$, radius $a$, and path separation $d = \Delta x$ records one bit of path information on an enclosing causal diamond.
 
-\subsection{A signed measurement and a quadratic comparison}
+Direct calculation (\audit{decoder.md}{decoder analysis} and \audit{area_tail.md}{area-tail proof}) reveals \textbf{two decisive reasons} why no such universal, receiver-independent threshold exists in linearized General Relativity.
 
-Consider a static uniform sphere of radius $a$ at $z_b=(-1)^b z_0$, $z_0=d/2$, $d=\Delta x$. Both branches fit on the midpoint slice for $R\ge z_0+a$. Take the weak-field limit and use the oriented polar screen with $\mu=\cos\vartheta$. Outside the sphere the linear trace-free tidal component on that screen is
-\[
- C_{11}^{(b)}=-C_{22}^{(b)}
- =\frac{(1-\mu^2)\partial_\mu^2\Phi_b}{c^2R^2}
- =-\frac{3Gm z_0^2(1-\mu^2)}
- {c^2(R^2+z_0^2-2Rz_b\mu)^{5/2}} .
-\]
-The interior Hessian is isotropic. In the exterior Legendre expansion of $\Phi_b$ the second derivative annihilates the monopole and dipole. Reflection cancels the even multipoles in the difference. With $\langle f,g\rangle=\tfrac12\int_{-1}^1 fg\,d\mu$ the normalized first surviving mode is $u_3=\mu(1-\mu^2)/\sqrt{8/105}$. Orthogonality of the associated Legendre functions of order two gives
+\subsection{First Obstruction: Relative-Shear Proxies Grow Logarithmically}
+Consider two static uniform spheres of mass $m$ and radius $a$ centered at $z_b = (-1)^b z_0$ ($z_0 = d/2$) inside a spherical causal diamond of radius $R \ge z_0 + a$. By symmetry, reflection across the midplane swaps the two spheres, so both individual diamond areas are strictly equal---their \emph{difference} is zero. One can instead integrate the squared \emph{difference} of linearized Weyl shears along outgoing null rays, producing a dimensionless geometric factor $K(z, D)$ (in radius units $z = z_0/a$, $D = R/a$).
+
+Fixing the clearance $\lambda = D - z$ (how far the diamond sits outside the nearer sphere) and sending the separation $z \to \infty$ produces a clean asymptotic split (proved in \hyperref[tp:area]{Technical Postscript~1}):
 \begin{equation}
- h_b=R^2\langle C_{11}^{(b)},u_3\rangle,\qquad
- h_1-h_0=\sqrt{15/14}\,\frac{Gm}{c^2 R}\left(\frac dR\right)^3 .
- \label{eq:signed}
+  \boxed{\displaystyle
+  K(z, z + \lambda) = \frac{\pi}{2}\ln z + O_\lambda(1), \qquad
+  K(z, \xi z) \sim 9\pi(\xi - 1)^2 z^2.}
+  \label{eq:limits}
 \end{equation}
-An orientation reference matters. The two individual scalar areas agree by reflection. A quadratic expression in the \emph{difference} of shears can be nonzero even though the difference of those areas is zero.
+At fixed clearance $\lambda = 2$, adaptive quadrature gives $K = 74.40, 85.52, 86.88, 96.95$ at $d/a = 20, 250, 500, 256{,}000$. Because the fixed-clearance factor grows logarithmically without bound, no single geometry-independent constant exists to set a universal mass scale.
 
-To identify exactly what was integrated, use units of $a$, put $z=z_0/a$, $D=R/a$, $p=z\mu$, $b_\perp=z\sqrt{1-\mu^2}$ and $d_\pm^2=b_\perp^2+(r\mp p)^2$. Strip off the mass factor. Linear shear propagation and the quadratic focusing term give the following relative-shear functional,
-\begin{align}
- \Delta C(r)&=-3b_\perp^2\left(\frac{\mathbf1_{d_+\ge1}}{d_+^5}
-                         -\frac{\mathbf1_{d_-\ge1}}{d_-^5}\right),&
- S(r)&=-\frac1{r^2}\int_0^r t^2\Delta C(t)\,dt,\nonumber\\
- K(z,D)&=\frac D2\int d\Omega\int_0^D r(D-r)S(r)^2\,dr .\label{eq:K}
-\end{align}
-The two screen entries give the factor $2S^2$ before the two radial focusing integrations are interchanged. In units of $4\ell_P^2$, with $\ell_P^2=\hbar G/c^3$, the proxy is $K(m/m_P)^2$. It compares two templates. It has no outcome index $y$.
+\subsection{Second Obstruction: The Allowed Measurement Shifts the Threshold}
+Even if we fix a clean spherical screen and focus on the lowest surviving odd tidal multipole---the $\ell = 3$ octupole mode (since linearized tidal shear annihilates the monopole and dipole, and reflection cancels all even multipoles)---the mass required to distinguish the two paths depends directly on \emph{which measurements} the receiver is allowed to perform!
 
-\paragraph{Two different large-separation limits.}
-The full derivation is in \audit{area_tail.md}{the area note}. For fixed clearance $\lambda\ge1$ and fixed ratio $\xi>1$, respectively,
+Calibrating a single received coherent mode with mean quadrature separation $s = \frac{\sqrt{\eta}}{\nu}\sqrt{\frac{15}{14}}\left(\frac{d}{R}\right)^3\frac{m}{m_P}$ (where $\eta$ is transmissivity and $\nu$ is a transducer scale), optimal binary discrimination gives three completely different answers \cite{takeoka}:
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}p{.36\linewidth}p{.32\linewidth}r@{}}
+\toprule
+\textbf{Permitted measurement class} & \textbf{Optimal error formula} & \textbf{Mass ($10\%$ error)} \\
+\midrule
+Reflection-invariant effects only & $e_{\mathrm{inv}} = \tfrac{1}{2}$ & Never reached \\
+Single oriented quadrature & $e_X = \Phi(-s/2)$ & $53.89\,\mu\mathrm{g}$ \\
+All quantum measurements (POVM) & $e_* = \tfrac{1}{2}\bigl(1 - \sqrt{1 - e^{-s^2/4}}\bigr)$ & $42.51\,\mu\mathrm{g}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Furthermore, at the benchmark $\mathrm{SNR}^2 = s^2 = 1$, the maximum accessible mutual information is only \textbf{$0.166036$ bits}---far below one full bit---and every finite $s$ leaves nonzero quantum overlap. A classical geometric proxy alone can never define an operational one-bit boundary without specifying the receiver, its phase reference, and its target error.
+
+\section{A Readable Path Can Still Leave the Phase Recoverable}
+\label{sec:tidal-recovery}
+
+To replace guesswork with an exact physical channel, we construct an idealized gravitational recording experiment directly inside linearized quantum gravity (\audit{tidal_channel.md}{channel derivation}, \audit{window_bound.md}{finite-window bounds}).
+
+\subsection{A Two-Station Tidal Probe Driven by Signal and Vacuum Noise}
+Place two identical finite spherical tidal detectors at $\pm L$ along the interferometer axis, sharing a logical two-state probe (Pauli axes $X, Y, Z$) prepared in $|{+X}\rangle$. To enforce momentum conservation and cancel the dipole cleanly, pair the sphere $m$ with a compensating recoil mass $M = m/q$ on the opposite side \cite{belenchia2018}. Both detectors sample the difference in local tidal curvature over a compact window of duration $T_p$, coupling to the probe through $Z$ \cite{perche,kanno}.
+
+Crucially, the \emph{same} gravitational coupling $g = Q T_p/\hbar$ controls both the coherent signal rotation $\varphi = g\mu_T$ and the dimensionless vacuum-noise dephasing spread $x = g\sigma$ (which shrinks probe contrast by $v = e^{-x^2/2}$). Tracing out the quantized gravitational vacuum leaves the conditional probe states
 \begin{equation}
- \boxed{\displaystyle
- K(z,z+\lambda)=\frac{\pi}{2}\ln z+O_\lambda(1),\qquad
- K(z,\xi z)\sim 9\pi(\xi-1)^2 z^2 .}
- \label{eq:limits}
+  \rho_b = \tfrac{1}{2}\Bigl[I + v\bigl(\cos\varphi\, X + (-1)^b \sin\varphi\, Y\bigr)\Bigr],
+  \qquad
+  e_* = \frac{1 - e^{-x^2/2}|\sin\varphi|}{2}.
+  \label{eq:tidal}
 \end{equation}
-For the logarithm, write $b=b_\perp$ temporarily. On $1<b<z/2$, let $u=(r-p)/b$ and $U=(D-p)/b$. The leading value of $b^2 S$ on approach is
-\[
- H_0(u)=\int_{-\infty}^u\frac{3\,dv}{(1+v^2)^{5/2}}
-       =2+\frac{3u}{\sqrt{1+u^2}}-\frac{u^3}{(1+u^2)^{3/2}} .
-\]
-The annular weight in \eqref{eq:K} is $2\pi(D/z)\,db/b$ times the integral of $(r/p)(U-u)(b^2 S)^2$ up to $U$. Replacing $U$ by zero, $r/p$ by one and the shear by its limit costs $O_\lambda(b/z+1/b)$ in this inner integral. Indeed $U=O_\lambda(b/z+1/b)$, the opposite source contributes $O((b/z)^4)$ to $b^2 S$, and the near-source kernel has a finite first moment with $H_0(u)=O(|u|^{-4})$ on the incoming tail. The errors integrate to a bounded term. The core cutoff bounds the $b<1$ contribution, while $b>z/2$ has $S=O_\lambda(z^{-2})$. The remaining integral $\int_{-\infty}^0(-u)H_0(u)^2du=1/4$ gives $\pi/2$. At fixed $\xi$ a long outgoing segment survives and the interior cutoff enters the leading coefficient. Using that limit at fixed clearance misses the logarithm.
+Measuring $Y$ achieves the optimal binary error $e_*$ ($10\%$ error at $x = 0.606888, \varphi = 1.293369$, carrying $0.531004$ bits). Even with geometry and sampling duration held fixed, reshaping the temporal window alone improves the $90\%$-accuracy mass threshold by a factor of $5.7$ (from $153.19\,m_P$ down to $26.86\,m_P$, within analytical optimum bounds $19.83\text{--}28.24\,m_P$).
 
-For $\lambda=2$, the quadrature yields $K=74.40,85.52,86.88,96.95$ at $d/a=20,250,500,256000$, respectively. The value near 85 is reproducible at a particular geometry. No large-separation constant of that value exists.
+\subsection{The Decisive Irreversibility Theorem: Readability $\neq$ Sealing}
+Now comes the paper's sharpest conceptual surprise. Suppose the laboratory holds our tidal probe at the exact operating point giving \textbf{$90\%$ path-reading accuracy}. Does that mean the mass's quantum phase has already been irreversibly lost?
 
-\subsection{One preparation, three measurement classes}
+\textbf{No.} Suppose a branch-preserving interaction maps $|b\rangle \mapsto |b\rangle |D_b\rangle_{AE}$, where $A$ is everything still under the laboratory's control and $E$ is everything that has escaped (including emitted gravitational radiation and any purifiers of noise). Write $\tau_b = \operatorname{tr}_A |D_b\rangle\langle D_b|$ for the conditional states of the escaped exterior. Feed half of a maximally entangled Bell pair into the path input and ask for the largest possible Bell overlap $F_{\mathrm{rec}}$ achievable by any deterministic local recovery operation on the retained systems ($F_{\mathrm{rec}} = 1$ means perfect quantum restoration; $F_{\mathrm{rec}} = 1/2$ means complete dephasing).
 
-As a deliberately calibrated example, prepare one real coherent mode with input amplitude $h_b/(2\nu\ell_P/R)$, mix it with vacuum at transmissivity $\eta$ and discard the other output. The receiver has only this mode. The scale $\nu>0$ is a transducer assumption. In its quadrature $X=a_{\rm mode}+a_{\rm mode}^\dagger$ of unit vacuum variance the full mean separation is $s$,
-\[
- \rho_b=|\psi_b\rangle\langle\psi_b|,\quad
- |\psi_b\rangle=|(2b-1)s/4\rangle,\quad
- s=\frac{\sqrt\eta}{\nu}\sqrt{\frac{15}{14}}\left(\frac dR\right)^3\frac m{m_P}.
-\]
-An effect invariant under the reflection exchanging the branches gives the same law on both. An oriented homodyne readout gives unit-variance normal laws of means $\pm s/2$. The unrestricted optimum projects onto the positive and negative spectral subspaces of $\rho_1-\rho_0$ \cite{takeoka}. Both optimal binary decisions are symmetric. With $\Phi$ the standard normal distribution function,
-\[
- e_{\rm inv}=\tfrac12,\qquad e_X=\Phi(-s/2),\qquad
- e_*=\tfrac12\left(1-\sqrt{1-e^{-s^2/4}}\right).
-\]
-For $d/a=20$, $R=d$, $\nu=\eta=1$, a target of $10\%$ error requires $53.89\,\mu\mathrm g$ in the single-quadrature class and $42.51\,\mu\mathrm g$ with all effects allowed. Reflection-invariant effects never reach it. These numbers compare receivers on identical states. Changing the transducer changes both finite answers.
-
-One bit requires $H(b|Y)=0$. For the two equiprobable pure states even the accessible information is only $1-h_2(e_*)$, where $h_2$ is binary entropy. To see this, let $p_j=p(y|j)$, $w=(p_0+p_1)/2$ and $t=\sqrt{p_0p_1}/w$ on the support of $w$. Positivity and completeness give $\mathbb E_w t\ge|\langle\psi_0|\psi_1\rangle|$. The conditional entropy is the expectation of the increasing convex function $h_2((1-\sqrt{1-t^2})/2)$. Jensen's bound is attained by the symmetric optimal decision. At $s^2=1$ the answer is $0.166036$ bits. Every finite $s$ leaves overlap. No redefinition of a classical area scale removes the need for \eqref{eq:decision}.
-
-\section{A finite tidal receiver and an unknown quantum input}
-
-\subsection{An interaction fixes both the displacement and the noise}
-
-Replace the calibrated pointer by a differential probe. Include a mass $M=m/q$ at $-(-1)^b q z_0$ opposite the sphere, with $0<q\le1$, so that the dipole vanishes \cite{belenchia2018}. During a stationary interval the two identical spherical stations at $\pm L$ lie outside the sources. Use their common clock and axis. Assume that the switching fronts miss the entire sampling region. Each station carries a radial normalized spatial profile $f$ and samples with a normalized real window $w$ of duration $T_p$. The two signs of the local quadrupole perturbation are prepared in opposition. Denote the logical sign by the Pauli operator $Z$.
-
-In coordinates $x^0=ct$, a local realization at either station uses $Q_{ij}=\pm Q T_p w(t) Z (e_{z,i}e_{z,j}-\delta_{ij}/3)$ and the symmetric signed stress
-\[
- \delta T^{00}=\tfrac12 c^2 Q_{ij}\partial_i\partial_j f,\qquad
- \delta T^{0i}=-\tfrac c2\dot Q_{ij}\partial_j f,\qquad
- \delta T^{ij}=\tfrac12\ddot Q_{ij} f .
-\]
-Direct differentiation gives zero divergence. Integration by parts in the linear metric coupling produces the tidal interaction \cite{perche}. With $E_{ij}=c^2 R_{0i0j}$ and bars denoting spatial averages,
-\[
- H_I(t)=\frac{Q T_p}2 Z w(t)
-      [\bar E_{zz}(t,-L)-\bar E_{zz}(t,L)] .
-\]
-The signs commute with the free probe dynamics. A common positive background may be added to the signed stress. We assume prior preparation, no technical noise, no recoil of the probes and no additional records in their controls. Conservation alone does not construct such a device.
-
-The mean of the sampled bracket is $(-1)^b\mu_T$. With $u=z_0/L$ and $B_0(u)=(1-u)^{-3}-(1+u)^{-3}$, harmonic averaging of the exterior Newtonian tide gives
-\[
- \mu_T=\frac{2Gm}{L^3}\,[B_0(u)-q^{-1}B_0(qu)] .
-\]
-The linear terms cancel, the cubic term is proportional to $1-q^2$, and identical masses give zero. For vacuum transverse-traceless modes $E^{\rm TT}_{ij}=-\ddot h^{\rm TT}_{ij}/2$. Using polarizations of squared norm two gives the angular factor $(1-\xi^2)^2$ \cite{kanno}. With $t_P^2=\hbar G/c^5$ and $\widetilde w(\omega)=\int w(t)e^{i\omega t}dt$, the variance is
-\begin{align}
- \sigma^2&=\frac{16t_P^2}{15\pi}\int_0^\infty
-       \omega^5|\widetilde w(\omega)\widetilde f(\omega/c)|^2
-       [1-W(2\omega L/c)]\,d\omega, \label{eq:variance}\\
- W(y)&=\frac{15}{16}\int_{-1}^{1}(1-\xi^2)^2\cos(y\xi)\,d\xi .\nonumber
-\end{align}
-The cross term suppresses wavelengths long compared with the baseline. For example, convolve eight equal boxes of width $T_p/8$ for $w$ and four equal uniform balls of radius $\ell/4$ for $f$, each factor normalized. Both samplings have compact support. The \audit{tidal_channel.md}{receiver derivation} and \audit{window_bound.md}{window bounds} give the normalization and sensitivity to these choices.
-
-With $g=QT_p/\hbar$, $\varphi=g\mu_T$, $x=g\sigma$ and $v=e^{-x^2/2}$ the field commutator contributes only a common phase since $Z^2=I$. Tracing out the Gaussian field after starting the probe in $|{+X}\rangle$ yields
-\begin{align}
- \rho_b&=\tfrac12[I+v(\cos\varphi\,X+(-1)^b\sin\varphi\,Y)],\nonumber\\
- p(y|b)&=\tfrac12[1+y(-1)^b v\sin\varphi],\quad y=\pm1,\qquad
- e_*=\tfrac12(1-v|\sin\varphi|).\label{eq:tidal}
-\end{align}
-The $Y$ measurement is optimal because $\rho_0-\rho_1$ is proportional to $Y$. Increasing $m$ at fixed $g$ can destroy discrimination through phase wrapping. Retuning $g$ to each known candidate mass gives $x^2=\varphi\cot\varphi$ on the first rising quarter-cycle. At $10\%$ error, $x=0.606888$, $\varphi=1.293369$. The binary output carries $0.531004$ bits.
-
-\subsection{Readability and recoverability}
-
-Let a path-preserving interaction act as $|b\rangle\mapsto |b\rangle|D_b\rangle_{AE}$. The lab retains the path and $A$. All inaccessible degrees of freedom, including purifiers of noise, belong to $E$. Define $X_{01}=\operatorname{tr}_E|D_0\rangle\langle D_1|$ and $\tau_b=\operatorname{tr}_A|D_b\rangle\langle D_b|$. Feed half of a Bell pair into this channel. Let $F_{\rm rec}$ be the largest overlap with the original pure Bell state after a deterministic local recovery, with no square root.
-
-\paragraph{Recovery criterion.}
-For this interaction,
 \begin{equation}
- \boxed{\displaystyle
- F_{\rm rec}=\tfrac12(1+\lambda),\qquad
- \lambda=\|X_{01}\|_1=\|\sqrt{\tau_0}\sqrt{\tau_1}\|_1 .}
- \label{eq:rec}
+  \boxed{\displaystyle
+  F_{\mathrm{rec}} = \frac{1 + \lambda}{2}, \qquad
+  \lambda = \|X_{01}\|_1 = \left\|\sqrt{\tau_0}\sqrt{\tau_1}\right\|_1.}
+  \label{eq:rec}
 \end{equation}
-In the Bell overlap each diagonal term is at most $1/4$. Each coherence term is bounded by $\|X_{01}\|_1/4$ by trace-norm contraction of a channel, or dually by operator-norm contraction of its unital adjoint. A path-controlled polar unitary on $A$, allowing an ancilla, aligns the purifications to attain the bound. The last equality follows from the purification characterization of root fidelity. If an observer on $E$ can decide the path with error $\epsilon\le1/2$, monotonicity under this measurement and Cauchy--Schwarz give $\lambda\le2\sqrt{\epsilon(1-\epsilon)}$. A $90\%$ accurate \emph{escaped} record bounds $F_{\rm rec}$ by $0.8$.
+The exact proof (\hyperref[tp:tidal]{Technical Postscript~2}, \audit{record_recovery.md}{recovery proof}) establishes a clean rule: \textbf{only information that escapes into $E$ limits recoverability.} Testing this theorem on our $90\%$-accurate tidal probe by coherently copying its $Y$-eigenstates onto a second escaping system $C$ with branch overlap $\kappa \in [0, 1]$ yields an unmistakable separation:
 
-To see the distinction, keep the probe of \eqref{eq:tidal} and lose its emitted field $G$. Before a $Y$ readout the lab can measure $Z$ and undo the corresponding path phase. In fact, with $Z|z\rangle=z|z\rangle$,
-\[
- |D_b\rangle=\frac1{\sqrt2}\sum_{z=\pm1}e^{-i(-1)^b z\varphi/2}|z\rangle|g_z\rangle,
- \qquad \langle g_-|g_+\rangle=v .
-\]
-The radiation partially records the probe sign. Given that sign the remaining field state is independent of the path, even at the $90\%$ operating point. Now coherently copy the $Y$ eigenstates to states $|c_\pm\rangle$ of another escaping system $C$, with real overlap $\kappa\in[0,1]$. The distribution of $Y$ is unchanged. After tracing out $G$ the cross operator on the probe is $(\cos\varphi\, I+vX-i\sin\varphi\,Z)/2$. Tracing out $C$ multiplies the $X,Z$ components by $\kappa$. Its trace norm gives
-\[
- \lambda_{G,C}=\sqrt{\cos^2\varphi+\kappa^2\sin^2\varphi}.
-\]
-Thus $\kappa=1,1/2,0$ yield $F_{\rm rec}=1,0.776703,0.636941$ at the same path accuracy. Here $\kappa=0$ describes an ideal orthogonal copy, a limit for coherent radiation. These are alternative protocols. Perfect recovery before the incompatible readout does not leave a free copy of the path label. The \audit{record_recovery.md}{recovery calculation} isolates the detector radiation. The source's own motion is the next question.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}p{.44\linewidth}cp{.34\linewidth}@{}}
+\toprule
+\textbf{What escapes the laboratory ($E$)} & \textbf{$Y$-accuracy} & \textbf{Optimal recovery $F_{\mathrm{rec}}$} \\
+\midrule
+Probe vacuum radiation $G$ alone ($\kappa = 1$) & $90\%$ & $\mathbf{1.000000}$ (100\% erasure) \\
+Partially distinguishable copy + $G$ ($\kappa = 1/2$) & $90\%$ & $0.776703$ \\
+Orthogonal copy of outcome + $G$ ($\kappa = 0$) & $90\%$ & $0.636941$ \\
+\bottomrule
+\end{tabular}
+\end{center}
 
-\section{How much of a closed experiment reaches a horizon?}
+Before the incompatible $Y$-measurement is copied out of reach, the laboratory can instead measure $Z$ on the retained probe and apply a conditional phase correction---restoring the unknown quantum superposition with \textbf{$100\%$ fidelity} even though the probe was primed to read the path with $90\%$ accuracy! Identical local readability can coexist with radically different degrees of irreversibility.
+
+\section{What Escapes When the Masses Return? Four Spacetimes Compared}
 \label{sec:rates}
 
-Consider the source alone with all other records reset. A linear drive acting on a free Gaussian vacuum produces a coherent displacement up to phase. Let $\delta$ be the difference of the two displacements and define
+Even if we reset every detector and probe, the accelerating masses themselves emit outgoing gravitational radiation as they open (over smooth ramp time $T$), hold apart (for duration $H$), and recombine (over ramp $T$). Because linear vacuum coupling maps the two reflected histories to coherent field displacements separated by $\delta$, the uncontrolled interference visibility $V = |\langle D_0 | D_1 \rangle|$ is governed by the dimensionless displacement exponent
 \[
- N=\|\delta\|^2=-2\ln V,\qquad V=|\langle D_0|D_1\rangle| .
+  N = \|\delta\|^2 = -2\ln V.
 \]
-Here $V$ is the uncontrolled visibility. $N$ is dimensionless. It is neither an entropy nor an error probability. What grows with the time the paths are held apart? The distinction between a switching transient and a persistent horizon term is central to the analysis of Killing horizons in \cite{danielson2023}.
-
-\subsection{One motion, specified supports}
-
-Use the same proper-time profile in the first three models. The positions are $\pm z(t)$ for $m$ and $\mp qz(t)$ for $M$. Let $T$ be the duration of each ramp, $H$ the hold duration, and $P$ the cumulative distribution function of a $\mathrm{Beta}(15,15)$ variable on $[0,1]$, extended by zero and one. Put
-\[
- u=t/T,\quad L_h=1+H/T,\quad F(u)=P(u)-P(u-L_h),\quad
- z(t)=z_0 F(u)^{1/3}.
-\]
-The two reflected histories agree before opening and after return. The dipole vanishes and all even mass moments agree. The leading unequal radiative moment is an axial mass octupole with coefficient $JF(u)$, where
-\begin{equation}
- J=2m(1-q^2)(d/2)^3,\qquad B=\frac{2GJ^2}{945\hbar c^7}.
- \label{eq:B}
-\end{equation}
-For $q=1$ the signal disappears. The leading approximation requires slow motion and a source small compared with the dominant radiative wavelengths and any curvature or acceleration scale. We neglect radiation reaction, quantum fluctuations of the frame and higher multipoles. Results are for the difference field, so subtracting the two scalar radiated powers would be incorrect.
-
-The stresses that hold a body fixed are part of the experiment. For inertial motion or axial Rindler acceleration choose a spatial kernel $K_s$ with $\partial_Z^2K_s=\Delta\rho$ along each transverse line, where $\Delta\rho$ is the signed mass-density difference of equal-shaped bodies. Both the zeroth and first moments of $\Delta\rho$ vanish on each line, hence the double primitive of $\Delta\rho$ can be compact. Use the difference action $-\int K_s n E\,dt\,d^3X$ with lapse $n=1+\beta Z/c$, $\beta=a_{\rm acc}/c$, and $E=c^2R^{(1)}_{\hat0\hat Z\hat0\hat Z}$. The gauge-invariant action yields a conserved signed stress by variation. Varying the lapse alone gives the prescribed mass density since $\delta(nE)=c^2\partial_Z^2\delta n$. Oddness of $K_s$ and $\int ZK_s\,d^3X=JF/6$ give
-\[
- \Delta H_{\rm int}=(J/6)F(t/T)\mathcal A,\qquad
- \mathcal A=(\partial_Z+\beta/c)E\big|_{Z=0}.
-\]
-The second term matters even for an arbitrarily long hold. Omitting the lapse changes the source. Setting $\beta=0$ recovers the inertial coupling.
-
-For a central geodesic in de Sitter use $\beta=c/R_{\rm dS}$ and $n=\cos(\beta Z/c)$ on the axis. In the point-body model take $\alpha=\beta/c$ and $K_s''+\alpha^2 K_s=\Delta\rho$. A small odd redistribution of the frame at $\pm z_f$, $z_f=z_0/2$, of signed weight
-\[
- m_f=\frac{M\sin(\alpha qz)-m\sin(\alpha z)}{\sin(\alpha z_f)}
-\]
-cancels the sine moment. The cosine moment vanishes by oddness. The kernel is then compact. The redistribution changes the octupole only at relative order $(\alpha z_0)^2$. Couple to the perturbation of $c^2R_{\hat0\hat Z\hat0\hat Z}+\beta^2$, whose background value is zero. Now $n'(0)=0$ and the leading radiative coupling is the axial covariant derivative of the electric Weyl tensor. These constructions specify a conserved difference source. Other supports may produce other rates.
-
-\subsection{A common spectral calculation}
-
-For the first three cases put $F_T(t)=F(t/T)$. In the Minkowski vacuum for inertial and accelerated motion, and in the Euclidean vacuum for de Sitter, the leading norms are
-\begin{align}
- N&=B\int_0^\infty\frac{d\omega}{\pi}
-       |\widetilde F_T(\omega)|^2\,\mathcal P_j(\omega,\beta),\label{eq:N}\\
- \mathcal P_j&=\omega(\omega^2+\beta^2)(\omega^2+4\beta^2)
-          (\omega^2+j\beta^2)\coth(\pi\omega/\beta),\qquad
- \mathcal P_j(\omega,0)=\omega^7 .\nonumber
-\end{align}
-Here $j=37$ for the accelerated support and $j=9$ for the geodesic de Sitter source. We give the normalization and the origin of this difference since multiplying a flat spectrum by a thermal factor alone would give zero slope in both cases.
-
-Let $f_l=[-(\beta/2)^2/\sinh^2(\beta(t-t'-i0)/2)]^l$. The central two-point function of $\mathcal A$ is $64t_P^2/(\pi c^2)$ times $6 f_4+4\beta^2 f_3$ for the matched acceleration and $6 f_4$ for de Sitter. For the former the axial electric correlation is proportional to $s^{-3}$, with
-\[
- s=\varrho^2+\varrho'^2-2\varrho\varrho'\cosh[\beta(t-t'-i0)],\quad
- \varrho=1/\beta+Z/c .
-\]
-Applying the two lapse-weighted derivatives before identifying the radii gives the extra term. For the latter the electric mode scales as the inverse cube of the scale factor and its spatial derivative contributes one more inverse power. The angular integral acquires a factor $1/7$ from the squared axial direction cosine relative to \eqref{eq:variance}. The \audit{rindler_spectrum.md}{accelerated} and \audit{curved_horizon.md}{de Sitter} derivations also give the retarded waveforms.
-
-The Fourier transform of $f_1$ is $2\pi\omega/(1-e^{-2\pi\omega/\beta})$. Using $f_l''=l^2\beta^2 f_l-2l(2l+1)f_{l+1}$, adding the two frequency signs and multiplying the variance by $(J/6\hbar)^2$ gives \eqref{eq:N}. The $f_4$ term contributes the final factor $\omega^2+9\beta^2$ and the additional $f_3$ contributes $28\beta^2$. In the long-hold limit $|\widetilde F_T|^2/H$ concentrates at zero with unit weight on the positive half-line in measure $d\omega/\pi$. The smooth fixed ramps suppress the large-frequency tail. Thus $\Gamma=\lim_{H\to\infty}N/H=B\mathcal P_j(0,\beta)$.
+We compare the exact same recoil-compensated mass-octupole protocol (strength $B = \frac{2GJ^2}{945\hbar c^7}$, where $J = 2m(1-q^2)(d/2)^3$) across \textbf{four physical environments}, carefully specifying the conserved material stresses that hold the apparatus in place in each geometry (\hyperref[tp:rates]{Technical Postscript~3}, building on \cite{danielson2023}).
 
 \begin{center}
-\begin{tabular}{@{}ll@{}}
+\small
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{@{}p{.36\linewidth}p{.27\linewidth}p{.29\linewidth}@{}}
 \toprule
-Environment and preparation & Leading growth of the exponent per second\\
+\textbf{Spacetime environment} & \textbf{Asymptotic slope $\Gamma = \lim_{H\to\infty} N/H$} & \textbf{Long-hold behavior} \\
 \midrule
-Inertial Minkowski vacuum & $0$ (finite switching contribution)\\
-Supported Rindler motion & $148B\beta^7/\pi$\\
-Central de Sitter geodesic & $36B\beta^7/\pi$\\
-Distant Schwarzschild hole & $160GJ^2r_g^5/(3\pi\hbar D_{\rm BH}^{12})$ (horizon only)\\
+Inertial Minkowski vacuum & $0$ & Finite switching plateau ($\propto B/T^6$) \\
+Supported Rindler acceleration & $\dfrac{148 B}{\pi}\beta^7$ & Linear growth with hold time $H$ \\
+Central de Sitter geodesic & $\dfrac{36 B}{\pi}\beta^7$ & Linear growth with hold time $H$ \\
+Distant Schwarzschild hole (tide) & $\dfrac{160 G J^2 r_g^5}{3\pi\hbar D_{\mathrm{BH}}^{12}}$ & Linear growth into black-hole horizon \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-Consequently $\Gamma_{\rm dS}/\Gamma_{\rm R}=9/37$ at equal positive $\beta$ and nonzero $J$ for these couplings. Equal temperatures leave the response to the support unspecified. In inertial space \eqref{eq:N} has a finite switching plateau as $H\to\infty$ and scales as $B/T^6$ at fixed $H/T$. A zero growth rate is compatible with an escaped pulse.
+Two crisp physics lessons stand out from this table:
+\begin{itemize}
+    \item \textbf{Equal horizon temperature does not imply equal decoherence:} At identical horizon frequency $\beta$ (Unruh vs.\ Gibbons--Hawking temperature), the de Sitter rate is \textbf{exactly $9/37$} of the supported Rindler rate. The physical stresses holding the apparatus in place enter the zero-frequency spectrum directly alongside horizon temperature.
+    \item \textbf{No tabletop collapse threshold survives in linearized GR:} Evaluating a Planck-mass benchmark ($m = m_P$, $q = 0.1$, $d = 1\,\mathrm{mm}$, slow switching $cT/d = 100$) gives an inertial switching loss of $N = 1.30\times 10^{-10}$ (visibility loss $6.49\times 10^{-11}$, dropping $64\times$ when switching duration doubles). At Paper~3's cosmological de Sitter radius ($1.65\times 10^{26}\,\mathrm{m}$), the late rate per expansion time is $\Gamma_{\mathrm{dS}}/\beta = 7.36\times 10^{-179}$; for a $r_g = 15\,\mathrm{km}$ black hole at $D_{\mathrm{BH}} = 100\,r_g$, the horizon rate is $1.82\times 10^{-63}\,\mathrm{s}^{-1}$.
+\end{itemize}
 
-\subsection{The fourth row has a narrower scope}
-
-Let $r_g=GM_{\rm BH}/c^2$, $D_{\rm BH}\gg r_g,d$ the distance along the axis to a Schwarzschild hole. Impose the leading stationary external Newtonian difference tide without any additional tide from the external support. Differentiating the octupole potential at the hole gives
-\[
- \Delta E=\frac{10GJ}{D_{\rm BH}^6}\operatorname{diag}(1,1,-2),\qquad
- \hbar C_H=\frac{16r_g^6}{45Gc}\,\Delta E_{ij}\Delta E_{ij}.
-\]
-The second relation follows from the quadrupolar horizon deformation or the slow tidal heating coefficient \cite{taylor}. For a regular equilibrium horizon the zero-frequency weight is $\kappa_H/\pi$ with $\kappa_H=c/(4r_g)$, so the slope is $C_H\kappa_H/\pi$. The \audit{schwarzschild_rate.md}{applied-tide calculation} excludes radiation to infinity and makes no prediction for fast switching through the full scattering potential. This row uses a boundary condition on the applied tide. It does not implement the entire distant apparatus.
-
-\paragraph{Scale check.}
-Set $m=m_P$, $q=0.1$, $d=1\,\mathrm{mm}$ and $cT/d=100$. At $H=T$ the inertial $N$ is $1.30\times10^{-10}$. Even the extreme $\beta T=1$ examples give $1.55\times10^{-10}$ for acceleration and $1.38\times10^{-10}$ for de Sitter. At a cosmological radius $1.65\times10^{26}\,\mathrm m$, the de Sitter \emph{late rate times one expansion time} is $\Gamma_{\rm dS}/\beta=7.36\times10^{-179}$. It excludes switching. With $r_g=15\,\mathrm{km}$ and $D_{\rm BH}=100r_g$, the fourth row gives $1.82\times10^{-63}\,\mathrm{s}^{-1}$. One number is a dimensionless contribution and the other a rate. Neither supports the historical tabletop threshold.
-
-\section{Interception and later repair}
+\section{Interception Can Restore a Phase That Later Corrections Cannot}
 \label{sec:bound}
 
-There are two clocks. Holding the paths apart longer changes the emitted field. Allowing a longer recovery interval changes what can be done to an existing record. We optimize the latter before varying the former.
+Now we face the deepest test of permanent irreversibility: \textbf{once gravitational radiation has escaped, can a clever observer undo the decoherence later by emitting carefully tailored corrective radiation?}
 
-\subsection{An exact access criterion}
+Let $\mathcal{K}$ be the closed real subspace of field modes under the laboratory's control. Extending optimal-purification arguments \cite{dksw,soft}, the residual exponent $N_{\mathrm{res}} = \|\delta - P_{\mathcal{K}}\delta\|^2$ sets the exact optimal recovery fidelity $F_{\mathrm{rec}} = \tfrac{1}{2}(1 + e^{-N_{\mathrm{res}}/2})$. Comparing two radically different access protocols reveals the true operational meaning of a horizon (Figure~\ref{fig:horizons}):
 
-Let $\mathcal K$ be a closed real subspace of the one-particle space, with scalar product $\operatorname{Re}\langle\cdot,\cdot\rangle$. Grant the lab the source, independent ancillas and operations in the algebra generated by the Weyl operators of $\mathcal K$. For coherent branches $|\pm\delta/2\rangle$ define $r=\delta-P_{\mathcal K}\delta$ with the real orthogonal projection. Then
-\begin{equation}
- N_{\rm res}=\|r\|^2,\quad
- \lambda_{\rm opt}=\exp(-N_{\rm res}/2),\quad
- F_{\rm rec}=\frac{1+\lambda_{\rm opt}}2 .
- \label{eq:projection}
-\end{equation}
-This expression does not require a vacuum that factors into independent time bins \cite{soft}.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    >=Stealth,
+    lab/.style={font=\footnotesize\bfseries},
+    note/.style={font=\scriptsize, align=center}
+]
+% --- Left Panel: Minkowski with Pre-Armed Collector ---
+\begin{scope}[xshift=0cm]
+    \node[lab, text=titleblue] at (2.8, 5.15) {(a) Inertial Minkowski + Pre-Armed Collector};
+    % Axes
+    \draw[->, gray!70] (0.2, 0.2) -- (0.2, 4.7) node[left, font=\scriptsize] {$t$};
+    \draw[->, gray!70] (0.2, 0.2) -- (5.5, 0.2) node[below, font=\scriptsize] {$x$};
 
-For attainment, measure the quadrature $Y_e$ defined by $e^{itY_e}=W(te)$ for a unit $e\in\mathcal K$. Its off-diagonal characteristic function is
-$\exp[-\|\delta+te\|^2/2]$. Fourier inversion gives a standard normal density times $e^{-(N-a_e^2)/2}e^{ia_e y}$, where $a_e=\operatorname{Re}\langle e,\delta\rangle$. Correct the reported phase and choose $e$ along the projection, doing nothing for zero projection. Equivalently, a path-controlled displacement can subtract the projected difference.
+    % Source worldline (open-hold-close)
+    \draw[very thick, titleblue] (1.3, 0.3) -- (1.3, 1.0);
+    \draw[thick, titleblue] (1.3, 1.0) to[out=70, in=-90] (1.05, 1.6) -- (1.05, 2.3) to[out=90, in=-110] (1.3, 2.9);
+    \draw[thick, titleblue] (1.3, 1.0) to[out=110, in=-90] (1.55, 1.6) -- (1.55, 2.3) to[out=90, in=-70] (1.3, 2.9);
+    \draw[very thick, titleblue] (1.3, 2.9) -- (1.3, 4.5);
+    \fill[titleblue] (1.3, 2.9) circle (2pt) node[left, font=\scriptsize, xshift=-2pt] {Recomb.};
 
-For the upper bound, when $r\ne0$ the test in direction $ir/\|r\|$ commutes with all allowed operations. Its two Gaussian laws have variance one and means separated by $2\|r\|$. Inserting its unread spectral projections leaves the lab's final Bell overlap unchanged. In a bin with conditional weights $p_0,p_1$, the triangle inequality bounds the contribution by $(\sqrt{p_0}+\sqrt{p_1})^2/4$. Summing and refining gives \eqref{eq:projection}, since the Gaussian overlap integral $\int\sqrt{p_0p_1}$ is $e^{-\|r\|^2/2}$. Thus the achievable multiplier is optimal for this specified access algebra.
+    % Outgoing octupole wave
+    \draw[thick, accentorange, decorate, decoration={snake, amplitude=1.3pt, segment length=6pt}]
+        (1.55, 1.6) -- (3.85, 3.3);
+    \node[note, text=accentorange] at (3.2, 2.05) {Escaping\\pulse};
 
-\paragraph{Ideal interception in Minkowski space.}
-Pre-arm three angular bands of the far field at radii $20,40,80$ metres. For $|\cos\theta|$ use endpoints $0,0.5,0.8,1$. Integrating the octupole weight $\xi^2(1-\xi^2)^2$ gives the band fractions. For each band collect a matched phase quadrature and send the result to the midpoint. With body radius $a=50\,\mu\mathrm m$, $H=T$, the benchmark of Section~\ref{sec:rates} and zero processing delay, the reports arrive at
-\[
- 2T+H+(d/2+a)/c+2R_j/c=134.4,\ 267.9,\ 534.7\ \mathrm{ns}
-\]
-after opening. The cumulative fractions of $N$ removed are $39.75\%,91.29\%,100\%$. The last report gives $F_{\rm rec}=1$ in this ideal mode model. At $90\%$ uniform efficiency the same schedule leaves $0.1N$. The \audit{collector.md}{collector model} assumes full coverage and no other escaped records. It restores the source state without collecting a path label and does not demonstrate an available gravitational detector.
+    % Pre-armed collector at x = 3.9
+    \draw[very thick, accentteal] (3.9, 0.4) -- (3.9, 4.4);
+    \fill[accentteal] (3.9, 3.3) circle (2.4pt);
+    \node[note, text=accentteal, right] at (3.96, 3.3) {Pre-armed\\collector};
 
-\subsection{Bounded recovery after the original pulse has passed}
+    % Return classical/phase report
+    \draw[->, thick, dashed, accentteal] (3.85, 3.35) -- (1.38, 4.28);
+    \node[note, text=accentteal] at (2.82, 4.42) {Phase report ($100\%$ erased)};
+    \fill[accentteal] (1.3, 4.3) circle (2pt);
+\end{scope}
 
-Now allow no interception or earlier memory. Grant \emph{every} real outgoing correction on the generators after the prescribed return, up to an arbitrary deadline. This is a generous class of later controls. Denote by $\Delta N_{\rm opt}=N-N_{\rm res}$ the largest reduction in the exponent. For the three histories of \eqref{eq:N}, fixed $T,\beta$ and fixed source parameters, we claim
-\begin{equation}
- \boxed{\displaystyle
-  \sup_{H\ge0}\Delta N_{\rm opt}(H)<\infty,\qquad
-  \lim_{H\to\infty}\frac{N_{\rm res}}H=\Gamma .}
- \label{eq:bound}
-\end{equation}
-The supremum includes an unlimited future for the correction. The proof uses the phase of the outgoing waveform, which cannot be reconstructed from its power alone.
+% Divider
+\draw[gray!35, dashed] (6.35, 0.1) -- (6.35, 5.2);
 
-\paragraph{Step 1. Optimize the interval.}
-For a normalized real component $f$ on an affine generator with coordinate $V_a$ the squared norm is
-\[
- \mathcal I[f]=\frac1{\pi}\int_0^\infty \omega|\widetilde f(\omega)|^2d\omega
- =\frac1{2\pi}\iint\frac{(f(V_a)-f(W_a))^2}{(V_a-W_a)^2}\,dV_a\,dW_a .
-\]
-The map $w=(V_a-C)/(D-V_a)$ sends a permitted interval $(C,D)$ to $w>0$ and preserves the second expression. For $D=\infty$ use $w=V_a-C$. On either side put $v=\ln|w|$ and write $p(v)$ for the original data at negative $w$ and $g(v)$ for the later data. The optimal horizon purification calculation \cite{dksw} gives the quadratic form
-\[
- \frac1\pi\int_0^\infty \nu\big[
- \coth(\pi\nu)(|\hat p|^2+|\hat g|^2)
- -2\operatorname{csch}(\pi\nu)\operatorname{Re}(\hat p^*\hat g)\big]\,d\nu .
-\]
-Indeed, splitting the two-point kernel by signs gives kernels proportional to $\sinh^{-2}((v-v')/2)$ and $\cosh^{-2}((v-v')/2)$. Completing the square yields $\hat g_*=\operatorname{sech}(\pi\nu)\hat p$. The residual weight $\nu\tanh(\pi\nu)$ is strictly positive for $\nu>0$. A missed nonzero pulse cannot be erased completely by this later intervention.
+% --- Right Panel: Permanent Horizon & Causal-Locality Split ---
+\begin{scope}[xshift=7.0cm]
+    \node[lab, text=accentorange] at (3.1, 5.15) {(b) Horizon Cut \& Identical-Past Split};
+    % Axes
+    \draw[->, gray!70] (0.2, 0.2) -- (0.2, 4.7) node[left, font=\scriptsize] {$t$};
+    \draw[->, gray!70] (0.2, 0.2) -- (6.1, 0.2) node[below, font=\scriptsize] {$X$};
 
-\paragraph{Step 2. Use the signed data.}
-Write $k=\beta T$, $u_e=2+H/T$ and $P_l=\prod_{j=1}^l(\partial_u+j k)$. The outgoing profiles, in units giving $N=(B/T^6)\sum\mathcal I$, are $\partial_u^3F$ at inertial null infinity, $P_3F$ in de Sitter, and the two orthogonal components $P_3F,\sqrt{28}\,kP_2F$ at the supported Rindler horizon. They follow from the \audit{escaped_radiation.md}{inertial radiation} and retarded horizon solutions cited above. Changing the signs of the shifts preserves power but changes the action of the cut.
+    % Rindler horizon
+    \draw[very thick, dashed, accentred] (1.8, 0.3) -- (5.8, 4.3);
+    \node[note, text=accentred, rotate=45] at (4.55, 2.75) {Rindler Horizon};
 
-Translate and scale the affine coordinate along each generator to $z=(e^{k(u-u_e)}-1)/k$ so that the end is zero. Put $Z=1+kz$, with $z=u-u_e$, $Z=1$ at $k=0$. Then $P_lF=\partial_z^l(Z^lF)$. Integration by parts kills the first $l$ affine moments. Maximize access by choosing the whole future $z>0$. With $\zeta=-z$, the improvement for one unweighted component is
-\begin{equation}
- \Delta\mathcal I_l=\frac{[(3/2)_l]^2}{4\pi}
- \int_0^\infty r^{2l+1}
- \left[\int_0^{u_e}\frac{F(u)Z^{l+1}}{(1+r\zeta)^{l+3/2}}\,du\right]^2 dr ,
- \label{eq:positive}
-\end{equation}
-where $(a)_l$ is the rising factorial. For clarity, the inverse cosine transform in the improvement uses
-$\int_0^\infty 2\nu\cos(\nu v)/\sinh(2\pi\nu)\,d\nu=\tfrac18\operatorname{sech}^2(v/4)$.
-In the original coordinates the resulting kernel is
-$\operatorname{sech}^2(\ln(\zeta/\zeta')/4)/(8\pi\zeta\zeta')$.
-Equivalently it is
-$\frac1{4\pi}\int_0^\infty r[(1+r\zeta)(1+r\zeta')]^{-3/2}dr$.
-Integrating each derivative onto this kernel and using $dz=Z\,du$ gives \eqref{eq:positive}. The \audit{horizon_cut.md}{two-cut derivation} treats finite deadlines as well.
+    % Shared past up to recombination at (2.5, 1.7)
+    \draw[very thick, titleblue] (2.9, 0.4) to[out=120, in=-90] (2.5, 1.7);
+    \fill[titleblue] (2.5, 1.7) circle (2.4pt) node[right, font=\scriptsize, xshift=2pt] {Recomb.\ $(0,0)$};
+    \node[note, text=titleblue, right] at (2.85, 0.78) {Identical past};
 
-\paragraph{Step 3. Bound the improvement uniformly.}
-Apply Minkowski's integral inequality to the square root of \eqref{eq:positive}, using
-\[
- \int_0^\infty r^{2l+1}(1+r\zeta)^{-2l-3}dr=\frac{\zeta^{-2l-2}}{2l+2}.
-\] For $y=u_e-u$, $F(u_e-y)\le P(y)$ by symmetry of the ramp and $Z/\zeta=k/(e^{ky}-1)\le1/y$. Thus for $U\sim\mathrm{Beta}(15,15)$,
-\[
- \Delta\mathcal I_l\le
- C_l=\frac{[(3/2)_l]^2}{8\pi(l+1)}
- \left(\int_0^\infty\frac{P(y)}{y^{l+1}}dy\right)^2
- =\frac{[(3/2)_l]^2}{8\pi(l+1)}
- \left(\frac{\mathbb E\,U^{-l}}{l}\right)^2 .
-\]
-Both moments are finite. The improvement is at most $BC_3/T^6$ in flat and de Sitter space and $B(C_3+28k^2 C_2)/T^6$ under the matched acceleration. This proves \eqref{eq:bound}. For $H=T$ and immediate access to all later data the optimal fractions $\Delta N/N$ are only $18.43$ parts per million in flat space, $3.585$ in the accelerated example at $k=1$ and $1.511$ in de Sitter at $k=1$.
+    % Branch 1: Coasting lab (vertical line)
+    \draw[very thick, accentteal, ->] (2.5, 1.7) -- (2.5, 4.55);
+    \node[note, text=accentteal, left] at (2.42, 4.42) {Coasting lab};
 
-For fixed positive $\beta$ and nonzero $J$, the last two models therefore give $\lambda_{\rm opt}\to0$ as $H\to\infty$. Taking $\beta\to0$ first leaves the finite inertial plateau. At every finite hold the residual exponent is finite and the coherence is nonzero. We make no corresponding all-frequency control theorem for the Schwarzschild apparatus.
+    % Branch 2: Forever-accelerating lab (hyperbola staying right of horizon)
+    \draw[very thick, accentorange, ->] (2.5, 1.7) to[out=90, in=220] (5.55, 4.45);
+    \node[note, text=accentorange, right] at (4.7, 2.05) {Accelerating\\lab};
 
-\section{A future horizon cannot certify an earlier local seal}
+    % Relay on the left at X = 0.85 sending return signal parallel to horizon
+    \draw[thick, gray!80] (0.85, 0.4) -- (0.85, 4.3);
+    \fill[accentteal] (0.85, 2.15) circle (2pt) node[left, font=\scriptsize] {Relay};
+    \draw[->, thick, dashed, accentteal] (0.85, 2.15) -- (2.45, 3.75);
+    \draw[thick, dashed, accentteal!45] (2.5, 3.80) -- (3.25, 4.55);
+    \fill[accentteal] (2.5, 3.80) circle (2.3pt);
+    \node[note, text=accentteal, align=left] at (1.35, 3.72) {Caught\\at $\tau=5$};
+    \node[note, text=accentred!85!black, align=center] at (4.35, 4.52) {\scriptsize Never reaches accel.\ lab};
+\end{scope}
+\end{tikzpicture}
+\caption{Visualizing the two central results of Paper~3. \textbf{(a)} In flat Minkowski space, pre-positioned collectors intercept the outgoing octupole pulse and return a phase report without reading the branch label, restoring $100\%$ of the phase by $534.7\,\mathrm{ns}$. \textbf{(b)} Identical past trajectories through recombination can branch into a coasting laboratory (which later catches a returning relay bit at $\tau=5$) or an eternally accelerating laboratory (permanently separated from that signal by its Rindler horizon).}
+\label{fig:horizons}
+\end{figure}
+
+\begin{itemize}
+    \item \textbf{Protocol 1 --- Pre-Armed Interception in Flat Space (\audit{collector.md}{collector proof}):} Pre-position three angular collector bands at radii $20, 40, 80\,\mathrm{m}$ in Minkowski vacuum to measure the phase-kick quadrature without identifying the branch label. As the three reports arrive back at the midpoint ($134.4$, $267.9$, and $534.7\,\mathrm{ns}$ after opening), the erased fraction of $N$ climbs from $39.75\%$ to $91.29\%$ to \textbf{$100\%$} ($F_{\mathrm{rec}} = 1$). A finite causal diamond only conceals information temporarily; widening the recovery deadline restores full coherence.
+    \item \textbf{Protocol 2 --- Bounded Later Correction Behind a Horizon (\audit{horizon_cut.md}{bounded-recovery proof}):} Now suppose the original pulse has already escaped without interception, and allow \emph{every} real outgoing corrective waveform in the accessible future $(C, D)$ after return---even over an unlimited future $D = \infty$. Let $\Delta N_{\mathrm{opt}}(H) = N(H) - N_{\mathrm{res}}(H)$ be the largest reduction achievable at hold duration $H$. We prove (\hyperref[tp:bound]{Technical Postscript~4}):
+    \begin{equation}
+      \boxed{\displaystyle
+      \sup_{H \ge 0} \Delta N_{\mathrm{opt}}(H) < \infty, \qquad
+      \lim_{H \to \infty} \frac{N_{\mathrm{res}}(H)}{H} = \Gamma.}
+      \label{eq:bound}
+    \end{equation}
+    Because the maximum repairable exponent is bounded uniformly in $H$ (for $H = T$, optimal later corrections recover only $18.43\,\mathrm{ppm}$ in flat space, $3.585\,\mathrm{ppm}$ in Rindler, and $1.511\,\mathrm{ppm}$ in de Sitter at $k = 1$), \textbf{the linear horizon decoherence slope $\Gamma$ survives arbitrary unlimited future repair.}
+\end{itemize}
+
+\section{A Future Horizon Cannot Certify an Earlier Local Event}
 \label{sec:locality}
 
-Compare two continuations on the same Minkowski background. Hold the initial state, trajectory, source motion and instruments fixed through recombination. A subsequent drive choice, absent from the earlier record, either continues uniform acceleration forever or leaves the lab coasting. At closure both continuations share the joint state $\rho_{SE}$ of the lab $S$ and everything else $E$, including the field, relay and reference. Write $\rho_S=\operatorname{tr}_E\rho_{SE}$. For every recorded outcome $y$ with instrument $\mathcal M_y$ and either later trace-preserving evolution $\mathcal L_j$,
-\[
- p(y|{\rm do}(j))=\operatorname{tr}\mathcal L_j\big[(\mathcal M_y\otimes{\rm id}_E)(\rho_{SE})\big]
-                 =\operatorname{tr}\mathcal M_y(\rho_S).
-\]
-The same conclusion holds for adaptive later operations when subsequent outcomes are summed. Conditioning on a selected future outcome would answer another question. With a fair independent drive choice no predictor on the earlier record can identify that choice with probability above $1/2$.
+Equation~\eqref{eq:bound} invites a tempting definition for the Two Laws: \emph{``Declare a quantum record sealed at recombination if no future recovery protocol can ever restore it.''} Figure~\ref{fig:horizons}(b) reveals why relativistic causality blocks that shortcut.
 
-\paragraph{A strict difference with one bit of memory.}
-Use units $c=a_{\rm acc}=1$ and let the common lab reach $(t,X)=(0,0)$ at rest. Continued acceleration gives $(\sinh\tau,\cosh\tau-1)$ and coasting gives $(\tau,0)$ for $\tau\ge0$. A pre-armed relay at $X=-2$ receives the end of the left-moving packet at $t=2$ and sends its result at $t=3$. The right-moving return has $t-X=5$. For the accelerator $t-X=1-e^{-\tau}<1$ forever. For the coaster $t-X=\tau$.
+Keep two laboratories on the \emph{exact same} Minkowski background, with identical initial states, trajectories, source motions, and instruments all the way through recombination at $(t, X) = (0, 0)$. Only \emph{after} recombination does an independent drive choice either maintain uniform acceleration forever or cut the engines and coast. By standard trace-preserving causal locality (\hyperref[tp:locality]{Technical Postscript~5}), every outcome probability recorded at or before recombination is strictly identical in both branches; no predictor reading the recombination record can identify the later drive choice with probability above $1/2$.
 
-Grant the relay one matched quadrature $Q$ with standard normal distribution on either branch and relative phase $e^{i k_0 Q}$, $k_0=\sqrt N$. Its noisy bit $s=\pm1$ obeys $p(s|Q)=(1+s v\sin Q)/2$, $0\le v\le1$. Prepare a meter in $|0\rangle$. A rotation about its $y$ axis by angle $\arcsin(v\sin Q)$ followed by an $X$ measurement realizes that law in the ideal mode model. Each bit is fair. With $\chi(k)=e^{-k^2/2}$ the conditional multiplier is
-\[
- c_s=\chi(k_0)+\frac{isv}{2}[\chi(k_0-1)-\chi(k_0+1)] .
-\]
-Before receipt one averages $c_s$ and only then takes its magnitude. After receipt the lab can align the phases separately and average $|c_s|$. For $N=1$, $v=0.8$, and an otherwise isolated source with access only to delivered reports,
+Yet if a pre-armed relay at $X = -2$ captures a noisy one-bit quadrature correlation from the escaping pulse and beams it back along $t - X = 5$, that returning bit crosses the coasting lab at $\tau = 5$ while remaining permanently behind the accelerating lab's Rindler horizon ($t - X = 1 - e^{-\tau} < 1$ forever). Evaluating our one-bit relay model at illustrative strength $N = 1, v = 0.8$ (\audit{verify_causal_locality.py}{causal-locality check}):
+
 \begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
 \begin{tabular}{@{}lcc@{}}
 \toprule
-Best Bell overlap & $0\le\tau<5$ & $\tau\ge5$\\
+\textbf{Post-recombination continuation} & \textbf{Best Bell overlap ($0 \le \tau < 5$)} & \textbf{Best Bell overlap ($\tau \ge 5$)} \\
 \midrule
-Continued acceleration & 0.803265 & 0.803265\\
-Coasting, report delivered & 0.803265 & 0.849107\\
-Coasting, report dropped & 0.803265 & 0.803265\\
+Continued acceleration forever & $0.803265$ & $0.803265$ \\
+Coasting, relay report delivered & $0.803265$ & $\mathbf{0.849107}$ \\
+Coasting, relay report dropped & $0.803265$ & $0.803265$ \\
 \bottomrule
 \end{tabular}
 \end{center}
-An uninformative bit also gives no gain. The \audit{verify_causal_locality.py}{single-relay check} compares the Gaussian formula with direct quadrature and verifies the causal times. This is an access counterexample with bounded readout on an ideal mode. Braking does not return radiation on its own.
 
-\paragraph{Connection to the Two Laws.}
-The predicate \emph{this report will ever improve recovery} differs between two continuations of the same record. No function of that record alone equals it in both. Paper~0's Localizability Requirement (Definition~5, Section~5.2) \cite{lande2026foundations} permits comparing presently specified candidates and their immediate structural consequences. It excludes using which downstream history actually occurs as an unprovided input. Applied here, a model can describe the two future trajectories conditionally. It cannot use their eventual distinction to certify a different local event at recombination. This is a consistency condition on the proposed interpretation. It adds no new relativistic dynamics.
+This sharpens the connection straight back to \textbf{Paper~0's Localizability Requirement (Definition~5)} \cite{lande2026foundations}. A local decision rule at recombination may evaluate present structure and conditional counterfactuals, but it \textbf{cannot peek at whether the laboratory will stop accelerating later} to decide whether a local seal has already occurred.
 
-\section{What remains testable}
+\scopebox{Conclusions, open frontiers, and reproducibility.}{Inside linearized quantum gravity, any operational record threshold requires specifying the field state, full supporting stresses, accessible observables, receiver noise, and deadline. Holding geometry fixed in a horizon-dominated regime ($\Gamma H$), a fixed loss target $N_{\mathrm{res}} = N_*$ scales as $m \propto H^{-1/2}$; a duration-independent tabletop sealing mass would require new physics beyond linearized GR. Even vanishing recoverable coherence in the unitary description does not by itself select a single definite outcome without an additional actualization rule. \textbf{Reproducibility:} Run \texttt{python verify\_all.py} from the repository root to execute all 16 Paper~3 checks in \audit{README.md}{\texttt{verification/paper3\_horizon\_turnstile/}} (covering symbolic identities, adaptive quadrature, and finite-window controls).}
 
-The one-bit question in the title now has an operational answer for each specified experiment. A computation of access requires the field state, the full source including support, the accessible observables, the receiver noise and a deadline. A claim of irreversible actualization needs an additional physical criterion. Even the loss of all locally recoverable phase in a limit would not by itself select a single outcome in the joint unitary description.
+\bigskip
+\section*{Technical Postscript: Derivations, Proofs, and Numerical Controls}
+\addcontentsline{toc}{section}{Technical Postscript: Derivations, Proofs, and Numerical Controls}
+\label{sec:technical-postscript}
 
-For example, holding geometry and mass ratio fixed in a regime dominated by $\Gamma H$, a fixed loss target $N_{\rm res}=N_*$ gives a characteristic mass proportional to $H^{-1/2}$. A threshold independent of hold time would require other physics. Witnesses of gravity-mediated entanglement \cite{bose2017,marletto2017} address a different question. Our comparison neither predicts their outcome from a Planck-mass cutoff nor tests a specific objective-reduction dynamics \cite{diosi1987,penrose1996}.
+This postscript collects the full linearized-GR derivations, asymptotic proofs, and exact formulas behind Sections~\ref{sec:naive-fail}--\ref{sec:locality} so technical readers can check every coefficient independently.
 
-The next experimental priority of the wider program concerns Paper~4 \cite{lande2026ladder}. Its prospective test asks whether compression measured before generalization improves forecasts on held-out training runs. It is independent of this gravitational model. For the horizon problem, a physical implementation of the receiver with its support, loss budget and return channel remains open.
+\subsection*{1. Weyl Multipoles, Logarithmic Area Tail, and Coherent-Mode Bounds}
+\addcontentsline{toc}{subsection}{1. Weyl Multipoles, Logarithmic Area Tail, and Coherent-Mode Bounds}
+\label{tp:area}
 
-\paragraph{Reproducibility and scope.}
-The \audit{README.md}{versioned verification guide} links the derivations, assumptions, numerical controls and short summaries. From the repository root run \texttt{python verify\_all.py}. The sixteen Paper~3 scripts include the historical comparisons, explicitly labeled, so their inserted coefficients can be inspected. They test symbolic identities, quadrature and finite examples. The analytic arguments above carry the limiting claims. These numerical checks are separate from the machine-checked Agda proofs associated with Paper~1.
+For a static uniform sphere of mass $m$ and radius $a$ centered at $z_b = (-1)^b z_0$ ($z_0 = d/2$), use polar angle $\vartheta$ from $+z$ with $\mu = \cos\vartheta$. Outside the sphere, $\Phi_b = -Gm/\sqrt{R^2 + z_0^2 - 2 R z_b \mu}$, yielding the weak-field trace-free tidal component
+\[
+  C_{11}^{(b)} = -C_{22}^{(b)}
+  = \frac{(1-\mu^2)\partial_\mu^2 \Phi_b}{c^2 R^2}
+  = -\frac{3 G m z_0^2 (1-\mu^2)}{c^2 (R^2 + z_0^2 - 2 R z_b \mu)^{5/2}},
+\]
+while the interior Hessian is isotropic. In the exterior Legendre expansion of $\Phi_b$, $\partial_\mu^2$ annihilates $\ell = 0, 1$, and reflection cancels even $\ell$. With $\langle f, g \rangle = \tfrac{1}{2}\int_{-1}^1 fg\, d\mu$ and normalized mode $u_3 = \mu(1-\mu^2)/\sqrt{8/105}$, orthogonality of $P_\ell^2(\mu)$ gives
+\begin{equation}
+  h_b = R^2 \langle C_{11}^{(b)}, u_3 \rangle, \qquad
+  h_1 - h_0 = \sqrt{\frac{15}{14}}\,\frac{G m}{c^2 R}\left(\frac{d}{R}\right)^3.
+  \label{eq:signed}
+\end{equation}
 
+In units of $a$, set $z = z_0/a$, $D = R/a$, $p = z\mu$, $b_\perp = z\sqrt{1-\mu^2}$, and $d_\pm^2 = b_\perp^2 + (r \mp p)^2$. Linear shear propagation and quadratic Raychaudhuri focusing define the relative-shear functional
+\begin{align}
+  \Delta C(r) &= -3 b_\perp^2 \left(\frac{\mathbf{1}_{d_+ \ge 1}}{d_+^5} - \frac{\mathbf{1}_{d_- \ge 1}}{d_-^5}\right), &
+  S(r) &= -\frac{1}{r^2}\int_0^r t^2 \Delta C(t)\, dt, \nonumber\\
+  K(z, D) &= \frac{D}{2}\int d\Omega \int_0^D r(D - r) S(r)^2\, dr. \label{eq:K}
+\end{align}
+To prove the fixed-clearance logarithm $K(z, z + \lambda) = \frac{\pi}{2}\ln z + O_\lambda(1)$ (\audit{area_tail.md}{area derivation}), integrate over $\mu \ge 0$ and double by reflection. Write $\rho = b_\perp$. On $1 < \rho < z/2$, set $u = (r - p)/\rho$ and $U = (D - p)/\rho$. The leading approach shear is
+\[
+  H_0(u) = \int_{-\infty}^u \frac{3\,dv}{(1 + v^2)^{5/2}}
+         = 2 + \frac{3u}{\sqrt{1 + u^2}} - \frac{u^3}{(1 + u^2)^{3/2}}.
+\]
+The annular weight in \eqref{eq:K} is $2\pi (D/z)\, d\rho/\rho$ times $\int^U (r/p)(U - u)(\rho^2 S)^2\, du$. Replacing $U \to 0$, $r/p \to 1$, and $\rho^2 S \to H_0(u)$ incurs error $O_\lambda(\rho/z + 1/\rho)$ because $U = O_\lambda(\rho/z + 1/\rho)$, the opposite source contributes $O((\rho/z)^4)$, and $H_0(u) = O(|u|^{-4})$ as $u \to -\infty$. The remaining integral $\int_{-\infty}^0 (-u) H_0(u)^2\, du = 1/4$ yields $2\pi \cdot \frac{1}{4}\ln z = \frac{\pi}{2}\ln z$, while $\rho < 1$ and $\rho > z/2$ remain $O_\lambda(1)$. At fixed $\xi = D/z > 1$, the long outgoing tail yields $K(z, \xi z) \sim 9\pi(\xi - 1)^2 z^2$.
+
+For the single calibrated coherent mode $\rho_b = |\psi_b\rangle\langle\psi_b|$ with $|\psi_b\rangle = |(2b-1)s/4\rangle$ (\audit{decoder.md}{decoder derivation}), optimal accessible information for equiprobable pure states is $1 - h_2(e_*)$: writing $p_j = p(y\mid j)$, $w = (p_0 + p_1)/2$, and $t = \sqrt{p_0 p_1}/w$, completeness gives $\mathbb{E}_w t \ge |\langle\psi_0|\psi_1\rangle|$, and convexity of $h_2((1-\sqrt{1-t^2})/2)$ yields Jensen's bound, attained by Helstrom's symmetric projection ($0.166036$ bits at $s^2 = 1$).
+
+\subsection*{2. Conserved Tidal Detector Stress, Vacuum Variance, and Bell Recovery Proof}
+\addcontentsline{toc}{subsection}{2. Conserved Tidal Detector Stress, Vacuum Variance, and Bell Recovery Proof}
+\label{tp:tidal}
+
+At two identical stations at $\pm L$ with radial normalized profile $f$ and compact normalized temporal window $w$ of duration $T_p$, take quadrupole perturbation $Q_{ij} = \pm Q T_p w(t) Z (e_{z,i} e_{z,j} - \delta_{ij}/3)$ and identically conserved signed stress
+\[
+  \delta T^{00} = \tfrac{1}{2} c^2 Q_{ij} \partial_i \partial_j f, \qquad
+  \delta T^{0i} = -\tfrac{c}{2} \dot{Q}_{ij} \partial_j f, \qquad
+  \delta T^{ij} = \tfrac{1}{2} \ddot{Q}_{ij} f.
+\]
+Integration by parts in the linear metric coupling yields $H_I(t) = \frac{Q T_p}{2} Z w(t)[\bar{E}_{zz}(t, -L) - \bar{E}_{zz}(t, L)]$ with $E_{ij} = c^2 R_{0i0j}$ \cite{perche}. For $u = z_0/L$ and $B_0(u) = (1-u)^{-3} - (1+u)^{-3}$, harmonic averaging of the exterior Newtonian tide gives $\mu_T = \frac{2Gm}{L^3}[B_0(u) - q^{-1}B_0(qu)]$, while TT vacuum modes $E_{ij}^{\mathrm{TT}} = -\ddot{h}_{ij}^{\mathrm{TT}}/2$ \cite{kanno} give variance ($t_P^2 = \hbar G/c^5$)
+\begin{align}
+  \sigma^2 &= \frac{16 t_P^2}{15\pi}\int_0^\infty \omega^5 |\widetilde{w}(\omega)\widetilde{f}(\omega/c)|^2 [1 - W(2\omega L/c)]\, d\omega, \label{eq:variance}\\
+  W(y) &= \frac{15}{16}\int_{-1}^1 (1 - \xi^2)^2 \cos(y\xi)\, d\xi. \nonumber
+\end{align}
+Optimizing $g = Q T_p/\hbar$ on the first rising quarter-cycle gives $x^2 = \varphi\cot\varphi$ (\audit{tidal_channel.md}{tidal derivation}, \audit{window_bound.md}{window bounds}).
+
+To prove the Bell-recovery theorem \eqref{eq:rec} (\audit{record_recovery.md}{recovery proof}), feed half of $|\Phi^+\rangle$ into $|b\rangle \mapsto |b\rangle |D_b\rangle_{AE}$. In the Bell overlap after a deterministic local channel on the path and $A$, each diagonal term is at most $1/4$, and each off-diagonal term is bounded by $\|X_{01}\|_1/4$ via trace-norm contraction (equivalently operator-norm contraction of the unital adjoint). A path-controlled polar unitary on $A$ (with ancilla) aligns the purifications to saturate the bound, and Uhlmann's purification characterization gives $\|X_{01}\|_1 = \|\sqrt{\tau_0}\sqrt{\tau_1}\|_1$. If an observer on $E$ distinguishes paths with error $\epsilon \le 1/2$, data processing and Cauchy--Schwarz give $\lambda \le 2\sqrt{\epsilon(1-\epsilon)}$. For the retained tidal probe coupled to its emitted field $G$,
+\[
+  |D_b\rangle = \frac{1}{\sqrt{2}}\sum_{z=\pm 1} e^{-i(-1)^b z\varphi/2} |z\rangle |g_z\rangle, \qquad \langle g_- | g_+ \rangle = v.
+\]
+Tracing out $G$ and an escaping $Y$-copy $C$ of overlap $\kappa$ yields cross operator $\frac{1}{2}(\cos\varphi\, I + \kappa v X - i\kappa\sin\varphi\, Z)$, whose trace norm is $\lambda_{G,C} = \sqrt{\cos^2\varphi + \kappa^2\sin^2\varphi}$.
+
+\subsection*{3. Octupole Stress Supports, Four-Environment Spectra, and the $9/37$ Ratio}
+\addcontentsline{toc}{subsection}{3. Octupole Stress Supports, Four-Environment Spectra, and the $9/37$ Ratio}
+\label{tp:rates}
+
+Define the smooth trajectory $z(t) = z_0 F(t/T)^{1/3}$ with $F(u) = P(u) - P(u - L_h)$, $L_h = 1 + H/T$, and $P$ the $\mathrm{Beta}(15,15)$ CDF on $[0, 1]$. For inertial or axial Rindler motion with lapse $n = 1 + \beta Z/c$ ($\beta = a_{\mathrm{acc}}/c$), choose a compact spatial kernel $\partial_Z^2 K_s = \Delta\rho$ (compact because zeroth and first moments of $\Delta\rho$ vanish on every transverse line). Varying $-\int K_s n E\, dt\, d^3X$ gives conserved stress and difference Hamiltonian $\Delta H_{\mathrm{int}} = (J/6) F(t/T)\mathcal{A}$ with $\mathcal{A} = (\partial_Z + \beta/c)E\big|_{Z=0}$. For a central de Sitter geodesic ($\beta = c/R_{\mathrm{dS}}$, $\alpha = \beta/c$, $n = \cos(\alpha Z)$), solve $K_s'' + \alpha^2 K_s = \Delta\rho$ with compact support by adding an odd frame redistribution $m_f = [M\sin(\alpha q z) - m\sin(\alpha z)]/\sin(\alpha z_f)$ at $\pm z_f$ ($z_f = z_0/2$), leaving $n'(0) = 0$.
+
+In Minkowski and Euclidean de Sitter vacua, writing $F_T(t) = F(t/T)$, the displacement exponent is
+\begin{align}
+  N &= B \int_0^\infty \frac{d\omega}{\pi} |\widetilde{F}_T(\omega)|^2 \mathcal{P}_j(\omega, \beta), \label{eq:N}\\
+  \mathcal{P}_j(\omega, \beta) &= \omega(\omega^2 + \beta^2)(\omega^2 + 4\beta^2)(\omega^2 + j\beta^2)\coth(\pi\omega/\beta), \qquad \mathcal{P}_j(\omega, 0) = \omega^7, \nonumber
+\end{align}
+with $j = 37$ for supported Rindler and $j = 9$ for de Sitter (\audit{rindler_spectrum.md}{Rindler}, \audit{curved_horizon.md}{de Sitter}). Explicitly, setting $f_l = [-(\beta/2)^2/\sinh^2(\beta(t-t'-i0)/2)]^l$, the central two-point function of $\mathcal{A}$ is $\frac{64 t_P^2}{\pi c^2}(6 f_4 + 4\beta^2 f_3)$ in Rindler (the $f_3$ term coming from the lapse-weighted $\beta/c$ piece) versus $\frac{64 t_P^2}{\pi c^2}(6 f_4)$ in de Sitter. Using $\widetilde{f}_1(\omega) = 2\pi\omega/(1 - e^{-2\pi\omega/\beta})$ and $f_l'' = l^2\beta^2 f_l - 2l(2l+1)f_{l+1}$, $f_4$ contributes $\omega^2 + 9\beta^2$ while $4\beta^2 f_3$ adds $28\beta^2$, yielding $9 + 28 = 37$ and $\Gamma_{\mathrm{dS}}/\Gamma_{\mathrm{R}} = 9/37$. In the long-hold limit, $|\widetilde{F}_T|^2/H$ concentrates at $\omega = 0$ with unit weight in $d\omega/\pi$, giving $\Gamma = B\mathcal{P}_j(0, \beta)$.
+
+For a distant Schwarzschild hole of gravitational radius $r_g = G M_{\mathrm{BH}}/c^2$ at distance $D_{\mathrm{BH}} \gg r_g, d$ (\audit{schwarzschild_rate.md}{Schwarzschild tide}), the applied axial octupole tide is $\Delta E = \frac{10 G J}{D_{\mathrm{BH}}^6}\operatorname{diag}(1, 1, -2)$, slow tidal heating \cite{taylor} gives $\hbar C_H = \frac{16 r_g^6}{45 G c}\Delta E_{ij}\Delta E_{ij}$, and multiplying by the zero-frequency horizon weight $\kappa_H/\pi = c/(4\pi r_g)$ yields $\Gamma_{\mathrm{BH}} = 160 G J^2 r_g^5 / (3\pi\hbar D_{\mathrm{BH}}^{12})$.
+
+\subsection*{4. Proof of the Bounded-Recovery Theorem}
+\addcontentsline{toc}{subsection}{4. Proof of the Bounded-Recovery Theorem}
+\label{tp:bound}
+
+For coherent branches $|\pm\delta/2\rangle$ and permitted Weyl subspace $\mathcal{K}$, measuring quadrature $Y_e$ ($e \in \mathcal{K}$ unit) yields normal density times $e^{-(N - a_e^2)/2} e^{i a_e y}$ ($a_e = \operatorname{Re}\langle e, \delta \rangle$); choosing $e$ along $P_{\mathcal{K}}\delta$ attains $N_{\mathrm{res}} = \|r\|^2$ ($r = \delta - P_{\mathcal{K}}\delta$), while the commuting orthogonal test along $ir/\|r\|$ establishes optimality \eqref{eq:bound}.
+
+On an affine null generator $V_a$, the squared norm $\mathcal{I}[f] = \frac{1}{\pi}\int_0^\infty \omega|\widetilde{f}(\omega)|^2 d\omega = \frac{1}{2\pi}\iint (f(V_a)-f(W_a))^2(V_a-W_a)^{-2}\,dV_a\,dW_a$ is invariant under the M\"obius map $w = (V_a - C)/(D - V_a)$ sending $(C, D) \to (0, \infty)$ (or $w = V_a - C$ when $D = \infty$). Setting $v = \ln|w|$ yields the optimal horizon-purification quadratic form \cite{dksw} with optimal later pulse $\hat{g}_* = \operatorname{sech}(\pi\nu)\hat{p}$ and strictly positive residual weight $\nu\tanh(\pi\nu)$.
+
+Writing $k = \beta T$, $u_e = 2 + H/T$, $P_l = \prod_{j=1}^l (\partial_u + j k)$, and shifted affine coordinate $z = (e^{k(u - u_e)} - 1)/k$ ($Z = 1 + kz$, $\zeta = -z$), the outgoing waveforms are $\partial_u^3 F$ (flat), $P_3 F$ (de Sitter), and $(P_3 F, \sqrt{28}\,k P_2 F)$ (Rindler), obeying $P_l F = \partial_z^l(Z^l F)$ (\audit{escaped_radiation.md}{radiation}, \audit{horizon_cut.md}{horizon cut}). Using the inverse cosine transform $\int_0^\infty 2\nu\cos(\nu v)/\sinh(2\pi\nu)\, d\nu = \frac{1}{8}\operatorname{sech}^2(v/4)$ and integrating derivatives onto the kernel $\frac{1}{4\pi}\int_0^\infty r[(1 + r\zeta)(1 + r\zeta')]^{-3/2} dr$ gives
+\begin{equation}
+  \Delta\mathcal{I}_l = \frac{[(3/2)_l]^2}{4\pi}\int_0^\infty r^{2l+1}\left[\int_0^{u_e} \frac{F(u) Z^{l+1}}{(1 + r\zeta)^{l+3/2}}\, du\right]^2 dr.
+  \label{eq:positive}
+\end{equation}
+Applying Minkowski's integral inequality with $\int_0^\infty r^{2l+1}(1 + r\zeta)^{-2l-3} dr = \zeta^{-2l-2}/(2l+2)$, $F(u_e - y) \le P(y)$, and $Z/\zeta = k/(e^{ky}-1) \le 1/y$ yields the uniform $H$-independent bound ($U \sim \mathrm{Beta}(15,15)$)
+\[
+  \Delta\mathcal{I}_l \le C_l = \frac{[(3/2)_l]^2}{8\pi(l+1)}\left(\frac{\mathbb{E}\,U^{-l}}{l}\right)^2 < \infty,
+\]
+bounding $\Delta N_{\mathrm{opt}}(H) \le B C_3 / T^6$ (flat and de Sitter) and $B(C_3 + 28 k^2 C_2)/T^6$ (Rindler), proving \eqref{eq:bound}.
+
+\subsection*{5. Causal Locality and the One-Bit Relay Model}
+\addcontentsline{toc}{subsection}{5. Causal Locality and the One-Bit Relay Model}
+\label{tp:locality}
+
+For identical joint state $\rho_{SE}$ at recombination and independent later trace-preserving evolution $\mathcal{L}_j$ selected by $\mathrm{do}(j)$, any instrument $\mathcal{M}_y$ on $S$ satisfies
+\[
+  p(y \mid \mathrm{do}(j)) = \operatorname{tr}\mathcal{L}_j\bigl[(\mathcal{M}_y \otimes \mathrm{id}_E)(\rho_{SE})\bigr] = \operatorname{tr}\mathcal{M}_y(\rho_S),
+\]
+independent of $j$. In units $c = a_{\mathrm{acc}} = 1$, continued acceleration follows $(\sinh\tau, \cosh\tau - 1)$ with $t - X = 1 - e^{-\tau} < 1$, while coasting follows $(\tau, 0)$ with $t - X = \tau$. A relay at $X = -2$ sending a bit at $t = 3$ along $t - X = 5$ reaches the coaster at $\tau = 5$ and never meets the accelerator. For matched quadrature $Q \sim \mathcal{N}(0, 1)$, relative phase $e^{i k_0 Q}$ ($k_0 = \sqrt{N}$), and noisy relay bit $p(s \mid Q) = (1 + s v\sin Q)/2$, setting $\chi(k) = e^{-k^2/2}$ gives conditional coherence multiplier
+\[
+  c_s = \chi(k_0) + \frac{i s v}{2}\bigl[\chi(k_0 - 1) - \chi(k_0 + 1)\bigr].
+\]
+Averaging before magnitude gives $\chi(k_0)$; aligning phase per received bit $s$ before averaging yields $|c_s| > \chi(k_0)$, verified numerically in \audit{verify_causal_locality.py}{\texttt{verify\_causal\_locality.py}}.
+
+\pdfbookmark[1]{References}{refs}
 \begin{thebibliography}{22}
 
 \bibitem{bekenstein1973}
@@ -443,13 +522,10 @@ T.~Jacobson and M.~R. Visser, ``Gravitational Thermodynamics of Causal Diamonds 
 Gemini 4.0 Neon and H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
 
 \bibitem{lande2026ci}
-Gemini 4.0 Neon and H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, v1.2.0, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, 2026.
 
 \bibitem{lande2026occlusion}
-Gemini 4.0 Neon and H.~S. Lande, ``The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws,'' Paper~2, 2026.
-
-\bibitem{lande2026ladder}
-Gemini 4.0 Neon and H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws,'' Paper~2, 2026.
 
 \bibitem{marletto2017}
 C.~Marletto and V.~Vedral, ``Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity,'' \emph{Physical Review Letters}, vol.~119, no.~24, 240402, 2017.
@@ -461,29 +537,29 @@ R.~Penrose, ``On Gravity's Role in Quantum State Reduction,'' \emph{General Rela
 W.~G. Unruh, ``Notes on black-hole evaporation,'' \emph{Physical Review D}, vol.~14, no.~4, pp.~870--892, 1976.
 
 \bibitem{dksw}
-D.~L. Danielson, J. Kudler-Flam, G. Satishchandran and R.~M. Wald,
+D.~L. Danielson, J.~Kudler-Flam, G.~Satishchandran and R.~M. Wald,
 ``How to Minimize the Decoherence Caused by Black Holes,''
 \href{https://arxiv.org/abs/2501.04773}{arXiv:2501.04773}.
 
 \bibitem{soft}
-D.~L. Danielson and G. Satishchandran,
+D.~L. Danielson and G.~Satishchandran,
 ``Horizons and Soft Quantum Information,''
 \href{https://arxiv.org/abs/2512.20754}{arXiv:2512.20754}.
 
 \bibitem{taylor}
-S. Taylor and E. Poisson, ``Nonrotating black hole in a post-Newtonian tidal environment,''
+S.~Taylor and E.~Poisson, ``Nonrotating black hole in a post-Newtonian tidal environment,''
 \href{https://arxiv.org/abs/0806.3052}{arXiv:0806.3052}.
 
 \bibitem{takeoka}
-M. Takeoka and M. Sasaki, ``Discrimination of the binary coherent signal: Gaussian-operation limit and simple non-Gaussian near-optimal receivers,''
+M.~Takeoka and M.~Sasaki, ``Discrimination of the binary coherent signal: Gaussian-operation limit and simple non-Gaussian near-optimal receivers,''
 \href{https://arxiv.org/abs/0706.1038}{arXiv:0706.1038}.
 
 \bibitem{kanno}
-S. Kanno, J. Soda and J. Tokuda, ``Noise and decoherence induced by gravitons,''
+S.~Kanno, J.~Soda and J.~Tokuda, ``Noise and decoherence induced by gravitons,''
 \href{https://arxiv.org/abs/2007.09838}{arXiv:2007.09838}.
 
 \bibitem{perche}
-T.~R. Perche, B. Ragula and E. Mart\'in-Mart\'inez, ``Harvesting entanglement from the gravitational vacuum,''
+T.~R. Perche, B.~Ragula and E.~Mart\'in-Mart\'inez, ``Harvesting entanglement from the gravitational vacuum,''
 \href{https://arxiv.org/abs/2210.14921}{arXiv:2210.14921}.
 
 \end{thebibliography}

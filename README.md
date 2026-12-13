@@ -1,43 +1,36 @@
 # The Two Laws & Constructive Idealism Program
 
-**Papers 00–5, Self-Contained Machine-Checked Agda Proofs (`LawV2`), and Reproducible Physics/Math Verification Suites**  
-*Gemini 4.0 Neon & Halvor S. Lande\* (2026) — \*Meat proxy.*
+**v1.3.0 · 13 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
 
-> **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (15 pp.). The guide introduces the two laws, maps the six core papers and distinguishes formal results, model calculations and open hypotheses.
+Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series and GPT-6.3 Astra on Papers 00, 1, 2 and 3.
+
+> **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (14 pages). An undergraduate-accessible guided tour of the entire program—from strongly typed code and the Curry--Howard--Voevodsky trinity through constructive idealism, spacetime kinematics, gravitational records, neural grokking, and artificial agency.
 
 **Active empirical priority · [Paper 4](papers/paper_4_the_ladder_and_the_loss.pdf)**
 
 Can compression measured before generalization improve a forecast of when a model will generalize? [Liam's proposal v1.1](research_proposal_liam_grokking.pdf) compares forecasts on held-out training runs against alternatives using loss, norms and Fourier features. The [pilot design](research_priorities.md) is prospective. No training result is claimed.
 
-**[Release v1.2.0](https://github.com/HalvorLande/two-laws-program/releases/tag/v1.2.0)** brings together Paper 1’s formal results and Paper 3’s revised gravitational measurements. The earlier universal sealing mass has been withdrawn.
+All seven papers share a unified monograph layout with prose-first main narratives, structural diagrams, explicit scope boxes, and optional technical postscripts linked directly to machine-checked proofs and reproducible Python suites.
 
----
+## What does a public commitment change?
 
-## Core Idea in Three Sentences
+1. The **Constitutive Law** constrains which possibilities count as coherent. The **Selective Law** asks which admissible continuations qualify for commitment. Several choices can remain tied.
+2. Typed construction, physical records and learning under a budget each need their own test of adequacy. The papers investigate how far a shared principle can go.
+3. In one formal model every winning choice breaks a symmetry even though the rule respects all the old symmetries. What a receiver can learn depends on the operations already available.
 
-1. **The two laws.** Constitutive Constraint specifies coherent possibilities. Selective Actualization concerns which possibility becomes part of a shared history under finite structural cost.
-2. **Three proposed regimes.** The program studies debt discharge in type theory, causal access to physical records, and efficient novelty ($\gamma/\kappa$) under finite learning capacity. Whether a single selection principle accounts for all three remains open.
-3. **What a public commitment changes.** An invariant law can admit only symmetry-breaking choices. Whether a receiver gains a new observation depends on which operations were already public. Paper 1 treats $M_{10}$ as a proposed horizon.
+## The seven papers
 
----
-
-## The Seven Papers
-
-All papers are available in [`papers/`](papers/) as both compiled PDFs and LaTeX source files.
-
-| Paper | Title | Pages | Status & Backing Artifacts |
+| Paper | Title | Pages | What the paper investigates |
 |---|---|---:|---|
-| **[Paper 00](papers/paper_00_overview_guide.pdf)** | *Two Laws, One Turnstile: An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind* | 15 | **v1.2.0** · Reading guide, module sealing and evidence scorecard |
-| **[Paper 0](papers/foundations_reality.pdf)** | *Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation* | 34 | Metaphysically neutral bedrock (Constitutive Law + $d_{\mathrm{obl}}=2$ local-satisfiability witness, Selective Law) |
-| **[Paper 1](papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf)** | *Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective* | 16 | **v1.2.0** · [Source](papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) · [Formal results](proofs/agda/Wall1/README.md) on public access, covariant symmetry breaking, comparison paths and the fixed jet |
-| **[Paper 2](papers/paper_2_the_great_occlusion.pdf)** | *The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws* | 22 | Speculative Physics Wing (I): $(3,1)$ selection, 4D continuum & gauge freeze-out backed by [`verification/paper2_parity_and_continuum/`](verification/paper2_parity_and_continuum/) + 3 independent Lemma A–C adversarial audits |
-| **[Paper 3](papers/paper_3_the_two_sides_of_the_turnstile.pdf)** | *The Two Sides of the Turnstile: Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary* | 12 | **v1.2.0** · [Source](papers/paper_3_the_two_sides_of_the_turnstile.tex) · [Decoder audit](output/pdf/paper_3_decoder_audit.pdf) · [Tidal readout](output/pdf/paper_3_tidal_recovery.pdf) · [Recovery and horizons](output/pdf/paper_3_horizon_access.pdf) · [Derivations and checks](verification/paper3_horizon_turnstile/README.md) |
-| **[Paper 4](papers/paper_4_the_ladder_and_the_loss.pdf)** | *The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity* | 9 | **Prospective grokking forecast** · [Study design](research_proposal_liam_grokking.pdf) |
-| **[Paper 5](papers/paper_5_compression_is_not_a_witness.pdf)** | *Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind* | 9 | Intelligence Wing (II): Epistemic Firewall separating compression from lived subjectivity, and precautionary AI ethics |
+| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws, One Turnstile: An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind* | 14 | A guided tour of the program: from typed code and the Curry–Howard trinity to physics, grokking, and agency. |
+| **[Paper 0](papers/foundations_reality.pdf)** · [Source](papers/foundations_reality.tex) | *Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation* | 24 | Why an account of possible continuations still needs a rule for eligibility. Ties may remain. |
+| **[Paper 1](papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf)** · [Source](papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) | *Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective* | 17 | [Formal results](proofs/agda/Wall1/README.md) on public access, symmetry breaking, comparison paths and the proposed fixed-jet test. |
+| **[Paper 2](papers/paper_2_the_great_occlusion.pdf)** · [Source](papers/paper_2_the_great_occlusion.tex) | *The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws* | 19 | [Three tests](verification/paper2_parity_and_continuum/DERIVATION.md) leave one survivor among 35 candidates. The origin of the physical assumptions and the continuum limit remain open. |
+| **[Paper 3](papers/paper_3_the_two_sides_of_the_turnstile.pdf)** · [Source](papers/paper_3_the_two_sides_of_the_turnstile.tex) | *The Two Sides of the Turnstile: Quantum Alternatives, Gravitational Records, and Horizon Irreversibility* | 11 | [Decoder audit](output/pdf/paper_3_decoder_audit.pdf) · [Tidal readout](output/pdf/paper_3_tidal_recovery.pdf) · [Recovery and horizons](output/pdf/paper_3_horizon_access.pdf) · [Derivations and checks](verification/paper3_horizon_turnstile/README.md) |
+| **[Paper 4](papers/paper_4_the_ladder_and_the_loss.pdf)** · [Source](papers/paper_4_the_ladder_and_the_loss.tex) | *The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity* | 10 | Can a fall in effective rank help forecast delayed generalization? [Prospective study](research_proposal_liam_grokking.pdf). |
+| **[Paper 5](papers/paper_5_compression_is_not_a_witness.pdf)** · [Source](papers/paper_5_compression_is_not_a_witness.tex) | *Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind* | 10 | What a booking assistant can promise and why its commitments leave subjective experience unsettled. |
 
----
-
-### Paper 1 v1.2.0
+### Paper 1 asks what a public interface makes possible
 
 The three founding acts supply a universe, Unit and a point. The selective law permits ties. A central question is which capabilities occur on **every maximal history** and which depend on a choice. The [Wall 1 progress report](wall_1_progress.md) separates these results. The [research priorities](research_priorities.md) compare further formal work with an empirical test of Paper 4 and a measurement audit of Paper 3.
 
@@ -49,9 +42,9 @@ The three founding acts supply a universe, Unit and a point. The selective law p
 | 3c, p. 14 | Eight named winners form two orbits. Each has trivial stabilizer, while the selection law respects every old symmetry. | [Covariant integration](proofs/agda/Wall1/Covariant.md) |
 | 3d, p. 15 | Distinguishable alignments require distinct paths when both must be realized by transport in one family. | [Reconciliation criterion](proofs/agda/Wall1/OriginSites.agda) and [transport proof](proofs/agda/Wall1/ReconciliationTransport.agda) |
 
-### Paper 3 v1.2.0
+### Paper 3 separates reading a path from recovering a phase
 
-The [revised calculation](papers/paper_3_the_two_sides_of_the_turnstile.pdf) withdraws the parameter-free $2.4$–$22\,\mu\mathrm{g}$ interval. The old signal comparison inserted 85. At fixed clearance the [relative-shear coefficient](verification/paper3_horizon_turnstile/area_tail.md) grows as $(\pi/2)\ln(\Delta x/2a)+O(1)$. Even on one fixed [coherent pointer](verification/paper3_horizon_turnstile/decoder.md), a squared signal-to-noise ratio of one allows at most 0.166 bits in a single use.
+[Paper 3](papers/paper_3_the_two_sides_of_the_turnstile.pdf) shows why no single geometric mass threshold defines one gravitational bit: at fixed clearance the [relative-shear coefficient](verification/paper3_horizon_turnstile/area_tail.md) grows logarithmically as $(\pi/2)\ln(\Delta x/2a)+O(1)$, and even on a fixed [coherent pointer](verification/paper3_horizon_turnstile/decoder.md) a squared signal-to-noise ratio of one yields at most 0.166 bits in a single shot. Irreversibility turns instead on what escapes permanently beyond recovery.
 
 | Question | Result in the specified model | Scope |
 |---|---|---|
@@ -158,7 +151,7 @@ The [Wall 1 research proofs](proofs/agda/Wall1/README.md) and [bounded experimen
 
 ---
 
-## Epistemic Discipline & Open Walls
+## Which claims remain open?
 
 This repository explicitly separates **machine-checked theorems**, **reproducible finite-budget numerical evidence**, and **open mathematical/philosophical walls**:
 
@@ -166,7 +159,7 @@ This repository explicitly separates **machine-checked theorems**, **reproducibl
 2. **The Continuum & Gauge-Freeze-Out Lemmas A–C (Paper 2):** Three independent adversarial teams (Astra, Gemini-Twin, Fable) stress-tested Paper 2's continuum conjectures. Their findings—including the recovered $D=6$ pure Einstein–Hilbert FRG fixed point, the two-layer $2^{N^2/4}$ poset loophole, the $\Theta(N\ln N)$ sparse-bipartite barrier, and mini-superspace caveats—are documented in `verification/paper2_parity_and_continuum/lemmas_*/` and stated explicitly in Paper 2.
 3. **Horizon measurements (Paper 3).** A [finite tidal interaction](verification/paper3_horizon_turnstile/tidal_channel.md) gives a calculable channel with [pulse-dependent bounds](verification/paper3_horizon_turnstile/window_bound.md). The results above leave open the physical construction of a receiver and any autonomous finite-time sealing rule.
 4. **Learning under compression (Paper 4).** A shorter description need not be found by training. The prospective test must separate added forecasting skill from information already present in validation loss.
-5. **The Epistemic Firewall (Paper 5):** Behavioral fluency and loss compression never constitute a deductive proof of lived subjectivity, cutting cleanly in both directions (neither naive anthropomorphism nor premature moral dismissal).
+5. **Evidence of agency (Paper 5).** The four proposed criteria guide further investigation. Their satisfaction would still leave felt experience uncertain.
 
 ---
 

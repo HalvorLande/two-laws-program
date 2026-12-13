@@ -13,7 +13,7 @@ There is an important limit. The original $B_3$ use port requests a **section**.
 
 ## 1. What retirement can remove
 
-[Paper 0](../../../papers/foundations_reality.tex#L365) makes realized history cumulative while allowing local forms to disappear. The current formal texts give this a precise scope.
+[Paper 0](../../../papers/foundations_reality.tex#L338) makes realized history cumulative while allowing local forms to disappear. The current formal texts give this a precise scope.
 
 * The public boundary, origin, exported declarations and their equations survive. A client may use an opaque contract after the original private derivation is gone.
 * Weakening preserves prior derivations along admissible extensions. A registered family commits to total specialization at every kernel-admissible assignment in its scope, with the same section at each shared premise key. Its parameter values need not have been known at registration.

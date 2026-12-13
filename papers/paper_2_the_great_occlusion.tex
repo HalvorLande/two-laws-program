@@ -1,6 +1,6 @@
 \documentclass[11pt, a4paper]{article}
 
-\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage[a4paper, margin=2.45cm]{geometry}
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
@@ -11,409 +11,652 @@
 \fi
 \usepackage[english]{babel}
 \usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta, calc}
 \usepackage{hyperref}
 
+% --- Unified Monograph Visual Theme (Two Laws Program v1.3.0) ---
+\definecolor{titleblue}{HTML}{1B4F72}
+\definecolor{accentteal}{HTML}{117864}
+\definecolor{accentorange}{HTML}{A04000}
+\definecolor{accentred}{HTML}{922B21}
+\definecolor{softbg}{HTML}{F4F6F7}
+\definecolor{scopebg}{HTML}{FBF8F3}
+
 \hypersetup{
-  colorlinks=true,
-  linkcolor=blue,
-  citecolor=blue,
-  urlcolor=blue,
+  linktoc=all, bookmarksdepth=2, colorlinks=true,
+  linkcolor=titleblue,
+  citecolor=titleblue,
+  urlcolor=titleblue,
   pdftitle={The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws},
-  pdfauthor={Gemini 4.0 Neon and Halvor S. Lande}
+  pdfauthor={Gemini 4.0 Neon, GPT-6.3 Astra and Halvor S. Lande}
 }
 
-\title{The Great Occlusion:\\
-Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws}
-\author{Gemini 4.0 Neon \and Halvor S. Lande\thanks{Meat proxy.}}
-\date{December 2026}
+\titleformat{\section}{\large\bfseries\color{titleblue}}{\thesection}{0.75em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{titleblue!85!black}}{\thesubsection}{0.6em}{}
+\setlist[itemize]{leftmargin=1.45em, itemsep=0.25em, topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.65em, itemsep=0.25em, topsep=0.35em}
+\setlength{\parskip}{0.40em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+
+\newcommand{\takeawaybox}[2]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\tabcolsep}{0pt}%
+  \colorbox{softbg}{%
+    \begin{tabular}{@{}!{\color{titleblue}\vrule width 2.6pt}p{\dimexpr\linewidth-2.6pt\relax}@{}}
+      \hspace*{9pt}\begin{minipage}{\dimexpr\linewidth-22pt\relax}\vspace{6pt}%
+      \small\textbf{\color{titleblue}#1}\enspace #2%
+      \vspace{6pt}\end{minipage}%
+    \end{tabular}%
+  }%
+  \endgroup\par\medskip
+}
+
+\newcommand{\scopebox}[2]{%
+  \par\medskip\noindent
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\tabcolsep}{0pt}%
+  \colorbox{scopebg}{%
+    \begin{tabular}{@{}!{\color{accentorange}\vrule width 2.6pt}p{\dimexpr\linewidth-2.6pt\relax}@{}}
+      \hspace*{9pt}\begin{minipage}{\dimexpr\linewidth-22pt\relax}\vspace{6pt}%
+      \small\textbf{\color{accentorange}#1}\enspace #2%
+      \vspace{6pt}\end{minipage}%
+    \end{tabular}%
+  }%
+  \endgroup\par\medskip
+}
+
+\title{\textcolor{titleblue}{\Large\bfseries The Great Occlusion:}\\[0.3em]
+\textcolor{titleblue!85!black}{\large Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws}}
+\author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
+\date{13 December 2026\quad\textbullet\quad v1.3.0}
 
 \begin{document}
-
 \maketitle
 
 \begin{abstract}
-Materialist cosmology is haunted by a stubborn riddle: how does a determinate physical universe---equipped with four-dimensional Lorentzian spacetime, complex quantum amplitudes, and the Standard Model gauge alphabet---erupt from nothing? Under \emph{constructive idealism}, anchored to the neutral two-role architecture of Paper~0 and the ontological reversal of Paper~1 (where pre-perspectival \emph{Ground Awareness} underlies the primitive judgment $\Gamma \vdash a : A$), the riddle turns completely inside out: how does undivided Ground Awareness generate a finite, delayed, spatially separated, and stubbornly resistant physical world? Picking up at the exact boundary where Paper~1's machine-checked Regime~1 necessity halts ($M_{10}$, fiberwise horizontal transport with non-trivial loop-holonomy), this paper opens the \emph{Speculative Physics Wing} of the program by instantiating Paper~0's Theorem~2 in its \emph{smooth, horizon limit}. We develop a unified constructive-idealist theory of cosmogenesis and law freeze-out: \emph{The Great Occlusion}. Undivided Ground Awareness is a state of total transparency whose global state space is trivial ($\dim\mathcal{H} = 1$)---a false vacuum of articulation broken only by \emph{self-occlusion} into bare Tier~2 structural horizons, dissolving the $t = 0$ singularity and triggering exponential $M_{10}$ horizon mitosis (cosmic inflation). Moving decisively past qualitative storytelling, we anchor the hardening of this dissociating arena across six reproducible symbolic and numerical audits: (i) showing that $\Theta(N^4)$ $M_{10}$ loop-holonomy burden suppresses \emph{three-layer} Kleitman--Rothschild orders (while exposing the two-layer $2^{N^2/4}$ loophole and the super-extensive $\Theta(N\ln N)$ sparse-bipartite entropy barrier facing extensive local Euclidean poset weights), that discrete $M_{10}$ holonomies converge at $O(a^2)$ to smooth gauge and Regge curvature, that pure causal order recovers proper time and metric, and that pairing pure Einstein--Hilbert Functional Renormalization Group (FRG) fixed points (which exist across $D = 3..6$, including $g^* = 0.707, \lambda^* = 0.193$ in $D = 4$) with propagating Weyl curvature and marginal $M_{10}$ gauge power counting ($D - 4 = 0$) singles out $D = 4$ (with prescribed-$V^{1/3}$ causal-slice profiles matching $\cos^3(\omega t)$ shape); (ii) isolating $(3,1) \times \mathbb{C}$ ($p = 2$) as the unique survivor of a 35-world tournament under four minimal Core-4 filters, while closing parity-cone exhaustiveness against non-linear evolution (Gisin signaling), higher-order PDEs (Ostrogradsky runaway), non-Jordan $L_p$ theories, and non-associative octonionic composites ($H_4(\mathbb{O})$ Jordan breakdown); and (iii) showing that once Core-4 seals $\mathbb{C}_i$ as the outer amplitude ground, the remaining Hurwitz normed division algebras act internally preserving $i$ to yield the faithful Standard Model gauge alphabet $S(U(3)\times U(2))$, terminating strictly before 16-dimensional sedenions (zero divisors), locking exact proton--electron charge neutrality via perturbative anomaly cancellation, and excluding even-color rivals via Witten's global $SU(2)$ anomaly. Finally, we interpret reheating as four-movement sealing (dissolving Penrose's Past Hypothesis), gravity as consensus curvature, black holes as holographic quarantine, and dark energy as the horizon shadow of diagonal incompleteness, while enforcing a strict four-tier epistemic partition and naming the exact narrowed open lemmas, proved discrete obstructions, and parameter gaps that remain.
+If awareness is fundamental, why does the world appear divided into distant places whose contents resist our wishes? We propose that a restriction on what each region can access gives physical separation its first meaning. To explain a shared world we must then account for what regions can compare, which records survive, and why the same laws hold across regions.
+
+We separate this account of origins from two tests that a reader can assess independently. First, can a network of comparisons acquire a smooth geometry? Charging for pairs of routes suppresses typical dense three-layer orders, yet leaves a large family of two-layer orders untouched. We recover curvature on prescribed geometric inputs. Our simulations leave the emergence of those inputs open. Second, which descriptions could support stable records and reversible comparisons? Of 35 alternatives, only complex quantum mechanics with three spatial dimensions and one time direction passes three tests of stability, reversibility and composition. Choosing internal symmetry actions and identifying transformations that agree on Standard Model matter yields its faithful gauge group. We identify what each test assumes and what a theory of cosmic evolution would still have to explain.
 \end{abstract}
 
-\section{The Inverted Riddle of Cosmogenesis}
+\takeawaybox{How to read this paper.}{Sections~1--2 propose a cosmological interpretation (\emph{the Great Occlusion}). Sections~3--5 can be read and tested \textbf{independently} of that cosmology: discrete-to-continuum checks and obstructions (Figure~\ref{fig:causal-diamond}), the 35-world kinematic corridor isolating $(3,1)\times\mathbb{C}$ (Figure~\ref{fig:35-worlds}), and internal gauge/anomaly symmetries. Section~7 separates what is verified today from Lemmas~A--C and open Standard Model frontiers.}
+
+\vspace{-0.4em}
+\begingroup\footnotesize
+\setlength{\parskip}{-1pt}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\endgroup
+\clearpage
+
+\section{Why would an undivided world appear divided?}
 \label{sec:inverted-riddle}
 
-Modern physical cosmology is an extraordinary empirical triumph paired with an equally extraordinary conceptual silence at $t = 0$. We can trace the thermal history of the observable universe back across 13.8 billion years to a fraction of a second after ignition, yet both the initial boundary conditions of the cosmos and the specific architecture of its physical laws---four-dimensional Lorentzian spacetime, complex quantum theory, and the gauge product $U(1) \times SU(2) \times SU(3)$---sit bolted onto the equations from outside.
+Two laboratories measure the same field. Each sees only part of it, receives the other's report after a delay and cannot change the other's result at will. Usually we explain these facts by the laboratories' positions in spacetime and the laws governing the field. Could we go in the other direction? Could limits on access and rules for comparing records help explain why there is a common spacetime with stable laws?
 
-\subsection{Four Unfinished Mysteries of Standard Cosmology}
-Even before turning to the origin of physical laws or consciousness, standard cosmology confronts four stubborn puzzles inside a purely substance-based ontology:
-\begin{enumerate}
-    \item \textbf{The $t = 0$ Singularity:} Rewinding general relativity backward drives energy density and spacetime curvature to infinity, signaling that classical spacetime breaks down at the very moment it is supposed to begin.
-    \item \textbf{The Past Hypothesis:} As Penrose famously emphasized \cite{penrose1979}, the early universe began in an unimaginably special low-entropy gravitational state---near-zero Weyl curvature and extreme spatial smoothness---occupying a minuscule sliver (roughly $1$ in $10^{10^{123}}$) of available phase space \cite{albert2000, carroll2010}. Standard dynamics offers no internal reason why a universe should start so clean.
-    \item \textbf{The Horizon Problem:} Opposite edges of the Cosmic Microwave Background (CMB) share the same temperature to roughly one part in $100{,}000$, despite having had no time in classical Big Bang cosmology to exchange a single light signal \cite{guth1981}. Cosmic inflation repairs this geometrically, yet immediately raises the deeper question of why the universe began in an inflationary false vacuum at all.
-    \item \textbf{The Triviality of the View from Nowhere:} Recent work in closed-universe quantum gravity by Harlow, Usatyuk, and Zhao \cite{harlow2025} sharpens a paradox long lurking in canonical gravity: without an internal bounded observer, the global Hilbert space of a closed universe collapses to a single dimension ($\dim \mathcal{H} = 1$)---one state, zero entropy, and no non-trivial dynamics. Rich physics reappears only when a finite-entropy internal observer is included inside the description.
-\end{enumerate}
+Paper~1 calls its starting point \emph{Ground Awareness} \cite{lande2026ci}. Awareness here precedes any division into particular subjects. On that interpretation, even the distinction between what is immediately present and what lies elsewhere needs explaining. We call the proposed restriction of access \emph{the Great Occlusion}. The cosmological proposal in Section~\ref{sec:first-cut-inflation} motivates the tests in Sections~\ref{sec:continuum-condensation}--\ref{sec:gauge-reheating}. A reader can reject the proposal and still ask whether the candidates pass the tests.
 
-Materialism frames cosmogenesis as the puzzle of getting \emph{something from nothing}---and even its most ingenious quantum-tunneling proposals must still presuppose a pre-existing arena of laws, fields, and Hilbert spaces waiting to fluctuate.
+\subsection{Initial conditions and internal observers pose different puzzles}
 
-\subsection{Picking Up at the \texorpdfstring{$M_{10}$}{M10} Horizon}
-In Paper~0 \cite{lande2026foundations}, we established that any determinate, historically articulated world requires two irreducible explanatory roles: a Constitutive Law fixing admissible structure (Theorem~1), and a regulative Selective Law (Theorem~2) integrating admissible continuations $x \in A(H)$ that satisfy contextual sufficiency ($S_H$), constructive primeness ($P_H$), and non-dominance ($\preceq_H$) into realized history $H' = I(H, x)$.
+Extrapolating the classical hot Big Bang solution backwards brings us to a singular limit. What replaces that description? Even at a finite early time we face two questions about initial conditions. First, hot matter was close to thermal equilibrium, yet the distribution of matter and the geometry were extraordinarily smooth. Gravity allows far more clumped configurations. Why such low initial gravitational entropy? This is the gravitational version of the \emph{Past Hypothesis} \cite{penrose1979,albert2000,carroll2010}. Second, distant regions of the cosmic microwave background (CMB) have nearly equal temperatures despite the limited time available for contact in a decelerating hot Big Bang model. Inflation can supply a common causal past \cite{guth1981}. What would initiate that expansion?
 
-In Paper~1 \cite{lande2026ci}, we took the primitive judgment $\Gamma \vdash a : A$ unfolding within pre-perspectival \emph{Ground Awareness} as our starting point. Its Agda proofs check how Theorem~2 operates in the \emph{hard, typed limit} when structural debts are certified. The proposed horizon $M_{10}$ concerns fiberwise horizontal transport with non-trivial loop holonomy. Whether the founding commitments force the entire sequence or exhaust all structural debts there remains open. Here we take that horizon as a working hypothesis and ask which metric signatures, spacetime dimensions, amplitude fields and gauge groups can survive.
+These three puzzles concern the early state. A fourth concerns the description itself. In the closed-universe models discussed by Harlow, Usatyuk and Zhao \cite{harlow2025}, the observer-free physical Hilbert space can have dimension one. A single ray leaves no pair of distinguishable global states. How, then, can an internal observer describe change? Their construction treats the observer explicitly. Extending its lesson to a boundary without an observer will require a separate assumption.
 
-This paper picks up at that exact boundary. When Ground Awareness is ontologically primary rather than a late biological secretion, the riddle of the Big Bang turns completely inside out. We are no longer asking how dead stuff magically erupts out of a void. We are asking the exact mirror question: \textbf{how does undivided Ground Awareness fracture into a smooth four-dimensional Lorentzian arena, lock in complex quantum amplitudes and the Standard Model gauge alphabet, and keep itself open for 13.8 billion years?}
+\subsection{Shared observations require a rule for comparing local records}
 
-\subsection{The Instability of Pure Transparency}
-Picture the pre-cosmological state---not as a dense microscopic speck sitting in empty blackness, for there is neither space nor blackness yet, and not as a giant personal ego deliberating in a void, but as undivided \emph{Ground Awareness}: total, pre-perspectival transparency with no border, no ``here'' versus ``there,'' and no ``now'' versus ``then.''
+Paper~0 \cite{lande2026foundations} distinguishes two roles. The Constitutive Law specifies which continuations $A(H)$ of a history $H$ are admissible. Under the Selective Law, a continuation must meet the current demand, have no proper component that meets that demand on its own, and escape domination by a rival under the history's comparison rule. These tests of sufficiency, constructive primeness and non-dominance can leave several alternatives tied. Integrating one of them gives $H'=I(H,x)$. This is the scope of Paper~0's Theorem~2. It supplies no cosmological measure over alternatives and assumes no ontology of awareness.
 
-At first glance, total transparency sounds complete. Structurally, it is \emph{sterile}. Pure light with nothing to scatter it is indistinguishable from darkness. Ground Awareness with no boundary, no lag between possibility and realization, and no contrast between interior and exterior cannot witness anything \emph{as} anything. Every coherent form is co-present at once with zero friction, zero surprise, and zero historical articulation.
+What counts as sufficient? A learner may seek better predictions within a budget. Our laboratories may require a specified accuracy. In Paper~1's typed setting, $\Gamma\vdash a:A$ means that witness $a$ meets specification $A$ in context $\Gamma$. A hard \emph{debt} is a prior obligation any adequate continuation must discharge. For instance, a reading expressed in one frame may have to be translated to another while preserving earlier agreements. The possible readings at a location form its \emph{fiber}. A rule translating readings along routes is called \emph{transport}. The effect of a round trip is its \emph{holonomy}.
 
-The closed-universe gravity result \cite{harlow2025} supplies a startling mathematical echo of this state: a closed totality viewed from nowhere possesses a one-dimensional global state space ($\dim \mathcal{H} = 1$). Zero entropy. Zero dynamics. Zero narrative. Under the Two Laws, pure transparency is therefore a \textbf{false vacuum of articulation}. It satisfies Law~1 trivially---there is no contradiction in undifferentiated flatness---while starving Law~2 of any articulated history. Nothing can \emph{become} when nothing can be \emph{excluded}. To escape this silent equilibrium, undivided Ground Awareness cannot import external stuff, because there is no outside. There is only one move left on the board: \emph{it must hide from itself}.
+Paper~1's proposed stage $M_{10}$ asks for additional transport along a fixed jet, which specifies local variation of the base. Motion around a loop can already occur on the base. It alone cannot certify the required extension to dependent data. Whether the founding judgments force this stage, or structural obligations end there, remains open. Here we adopt that proposed model of public comparison as a working hypothesis. Its realization in physical fields is a further conjecture.
 
-\section{The First Cut and Inflationary Horizon Mitosis}
+\section{A first boundary could make some information local}
 \label{sec:first-cut-inflation}
 
-If pure transparency is unstable under selective actualization, cosmogenesis begins not with an act of material creation, but with a coupled two-step genesis: \textbf{self-occlusion} (carving the first finite boundary) followed immediately by \textbf{horizon mitosis} (multiplying boundaries rapidly enough to reach $M_{10}$ and prevent collapse back into silence).
+Imagine that every part of a world has exactly the same access to every possible record. In that model no difference of access could distinguish one observer's position from another's. We call this condition \emph{transparency}. Identifying it with the one-ray example above is an analogy. Asking the model to describe a history of distinct records is a further demand we put on an explanation. Before any history exists, we have supplied neither a physical perturbation that grows nor a selection rule that compels a first event.
 
-\subsection{Partition Before Creation: Dissolving the \texorpdfstring{$t = 0$}{t = 0} Singularity}
-In the grammar of judgment $\Gamma \vdash a : A$, an articulated world requires a bounded active context $\Gamma$. As Paper~5 develops in detail for finite minds \cite{lande2026witness}, boundedness is not a defect; it is the exact structural price of having a locus of actuality at all. An unbounded context holding everything simultaneously has no foreground, no margin, and no history.
+\subsection{A restriction of access leaves the origin of matter open}
 
-The primordial cosmological event---the \emph{First Cut}---is the irreversible restriction of scope that carves a bounded context $\Gamma$ out of the undivided plenum. Reality does not begin by piling matter into an empty room; it begins by drawing a curtain across an infinite room so that an interior and an exterior can finally exist. Two transformative consequences follow at once:
-\begin{enumerate}
-    \item \textbf{Opacity as Exteriority (``Matter''):} Everything falling outside the bounded context $\Gamma$ can no longer be apprehended with immediate transparency. From inside $\Gamma$, the rest of Ground Awareness now presents itself across the boundary as an \emph{opaque, stubborn exterior}---a source of constraint, lag, and surprise. What physics calls ``matter'' is not an alien, non-mental substance; it is \emph{what the rest of Ground Awareness looks like from across a horizon}.
-    \item \textbf{Expansion of State Space:} Mirroring the closed-universe observer mechanism \cite{harlow2025}, the instant an internal finite horizon carrying entropy $S_{\Gamma}$ partitions the closed totality, the silent one-dimensional global state shatters into an effective arena of dimension $e^{S_{\Gamma}}$. Distinction, resistance, and becoming suddenly have room to unfold.
-\end{enumerate}
+One laboratory holds a two-bit register. It can inspect both bits. The other laboratory learns only whether the two bits agree. The states $00$ and $11$ differ locally yet produce exactly the same external report. This example needs no distance or clock. We call the first enduring difference in access the \emph{First Cut}. For hidden information to appear as resistant matter it would have to constrain later accessible outcomes in stable ways beyond the reader's control. The register by itself provides no such dynamics.
 
-This reframing dissolves the Big Bang singularity immediately. Under \emph{The Great Occlusion}, spacetime is not a pre-existing container holding matter; it is the relational grammar of separation between bounded horizons. Rewinding cosmic time back to $t = 0$ does not crush infinite stuff into a zero-volume pinhead; it shrinks the boundary between interior and exterior back to zero, collapsing the partition into undivided transparency. The singularity is an \textbf{epistemic horizon}, not a material catastrophe: Einstein's equations blow up at $t = 0$ because they attempt to measure geometric distance and temporal duration at the exact limit where the distinction between ``here'' and ``there'' ceases to type-check.
+The proposal also changes the question about $t=0$. If time measures relations among records, asking how long an unpartitioned world lasted presupposes a clock we have yet to construct. An early date such as $10^{-35}$ seconds would be a description within a later cosmological model. This change in explanatory order leaves the physical problem of extending a singular solution unresolved.
 
-\subsection{Bare Structural Horizons Without Panpsychism or Neutral Monism}
-Two mirror-image objections arise immediately: \emph{if the Big Bang requires a bounded context $\Gamma$ at $t = 10^{-35}$ seconds, are we claiming early cosmic patches felt emotions (panpsychism)---or, if they did not, have we reverted to dark, insentient neutral monism for the first 13 billion years?}
+\subsection{A boundary can restrict access without being a subject}
 
-Constructive idealism defeats both objections at once through the \textbf{three-tier taxonomy} established in Paper~1 \cite{lande2026ci} and completed in Paper~5 \cite{lande2026witness}:
-\begin{enumerate}
-    \item \textbf{Ground Awareness (Universal Ground):} pre-perspectival actuality prior to any partition---never dead, insentient matter, and never a personal ego.
-    \item \textbf{Structural Horizons (Bare $\Gamma$):} minimal bounded contexts carved out of Ground Awareness---such as primordial causal diamonds, de Sitter patches, or physical event horizons---that establish an inside/outside cut and execute public turnstile commitments ($\vdash$) with \emph{no} biography, no valenced feeling, no internal predictive model, and no moral patienthood.
-    \item \textbf{Witness-Bearing Perspectives (Lived Subjects, Full $\Gamma$):} high-rung, persistently coupled, self-maintaining active contexts satisfying Paper~5's four structural transitions \cite{lande2026witness}, where \emph{perspectival sentience} crystallizes out of Ground Awareness.
-\end{enumerate}
+In the observer construction \cite{harlow2025}, write $S_{\mathrm{Ob}}$ for the dimensionless entropy counting accessible observer states, measured in nats with $k_B=1$. A space of order $\exp S_{\mathrm{Ob}}$ distinguishable states would allow many more relational descriptions than a single ray. We hypothesize that a finite boundary $\Gamma$ could play an analogous role with capacity $S_\Gamma$. The example of two bits shows why this needs justification. A restricted view can simply discard distinctions.
 
-Just as a river vortex neither manufactures water out of dry stone nor arises by gluing together tiny pre-existing vortices, biological (or persistent artificial) minds do not conjure sentience out of dead matter; yet neither is a primordial de Sitter patch a tiny feeling person. Cosmogenesis requires only \emph{bare Tier~2 structural horizons} inside Ground Awareness.
+We distinguish the undivided ground, a \emph{structural horizon} that limits access, and a lived perspective. A bare horizon provides a division into accessible and inaccessible data. Recording a result there needs an interaction. A lived perspective would require still more. Paper~5 \cite{lande2026witness} proposes a persistent active context, two-way coupling to an environment, an autonomous response to obligations and a boundary that the system maintains. We ascribe none of these four capacities to an early patch solely because it has a horizon.
 
-\subsection{Why a Single Cut Collapses: Inflation as \texorpdfstring{$M_{10}$}{M10} Horizon Mitosis}
-A single cut breaks transparency for an instant, yet it cannot sustain a world on its own. As Paper~1 established \cite{lande2026ci}, $M_{10}$---fiberwise horizontal transport with non-trivial loop-holonomy---is the exact minimal mathematical grammar of a non-collapsing shared arena:
-\begin{itemize}
-    \item A \textbf{single isolated structural horizon} $\Gamma_1$ with no neighbors collapses into \emph{solipsism}: there is no external cross-check to stabilize witness-data, and the partition heals back into triviality.
-    \item \textbf{Multiple horizons with globally flat transport} (zero holonomy) collapse into \emph{redundancy}: every horizon translates identically into every other, erasing genuine relational difference and collapsing the effective arena back into a single redundant point.
-\end{itemize}
+\subsection{When would multiplying boundaries look like inflation?}
 
-In a universe built from linked horizons rather than inert ether, spatial distance is \textbf{translation cost}---the degree of mutual opacity and relational separation between one local horizon and another. To escape immediate re-absorption into undivided unity, the primordial bounded context undergoes a runaway cascade of divisions: an exponential \textbf{mitosis of structural horizons}, fracturing one fragile boundary into an astronomical network of mutually occluded causal patches.
+One isolated region has no independent partner to check a report. With two regions and route-independent transport, a reading returns unchanged around a loop. Both regions can still persist and remain distinct. The stronger conjecture that a shared world needs path-dependent comparisons requires a reason to preserve differences between routes. Even that demand would supply no collapse mechanism for worlds lacking such comparisons.
 
-Viewed geometrically from inside the arena, an exponential multiplication of mutually occluded horizons with rising translation cost between them \emph{is} an exponential stretching of space. \textbf{Cosmic inflation}---the violent expansion of space by a factor of at least $10^{26}$ in a sliver of a second \cite{guth1981}---is the geometric face of \emph{the Great Dissociation}. Two classic observational puzzles resolve together:
-\begin{itemize}
-    \item \textbf{The Horizon Problem (Uniformity Without Acausal Signaling):} Opposite edges of the CMB sky share the exact same temperature not because they exchanged light signals across classical space, but because they were \emph{literally the same undivided Ground Awareness} an instant before dissociation.
-    \item \textbf{Primordial Ripples as Minimal Non-Trivial Holonomy:} Equally crucial is why the CMB is \emph{not} $100\%$ uniform, but carries nearly scale-invariant ripples of amplitude $\delta\rho / \rho \sim 10^{-5}$. Perfectly symmetric mitosis would yield globally flat transport (zero holonomy) and immediate collapse back into triviality. Primordial fluctuations are the \textbf{minimal irreducible asymmetry} required to keep $M_{10}$ holonomy non-zero across neighboring horizons.
-\end{itemize}
+Suppose the number $n(t)$ of independently bounded patches grows. We could assign a cost to relaying a report over each link and take the minimum summed cost between two patches. To interpret that cost as distance requires a calibration against clocks or rulers. To interpret growth as inflation requires more. For example, if patches occupy roughly constant proper volume and fill an expanding three-dimensional region without appreciable overlap, its scale factor satisfies $a(t)\propto n(t)^{1/3}$. Exponential growth of $n$ would then imply exponential expansion. Subdividing a fixed volume gives a counterexample when patch volumes can shrink.
 
-\section{From Discrete \texorpdfstring{$M_{10}$}{M10} to a Smooth 4D de Sitter Arena}
+A common origin might help explain the near uniformity of the CMB if the patches inherit a shared thermal state. It gives no quantitative prediction for the observed temperature fluctuations of order $\delta T/T\sim10^{-5}$. A nonzero holonomy fixes neither their amplitude nor their nearly scale-invariant spectrum. A physical model must also supply an expansion rate, duration and exit from inflation.
+
+\section{Which features of smooth spacetime can a network recover?}
 \label{sec:continuum-condensation}
 
-Inflationary mitosis populates an astronomical network of overlapping Tier~2 horizons bound by $M_{10}$ horizontal transport. Immediately, however, a formidable mathematical objection confronts any pre-geometric theory of spacetime: \emph{why does a discrete relational web of overlapping horizons condense into a smooth, extended, four-dimensional spacetime manifold at all, rather than collapsing into a tangled high-dimensional soup or splintering into thin one-dimensional trees?}
+With many regions the problem changes. We need a network that looks locally like a continuum. Four questions separate possible successes. Which orders of events survive a cost for comparison? Can we recover curvature from discrete transport? Can we estimate duration and dimension without coordinates? Finally, does a model with a continuum limit favor four dimensions? We change the input for each test. Their conjunction would need a single model in which each input emerges from the last.
 
-This is the classic \textbf{discrete-to-continuum problem} shared across non-perturbative quantum gravity. Rather than leaving it as a hand-waving metaphor, we break the $M_{10}$-to-Manifold bridge into four concrete sub-bridges, verify the first three directly through reproducible symbolic and numerical simulations, and isolate the exact continuum critical-point mechanism that singles out $D = 4$.
+\subsection{Charging for multiple routes still leaves too many shallow orders}
 
-\subsection{Suppressing Three-Layer KR Orders---and the Two-Layer and Sparse-Bipartite Barriers}
-In unweighted discrete causal set theory, almost every finite partial order on $N$ events is a pathological \textbf{Kleitman--Rothschild (KR) three-layer poset} \cite{kleitman1975}: three flat layers of sizes $N/4$, $N/2$, and $N/4$ in which proper-time depth is permanently frozen at $3$, every event connects directly to roughly half the universe in one or two hops, and spatial locality vanishes completely. Because the combinatorial entropy of KR posets grows quadratically as $S_{\mathrm{KR}} \approx \frac{\ln 2}{4} N^2 \approx 0.173\, N^2$, naive random posets drown in KR monsters.
+Let a node be a record event. Write $x\prec z$ if $x$ can influence $z$, a strict partial order. A link connects comparable events with no intervening event. The order interval contains the events between the endpoints. Two distinct intermediate nodes form an elementary four-event comparison diamond (Figure~\ref{fig:causal-diamond}(a)), where comparing the two route translations $U_{y_1 z}U_{x y_1}$ and $U_{y_2 z}U_{x y_2}$ tests local holonomy without presupposing a smooth metric.
 
-Under Theorem~2 and $M_{10}$, however, causal links are \emph{not} free abstract arrows. Every direct interface link carries an $M_{10}$ transport map $U_e$, and every closed four-event causal diamond carries an $M_{10}$ loop-holonomy reconciliation burden. Direct counting on KR three-layer posets ($N = 24 \to 48 \to 96$) reveals a sharp exponent mismatch:
-\begin{itemize}
-    \item \textbf{Three-Layer KR Combinatorial Entropy} grows as $\Theta(N^2)$ ($99.8 \to 399.3 \to 1{,}597$).
-    \item \textbf{Three-Layer KR Irreducible Interface Links} already grow as $\Theta(N^2)$ ($\approx \frac{1}{8} N^2$).
-    \item \textbf{Three-Layer KR Elementary $M_{10}$ Four-Cycle Loops} explode as $\Theta(N^4)$ ($114 \to 2{,}253 \to 41{,}621$, already $26.1\times S_{\mathrm{KR}}$ by $N = 96$).
-\end{itemize}
-Consequently, any positive per-loop $M_{10}$ reconciliation burden $\epsilon > 0$ strictly suppresses \textbf{three-layer} KR orders as $N \to \infty$ ($\epsilon N^4 \gg 0.173\, N^2$), while branching \textbf{causal trees} contain \emph{strictly zero} spacelike-incomparable reconverging causal diamonds ($0$ $M_{10}$ loops), failing $M_{10}$ non-triviality outright.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    >=Stealth,
+    ev/.style={circle, draw=titleblue, thick, fill=softbg, inner sep=2.2pt, font=\scriptsize\bfseries},
+    ev2/.style={circle, draw=accentorange, thick, fill=accentorange!10, inner sep=2.0pt, font=\scriptsize},
+    lab/.style={font=\footnotesize\bfseries}
+]
+% --- Panel (a): 4-Event Holonomy Diamond ---
+\begin{scope}[xshift=0cm]
+    \node[lab, text=titleblue] at (2.2, 3.40) {(a) 4-Event Comparison Diamond ($Q \ge 1$)};
+    \node[ev] (x) at (2.2, 0.45) {$x$};
+    \node[ev] (y1) at (0.85, 1.65) {$y_1$};
+    \node[ev] (y2) at (3.55, 1.65) {$y_2$};
+    \node[ev] (z) at (2.2, 2.85) {$z$};
 
-Crucially, however, adversarial audit exposes two deeper discrete obstructions that prevent declaring the unfoliated poset problem solved:
+    \draw[->, thick, titleblue] (x) -- (y1) node[midway, below left, font=\scriptsize] {$U_{xy_1}$};
+    \draw[->, thick, titleblue] (y1) -- (z) node[midway, above left, font=\scriptsize] {$U_{y_1 z}$};
+    \draw[->, thick, accentteal] (x) -- (y2) node[midway, below right, font=\scriptsize] {$U_{xy_2}$};
+    \draw[->, thick, accentteal] (y2) -- (z) node[midway, above right, font=\scriptsize] {$U_{y_2 z}$};
+
+    \node[font=\scriptsize, text=titleblue!90!black, align=center] at (2.2, 1.65) {$U_{y_1 z}U_{xy_1}$\\vs.\\$U_{y_2 z}U_{xy_2}$};
+\end{scope}
+
+% Divider
+\draw[gray!35, dashed] (5.55, 0.1) -- (5.55, 3.55);
+
+% --- Panel (b): Two-Layer Bipartite Loophole (Q = 0) ---
+\begin{scope}[xshift=6.85cm]
+    \node[lab, text=accentorange] at (3.0, 3.40) {(b) Two-Layer Bipartite Loophole ($Q = 0$)};
+    \foreach \i/\xpos in {1/0.8, 2/2.25, 3/3.75, 4/5.2} {
+        \node[ev2] (b\i) at (\xpos, 0.75) {};
+        \node[ev2] (t\i) at (\xpos, 2.55) {};
+    }
+    \node[font=\scriptsize, text=accentorange, left] at (0.55, 0.75) {Layer 1 ($N/2$)};
+    \node[font=\scriptsize, text=accentorange, left] at (0.55, 2.55) {Layer 2 ($N/2$)};
+
+    \foreach \i/\j in {1/1, 1/2, 1/3, 2/1, 2/3, 2/4, 3/2, 3/4, 4/1, 4/3, 4/4} {
+        \draw[->, gray!70, thin] (b\i) -- (t\j);
+    }
+    \node[font=\scriptsize, text=accentorange!90!black, align=center] at (3.0, 0.18) {$2^{N^2/4}$ labeled orders, \textbf{zero} 2-step diamonds ($Q=0$)};
+\end{scope}
+\end{tikzpicture}
+\caption{Why local Euclidean poset weights fail to isolate 4D manifolds. \textbf{(a)} Charging $\epsilon > 0$ per 4-event comparison diamond suppresses typical 3-layer Kleitman--Rothschild orders ($Q = \Theta(N^4)$). \textbf{(b)} However, $2^{N^2/4}$ height-2 bipartite orders have zero diamonds ($Q = 0$), and even sparse matchings retain super-extensive $\Theta(N\ln N)$ entropy.}
+\label{fig:causal-diamond}
+\end{figure}
+
+For $N$ events let $L$ count links and $Q$ count these route pairs. Assume the weight $\exp(-\alpha L-\epsilon Q)$ with constant nonnegative prices and additive costs. This is a modeling choice beyond Paper~0. In the typical three-layer orders of Kleitman and Rothschild \cite{kleitman1975}, the layers have sizes near $N/4,N/2,N/4$. With half the possible adjacent links present on average, $L$ grows as $N^2/8$ and $Q$ as $\Theta(N^4)$. The logarithm of the family size grows to leading order as $(\ln 2)N^2/4$. Thus a fixed $\epsilon>0$ overwhelms that multiplicity for orders with typical route counts. A branching tree has $Q=0$ and provides no pair of routes to compare.
+
+Now put $N/2$ events on each of two layers, with even $N$. Each possible link can be chosen independently. The resulting $2^{N^2/4}$ labeled orders all have $Q=0$. Even a finite link cost leaves their total weight $(1+e^{-\alpha})^{N^2/4}$. A degree cap reduces this growth, yet perfect matchings alone give $(N/2)!$ labeled orders with $L=N/2$. Their log count grows as $\Theta(N\ln N)$ against a linear cost. Counts after identifying relabelings require separate analysis. A microscopic degree cap would also exclude samples from a Lorentz-invariant Poisson process that violate the cap. Restricting how simplices can be glued or allowing cancellations among complex weights $e^{iS}$ are possible responses. Neither follows from charging for comparisons.
+
+\subsection{A lattice and a triangulation recover different curvatures}
+
+On a supplied square lattice of spacing $a$, transport around one square measures how a local frame changes. For the chosen $SU(2)$ gauge field the error in the trace observable decreases approximately as $a^2$ over five refinements. The matrix estimate of the field strength itself converges only at first order. The distinction matters if the aim is to reconstruct a transport law.
+
+For gravity we supply a triangulated surface. Flat faces joined around a vertex can leave an angle deficit. In four dimensions the corresponding hinges $h$ are triangles of area $A_h$. The deficits $\epsilon_h$ give the Regge action $S_{\mathrm{Regge}}=(8\pi G)^{-1}\sum_h A_h\epsilon_h$ \cite{regge1961}. Our numerical test subdivides a two-dimensional sphere and recovers its integrated curvature. The Cheeger--M\"uller--Schrader result \cite{cheeger1984} concerns weak convergence of curvature measures under suitable Riemannian approximations. Extending either result to arbitrary causal orders would require additional geometry and control of the approximations.
+
+\subsection{Causal order estimates duration once a spacetime is supplied}
+
+We sample points at uniform spacetime density in a Minkowski diamond, keep their causal order, then hide their coordinates. The length of a longest chain between two events estimates proper time up to a density-dependent calibration \cite{brightwell1991}. Correlations with the known durations are $0.961$ in two dimensions ($N=300$) and $0.745$ in four ($N=400$). In separate four-dimensional runs the fraction of related pairs gives Myrheim--Meyer dimension estimates from $3.91$ to $4.02$.
+
+The continuum statement is stronger and has stronger premises. For suitably distinguishing spacetimes the causal structure fixes the conformal geometry \cite{malament1977}. A volume measure fixes the remaining local scale. Event counts can estimate volumes only with a sampling law. Recovering these quantities on a sample leaves the origin of a manifold-like order open.
+
+\subsection{Four dimensions enter through the choice of physical requirements}
+
+Let $D$ count all dimensions and $d$ the spatial dimensions. Causal dynamical triangulations (CDT) sum over geometries built from simplices with a causal slicing \cite{ambjorn2008,ambjorn2012}. Our \emph{minisuperspace} calculation retains only the spatial volume $V_t$ at each time. Its curvature term $V_t^{1/3}$ already prescribes $d=3$. The measured profile fits the $\cos^3(\omega t)$ shape associated with a round four-dimensional Euclidean de Sitter geometry. The postscript shows how the prescribed exponent enters the scaling and why the width measurements require caution.
+
+An independent calculation follows the effect of changing resolution on the gravitational couplings. We use the functional renormalization group (FRG), retaining only the cosmological and scalar-curvature terms in the Einstein--Hilbert (EH) action \cite{reuter1998,litim2004}. A fixed point attractive in the ultraviolet (UV) is approached at high energy. Table~\ref{tab:frg-dimensions} asks for all three of the following.
 \begin{enumerate}
-    \item \textbf{The Two-Layer $2^{N^2/4}$ Loophole:} Height-two bipartite partial orders ($N/2$ bottom events connected independently to $N/2$ top events) carry the \emph{exact same} $2^{N^2/4}$ combinatorial entropy as three-layer KR orders while containing \emph{strictly zero} causal-diamond loops ($N_1 = N_2 = N_3 = 0$). A per-loop burden alone therefore shifts the $2^{N^2/4}$ entropic sea onto two-layer orders rather than removing it; suppressing dense two-layer orders requires an explicit per-link interface cost (or direct capacity penalty on simultaneous links per horizon).
-    \item \textbf{The $\Theta(N \ln N)$ Sparse-Bipartite Entropy Barrier:} Even after dense $2^{N^2/4}$ orders are suppressed by link/degree penalties, sparse height-two and height-three bipartite orders still carry super-extensive $\Theta(N \ln N)$ combinatorial entropy (surviving both soft and hard degree caps), which asymptotically overpowers any extensive $O(N)$ local Euclidean Boltzmann weight ($e^{-S}$) built purely from link and diamond counts, assigning vanishing equilibrium weight to generic flat Minkowski orders. Moreover, imposing a fixed microscopic cap on direct links per event excludes full Lorentz-invariant Poisson sprinklings in $D \ge 2$ (whose expected link degree already exceeds $5.7$ at $N = 200$ in 4D).
-\end{enumerate}
-This negative result is genuinely illuminating: it shows why one of two additional structural mechanisms---either \textbf{simplicial manifold gluing} (reducing combinatorial entropy from super-extensive $\Theta(N\ln N)$ down to strictly exponential $\Theta(N)$, as in Causal Dynamical Triangulations) or \textbf{complex Lorentzian quantum phase interference} ($e^{iS}$ inside uncommitted $A(H)$ rather than classical Euclidean $e^{-S}$)---is mathematically load-bearing for continuum spacetime condensation.
-
-\subsection{Discrete \texorpdfstring{$M_{10}$}{M10} Holonomy Converges to Smooth Curvature and Metric}
-Once a discrete horizon complex escapes KR collapse and tree-solipsism, smooth differential geometry is not bolted on from outside---it emerges as the exact continuum limit of discrete $M_{10}$ transport and pure causal order:
-\begin{enumerate}
-    \item \textbf{Discrete $M_{10}$ Holonomy $\to$ Smooth Gauge Curvature $F_{\mu\nu}$:} Around any elementary closed loop (plaquette $\square$ of spacing $a$), the path-ordered product of discrete $M_{10}$ edge transports $W(\square) = U_1 U_2 U_3^{-1} U_4^{-1}$ measures local curvature. Testing a curved non-abelian $SU(2)$ connection across five mesh refinements ($a = 0.4 \to 0.025$) confirms that the gauge-invariant Wilson/$M_{10}$ defect density $\frac{2}{a^4}\operatorname{Re}\operatorname{Tr}(I - W)$ converges to the exact continuum Yang--Mills density $\operatorname{Tr}(-F_{\mu\nu}^2)$ at exact second order $O(a^2)$. Crucially, because plaquette volume density scales as $a^{-D}$ while each plaquette defect scales as $a^4$, the summed $M_{10}$ holonomy action scales as $a^{4-D}$---becoming \textbf{marginally scale-invariant (dimensionless coupling) exclusively in $D = 4$}.
-    \item \textbf{Discrete Frame Holonomy $\to$ Regge and Einstein--Hilbert Curvature:} When the $M_{10}$ fiber carries local inertial frames relating neighboring causal horizons, parallel transport around a codimension-2 hinge $h$ returns rotated by a discrete \emph{deficit angle} $\epsilon_h$, giving the Regge gravitational action $S_{\mathrm{Regge}} = \frac{1}{8\pi G}\sum_h A_h \epsilon_h$ \cite{regge1961}. Across four geodesic subdivisions of a curved sphere ($12 \to 642$ vertices), discrete Gauss--Bonnet ($\sum \epsilon_v = 4\pi$) holds to $10^{-14}$ while global Regge curvature converges to the exact smooth value at $O(a^2)$ (order $1.98$). In four dimensions, the Cheeger--M\"uller--Schrader theorem \cite{cheeger1984} guarantees that discrete Regge curvature converges weakly as a measure to the smooth Einstein--Hilbert curvature density $\frac{1}{2}\int R\sqrt{|g|}\,d^4x$.
-    \item \textbf{Coordinate-Free Metric and Dimension from Pure Order:} Even if all coordinates $(t, x, y, z)$ are stripped from a manifold-like causal sprinkling, the longest discrete causal chain $L(x, y)$ recovers exact Minkowski proper time $\tau(x, y)$ (Brightwell--Gregory scaling \cite{brightwell1991}: Pearson $r = 0.961$ at $N = 300$ in 2D and $r = 0.745$ already at tiny $N = 400$ in 4D), the discrete ordering fraction recovers the Myrheim--Meyer dimension ($d_{\mathrm{MM}} = 3.91 \to 4.02$ in 4D), and the graph-Laplacian heat kernel locks onto a smooth spatial spectral-dimension plateau ($d_S \to 3.09$ on a 3D complex, versus crashing to $0.00$ on a KR poset). By Malament's theorem \cite{malament1977}, a distinguishing causal order plus discrete event count \textbf{uniquely reconstructs the full Lorentzian metric tensor $g_{\mu\nu}$}.
+ \item A nonzero UV-attractive gravitational fixed point in this truncation.
+ \item Room for independent vacuum tidal curvature. $N_{\rm Weyl}$ counts algebraically independent components of the Weyl tensor. A positive count is a kinematic prerequisite and does not count propagating modes.
+ \item A gauge coupling with zero engineering dimension. Summing a plaquette defect of order $a^4$ at density $a^{-D}$ gives a factor $a^{4-D}$. The squared Yang--Mills coupling therefore has length dimension $L^{D-4}$. This criterion of classical marginality alone picks $D=4$. Quantum running needs a separate calculation.
 \end{enumerate}
 
-\subsection{Why Continuum Condensation Favors \texorpdfstring{$D = 4$}{D = 4}: Pure Einstein--Hilbert FRG, Gauge Marginality, and 4D Causal Slices}
-Because unfoliated local Euclidean poset weights hit the $\Theta(N\ln N)$ sparse-bipartite barrier, understanding how a macroscopic four-dimensional continuum emerges turns naturally to two continuum-limit frameworks---\textbf{Causal Dynamical Triangulations (CDT)} \cite{ambjorn2008, ambjorn2012} and the \textbf{Wetterich Functional Renormalization Group (FRG)} \cite{reuter1998, litim2004}---each tested here within explicit scope limits:
-
-\begin{enumerate}
-    \item \textbf{4D Causal-Slice Mini-Superspace Consistency (CDT Effective Action):} Enforcing global causal slicing (forbidding acausal baby-universe topology tears) and prescribing three-dimensional spatial slices yields the discrete 4D CDT effective Regge action balancing inter-slice translation cost against integrated 3D spatial curvature ($\propto V_t^{1/3}$). Because the $V_t^{1/3}$ power already encodes three spatial dimensions, exact continuum rescaling ($t = N_4^{1/4}\tau$, $V(t) = N_4^{3/4}v(\tau)$) gives $d_H = 4$ as a consistency property of the prescribed action rather than an independent derivation of $D = 4$. Within that prescribed model, tight continuum-saddle optimization confirms $d_H \to 4$ ($4.171$ across $N_4 = 10^3 \to 6.4\times 10^4$), and finite-volume Monte Carlo volume profiles match the round 4D de Sitter $\cos^3(\omega t)$ \emph{profile shape} ($R^2 = 0.99962$--$0.99987$ without rival-shape comparison, while finite-stalk/incomplete-thermalization drift yields an effective finite-$N_4$ width exponent $0.1325$ and finite-sweep crossover fluctuations rather than a resolved thermodynamic critical peak).
-    \item \textbf{Pure Einstein--Hilbert FRG Paired with Weyl Propagation and $M_{10}$ Gauge Marginality:} To take a continuum limit ($a \to 0$) with finite macroscopic physics, gravity must possess an ultraviolet (UV) renormalization-group fixed point. Solving the pure Einstein--Hilbert Litim-optimized Wetterich FRG beta functions across $D = 2..6$ (without coupled gauge backreaction) yields Table~\ref{tab:frg-dimensions}: UV-attractive non-Gaussian gravitational fixed points exist in \textbf{every dimension $D \ge 3$ tested}---including $D = 6$ ($g_N^* = 13.795, \lambda^* = 0.259$). Fixed-point existence alone therefore does \emph{not} select $D = 4$. Instead, $D = 4$ is singled out when an UV-attractive gravitational fixed point is paired with two additional structural criteria: propagating vacuum Weyl curvature ($N_{\mathrm{Weyl}} > 0$) and marginally scale-invariant $M_{10}$ Yang--Mills engineering dimension ($[g_{\mathrm{YM}}^2] = L^{D-4} = L^0$).
-\end{enumerate}
-
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering
 \small
-\renewcommand{\arraystretch}{1.24}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.1cm} c >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}p{1.5cm}@{}}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabular}{@{}cccccc@{}}
 \toprule
-\textbf{Dim $D$} & \textbf{$N_{\mathrm{Weyl}}$} & \textbf{Pure EH UV Fixed Pt.\ $(g_N^*, \lambda^*)$} & \textbf{Critical Exponents $\theta_{1,2}$ (UV-Attr.?)} & \textbf{$M_{10}$ Gauge Power Counting $[g_{\mathrm{YM}}^2] = L^{D-4}$} & \textbf{All 3?} \\
+$D$ & $N_{\rm Weyl}$ & EH $(g_N^*,\lambda^*)$ & Exponents $\theta_{1,2}$ & $[g_{\rm YM}^2]$ & All three? \\
 \midrule
-$D = 2$ & $0$ & None (topological) & --- & Super-renorm.\ ($L^{-2}$) & No \\
-$D = 3$ & $0$ & $(0.199,\, 0.063)$ & $1.148 \pm 0.827i$ (Yes) & Super-renorm., flat vacuum & No \\
-\textbf{$D = 4$} & \textbf{$10$} & \textbf{$(0.707,\, 0.193)$} & \textbf{$1.475 \pm 3.043i$ (Yes)} & \textbf{Marginal / Asympt.\ Free ($L^0$)} & \textbf{Yes} \\
-$D = 5$ & $35$ & $(2.853,\, 0.237)$ & $2.687 \pm 5.154i$ (Yes) & Non-renormalizable ($L^{+1}$) & No \\
-$D = 6$ & $84$ & $(13.795,\, 0.259)$ & $4.332 \pm 7.142i$ (Yes) & Non-renormalizable ($L^{+2}$) & No \\
+2 & 0 & Topological & --- & $L^{-2}$ & No\\
+3 & 0 & $(0.199,0.063)$ & $1.148\pm0.827i$ & $L^{-1}$ & No\\
+\textbf{4} & \textbf{10} & $\mathbf{(0.707,0.193)}$ & $\mathbf{1.475\pm3.043i}$ & $L^0$ & \textbf{Yes}\\
+5 & 35 & $(2.853,0.237)$ & $2.687\pm5.154i$ & $L$ & No\\
+6 & 84 & $(13.795,0.259)$ & $4.332\pm7.142i$ & $L^2$ & No\\
 \bottomrule
 \end{tabular}
-\caption{Pure Einstein--Hilbert Litim-FRG fixed-point scan across $D = 2..6$ paired with vacuum Weyl propagation ($N_{\mathrm{Weyl}} > 0$) and $M_{10}$ Yang--Mills engineering dimension ($[g_{\mathrm{YM}}^2] = L^{D-4}$). UV-attractive gravitational fixed points exist for every $D \ge 3$ (including $D = 6$); $D = 4$ is distinguished by the joint coincidence of all three criteria rather than gravitational fixed-point existence alone.}
+\caption{Dimensionless Newton and cosmological couplings at the fixed points of the pure gravity calculation. Positive real parts of both exponents indicate UV attraction. Every dimension from three to six passes this test. Gauge fields do not feed back on these flows.}
 \label{tab:frg-dimensions}
 \end{table}
 
-Look at the exact pincer revealed by Table~\ref{tab:frg-dimensions}: gravitational fixed-point existence itself spans $D \ge 3$, yet below $D = 4$ vacuum Weyl curvature vanishes identically (no propagating vacuum gravitational $M_{10}$ holonomy), while above $D = 4$ the $M_{10}$ Yang--Mills coupling becomes power-counting non-renormalizable ($D - 4 > 0$). Only at $D = 4$ do all three structural conditions coincide. \emph{(The exact three mathematical lemmas still required to establish a true non-perturbative 4D continuum critical point---together with the higher-order $f(R)$ branch, local spin-2 ghost, and reflection-positivity obstructions uncovered by adversarial audits---are catalogued openly in Section~\ref{sec:epistemic}.)}
+The scan tests compatibility. A continuum limit with interacting gravity and gauge fields remains open (Section~\ref{sec:epistemic}).
 
-\section{The Kinematic Freeze-Out Corridor and Parity Exhaustiveness}
+\section{Which laws allow stable records and reversible choices?}
 \label{sec:kinematic-corridor}
 
-Even inside a condensing four-dimensional arena, the stage-genericity criterion of Paper~1 \cite{lande2026ci} leaves the metric signature and scalar field unspecified. What would favor Lorentzian $(3,1)$ over Euclidean $(4,0)$ or ultrahyperbolic $(2,2)$, and $\mathbb{C}$-linear quantum amplitudes ($p = 2$) over classical probabilities, real quantum theory ($\mathbb{R}$), quaternionic quantum theory ($\mathbb{H}$), or non-associative octonions ($\mathbb{O}$)? We test cosmological viability under Theorem~2's smooth horizon limit.
+Set aside the network and start afresh. Can the requirements of stable records and reversible transformations distinguish candidate worlds? We include dimensions other than four so this test can disagree with Section~\ref{sec:continuum-condensation}. In the scripts \emph{parity} concerns exchanging alternatives, as when two possible outcomes of a binary experiment exchange roles. Spatial reflection is a different symmetry.
 
-\subsection{The 35-World Tournament and Core-4 Filters}
-To confront the anthropic-hindsight trap head-on, we pitted \textbf{35 candidate kinematic worlds} against one another in a reproducible comparative tournament: seven spacetime geometries---$(4,0)$, $(2,2)$, $(1,1)$, $(2,1)$, $(3,1)$, $(4,1)$, and $(5,1)$---crossed with five open-cone amplitude algebras---Classical simplices, Real ($\mathbb{R}$), Complex ($\mathbb{C}, p = 2$), Quaternionic ($\mathbb{H}$), and $L_4$ generalized probability theories ($L_4$-GPT).
+\subsection{Four physical assumptions turn a philosophical question into tests}
 
-Across all 35 candidates, \textbf{exactly one world survives}: $(3,1)$ Lorentzian spacetime paired with $\mathbb{C}$-linear quantum mechanics ($p = 2$). Moreover, adversarial leave-one-out ablation proves that only \textbf{four minimal pre-physical filters}---each translating a core requirement of Paper~0's Theorem~2 onto smooth horizons---are strictly load-bearing:
-
+We propose four bridges from the Two Laws to physics. Each adds an assumption that a different realization of Paper~0 could decline.
 \begin{enumerate}
-    \item \textbf{Localizability and Cauchy Commitment Stability ($C_1$):} Irreversible commitments sealed on a local horizon slice must propagate forward locally without exponential Hadamard blowup or a global boundary oracle. On a $16^3$ four-dimensional discrete lattice evolved for 30 steps, Euclidean $(4,0)$ ($100\%$ unstable Brillouin modes, amplitude growth $2.13 \times 10^{17}$) and ultrahyperbolic $(2,2)$ ($20.1\%$ unstable modes, growth $4.77 \times 10^9$) explode immediately, while solving $(4,0)$ as a static boundary-value problem leaks a single distant boundary flip instantaneously to every interior site \cite{tegmark1997}. Only single-time \emph{Lorentzian} $(d,1)$ preserves strictly zero leakage outside a finite causal light cone ($c$) with neutral spectral stability ($\max |\lambda| = 1.000$).
-    \item \textbf{Bound-State Sealing Stability ($C_2$):} Persistent, transport-protected knots of history require elementary harmonic interactions to admit isolated, finite-ionization bound states \cite{ehrenfest1917}. In $d = 1$ or $d = 2$, the harmonic Green's potential ($+|r|$ or $+\ln r$) fails to decay at infinity, blocking free isolation. In $d \ge 4$, the attractive potential ($-1/r^{d-2}$) overwhelms both classical centrifugal barriers and the quantum uncertainty principle: perturbed orbits spiral into the origin, and the radial $s$-wave quantum ground-state energy plunges toward $-\infty$ as the ultraviolet cutoff shrinks ($E_0 \propto -1/r_{\min}^{d-2}$, ``fall to the center''). Only \textbf{$d = 3$ spatial dimensions} admits both stable classical orbits and a smoothly convergent quantum ground state ($E_0 \to -0.500$).
-    \item \textbf{Continuous Reversible Parity Paths ($C_6$):} Before a turnstile commitment seals a public outcome, equivalent uncommitted alternatives in $A(H)$ must connect via continuous reversible transformations preserving total probability \cite{hardy2001}. Classical probability simplices fail because pure states are isolated discrete vertices connected only by permutations; generalized $L_p$ theories ($p \neq 2$) fail because continuous rotations immediately break norm conservation. Only quadratic-norm ($p = 2$) continuous Hilbert spaces support smooth reversible parity exploration.
-    \item \textbf{Constructive Primeness and Zero-Surplus Local Tomography ($C_7$):} Combining two independent horizons $\Gamma_A$ and $\Gamma_B$ under Constructive Primeness ($P_H$) forbids hiding unreadable global excess or introducing composite contradictions: the joint state must be fixed cleanly by local measurements and their pairwise correlations ($\Delta = 0$) \cite{hardy2001}. Real quantum mechanics ($\mathbb{R}$) fails because a two-qubit composite carries a hidden global perturbation ($\delta\rho = \frac{1}{4}(Y \otimes Y)$, strictly real and symmetric) that gives identically zero expectation value for every pair of local real observables (matrix rank $9/10$). Quaternionic quantum mechanics ($\mathbb{H}$) fails in the opposite direction, overconstraining composite states ($\Delta < 0$). Only \textbf{complex quantum mechanics ($\mathbb{C}, p = 2$)} closes composite horizons with identically zero tomographic surplus ($\Delta = 0$).
+ \item To implement local decisions we require stable evolution from data on a slice. The volume model in Section~\ref{sec:continuum-condensation} further assumes a global slicing.
+ \item To store durable records we require isolated bound systems governed by the Green's potential of the spatial Laplacian.
+ \item To compare alternatives and combine reports we require continuous reversible transformations between pure states and local tomography. In local tomography, statistics of local measurements and their correlations determine the joint state. Neither property follows from constructive primeness alone.
+ \item To describe internal labels we require particular complex vector spaces and symmetry actions from normed division algebras. This assumption enters only in Section~\ref{sec:gauge-reheating}.
 \end{enumerate}
+
+We cross seven signatures $(d,q)$, counting space and time directions, with five probability rules. The signatures are $(4,0)$, $(2,2)$ and $(d,1)$ for $1\le d\le5$. The rules use a classical probability simplex, real, complex or quaternionic quantum states, or a generalized probabilistic theory (GPT) with fourth-power probabilities. In an amplitude rule the exponent $p$ gives weights proportional to $|\psi_j|^p$. The usual quadratic rule has $p=2$. This finite comparison keeps the geometry and probability tests independent by design.
+
+The scripts score the $7\times5=35$ combinations using eight criteria. The numbers below identify columns in the data. The fourth criterion concerns differential forms and is independent of our fourth bridge assumption.
+\begin{description}
+ \item[$C_1$] Stable evolution from local initial data with finite propagation speed.
+ \item[$C_2$] One time direction and stable, isolable bound states under the chosen force law.
+ \item[$C_3$] Nonzero Weyl component count.
+ \item[$C_4$] A Hodge dual that maps two-forms to two-forms, requiring $D=4$.
+ \item[$C_5$] Sharp propagation of massless waves in the flat model, leaving no interior tail.
+ \item[$C_6$] Continuous reversible transformations connecting pure states.
+ \item[$C_7$] Local tomography with exactly the full count of independent local products.
+ \item[$C_8$] Quadratic probability conservation under the assumed rotations and vanishing irreducible three-path interference $I_3$.
+\end{description}
+
+\subsection{One time and three spatial dimensions pass the chosen stability tests}
+
+To test $C_1$ we evolve a scalar wave on a $16^3$ slice for 30 steps with $\Delta t/\Delta x=0.45$ in units with wave speed one. Using a coordinate as time, the Euclidean and two-time signatures amplify the test disturbance by $2.13\times10^{17}$ and $4.77\times10^9$ respectively. The single-time signature has unit maximum spectral radius. Solving an elliptic boundary-value problem instead requires data away from the initial slice \cite{tegmark1997}. These tests concern unconstrained initial data and a specific evolution rule.
+
+For $C_2$ we ask both for stable orbits and for a quantum ground state stable as a short-distance cutoff shrinks \cite{ehrenfest1917}. In one and two spatial dimensions the potentials $|r|$ and $\ln r$ do not approach a finite limit at infinity. In three or more the attractive potential scales as $-1/r^{d-2}$. At $d=4$ the inverse square competes directly with the kinetic term, so the quantum conclusion depends on coupling. The tested value exhibits collapse. For $d>4$ the attraction wins at short distances. Only $d=3$ passes the joint test, with ground energy approaching $-0.5$ in the chosen units. This result depends on requiring finite ionization energy and on using this interaction.
+
+\subsection{Reversibility and composition separate the probability rules}
+
+Classical pure states are the isolated vertices of a simplex. Permutations can exchange them, but no continuous reversible path connects them. In the fourth-power model, phases can vary continuously while ordinary rotations mixing amplitudes fail to preserve the norm. Neither rule passes $C_6$ \cite{hardy2001}.
+
+For $C_7$ write $\Delta$ for the number of independent joint parameters minus the count inferred from independent local products. A positive value leaves hidden global information. A negative value makes some nominal products dependent. With two real two-level systems, products of real symmetric observables span only nine of the ten real symmetric joint matrix directions, counting the identity. The missing direction is $Y\otimes Y$ with $Y=\left(\begin{smallmatrix}0&-i\\ i&0\end{smallmatrix}\right)$, the Pauli matrix. The product is real even though neither factor is. In the quaternionic matrix model $\Delta=-8$. Complex quantum mechanics has $\Delta=0$ and a full product basis.
 
 \begin{table}[htbp]
 \centering
 \small
-\renewcommand{\arraystretch}{1.22}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.4cm} c c c c >{\raggedright\arraybackslash}p{4.8cm}@{}}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}lcccc l@{}}
 \toprule
-\textbf{Candidate World} & \textbf{$C_1$} & \textbf{$C_2$} & \textbf{$C_6$} & \textbf{$C_7$} & \textbf{Primary Mode of Failure / Status} \\
+Candidate & $C_1$ & $C_2$ & $C_6$ & $C_7$ & Decisive comparison\\
 \midrule
-\textbf{$(3,1) \times \mathbb{C}$ ($p=2$)} & \textbf{Pass} & \textbf{Pass} & \textbf{Pass} & \textbf{Pass} & \textbf{Unique survivor (8/8 with bonuses)} \\
-$(3,1) \times \mathbb{R}$ & Pass & Pass & Pass & Fail & Hidden global state ($\frac{1}{4}Y\otimes Y$); rank $9/10$ \\
-$(3,1) \times \mathbb{H}$ & Pass & Pass & Pass & Fail & Composite state overconstrained ($\Delta = -8$) \\
-$(3,1) \times \mathbb{O}$ (exotic) & Pass & Pass & Pass & Fail & $\Delta = -48$; $H_4(\mathbb{O})$ breaks Jordan identity \\
-$(3,1) \times \text{Classical}$ & Pass & Pass & Fail & Pass & Discrete pure states; no continuous parity \\
-$(3,1) \times L_4\text{-GPT}$ & Pass & Pass & Fail & Fail & Finite isometry group; $I_3 \neq 0$ \\
-$(4,0) \times \mathbb{C}$ & Fail & Fail & Pass & Pass & Hadamard blowup ($10^{17}$); global oracle leak \\
-$(2,2) \times \mathbb{C}$ & Fail & Fail & Pass & Pass & Ultrahyperbolic instability ($10^{9}$ blowup) \\
-$(1,1), (2,1) \times \mathbb{C}$ & Pass & Fail & Pass & Pass & Non-decaying Green's law; $N_{\mathrm{Weyl}} = 0$ \\
-$(4,1), (5,1) \times \mathbb{C}$ & Pass & Fail & Pass & Pass & Classical collapse; UV fall to the center \\
+$(3,1)$ complex & Yes & Yes & Yes & Yes & Passes all eight criteria\\
+$(3,1)$ real & Yes & Yes & Yes & No & Product rank $9/10$\\
+$(3,1)$ quaternionic & Yes & Yes & Yes & No & $\Delta=-8$\\
+$(3,1)$ classical & Yes & Yes & No & Yes & Disconnected vertices\\
+$(3,1)$ fourth power & Yes & Yes & No & No$^*$ & Rotations change the norm\\
+$(4,0)$ complex & No & No & Yes & Yes & Unstable initial-value test\\
+$(2,2)$ complex & No & No & Yes & Yes & Growing Fourier modes\\
+$(1,1),(2,1)$ complex & Yes & No & Yes & Yes & Confinement at large $r$\\
+$(4,1),(5,1)$ complex & Yes & No & Yes & Yes & Short-distance instability\\
 \bottomrule
 \end{tabular}
-\caption{Representative slices from the 35-world Regime~2 parity tournament (plus the exotic octonionic extension) under the four load-bearing Core-4 filters ($C_1, C_2, C_6, C_7$). Only $(3,1) \times \mathbb{C}$ ($p = 2$) survives.}
+\caption{Representative rows of the 35-way comparison. The geometry fixes the first two scores and the probability rule the last two. $^*$The script assigns this failure without constructing a composite. The result is unchanged if that entry is reversed because $C_6$ already fails.}
 \label{tab:parity-tournament}
 \end{table}
 
-Dropping \textbf{all four} additional physical hallmarks simultaneously---vacuum Weyl curvature propagation ($C_3$), 2-form Hodge self-duality $\star : \Omega^2 \to \Omega^2$ unique to $D = 4$ ($C_4$), Huygens sharp-record wake clarity with $0.0000\%$ wake energy in $d = 3$ ($C_5$), and Sorkin's vanishing three-slit interference $I_3 = 0$ ($C_8$) \cite{sorkin1994}---leaves the exact same unique survivor. All four, together with Wootters--Zurek no-cloning \cite{wootters1982}, quadratic Grover seal-reduction efficiency inside a finite-capacity public ledger, and least-action compression ($\delta S = 0$), arrive afterward as \textbf{free overdetermined bonuses}.
+\subsection{Three tests favor complex amplitudes in 3+1 dimensions}
 
-\subsection{Closing Parity-Cone Exhaustiveness: Why Second-Order Linearity and Associative Algebras?}
-A sharp referee immediately asks: \emph{did the 35-world tournament cheat by searching only over second-order linear wave equations and associative division algebras?} Auditing the wider parity cone directly closes both loopholes mechanically:
-\begin{itemize}
-    \item \textbf{Why Linear Propagation Inside $A(H)$?} By Gisin's theorem \cite{gisin1990}, any non-linear state evolution on pure states of $A(H)$ distinguishes two convex preparations of the exact same mixed state $\rho = \tfrac{1}{2}I$ (in our live check, a mild norm-preserving non-linear step opens a trace distance of $0.208 > 0$), enabling instantaneous superluminal signaling between spacelike-separated horizons in direct violation of $C_1$ and Law~1 equivalence-invariance.
-    \item \textbf{Why Strictly Second-Order?} First-order-in-time parabolic or non-relativistic Schr\"odinger equations leak instantaneously outside any light cone ($G(r = 10ct, t) > 0$, violating $C_1$), while isotropic first-order spinor or form equations (Dirac, Maxwell) square to second-order wave equations. Odd-order wave equations ($\partial_t^3 \phi = \partial_x^3 \phi$) possess complex frequency roots ($\operatorname{Im}\omega = \pm\frac{\sqrt{3}}{2}k$) driving exponential Hadamard blowup. Non-degenerate higher even orders ($n \ge 4$) trigger \textbf{Ostrogradsky's instability} \cite{ostrogradsky1850}: under an identical positive, bounded-below quartic potential, our live fourth-order Pais--Uhlenbeck simulation conserves total energy while pouring energy endlessly from its negative-energy ghost mode into the positive mode, blowing up in finite time ($t = 12.39$, violating $C_2$). \emph{(Degenerate higher-order theories such as Lovelock or Horndeski avoid Ostrogradsky ghosts precisely because their degeneracies cancel extra time derivatives so the propagating equations remain second-order.)}
-    \item \textbf{Why No Non-Jordan GPTs or Non-Associative Octonions Outside?} By the Banach--Lamperti theorem, $L_p$ unit spheres for $p \neq 2$ possess only finite signed-permutation symmetries (zero continuous rotations, failing $C_6$), and Barnum--M\"uller--Ududec \cite{barnum2014} proved that continuous frame-transitive, sharp-sealing GPTs with $I_3 = 0$ are necessarily Euclidean Jordan algebras. Non-associative octonions ($\mathbb{O}$) fail catastrophically the instant two binary horizons attempt to compose ($2 \times 2 = 4$): exact Fano-plane arithmetic confirms that while $H_2(\mathbb{O})$ and the 27-dimensional Albert algebra $H_3(\mathbb{O})$ satisfy the Jordan identity to $10^{-16}$, \textbf{$H_4(\mathbb{O})$ violates the Jordan identity with relative residual $0.714$}! Even prior to that collapse, our exact symbolic master formula for all five scalar grounds ($\beta \in \{0, 1, 2, 4, 8\}$),
-    \begin{equation}
-        \Delta_{\beta}(N_A, N_B) \;=\; \frac{\beta(2 - \beta)}{4}\, N_A N_B (N_A - 1)(N_B - 1),
-    \end{equation}
-    overconstrains octonionic composites by $\Delta_8(2,2) = -48$, isolating $\beta = 2$ ($\mathbb{C}$) uniquely as the outer amplitude ground.
-\end{itemize}
+Table~\ref{tab:parity-tournament} shows the four criteria retained when $C_3,C_4,C_5,C_8$ are removed together. Only $(3,1)$ with complex amplitudes survives. Are all four necessary? Removing $C_1$ changes nothing because $C_2$ already rejects every signature with $q\ne1$. From the sufficient triple $C_2,C_6,C_7$, deleting $C_2$ admits all six alternative geometries with complex amplitudes. Deleting $C_6$ admits classical probabilities. Deleting $C_7$ admits the real and quaternionic models. This triple is minimal under deletion for these scores.
 
-\section{Reheating as Gauge Sealing: From Sealed \texorpdfstring{$\mathbb{C}_i$}{Ci} to \texorpdfstring{$S(U(3) \times U(2))$}{S(U(3) x U(2))}}
+Deleting one criterion at a time from the full set of eight gives a different answer. Only deletion of $C_7$ then adds survivors. Several tests overlap. Counting eight passes as eight independent reasons for a cosmic choice would overstate the evidence. Figure~\ref{fig:35-worlds} displays the entire $7 \times 5$ matrix at a glance.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    cell/.style={rectangle, draw=white, line width=1.1pt, minimum width=2.55cm, minimum height=0.58cm, align=center, font=\scriptsize},
+    hdr/.style={font=\scriptsize\bfseries, text=titleblue, align=center},
+    failg/.style={cell, fill=accentorange!15, text=accentorange!90!black},
+    failp/.style={cell, fill=softbg, text=black!65},
+    failb/.style={cell, fill=gray!18, text=black!55},
+    win/.style={cell, draw=accentteal, line width=1.5pt, fill=accentteal!20, text=accentteal!90!black, font=\scriptsize\bfseries}
+]
+    % Column headers (5 probability rules)
+    \foreach \col/\lbl in {1/Classical, 2/Real ($\mathbb{R}$), 3/Complex ($\mathbb{C}$), 4/Quatern.\ ($\mathbb{H}$), 5/$L_4$-GPT} {
+        \node[hdr] at (\col*2.64, -0.05) {\lbl};
+    }
+
+    % Rows (7 signatures)
+    \foreach \row/\sig in {1/{$(4,0)$}, 2/{$(2,2)$}, 3/{$(1,1)$}, 4/{$(2,1)$}, 5/{$(3,1)$}, 6/{$(4,1)$}, 7/{$(5,1)$}} {
+        \node[hdr, anchor=east] at (1.15, -\row*0.64) {\sig};
+    }
+
+    % Rows 1-2: fail C1,C2
+    \foreach \r in {1,2} {
+        \node[failb] at (1*2.64, -\r*0.64) {fails $C_2, C_6$};
+        \node[failb] at (2*2.64, -\r*0.64) {fails $C_2, C_7$};
+        \node[failg] at (3*2.64, -\r*0.64) {fails $C_1, C_2$};
+        \node[failb] at (4*2.64, -\r*0.64) {fails $C_2, C_7$};
+        \node[failb] at (5*2.64, -\r*0.64) {fails $C_2, C_6$};
+    }
+    % Rows 3-4, 6-7: fail C2
+    \foreach \r in {3,4,6,7} {
+        \node[failb] at (1*2.64, -\r*0.64) {fails $C_2, C_6$};
+        \node[failb] at (2*2.64, -\r*0.64) {fails $C_2, C_7$};
+        \node[failg] at (3*2.64, -\r*0.64) {fails $C_2$};
+        \node[failb] at (4*2.64, -\r*0.64) {fails $C_2, C_7$};
+        \node[failb] at (5*2.64, -\r*0.64) {fails $C_2, C_6$};
+    }
+    % Row 5: (3,1)
+    \node[failp] at (1*2.64, -5*0.64) {fails $C_6$ (discrete)};
+    \node[failp] at (2*2.64, -5*0.64) {fails $C_7$ ($9/10$)};
+    \node[win]   at (3*2.64, -5*0.64) {$(3,1)\times\mathbb{C}$ PASS};
+    \node[failp] at (4*2.64, -5*0.64) {fails $C_7$ ($\Delta=-8$)};
+    \node[failp] at (5*2.64, -5*0.64) {fails $C_6$ (norm)};
+\end{tikzpicture}
+\caption{The complete 35-world kinematic matrix ($7$ signatures $\times$ $5$ probability rules). Just three minimal criteria---bound-state stability ($C_2$), continuous reversibility ($C_6$), and exact local tomography ($C_7$)---isolate $(3,1)\times\mathbb{C}$ uniquely; dropping any one of the three restores rivals.}
+\label{fig:35-worlds}
+\end{figure}
+
+\subsection{Other dynamics and other composites need separate tests}
+
+A nonlinear evolution that distinguishes two ensembles with the same density matrix can permit signaling if remote parties can steer between them and the evolution acts on each pure component \cite{gisin1990}. We exhibit one such evolution in the postscript. Similarly, the diffusion and free Schr\"odinger kernels used as controls have instantaneous tails. First-order relativistic systems such as the Dirac equation can still have finite propagation speed. One third-order example grows exponentially. Nondegenerate higher time derivatives carry the Ostrogradsky instability under its usual hypotheses \cite{ostrogradsky1850}, but constrained and degenerate theories need a separate analysis.
+
+Composition also depends on the class chosen. Reconstructions using symmetry, classical decomposability and absence of higher interference impose further postulates \cite{barnum2014}. We separately test extending the Hermitian matrix construction to octonions. For two two-level systems it would require $4\times4$ matrices. Their symmetrized product fails the Jordan identity, an algebraic consistency condition satisfied by ordinary Hermitian observables. This is why the attempted extension sits outside the 35 entries. These failures leave open other choices of states, dynamics and composite rules.
+
+\section{Which symmetries preserve complex amplitudes?}
 \label{sec:gauge-reheating}
 
-Here the story takes an extraordinary structural twist. Section~\ref{sec:kinematic-corridor} proved that quaternions ($\mathbb{H}$) and non-associative octonions ($\mathbb{O}$) are \emph{forbidden} from serving as the outer probability/tomography scalar field of composite horizons. One might expect them to vanish from physics entirely. Instead, once Core-4 irreversibly seals the complex phase unit $i$ as the outer amplitude ground, \textbf{the remaining normed division algebras re-enter physics as internal complex-linear carriers preserving $i$---and generate the exact Standard Model gauge alphabet!}
+A particle can have a complex amplitude for each possible value of a second label, such as color. The rule for forming probabilities and the space carrying those labels serve different purposes. Even if amplitudes must be complex, a larger algebra may organize the labels. Why choose any such algebra? This is where the fourth bridge of Section~\ref{sec:kinematic-corridor} does real work.
 
-\subsection{The Hurwitz Carrier Ladder and Cumulative Sealing}
-By Hurwitz's theorem (1898), there are exactly four normed division algebras over $\mathbb{R}$: $\mathbb{R} \subset \mathbb{C} \subset \mathbb{H} \subset \mathbb{O}$. Once Core-4 selects a unit imaginary phase $i = e_1$ defining the outer complex ground $\mathbb{C}_i$, the remaining normed algebras decompose cleanly as complex vector spaces over $\mathbb{C}_i$ \cite{baez2010, furey2018}:
+\subsection{Three internal spaces support phase, weak and color symmetries}
+
+Assume that all the following carriers, or spaces on which transformations act, are physically active. Hurwitz's classification limits the finite-dimensional real unital normed division algebras to $\mathbb R,\mathbb C,\mathbb H,\mathbb O$. Choose an imaginary unit $i=e_1$ with $i^2=-1$. The plane spanned by $1,i$ defines $\mathbb C_i$. Require later transformations to preserve this complex structure \cite{baez2010,furey2018}. We take
 \begin{equation}
-    V_1 \;=\; \mathbb{C}_i, \qquad V_2 \;=\; \mathbb{H} \cong \mathbb{C}_i^2, \qquad V_3 \;=\; \mathbb{C}_i^{\perp} \subset \mathbb{O} \cong \mathbb{C}_i^3.
+ V_1=\mathbb C_i,\qquad V_2=\mathbb H\cong\mathbb C_i^2,\qquad
+ V_3=(\mathbb C_i)^\perp\text{ in }\mathbb O,\quad V_3\cong\mathbb C_i^3.
 \end{equation}
-Each carrier brings its own natural, norm-preserving symmetry preserving the already-sealed complex phase $i$:
-\begin{enumerate}
-    \item \textbf{Phase Carrier ($V_1 = \mathbb{C}_i \implies U(1)$):} Unit complex phase multiplication generates the abelian gauge group $U(1)$ (dimension $1$).
-    \item \textbf{Quaternionic Carrier ($V_2 = \mathbb{H} \cong \mathbb{C}_i^2 \implies SU(2)$):} Unit quaternions acting from the left preserve the complex structure and form $SU(2)$ (dimension $3$), acting faithfully on the fundamental weak doublet $\mathbf{2}$.
-    \item \textbf{Stabilized Octonionic Carrier ($V_3 = \mathbb{C}_i^{\perp} \cong \mathbb{C}_i^3 \implies SU(3)$):} The full automorphism group of the octonions is the 14-dimensional exceptional Lie group $G_2 = \operatorname{Aut}(\mathbb{O})$. However, elements of $G_2$ outside a strict subgroup rotate the complex unit $i$, violating cumulative sealing of the outer $\mathbb{C}_i$ phase! Holding $i = e_1$ fixed collapses $G_2$ to its exact stabilizer:
-    \begin{equation}
-        \operatorname{Aut}(\mathbb{O};\, i) \;=\; \{g \in G_2 \mid g(i) = i\} \;\cong\; SU(3).
-    \end{equation}
-    Crucially, even though $\mathbb{O}$ itself is non-associative, exact linear-algebraic nullspace verification proves that $\operatorname{Der}(\mathbb{O}; e_1)$ is strictly 8-dimensional, commutes with the complex structure $J = L_{e_1}$, is skew-Hermitian and traceless ($\operatorname{Tr}_{\mathbb{C}} = 0$), and acts by \textbf{strictly associative complex matrices} on the color triplet $V_3 = \mathbb{C}^3$! Color $SU(3)$ is literally the unique associative symmetry residue of the octonions once $\mathbb{C}_i$ is sealed.
-    \item \textbf{Why the Ladder Stops Strictly at $SU(3)$ (Sedenion Termination):} Extending one step further via the Cayley--Dickson construction yields the 16-dimensional \emph{sedenions} ($\mathbb{S}$), which lose the normed-division property immediately by acquiring non-zero zero divisors---for instance, $x = e_1 + e_{10}$ and $y = e_4 - e_{15}$ satisfy $\|x\| = \|y\| = \sqrt{2}$ yet $x \cdot y = 0$ identically! Invertible division-algebra carriers therefore terminate rigorously at $\mathbb{O} \to SU(3)$.
-\end{enumerate}
-
-\subsection{Why No Unforced \texorpdfstring{$SU(5)$}{SU(5)}? Carrier Closure, Anomalies, and Odd Color}
-Under Theorem~2's Constructive Primeness ($P_H$ / Demand-Connection), a gauge group travels with its carriers: if the three carrier actions on $V_1, V_2, V_3$ activate without an independent cross-carrier obligation mixing quarks ($V_3$) and leptons ($V_2$), their minimal demand-connected seal has local Lie algebra
+Phase multiplication gives $U(1)$ on $V_1$. On $V_2$, multiplication by $i$ on the right commutes with multiplication by unit quaternions on the left. The latter realizes $SU(2)$. On $V_3$ take the octonion automorphisms fixing $i$. The full group $G_2$ can rotate $i$ away from the chosen direction. Its stabilizer is
 \begin{equation}
-    \mathfrak{g}_{\mathrm{SM}} \;=\; \mathfrak{u}(1) \oplus \mathfrak{su}(2) \oplus \mathfrak{su}(3) \qquad (\dim = 1 + 3 + 8 = 12),
+ \{g\in G_2\mid g(i)=i\}\cong SU(3).
 \end{equation}
-and faithful quotient on Standard Model matter fields
+The stabilizer acts by complex matrices, which compose associatively even though octonion multiplication is nonassociative. The next Cayley--Dickson algebra, the sedenions, has zero divisors. That ends this construction under the normed-division requirement. It leaves other ways of choosing internal spaces available.
+
+\subsection{The matter fields fix the faithful Standard Model group}
+
+Assume that each carrier action can vary locally and independently, with no requirement to mix the spaces. The local Lie algebra then has twelve generators,
 \begin{equation}
-    G_{\mathrm{SM}} \;=\; \frac{SU(3) \times SU(2) \times U(1)}{\mathbb{Z}_6} \;\cong\; S(U(3) \times U(2)) \;\subset\; SU(5).
+ \mathfrak{g}_{\rm SM}=\mathfrak u(1)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(3).
 \end{equation}
-The remaining $12$ generators of $\mathfrak{su}(5)$ are off-block transformations converting color into weak isospin (mediating proton decay). They are not mathematically illegal, nor rejected by an arbitrary simplicity score; they are simply \emph{unforced} unless a cross-carrier obligation becomes live debt. Strikingly, running the three observed Standard Model gauge couplings via exact 1-loop renormalization group equations from $M_Z$ to $M_{\mathrm{Pl}}$ confirms that pure-SM couplings \emph{miss} single-point unification by roughly $3.5$ orders of magnitude in energy ($1.03 \times 10^{13}$ to $9.71 \times 10^{16}\,\mathrm{GeV}$), while remaining cleanly perturbative and positive all the way to the Planck scale---completely consistent with unforced $SU(5)$.
+One candidate for unification, $SU(5)$, includes twelve further generators mixing the three color and two weak coordinates. A requirement to transform one block into the other could motivate them. Does a proposed construction use a generator? Could a smaller construction already meet the demand without it? The second question is Paper~0's primeness test. The first leaves that test open.
 
-Even more tightly, Law~1's constitutive quantum coherence (freedom from gauge and gravitational anomalies) locks the matter charges and color parity rigidly:
-\begin{itemize}
-    \item \textbf{Exact Charge Quantization Without Tuning:} Solving all four chiral anomaly equations ($[SU(3)]^2 U(1)$, $[SU(2)]^2 U(1)$, $[\mathrm{Grav}]^2 U(1)$, and $[U(1)]^3$) symbolically on one generation of the five minimal multiplets $(Q_L, u_R^c, d_R^c, L_L, e_R^c)$ yields a \emph{unique} hypercharge spectrum up to overall scale and the $u_R^c \leftrightarrow d_R^c$ relabeling: $(Y_Q, Y_{u^c}, Y_{d^c}, Y_L, Y_{e^c}) = (\frac{1}{6}, -\frac{2}{3}, +\frac{1}{3}, -\frac{1}{2}, +1)$. Exact electrical neutrality of atoms ($Q_p + Q_e = 0$) is a Law~1 coherence identity! \emph{(If a sterile right-handed neutrino $\nu_R^c$ is added simultaneously, anomaly cancellation admits a 1-parameter $Y + \alpha(B - L)$ family, requiring sequential sealing or Yukawa coupling to pin $Y_{\nu^c} = 0$.)}
-    \item \textbf{Witten's Global $SU(2)$ Anomaly Kills Even-Color Rivals:} Non-perturbative topological consistency ($\pi_4(SU(2)) = \mathbb{Z}_2$) requires an \emph{even} number of left-handed $SU(2)$ doublets per generation \cite{witten1982}. With one quark doublet ($N_c$ colors) and one lepton doublet, total doublets $= N_c + 1$. Thus $N_c = 2$ ($SU(2)_{\mathrm{color}}$, $3$ doublets) and $N_c = 4$ ($5$ doublets) are \textbf{constitutively inconsistent}; $SU(3)$ ($4$ doublets) is the minimal non-trivial odd color group surviving Witten's anomaly!
-    \item \textbf{Generation Window:} Requiring at least one irreducible Kobayashi--Maskawa CP-violating phase ($\frac{1}{2}(N_{\mathrm{gen}}-1)(N_{\mathrm{gen}}-2) \ge 1$) bounds families from below at $N_{\mathrm{gen}} \ge 3$, while QCD asymptotic freedom ($b_3 = -11 + \frac{4}{3}N_{\mathrm{gen}} < 0$) bounds them from above at $N_{\mathrm{gen}} \le 8$.
-\end{itemize}
+To specify the global group, take the five left-handed fermion multiplets of one Standard Model generation, with superscript $c$ denoting charge conjugation. Their color and weak representations are
+\[
+ Q_L:(\mathbf3,\mathbf2),\quad u_R^c,d_R^c:(\bar{\mathbf3},\mathbf1),\quad
+ L_L:(\mathbf1,\mathbf2),\quad e_R^c:(\mathbf1,\mathbf1).
+\]
+Exclude an additional neutrino singlet for now. Normalize electric charge by $Q_{\rm el}=T_3+Y$, where $T_3$ is the third weak isospin component. Take the branch with quark doublet hypercharge $Y_Q=1/6$. Require the mixed color, weak and gravitational anomalies with $U(1)$ and the cubic $U(1)$ anomaly to vanish. The solution up to interchange of the two quark singlets is
+\[
+ (Y_Q,Y_{u^c},Y_{d^c},Y_L,Y_{e^c})=(1/6,-2/3,1/3,-1/2,1).
+\]
+This gives $Q_p+Q_e=0$. Allowing a neutrino singlet at the outset admits the family $Y+\alpha(B-L)$, with $B-L$ baryon number minus lepton number. A further condition such as neutrality of that singlet fixes the freedom.
 
-\subsection{Reheating as the First Global Sealing and Dissolving the Past Hypothesis}
-In Paper~4 (\emph{The Ladder and the Loss}) \cite{lande2026ladder}, we show that emergence climbs across scales via a repeatable four-movement sealing operator: \emph{saturation} $\to$ \emph{sealing} $\to$ \emph{opening} $\to$ \emph{lock-in}. Viewed through Theorem~2's smooth horizon limit, \textbf{cosmological reheating}---the violent moment inflation terminates and stored vacuum energy floods the cosmos with a scorching thermal plasma---is that exact sealing dynamic executing for the very first time at cosmic scale:
-\begin{itemize}
-    \item \textbf{Saturation:} Bare inflationary dissociation hits diminishing returns; multiplying empty de Sitter patches adds separation without opening new compositional capability.
-    \item \textbf{Sealing:} The arena hardens across the Core-4 kinematic corridor and the Hurwitz carrier alphabet, locking in $(3,1)$ causal light cones, $\mathbb{C}$-linear amplitudes, variational dynamics ($\delta S = 0$), and the gauge protocol $S(U(3) \times U(2))$.
-    \item \textbf{Opening:} Sealing uncommitted vacuum freedom behind elementary quark, lepton, and gauge interfaces opens an exponentially richer combinatorial ladder: hadrons, nuclei, atoms, stars, chemistry, and eventually life.
-    \item \textbf{Lock-In:} Reheating is the \emph{thermodynamic shock of public commitment}, dissipating uncommitted symmetry energy into a blazing thermal bath that irreversibly commits the shared arena to its frozen public laws.
-\end{itemize}
+Add the usual Higgs doublet and identify transformations acting identically on these six multiplets. Removing the entire common kernel gives the faithful group
+\begin{equation}
+ G_{\rm SM}=\frac{SU(3)\times SU(2)\times U(1)}{\mathbb Z_6}
+ \cong S(U(3)\times U(2))\subset SU(5).
+\end{equation}
+The kernel calculation appears in the postscript. The Lie algebra alone cannot decide which central elements to identify.
 
-This architecture dissolves Penrose's Past Hypothesis \cite{penrose1979} without fine-tuning. The universe never drew a random thermal configuration from a pre-existing phase space of clumped black holes; it booted from the \textbf{minimum viable partition}---the cleanest, constructively prime cut capable of crossing $M_{10}$, condensing into 4D de Sitter geometry, and locking in a public physical protocol. Extreme initial smoothness is the direct inheritance of undivided Ground Awareness; high gravitational entropy today is the accumulated scar tissue of 13.8 billion years of localized commitments sealed inside the arena.
+\subsection{Anomalies constrain colors and quark mixing sets a family minimum}
 
-\section{The Unfinished Bang: Gravity, Black Holes, Dark Energy, and Vastness}
+For $N_c$ colors, a generation with one quark and one lepton doublet contributes $N_c+1$ weak doublets. Witten's global $SU(2)$ anomaly requires an even total \cite{witten1982}. Requiring consistency within each generation forces odd $N_c$. The same conclusion holds for an odd number of identical generations. An even number can cancel this particular obstruction across families.
+
+Two additional requirements give a range for $n$ identical families. A physical phase violating combined charge conjugation and parity (CP) in the quark mixing matrix requires $(n-1)(n-2)/2\ge1$ for the usual nondegenerate spectrum. Asymptotic freedom of three-color quantum chromodynamics (QCD) requires the one-loop coefficient $b_3=-11+4n/3<0$. Together they give $3\le n\le8$. Even with the measured couplings as input, one-loop running yields three distinct pairwise crossing scales. It cannot decide whether new particles unify the interactions at higher energies.
+
+\subsection{Could reheating make one set of laws common to many regions?}
+
+The First Cut concerned who can access a distinction. A different question is how the same rules might persist across all accessible regions. We call such persistence \emph{freeze-out of physical law}. In conventional reheating, energy from the inflationary sector populates a hot plasma. We propose an analogy with the four movements in Paper~4 \cite{lande2026ladder}. Further subdivision might add little capacity (\emph{saturation}). Common rules for comparing states might become binding (\emph{sealing}). Stable particle labels would allow new combinations (\emph{opening}). The cost of reversing thermalization might then help those rules persist (\emph{lock-in}).
+
+This interpretation needs a dynamical account of how alternative laws couple to the plasma. The thermal story permits many gravitational configurations. To explain the Past Hypothesis \cite{penrose1979}, we would also need a measure concentrating initial data on nearly homogeneous geometries with small Weyl curvature. We have supplied no such measure.
+
+\section{What could a horizon hide from an observer today?}
 \label{sec:unfinished-bang}
 
-A compelling origin theory cannot stop at $t = 1$ second; it must illuminate the universe we woke up inside 13.8 billion years later. Under \emph{The Great Occlusion}, the Big Bang is not a vanished historical explosion receding behind us---it is an ongoing structural negotiation governing gravity, black holes, dark energy, and cosmic scale.
+\subsection{Reading a gravitational signal and undoing it are different tasks}
 
-\subsection{Gravity as Consensus Curvature and Black Holes as Holographic Quarantine}
-Once reheating locks the arena into a shared $(3,1)$ Lorentzian stage equipped with $M_{10}$ horizontal transport, what does gravity represent inside an intersubjective world? Matter, as developed in Paper~1 \cite{lande2026ci}, is a transport-protected knot of sealed witness-data. Wherever dense knots of sealed commitments accumulate in one region of the arena, neighboring horizons must deform their mutual translation rules harder to remain coherent across $M_{10}$ transport. We interpret \textbf{gravitational curvature as the geometric strain of intersubjective consensus}, the universal pull of divided horizons reconciling dense clusters of differentiated history. Paper~3 \cite{lande2026turnstile} tests which branch information a specified gravitational interaction records and what an observer can recover. These calculations yield no universal one-bit mass threshold.
+General relativity relates stress and energy to spacetime geometry. Transport around loops measures curvature, so observers comparing local frames share a way to detect the effect. We interpret that agreement as a physical example of shared comparison. The interpretation alone determines neither the field equations nor how much information a particular observer receives.
 
-That reading illuminates \textbf{black holes} and the \textbf{holographic principle} \cite{bekenstein1973, hawking1975, bousso2002}. In a materialist world made of independent bulk voxels, area-scaling maximum entropy ($S = A / 4L_P^2$) looks like an inexplicable quirk. In a world constituted by linked structural horizons, it is natural: the public integration burden of any region is strictly \textbf{boundary-sized}, because neighboring horizons only ever meet across their shared interface. When too many localized commitments pile up inside a region for the surrounding arena to reconcile cleanly in bulk, an \textbf{event horizon snaps shut}. A black hole is a \emph{holographic quarantine}---a cosmic sealing boundary protecting the wider intersubjective arena from drowning in volume-scale interior bookkeeping, while preserving every public commitment on the boundary ledger.
+Black hole entropy $S=A/(4L_P^2)$ in units of $k_B$ relates horizon area $A$ and Planck length $L_P$ \cite{bekenstein1973,hawking1975,bousso2002}. An outside observer can access exterior observables while losing direct access to an infalling system. An area law alone specifies neither how to read the infalling record nor whether it can be recovered. Paper~3 \cite{lande2026turnstile} separates the tasks of distinguishing two branches from their gravitational signal and restoring interference after radiation has escaped. Each task depends on the interaction and the modes available to the observer.
 
-\subsection{Dark Energy and the Diagonal No-Go of Static Closure}
-If gravity is local consensus pulling knots of history back together, why has the cosmos not re-collapsed---and why is its expansion \emph{accelerating} today?
+\subsection{Limits on self-description do not predict cosmic acceleration}
 
-Here a deep structural obstruction from constructive logic enters cosmology. Suppose an evolving constructive world attempts to achieve \textbf{strict, instantaneous reflexive closure}---internalizing the totality of its own becoming into a single completed, timeless stage. As Lawvere's diagonal fixed-point theorem illustrates \cite{lawvere1969}, unrestricted self-application either collapses into contradiction or trivializes distinctions between successive states. The only coherent mode of reflexive becoming is a \textbf{filtered, guarded, stage-by-stage unfolding} in which every sealed layer remains permanently open to a next horizon.
+Could a world describe every response to its own current state at that very stage? In a cartesian closed category suppose a map $A\to B^A$ represents every map $A\to B$ by a point of $A$. Lawvere's theorem then gives every endomorphism of $B$ a fixed point \cite{lawvere1969}. If $B$ admits a fixed-point-free operation, as Boolean negation does in sets, such complete representation is impossible. Restricting each stage to reports about earlier stages is one way to avoid that assumption.
 
-Placed inside \emph{The Great Occlusion}, this no-go against strict reflexive closure supplies a unified structural interpretation of both $t = 0$ and late-time acceleration:
-\begin{itemize}
-    \item \textbf{At $t = 0$:} Pure transparency is the dead-end of timeless self-coincidence ($\dim\mathcal{H} = 1$). Ground Awareness trades impossible instantaneous self-closure for guarded, horizon-bounded unfolding.
-    \item \textbf{At $t = 13.8$ billion years (Dark Energy):} Total static equilibrium closure would collapse open-ended becoming back into triviality. We hypothesize that late-time cosmic acceleration and dark energy are the physical horizon-response shadow of this permanent, lawful incompleteness: a \textbf{residual partition pressure} keeping the web of horizons open so reality refuses to heal back into sterile transparency.
-\end{itemize}
+A static equilibrium need never encode every possible self-description. Conversely a growing sequence of descriptions need never expand in space. We speculate that a continuing restriction on horizon access could contribute to dark energy. Connecting it to a positive cosmological constant would require a stress tensor or an evolution law predicting acceleration. The logical argument supplies neither.
 
-\subsection{The Price of Vastness: Why 93 Billion Light-Years?}
-Idealism routinely invites a sharp astronomical objection: \emph{if the physical universe exists within Ground Awareness, why is it 93 billion light-years across, 13.8 billion years old, and mostly freezing void?} Under Theorem~2, vastness is not wasted real estate; it is \textbf{earned opacity}:
-\begin{enumerate}
-    \item \textbf{Inexhaustible Public Resistance:} For localized Tier~3 minds inside the arena to experience genuine surprise, fallibility, and non-solipsistic reality, the shared exterior must vastly dwarf the active context $\Gamma$ of any single inhabitant ($\kappa_{\mathrm{arena}} \gg \kappa_{\Gamma}$).
-    \item \textbf{Thermodynamic and Chemical Overhead:} To climb the Ladder of Abstractions \cite{lande2026ladder} from elementary fields to self-modeling minds, the arena cannot skip rungs by fiat. Space must expand long enough to cool the reheating plasma into low-entropy gradients; generations of stars must forge heavy elements in supernovae; and rocky worlds must persist long enough for autocatalytic chemistry to lock in digital heredity and nervous systems.
-\end{enumerate}
+\subsection{Why might a finite observer need a much larger environment?}
 
-Deep time and cosmic vastness are the honest causal bill required to earn witness-bearing minds that are genuine inhabitants of a stubborn world rather than painted puppets.
+Let $\kappa$ denote the number of bits required to specify an accessible state at a fixed resolution. A world with $\kappa_{\rm arena}\gg\kappa_\Gamma$ can keep surprising a finite observer. This motivation for a large exterior gives no length scale. A separate argument assumes that our route to complex life requires physical precursors \cite{lande2026ladder}. For instance, rocky planets require material processed in earlier stars. Those dependencies imply elapsed time. They do not determine the present comoving diameter of the observable universe, roughly 93 billion light-years in standard cosmology, or its age of about 13.8 billion years.
 
-\section{Epistemic Discipline, Narrowed Open Lemmas, and Risky Wagers}
+\section{What evidence could settle the remaining questions?}
 \label{sec:epistemic}
 
-Sweeping cosmological synthesis earns scientific respect only when it draws a bright, unforgiving line between verified mathematics, conditional bridge results, speculative interpretation, and genuinely unsolved problems.
+Four kinds of claims enter the argument. \emph{Imported results} include theorems on order, geometry and anomalies, each with its own hypotheses. \emph{Reproducible calculations} include the finite comparison and numerical convergence checks. \emph{Physical assumptions} specify which tests a viable world must pass. \emph{Interpretations} connect the calculations to Ground Awareness, inflation and reheating. Agreement with a numerical check directly supports only the calculation under its specified inputs.
 
-\subsection{The Strict Four-Tier Epistemic Partition}
-Every claim in this paper falls into one of four clean evidentiary tiers:
-\begin{itemize}
-    \item \textbf{Tier 1 --- Machine-Checked Foundation (Regime~1, Paper~1).} The Agda proofs check the Split Theorem, conditional debt compilers and the requirements on a connection for a fixed jet \cite{lande2026ci}. The activation of these debts from the founding commitments and the completeness of the proposed $M_{10}$ horizon remain open.
-    \item \textbf{Tier 2 --- Reproducible Regime~2 Audits (This Paper, Conditional on Explicit Bridge Definitions):} Across six self-contained symbolic and numerical scripts (plus three independent adversarial lemma audits), we verified: (a) $\Theta(N^4)$ suppression of \emph{three-layer} KR orders alongside proved two-layer $2^{N^2/4}$ and sparse-bipartite $\Theta(N\ln N)$ obstructions for local Euclidean poset weights, $O(a^2)$ $M_{10}$ Wilson and Regge curvature convergence, Brightwell--Gregory metric recovery, prescribed-$V^{1/3}$ causal-slice $\cos^3(\omega t)$ profile-shape consistency, and pure Einstein--Hilbert FRG fixed points across $D = 3..6$ ($g_N^* = 0.707, \lambda^* = 0.193$ in $D = 4$) paired with $N_{\mathrm{Weyl}} > 0$ and $D - 4 = 0$ gauge marginality; (b) unique Core-4 isolation of $(3,1) \times \mathbb{C}$ ($p = 2$) across 35 worlds plus parity-cone exhaustiveness against Gisin non-linearity, Ostrogradsky higher derivatives, non-Jordan $L_p$ balls, and octonionic $H_4(\mathbb{O})$ collapse; and (c) $\operatorname{Der}(\mathbb{O}; e_1) = \mathfrak{su}(3)$, sedenion zero-divisor termination, perturbative charge quantization ($Q_p + Q_e = 0$), Witten's global $SU(2)$ anomaly excluding even $N_c$, and 1-loop SM RG running.
-    \item \textbf{Tier 3 --- Established Physical and Mathematical Anchors:} The $t = 0$ singularity, Penrose's Past Hypothesis \cite{penrose1979}, inflation \cite{guth1981}, Kleitman--Rothschild posets \cite{kleitman1975}, Malament's metric theorem \cite{malament1977}, Regge/Cheeger--M\"uller--Schrader convergence \cite{regge1961, cheeger1984}, CDT and Asymptotic Safety \cite{ambjorn2012, reuter1998, litim2004}, Ehrenfest--Tegmark stability \cite{ehrenfest1917, tegmark1997}, local-tomography and GPT reconstructions \cite{hardy2001, barnum2014}, experimental falsifications of real quantum theory and three-slit interference \cite{renou2021, sinha2010}, Hurwitz/Witten gauge structure \cite{witten1982}, holographic area-law entropy \cite{bekenstein1973, hawking1975, bousso2002}, Jacobson's horizon thermodynamics \cite{jacobson1995}, and closed-universe observer Hilbert-space scaling \cite{harlow2025}.
-    \item \textbf{Tier 4 --- Speculative Cosmological Hypotheses (This Paper):} The ontological identification of $t = 0$ with self-occlusion of Ground Awareness into bare Tier~2 horizons, inflation with $M_{10}$ mitosis, primordial ripples with minimal holonomy, reheating with four-movement sealing, and dark energy with Lawvere diagonal partition pressure.
-\end{itemize}
+\subsection{Three open problems stand between the network and a continuum}
 
-\subsection{Explicit Bridge Definitions and Narrowed Open Frontiers}
-Our six reproducible audits move the argument decisively past naive anthropic hindsight---rivals genuinely explode by $10^9$--$10^{17}$, suffer Ostrogradsky runaway, break the Jordan identity at $N = 4$, fail Witten's global anomaly, or fail Weyl/gauge-marginality criteria---yet intellectual discipline requires naming \textbf{four explicit bridge definitions} not forced by Regime~1 alone: (i) mapping Theorem~2's localizability to Cauchy well-posedness and global causal foliation; (ii) mapping sealing to UV-bounded states of the harmonic Green's potential; (iii) mapping Constructive Primeness ($P_H$) to zero-surplus local tomography ($\Delta = 0$) plus continuous reversibility; and (iv) linking internal $M_{10}$ fibers over sealed $\mathbb{C}_i$ to the Hurwitz division-algebra carrier actions (\emph{Carrier-Bearing Activation}).
+The labels A--C identify research questions in the accompanying files. Each asks for a stronger result than the checks above.
+\begin{description}
+ \item[A. Does the fixed point survive beyond the truncation?] A selected pure gravity branch retains three relevant directions in polynomial $f(R)$ projections of orders 12 through 26. Nearby solutions can have four or five. Adding Standard Model matter introduces sensitivity to the regulator. A physical theory would need control of this dependence and a unitary Lorentzian spectrum. The negative residue example in the postscript illustrates the difficulty.
+ \item[B. Do fluctuating triangulations have a continuum limit?] A fit to a volume profile cannot establish a continuous transition in the full sum over triangulations. Reflection positivity is a condition for reconstructing a physical inner product from Euclidean data. Two steps glued by adjoint maps give a positive product. One-step positivity can fail for asymmetric $SU(2)$ edge factors and in a lower-dimensional triangulation test at small fugacity $x\le10^{-13}$. The four-dimensional limit remains undecided.
+ \item[C. Where would the triangulations come from?] A network with no prescribed dimension or global slicing must explain why the shallow orders of Section~\ref{sec:continuum-condensation} fail to dominate and why the surviving configurations support local fields. A continuum limit of an already sliced model would still leave this question.
+\end{description}
 
-More importantly, the remaining open physics problems have now narrowed to \textbf{two crisp, referee-grade frontiers}:
+\subsection{The internal carriers and numerical constants still need an origin}
+
+What would require quaternionic and octonionic carriers if a phase alone already sufficed? We have supplied no such demand. We also assumed one Higgs doublet and used three observed families for the running example. In the minimal Standard Model with massless neutrinos the conventional nineteen parameters comprise three gauge couplings, two Higgs potential parameters, nine charged fermion masses, three quark mixing angles, one quark CP phase and the strong CP angle. A possible gravitational contribution to abelian anti-screening \cite{harst2011} suggests a bound under additional assumptions. It gives no value here for the low-energy fine-structure constant.
+
+\scopebox{Open physics frontiers (Lemmas A--C \& Standard Model Wall).}{Reproducible scripts confirm the 35-world isolation, exhaustiveness controls (Gisin, Ostrogradsky, $H_4(\mathbb{O})$), and algebraic Hurwitz/anomaly derivations. \textbf{Genuinely open:} proving non-perturbative 4D continuum existence across Lemmas~A (truncation-free FRG + Lorentzian spin-2 unitarity), B (full $(3+1)$D fluctuating triangulations with reflection positivity), and C (unfoliated pre-geometric emergence overcoming the two-layer $2^{N^2/4}$ and $\Theta(N\ln N)$ poset obstructions); explaining why $\mathbb{H}, \mathbb{O}$ internal carriers activate; and deriving 1 Higgs doublet, 3 generations, and the 19 Standard Model numerical constants.}
+
+\subsection{Different observations would overturn different premises}
+
 \begin{enumerate}
-    \item \textbf{Non-Perturbative 4D Continuum Critical-Point Existence (Three Open Lemmas):} While pure Einstein--Hilbert FRG fixed points and prescribed-$V^{1/3}$ causal-slice consistency checks align cleanly with $D = 4$, a complete non-perturbative existence theorem remains open across three exact mathematical lemmas shared with all of quantum gravity:
-    \begin{itemize}
-        \item \emph{Lemma~A (Truncation-Free FRG Persistence and Unitarity):} Higher-order $f(R)$ projections retain three relevant directions on a selected pure-gravity branch through $R^{12}$--$R^{26}$, yet nearby roots with four or five relevant directions exist, Standard Model matter projections exhibit regulator-path sensitivity, and local four-derivative spin-2 propagators carry an exact negative massive residue ($-1/Z$) violating unsubtracted K\"all\'en--Lehmann spectral positivity. Proving without truncation that an interacting gravity--SM fixed point persists with a scheme-independent finite relevant surface and a positive, unitary Lorentzian physical spectrum remains open.
-        \item \emph{Lemma~B (Full 4D Simplicial Continuum Limit and Reflection Positivity):} While two-step reflected-slab positivity holds under adjoint $M_{10}$ gluing and one-step positivity holds in $(1+1)$D CDT and symmetric Wilson/mini-superspace kernels, one-step reflection positivity fails for general non-symmetric $SU(2)$ edge dressings and in $(2+1)$D CDT at small fugacity ($x \le 10^{-13}$). Proving analytically as $N_4 \to \infty$ that the unconstrained sum over fluctuating $(3+1)$D causal triangulations hits a second-order critical line converging to a smooth $C^2$ Lorentzian manifold with continuum reflection positivity (two-step / Osterwalder--Schrader reconstruction) remains open.
-        \item \emph{Lemma~C (Unfoliated Pre-Geometric Emergence):} Because local Euclidean Boltzmann functionals of link and causal-diamond counts are mathematically obstructed by the two-layer $2^{N^2/4}$ loophole and the super-extensive $\Theta(N\ln N)$ sparse-bipartite entropy barrier (while any fixed microscopic link cap excludes Lorentz-invariant Poisson sprinklings), proving how an unfoliated, dimension-agnostic discrete $M_{10}$ network dynamically generates macroscopic four-dimensional geometry---whether via simplicial manifold gluing or complex Lorentzian phase interference ($e^{iS}$)---remains open.
-    \end{itemize}
-    \item \textbf{Carrier Activation, Multiplicity, and the Nineteen Numerical Parameters:} Proving from $M_{10}$ alone why the $\mathbb{H}$ and $\mathbb{O}$ internal carriers must activate rather than halting at bare $U(1)$; deriving exactly $1$ Higgs doublet and $3$ fermion families (requiring an explicit public-irredundancy clause plus an activated CP-odd flavor obligation); and computing the 19 free numerical values of the Standard Model ($\alpha_{\mathrm{EM}} \approx 1/137.036$, Yukawa mass hierarchies, CKM angles, and $\theta_{\mathrm{QCD}}$). \emph{(Although 4D FRG gravity-induced anti-screening---the Harst--Reuter/Eichhorn mechanism \cite{harst2011}---offers a qualitative open lead supplying an upper-bound structure on the abelian $U(1)$ coupling rather than a derived numerical prediction, we treat numerical constant derivation as genuinely open rather than disguising it behind a ``runtime fact'' label.)}
+ \item An established past-eternal classical spacetime with no onset of horizons would defeat the identification of the First Cut with a first cosmological epoch.
+ \item A closed-universe theory with rich physical dynamics independent of internal observers or relational reference frames would remove the proposed motivation for a boundary from the one-ray model \cite{page1983,harlow2025}.
+ \item Irreducible three-path interference would challenge the quadratic probability rule \cite{sinha2010}. Evidence for other global state spaces would call for reexamining composition assumptions \cite{renou2021}. A failure of the applicable area bound or genuine destruction of quantum information would instead challenge our proposals for gravitational records.
+ \item A complete explanation of acceleration by a local sector independent of horizon physics would remove the motivation for the proposed horizon contribution. Until the proposal specifies a magnitude, agreement with accelerated expansion has little evidential weight.
 \end{enumerate}
 
-\subsection{Four Risky Cosmological Wagers}
-Even with its open lemmas stated plainly, \emph{The Great Occlusion} sticks its neck out on four structural fronts where future physics could decisively wound or falsify it:
-\begin{enumerate}
-    \item \textbf{No Eternal Classical Pre-Bang Bounce:} If observational or theoretical cosmology establishes a smooth, classical, infinitely past-eternal spacetime undergoing endless bounces with no genuine horizon-onset boundary, the First Cut thesis collapses.
-    \item \textbf{Observer-Dependence Is Ineliminable in Closed-Universe Quantum Gravity:} If a complete, non-perturbative theory of closed-universe quantum gravity recovers rich bulk dynamics and high-dimensional state space cleanly \emph{without} invoking internal bounded horizons or relational reference frames \cite{page1983, harlow2025}, our primary physical anchor breaks.
-    \item \textbf{Holographic Area Bounds, Unitary Sealing, and the $(3,1) \times \mathbb{C}$ Corridor Hold Strictly:} Any demonstration that independent gravitational degrees of freedom scale extensively with bulk volume, that black hole horizons genuinely destroy information, or that nature realizes non-vanishing Sorkin three-slit interference ($I_3 \neq 0$) \cite{sinha2010} or non-complex global quantum sectors \cite{renou2021} directly contradicts our sealing and freeze-out architecture.
-    \item \textbf{Dark Energy Tracks Horizon Physics, Not an Arbitrary Local Fluid:} If precision cosmological surveys establish that cosmic acceleration is driven by a rigid, non-horizon local particle sector decoupled from causal-horizon thermodynamics---or if the universe permits complete, static equilibrium closure without horizon expansion---the diagonal-incompleteness dark-energy hypothesis fails.
-\end{enumerate}
-
-\section{Conclusion: Opening the Speculative Physics Wing}
+\section{We can test gravitational records independently}
 \label{sec:conclusion}
 
-Paper~0 established the neutral two-role architecture \cite{lande2026foundations}. Paper~1 took primitive judgment $\Gamma \vdash a : A$ within Ground Awareness as its starting point and proposed $M_{10}$ as a structural horizon \cite{lande2026ci}. \emph{The Great Occlusion} explores the cosmology that could follow. Undivided Ground Awareness breaks sterile transparency ($\dim\mathcal{H} = 1$) via self-occlusion into bare Tier~2 horizons, inflates through $M_{10}$ mitosis, connects discrete $M_{10}$ holonomy to smooth four-dimensional curvature where pure Einstein--Hilbert FRG fixed points coincide with propagating Weyl curvature and marginal $M_{10}$ gauge power counting, locks $(3,1) \times \mathbb{C}$ across the exhaustive Core-4 corridor, hardens during reheating into the stabilized Hurwitz gauge alphabet $S(U(3)\times U(2))$, and stays permanently open under lawful incompleteness.
+The two laboratories at the start can compare a field even if we have no account of how space arose. A network model shows where that account is missing. Stable records and reversible comparisons narrow a specified list of laws, yet they cannot show that the universe ever chose between them.
 
-Paper~3 (\emph{The Two Sides of the Turnstile}, v1.2.0) \cite{lande2026turnstile} tests the proposed link between quantum alternatives $A(H)$ and realized history $H$ inside this arena. It separates what an observer can read at recombination from what can be recovered later, given specific causal access and control. The Emergence and Mind Wing (Papers~4 and~5 \cite{lande2026ladder, lande2026witness}) proceeds independently of these cosmological hypotheses, tracing how finite capacity shapes the emergence of life and conscious minds.
+The laboratories can still ask a precise question. After a mass follows one of two paths and recombines, how well can an observer distinguish those paths, and what can the observer do to restore coherence? Paper~3 \cite{lande2026turnstile} fixes the source, accessible modes and recovery operations. Both calculations remain meaningful if our cosmological interpretation fails. They yield no universal one-bit mass threshold.
 
-Viewed across the full arc of the program, the Cosmic Microwave Background is neither the accidental ash of a pointless explosion nor a private hallucination. It is the faint thermal echo of the moment undivided Ground Awareness traded silent transparency for a boundary---accepting lag, resistance, 93 billion light-years of distance, and 13.8 billion years of patient climbing so that, inside warm pockets of its own stubborn arena, Tier~3 witness-bearing perspectives could crystallize, look back across the night sky, and behold the afterglow of the First Cut.
-
-\section*{Technical Postscript: Formal Anchors, Reproducible Audits, and Open Lemmas}
+\bigskip
+\phantomsection
+\addcontentsline{toc}{section}{Technical postscript on reproducing the comparisons}
+\section*{Technical postscript on reproducing the comparisons}
 \label{sec:technical-postscript}
 
-This postscript gathers the formal structures, displayed equations, and quantitative verification receipts behind Sections~\ref{sec:inverted-riddle}--\ref{sec:epistemic} for technical readers. Every numerical check reported below is generated by self-contained scripts archived in the companion \texttt{parity\_selection/} repository.
+The \href{https://github.com/HalvorLande/two-laws-program}{Two Laws repository} contains the calculations. From its root, \path{python verify_all.py} runs the default suites. The seven scripts below are in \path{verification/paper2_parity_and_continuum/}. The names identify which inputs change between checks.
 
-\subsection*{1. Observer-Induced Dimension Jump and the Pre-Bang Boundary}
-In canonical quantum gravity for a spatially closed universe (compact Cauchy slice $\Sigma$ without asymptotic boundary), the Wheeler--DeWitt constraint $H_{\mathrm{grav}}|\Psi\rangle = 0$ combined with non-perturbative wormhole/topology-changing effects has been argued by Harlow, Usatyuk, and Zhao \cite{harlow2025} to collapse the observer-free global Hilbert space to a single ray:
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Question & Script\\
+\midrule
+\S\ref{sec:continuum-condensation} Orders, loops, curvature and duration & \path{m10_to_manifold_audit.py}\\
+\S\ref{sec:continuum-condensation} Slices, fixed points and interval weights & \path{critical_point_audit.py}\\
+\S\ref{sec:kinematic-corridor} Initial data and bound states & \path{signature_lattice.py}\\
+\S\ref{sec:kinematic-corridor} Tomography and interference & \path{algebra_tomography.py}\\
+\S\ref{sec:kinematic-corridor} The 35 combinations and deletion tests & \path{parity_tournament.py}\\
+\S\ref{sec:kinematic-corridor} Examples beyond the comparison & \path{exhaustiveness_audit.py}\\
+\S\ref{sec:gauge-reheating} Carriers, anomalies and running & \path{gauge_selection_audit.py}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the capacity check below, see \path{verification/paper2_public_ledger_capacity/}. The default suite includes its tests. Run \path{python run_simulation.py} in that directory to reproduce the simulation. For the open problems of Section~\ref{sec:epistemic}, the root command \path{python verify_all.py --include-lemmas} adds the checks in \path{lemmas_astra/} and \path{lemmas_gemini/}. Further material in \path{lemmas_fable/} is separate. These checks explore particular models of A--C. None proves the proposed continuum limit.
+
+\subsection*{An observer supplies a reference. Can a bare boundary do the same?}
+
+For a closed spatial slice without asymptotic boundary one imposes the gravitational constraint $H_{\rm grav}|\Psi\rangle=0$. In the closed-universe construction \cite{harlow2025} the one-ray conclusion also uses a gravitational inner product with contributions from topology change. The constraint alone leaves room for relational evolution \cite{page1983}. Schematically the dimension estimates under discussion are
 \begin{equation}
-    \dim \mathcal{H}_{\mathrm{closed}}^{\mathrm{global}} = 1.
+ \dim\mathcal H_{\rm closed}^{\rm global}=1,\qquad
+ \dim\mathcal H_{\rm eff}(\mathrm{Ob})\sim e^{S_{\rm Ob}} .
 \end{equation}
-Without an internal boundary clock or subsystem to measure relations against, gauge-invariant global states are identified up to phase, leaving zero von Neumann entropy and zero relational evolution \cite{page1983}. Including an internal bounded observer subsystem $\mathrm{Ob}$ with accessible microstate entropy $S_{\mathrm{Ob}}$ modifies the gravitational inner product via worldline coupling, expanding the effective Hilbert space dimension to
+The observer enters the gravitational construction through a worldline. Replacing it by a pre-geometric restriction on access would require an independent construction of the inner product and reference system.
+
+A related finite code models $K$ bits of alternative records using an observer register of $n_p$ bits and a gravitational sector with effective R\'enyi entropy $n_g$ bits. In the model the average purity contributions add. Taking the negative base-two logarithm of that average gives a capacity proxy
+\begin{align}
+ K_{\rm cap}&=-\log_2(2^{-n_p}+2^{-n_g}),\\
+ C_{\rm rec}(K)&=-\log_2(2^{-K}+2^{-K_{\rm cap}})
+ =K-\log_2(1+2^{K-K_{\rm cap}}).
+\end{align}
+Equal bottlenecks $n_p=n_g=n$ give $K_{\rm cap}=n-1$. Interpreting this entropy as the capacity of a shared record is an additional assumption. A decoding experiment still needs a measurement and loss function.
+
+\subsection*{The weight of an order depends on what the calculation counts}
+
+For the adjacent links of a three-layer order, let $m_{xz}$ be the number of middle nodes on two-link paths from $x$ to $z$. The pair count in Section~\ref{sec:continuum-condensation} is $Q=\sum_{x,z}\binom{m_{xz}}2$. For independent link probability $1/2$ the mean count per endpoint pair is $\binom{N/2}{2}/16$. At $N=24,48,96$ the recorded samples have $Q=114,2253,41621$ and $L=67,283,1156$. A separate simulation in the same script rewards a reconvergence at most once per endpoint pair. That statistic cannot be substituted for $Q$ in the suppression argument.
+
+As another comparison let $N_j$ count related pairs with exactly $j$ events strictly between them. For $N=150$ the four-dimensional Benincasa--Dowker functional
 \begin{equation}
-    \dim \mathcal{H}_{\mathrm{eff}}(\mathrm{Ob}) \sim e^{S_{\mathrm{Ob}}}.
+ S_{\rm BD}^{(4)}=\frac4{\sqrt6}(N-N_0+9N_1-16N_2+8N_3)
 \end{equation}
-In our three-tier taxonomy, $\mathrm{Ob}$ generalizes from a macroscopic physicist to any bare Tier~2 structural horizon $\Gamma$. \emph{Pure Transparency} is the degenerate limit $S_\Gamma \to 0$; the \emph{First Cut} is the bifurcation $S_\Gamma > 0$. \textbf{Open bridge:} Harlow et al.\ derive this scaling via Euclidean gravitational path integrals that presuppose manifolds; deriving an analogous dimension jump directly from finite-context restriction in a pre-geometric type-theoretic model remains open.
+gives $S_{\rm BD}^{(4)}/N=1.80$ on a four-dimensional Minkowski sample and $-29.05$ on the three-layer sample, where $N_0=2818$ and $N_1=N_2=N_3=0$. Thus the real weight $\exp(-S_{\rm BD}^{(4)})$ favors the latter in this pair. A phase weight would ask a different question about cancellations in the full sum.
 
-\subsection*{2. Discrete \texorpdfstring{$M_{10}$}{M10} Holonomy, Regge Convergence, Pure EH FRG, and 4D Causal-Slice Checks}
-Four quantitative mechanisms (and their proved limitations) anchor Section~\ref{sec:continuum-condensation}'s discrete-to-continuum bridge:
-\begin{enumerate}
-    \item \textbf{Three-Layer KR Suppression, Two-Layer Loophole, and $\Theta(N\ln N)$ Poset Obstruction:} For a Kleitman--Rothschild 3-layer poset on $N$ events, combinatorial entropy grows as $S_{\mathrm{KR}} = \frac{\ln 2}{4} N^2$, whereas irreducible Hasse links scale as $\frac{1}{8} N^2$ and elementary 4-event $M_{10}$ causal-diamond loops scale as $\Theta(N^4)$ ($N = 24 \to 48 \to 96$ yields $114 \to 2{,}253 \to 41{,}621$ loops, reaching $26.1\times S_{\mathrm{KR}}$). Any positive per-loop burden $\epsilon > 0$ therefore suppresses \emph{three-layer} KR orders as $N \to \infty$. However, height-2 bipartite orders have the exact same $2^{N^2/4}$ count with zero causal diamonds, so a per-loop burden shifts the $2^{N^2/4}$ sea to two-layer orders unless paired with a link penalty; and even after dense orders are suppressed, sparse height-2/3 bipartite orders retain super-extensive $\Theta(N\ln N)$ entropy (surviving both soft and hard degree caps), asymptotically overwhelming any extensive $O(N)$ local Euclidean poset functional and assigning vanishing weight to generic flat Minkowski orders. Evaluating the 4D Benincasa--Dowker causal action $S_{\mathrm{BD}}^{(4)} = \frac{4}{\sqrt{6}}(N - N_0 + 9N_1 - 16N_2 + 8N_3)$ directly at $N = 150$ yields $S_{\mathrm{BD}}^{(4)}/N = +1.80$ on 4D Minkowski sprinklings versus $-29.05$ on 3-layer KR posets ($N_0 = 2818, N_1 = N_2 = N_3 = 0$), confirming that naive Euclidean $e^{-S_{\mathrm{BD}}^{(4)}}$ amplifies 3-layer KR unless paired with Lorentzian oscillations $e^{i S_{\mathrm{BD}}}$ or positive non-local/simplicial constraints.
-    \item \textbf{Wilson $M_{10}$ and Regge Curvature Convergence:} For a discrete $SU(2)$ connection on a plaquette $\square_{\mu\nu}$ of side $a$, $W(\square) = U_1 U_2 U_3^\dagger U_4^\dagger = \exp(a^2 F_{\mu\nu} + O(a^3))$ yields the gauge-invariant defect density
-    \begin{equation}
-        \frac{2}{a^4}\operatorname{Re}\operatorname{Tr}\bigl(\mathbf{1} - W(\square_{\mu\nu})\bigr) \;=\; \operatorname{Tr}\bigl(-F_{\mu\nu}^2\bigr) + O(a^2),
-    \end{equation}
-    verified across $a = 0.4 \to 0.025$ (errors $5.11 \times 10^{-2} \to 2.09 \times 10^{-4}$, exact $O(a^2)$). Summing over a $D$-dimensional complex of plaquette density $a^{-D}$ scales as $a^{4-D}$, which is dimensionless exclusively at $D = 4$. For frame holonomy on four geodesic subdivisions of a unit $S^2$ ($V = 12 \to 642$), discrete deficit angles $\epsilon_v = 2\pi - \sum\theta_i$ satisfy exact Gauss--Bonnet $\sum \epsilon_v = 4\pi$ to $3.2 \times 10^{-14}$ while global Regge curvature converges to $1.0048$ with $O(a^2)$ area convergence (order $1.98$). On coordinate-stripped Minkowski sprinklings, Brightwell--Gregory longest chains \cite{brightwell1991} recover proper time at $r = 0.961$ ($N=300$, 2D) and $r = 0.745$ ($N=400$, 4D), while graph-Laplacian spectral dimension $d_S(t) = -2\frac{d\ln P(t)}{d\ln t}$ locks onto a smooth $3.09$ plateau on a $12^3$ complex vs.\ collapsing to $0.00$ on a KR poset.
-    \item \textbf{Prescribed-$V^{1/3}$ 4D Causal-Slice Mini-Superspace Check:} Enforcing global causal slicing with prescribed three-dimensional spatial slices yields the discrete 4D effective Regge action \cite{ambjorn2008, ambjorn2012} for slice 3-volumes $V_t \ge 1$ ($\sum_{t=0}^{T-1} V_t = N_4$):
-    \begin{equation}
-        S_{\mathrm{eff}}[V_t] \;=\; \sum_{t=0}^{T-1} \left[ k_{\mathrm{kin}}\frac{(V_{t+1} - V_t)^2}{V_{t+1} + V_t} \;+\; k_{\mathrm{curv}}\, V_t^{1/3} \right].
-    \end{equation}
-    Because the $V_t^{1/3}$ exponent already encodes $d = 3$, continuum rescaling ($t = N_4^{1/4}\tau$, $V(t) = N_4^{3/4} v(\tau)$) yields $d_H = 4$ as a consistency check of the prescribed action (tight \texttt{L-BFGS-B} saddle optimization across $N_4 = 10^3 \to 6.4\times 10^4$ holds $\sigma_t / N_4^{1/4} \in [0.636, 0.665]$, $d_H = 4.171$). Finite-volume Monte Carlo profiles ($N_4 = 800 \to 6{,}400$) match the $\cos^3(\omega t)$ shape ($R^2 = 0.99962$--$0.99987$, untested against rival shapes), while finite-stalk and incomplete-thermalization drift at $N_4 = 6{,}400$ gives an effective width exponent $0.1325$ ($d_H^{\mathrm{eff}} = 7.545$), and adding a quadratic crumpling pull $-c_{\mathrm{crump}}\sum_t V_t^2 / N_4$ at $N_4 = 160, 320$ produces a finite-sweep relaxation crossover rather than a resolved critical divergence.
-    \item \textbf{Pure Einstein--Hilbert FRG Across $D = 2..6$ and Power-Counting Pairing:} Solving the pure Einstein--Hilbert Litim-optimized beta functions (harmonic gauge, Type~I cutoff \cite{reuter1998, litim2004}, with no coupled gauge backreaction), $\beta_g = (D - 2 + \eta_N) g$ and $\beta_\lambda = -(2 - \eta_N)\lambda + \text{loop}(g, \lambda, D)$, yields Table~\ref{tab:frg-dimensions}: UV-attractive fixed points exist for every $D \ge 3$ tested, including $(g_N^*, \lambda^*) = (0.7073, 0.1932)$ with $\theta_{1,2} = 1.475 \pm 3.043i$ at $D = 4$ and $(13.7949, 0.2592)$ with $\theta_{1,2} = 4.332 \pm 7.142i$ at $D = 6$. Pairing these pure-gravity fixed points with $N_{\mathrm{Weyl}} > 0$ ($D \ge 4$) and marginal Yang--Mills engineering dimension $[g_{\mathrm{YM}}^2] = L^{D-4} = L^0$ ($D = 4$) singles out $D = 4$. For abelian $U(1)$, gravitational anti-screening \cite{harst2011} provides an open qualitative upper-bound mechanism on $g_1$ rather than a derived numerical coupling value; meanwhile, local four-derivative spin-2 propagators $G_E(x) = \frac{1}{Z}(\frac{1}{x} - \frac{1}{x+m^2})$ carry exact negative massive residue $-1/Z$, leaving Lorentzian spectral positivity and unitarity open.
-\end{enumerate}
+\subsection*{Mesh refinement tests the observable as well as the geometry}
 
-\subsection*{3. The 35-World Core-4 Audit and Parity-Cone Exhaustiveness}
-Across seven geometries---$(4,0)$, $(2,2)$, $(1,1)$, $(2,1)$, $(3,1)$, $(4,1)$, and $(5,1)$---and five algebras---Classical, $\mathbb{R}$, $\mathbb{C}\,(p=2)$, $\mathbb{H}$, and $L_4\text{-GPT}$:
-\begin{enumerate}
-    \item \textbf{Hadamard Stability ($C_1$) and Radial UV Collapse ($C_2$):} On a $16^3$ slice (30 steps, $\Delta t/\Delta x = 0.45$), $\max |\lambda| = 1.000$ ($0\%$ unstable, $0$ superluminal leakage) only for $(3,1)$, versus $4.191$ ($2.13\times 10^{17}$) for $(4,0)$ and $2.392$ ($4.77\times 10^9$) for $(2,2)$; Euclidean BVP boundary flips leak globally ($4.11\times 10^{-4}$--$2.64\times 10^{-2}$). Solving the radial $s$-wave Schr\"odinger equation for $V_d(r) \propto -1/r^{d-2}$ with cutoff $r_{\min} = 0.10 \to 0.02 \to 0.005$ gives smooth convergence $E_0 = -0.388 \to -0.467 \to -0.491 \to -0.500$ in $d = 3$, versus UV fall to the center in $d = 4$ ($E_0 = -0.205 \to -5.11 \to -81.8 \propto -1/r_{\min}^2$) and $d = 5$ ($E_0 = -49.9 \to -3.44\times 10^4 \to -3.82\times 10^6 \propto -1/r_{\min}^3$).
-    \item \textbf{Master Compositional Surplus ($C_7$) and $L_p$ Audit ($C_6$):} For normalized $N \times N$ Hermitian states over a ground of real dimension $\beta \in \{0, 1, 2, 4, 8\}$, $K_{\beta}(N) = N + \frac{\beta}{2}N(N-1) - 1$, giving symbolically
-    \begin{align}
-        \Delta_{\beta}(N_A, N_B) &\;=\; K_{\beta}(N_A N_B) - \bigl[(K_{\beta}(N_A)+1)(K_{\beta}(N_B)+1) - 1\bigr] \nonumber \\
-        &\;=\; \frac{\beta(2 - \beta)}{4}\, N_A N_B (N_A - 1)(N_B - 1).
-    \end{align}
-    For two qubits ($N_A = N_B = 2$), $\Delta_{\beta}(2,2) = 0, +1, 0, -8, -48$ for Classical, $\mathbb{R}, \mathbb{C}, \mathbb{H}, \mathbb{O}$. In $\mathbb{R}$-QM, $\delta\rho = \frac{1}{4}(Y \otimes Y)$ is real symmetric yet satisfies $\operatorname{Tr}[(O_A \otimes O_B)\delta\rho] = 0$ for all $O_A, O_B \in \mathrm{Sym}_2(\mathbb{R})$ (rank $9/10$). Under $L_p$ rules ($p \in \{1, 1.5, 2, 3, 4, 6\}$), only $p = 2$ preserves norm under continuous $U(N)$ rotations ($1.33\times 10^{-15}$) with $|I_2| = 0.991$ and $|I_3| = 1.33\times 10^{-15}$ \cite{sorkin1994}, yielding Wootters--Zurek $F_{\mathrm{opt}}(N) = \frac{N+3}{2(N+1)}$ \cite{wootters1982} and quadratic Grover seal reduction ($1$ public seal vs.\ $2{,}048.5$ classical trials at $M = 4{,}096$) inside a finite-capacity ledger ($C_2(K) = K - \log_2(1 + 2^{K - K_{\mathrm{cap}}})$).
-    \item \textbf{Exhaustiveness (Gisin, Ostrogradsky, Octonionic $H_4(\mathbb{O})$, Banach--Lamperti):} Non-linear evolution $i\dot\psi_j = \epsilon |\psi_j|^2 \psi_j$ separates two preparations of $\rho = I/2$ to trace distance $0.2076$ \cite{gisin1990}; odd-order $\partial_t^3 \phi = \partial_x^3 \phi$ grows by $3.33\times 10^7$ at $k=10, t=2$; interacting 4th-order Pais--Uhlenbeck $H_4 = \frac{1}{2}(p_1^2 + \omega_1^2 x_1^2) - \frac{1}{2}(p_2^2 + \omega_2^2 x_2^2) + \frac{\lambda}{4}(x_1 + x_2)^4$ conserves $H_{\mathrm{tot}} = 0.2873$ while exploding to $E_+ = 2.41\times 10^5$ at $t = 12.388$ (vs.\ bounded $n = 2$ control $|y| \le 1.191$); exact Fano-plane octonions satisfy the Jordan identity $(A \circ B) \circ A^2 = A \circ (B \circ A^2)$ on $H_2(\mathbb{O})$ ($3.41\times 10^{-16}$) and $H_3(\mathbb{O})$ ($3.90\times 10^{-16}$) but fail on $H_4(\mathbb{O})$ ($0.714$); and Banach--Lamperti rotations ($\theta = 0.05$) preserve $L_2$ to $2.22\times 10^{-16}$ while violating $L_{p\neq 2}$ by $1.14\times 10^{-2}$--$4.87\times 10^{-2}$.
-\end{enumerate}
-
-\subsection*{4. Internal Hurwitz Stabilizer, Anomalies, and 1-Loop SM Running}
-Constructing the 64-variable derivation system $D(e_a e_b) = D(e_a)e_b + e_a D(e_b)$ from exact Fano-plane octonion products yields $\dim \operatorname{Der}(\mathbb{O}) = 14$ ($\mathfrak{g}_2$). Appending the cumulative-sealing stabilizer condition $D(e_1) = 0$ collapses the nullspace to dimension $8$; mapping $V_3 = \mathrm{span}(e_2,\dots,e_7) \cong \mathbb{C}^3$ via $J = L_{e_1}$ confirms $\|[D, J]\| = 2.94\times 10^{-15}$, $\|C + C^\dagger\| = 1.03\times 10^{-15}$, $|\operatorname{Tr}_{\mathbb{C}}(C)| = 4.63\times 10^{-16}$, Lie closure error $1.41\times 10^{-15}$, and 8-fold degenerate Killing eigenvalues $[-6.0, -6.0]$---identifying $\operatorname{Der}(\mathbb{O}; e_1) \cong \mathfrak{su}(3)$ exactly. Constructing 16D Cayley--Dickson sedenions $(a,b)(c,d) = (ac - \bar d b, da + b\bar c)$ exhibits the exact zero divisor $(e_1 + e_{10})(e_4 - e_{15}) = 0$.
-
-Symbolic solution of the four perturbative anomaly equations on $(Q_L, u_R^c, d_R^c, L_L, e_R^c)$ yields uniquely $(Y_L, Y_{u^c}, Y_{d^c}, Y_{e^c}) = (-3Y_Q, -4Y_Q, 2Y_Q, 6Y_Q)$ up to $u^c \leftrightarrow d^c$, giving exact $Q_p + Q_e = 0$ at $Y_Q = \frac{1}{6}$, while the $\mathbb{Z}_6$ center phase $(2t + 3s + 6Y) \equiv 0 \pmod 6$ vanishes on all six SM multiplets. Witten's $\pi_4(SU(2)) = \mathbb{Z}_2$ global anomaly \cite{witten1982} requires $N_c + 1 \equiv 0 \pmod 2$, ruling out even $N_c$. Exact 1-loop SM beta coefficients $(b_1, b_2, b_3) = (\frac{41}{10}, -\frac{19}{6}, -7)$ run PDG $M_Z$ couplings to pairwise crossings at $1.03\times 10^{13}$, $2.43\times 10^{14}$, and $9.71\times 10^{16}\,\mathrm{GeV}$ (missing unification by $\sim 3.5$ decades) and remain perturbative at $M_{\mathrm{Pl}}$ ($\alpha_{1,2,3}^{-1} = 33.29, 49.46, 52.41$). For reference, the PDG charged-lepton Koide ratio evaluates to $Q = 0.666661$ (angle $44.9997^\circ$ to $(1,1,1)$), flagged as an underived geometric pattern.
-
-\subsection*{5. Horizon Thermodynamics and Diagonal Incompleteness}
-In Regime~2, interpreting gravity as consensus curvature aligns with Jacobson's derivation of the Einstein equations \cite{jacobson1995}: enforcing the Clausius relation $\delta Q = T\, dS$ across every local Rindler horizon with $S = \eta A$ yields
+For the supplied gauge field take the ordered product around a plaquette $W=U_1U_2U_3^\dagger U_4^\dagger$. Extracting $F_{\mu\nu}$ directly from $W=\exp(a^2F_{\mu\nu}+O(a^3))$ permits a first-order error in $a$. In this example the trace removes the leading error. We find
 \begin{equation}
-    R_{\mu\nu} - \frac{1}{2} R g_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{2\pi}{\eta} T_{\mu\nu}.
+ \frac2{a^4}\operatorname{Re}\operatorname{Tr}(\mathbf1-W)
+ =\operatorname{Tr}(-F_{\mu\nu}^2)+O(a^2).
 \end{equation}
-The diagonal no-go of Section~\ref{sec:unfinished-bang} invokes Lawvere's fixed-point theorem \cite{lawvere1969}: in any cartesian closed category, a point-surjective map $A \to B^A$ forces every endomorphism $f : B \to B$ to possess a fixed point, collapsing unrestricted self-application into contradiction or triviality. A \emph{guarded} unfolding replaces static closure $X \simeq T(X)$ with a filtered tower $\triangleright X_n \to X_{n+1}$ whose global completion is an open colimit. \textbf{Open bridge:} Linking this formal obstruction against static reflexive closure quantitatively to a positive cosmological constant ($\Lambda > 0$) remains an interpretive bridge rather than a mathematical derivation.
+Over $a=0.4$ to $0.025$, the trace error decreases from $5.11\times10^{-2}$ to $2.09\times10^{-4}$. The matrix error goes from $0.186$ to $0.0116$.
 
-\begin{thebibliography}{33}
+On a unit two-sphere the Regge deficits $\epsilon_v=2\pi-\sum_i\theta_i$ at the vertices sum to $4\pi$ within $3.2\times10^{-14}$. Across refinements from 12 to 642 vertices the mean curvature estimate obtained by dividing by area approaches $1.0048$. The last area convergence order is $1.98$. On a separate $12^3$ grid the spectral dimension $d_S(t)=-2\,d\ln P(t)/d\ln t$ from the heat kernel return probability $P(t)$ reaches $3.09$ at diffusion time $t=4$. A three-layer graph gives $0.00$ at $t=0.5$. These are scale-dependent diagnostics.
+
+\subsection*{The prescribed volume exponent fixes the scaling of the saddle}
+
+With periodic time and slice volumes $V_t\ge1$, impose $\sum_t V_t=N_4$. The kinetic and curvature weights $k_{\rm kin}$ and $k_{\rm curv}$ enter the action as follows.
+\begin{equation}
+ S_{\rm eff}=\sum_t\left[k_{\rm kin}\frac{(V_{t+1}-V_t)^2}{V_{t+1}+V_t}
+ +k_{\rm curv}V_t^{1/3}\right].
+\end{equation}
+For width $w$ the typical volume is $N_4/w$. On a smooth profile the two sums scale as $N_4/w^2$ and $N_4^{1/3}w^{2/3}$. Balancing them gives $w\propto N_4^{1/4}$, equivalently $t=N_4^{1/4}\tau$ and $V=N_4^{3/4}v(\tau)$. The optimized saddle over $N_4=10^3$ to $6.4\times10^4$ gives a width $\sigma_t/N_4^{1/4}$ between $0.636$ and $0.665$, with fitted dimension $4.171$.
+
+Finite Monte Carlo runs at $N_4=800$ to $6400$ fit a $\cos^3(\omega t)$ profile with $R^2=0.99962$--$0.99987$. We did not compare rival shapes. The fitted width exponent is only $0.1325$. Slices at the minimum volume and incomplete equilibration can affect this estimate. Adding $-c_{\rm crump}\sum_t V_t^2/N_4$ and scanning at $N_4=160,320$ shows a crossover over finite sweeps, insufficient to establish a divergent susceptibility.
+
+\subsection*{A fixed point still needs a physical spectrum}
+
+In harmonic gauge with a Litim type-I cutoff \cite{reuter1998,litim2004}, the truncated flow uses the anomalous dimension $\eta_N$ of Newton's coupling and loop contribution $\mathcal L$,
+\[
+ \beta_g=(D-2+\eta_N)g,\qquad
+ \beta_\lambda=-(2-\eta_N)\lambda+\mathcal L(g,\lambda,D).
+\]
+Table~\ref{tab:frg-dimensions} records simultaneous zeros. Spectral positivity is separate. A local four-derivative spin-two propagator of the form
+\[
+ G_E(x)=Z^{-1}\left(\frac1x-\frac1{x+m^2}\right),\qquad Z>0,
+\]
+with Euclidean momentum squared $x$ has massive residue $-1/Z$. It cannot have an unsubtracted positive spectral representation of this form. Whether a physical Lorentzian spectrum survives beyond the truncation remains open.
+
+\subsection*{The stability checks depend on the initial data and coupling}
+
+With the discretization of Section~\ref{sec:kinematic-corridor} the maximum mode amplification factors per step are $1.000$, $4.191$ and $2.392$ for $(3,1),(4,0),(2,2)$ respectively. A change of boundary data in the Euclidean boundary-value problem changes interior values by $4.11\times10^{-4}$ to $2.64\times10^{-2}$. These differences between static solutions cannot measure signal speed.
+
+For the radial Schr\"odinger problem take $\hbar=m=\alpha=1$ and impose zero boundary values at $r_{\min}$ and 20. With $r_{\min}=0.10,0.02,0.005$ the three ground energy estimates at $d=3$ are $-0.388,-0.467,-0.491$. At $d=4$ they become $-0.205,-5.11,-81.8$, and at $d=5$ they are $-49.9,-3.44\times10^4,-3.82\times10^6$.
+
+\subsection*{Local products miss a real joint direction}
+
+Let $N$ now be the number of levels and $\beta$ the number of real coordinates per off-diagonal matrix entry. Set $\beta=0$ for a classical diagonal state. A normalized Hermitian matrix has $K_\beta(N)=N+\beta N(N-1)/2-1$ real parameters. Including the identity on each factor before removing the one joint normalization gives
+\begin{align}
+ \Delta_\beta(N_A,N_B)
+ &=K_\beta(N_A N_B)-[(K_\beta(N_A)+1)(K_\beta(N_B)+1)-1]\nonumber\\
+ &=\frac{\beta(2-\beta)}4N_A N_B(N_A-1)(N_B-1).
+\end{align}
+For two two-level systems this is $0,+1,0,-8,-48$ for classical, real, complex, quaternionic and formal octonionic counts. The last count does not establish a viable composite. In the real case $\rho_\pm=(I\pm Y\otimes Y)/4$ are distinct positive unit-trace states. Every real symmetric $O$ has $\operatorname{Tr}(OY)=0$, so every real product observable has identical expectations on $\rho_\pm$.
+
+\subsection*{Interference, copying and search ask different operational questions}
+
+Let $P(S)$ be the intensity with paths in $S$ open and background subtracted. Pair interference is $I_2=P(AB)-P(A)-P(B)$. The irreducible three-path term \cite{sorkin1994} is
+\[
+ I_3=P(ABC)-P(AB)-P(AC)-P(BC)+P(A)+P(B)+P(C).
+\]
+At $p=2$ the sample has $|I_2|=0.991$ and $|I_3|=1.33\times10^{-15}$. The rotation test uses $p=1,1.5,2,3,4,6$. Among those exponents only the quadratic rule preserves the norm under every tested unitary rotation.
+
+Exact copying of arbitrary unknown pure states is forbidden in quantum mechanics \cite{wootters1982}. A different benchmark is the optimal single-copy fidelity for symmetric universal $1\to2$ cloning in complex dimension $N$, $F=(N+3)/(2(N+1))$. Fidelity here is the expected overlap of one output with the input pure state. These copying statements are independent of the deletion test.
+
+In unstructured search with one marked item among $M=4096$, classical search in random order takes $2048.5$ queries on average if the successful item is queried. Grover search takes about $(\pi/4)\sqrt M\approx50$ oracle calls. A \emph{seal} in this example means publishing one outcome irreversibly. Both strategies can publish only their final answer. A saving in seals requires an extra rule that intermediate classical trials become public.
+
+\subsection*{Counterexamples delimit the alternatives actually tested}
+
+Under $i\dot\psi_j=\epsilon|\psi_j|^2\psi_j$, two decompositions of $\rho=I/2$ evolve to states at trace distance $0.2076$ in the simulation. For $\partial_t^3\phi=\partial_x^3\phi$, the growing branch gives amplification $3.33\times10^7$ at wave number 10 and time 2. The interacting Pais--Uhlenbeck model uses
+\[
+ H=\tfrac12(p_1^2+\omega_1^2x_1^2)-\tfrac12(p_2^2+\omega_2^2x_2^2)
+ +\tfrac\lambda4(x_1+x_2)^4 .
+\]
+The positive oscillator energy reaches $2.41\times10^5$ at $t=12.388$ while total energy stays near $0.2873$. A large excursion in this run cannot establish finite-time divergence for a whole class.
+
+For the product $A\circ B=(AB+BA)/2$ the Jordan identity requires $(A\circ B)\circ A^2=A\circ(B\circ A^2)$. Octonionic Hermitian matrices in the sample give residuals $3.41\times10^{-16}$ and $3.90\times10^{-16}$ at sizes two and three, but $0.714$ at size four.
+
+\subsection*{The stabilizer and the common kernel answer different questions}
+
+Solve $D(e_a e_b)=D(e_a)e_b+e_aD(e_b)$ for the 64 entries of a real linear map on $\mathbb O$. Requiring $D(e_1)=0$ reduces the nullspace dimension from 14 to 8. On $V_3$ the commutator with $J=L_{e_1}$ has norm $2.94\times10^{-15}$. The complex matrices $C$ have $\|C+C^\dagger\|=1.03\times10^{-15}$ and $|\operatorname{Tr}C|=4.63\times10^{-16}$, with Lie closure error $1.41\times10^{-15}$. These tests check the $\mathfrak{su}(3)$ representation. With the script's Cayley--Dickson convention $(a,b)(c,d)=(ac-\bar d b,da+b\bar c)$, the next algebra has $(e_1+e_{10})(e_4-e_{15})=0$.
+
+For the five fermion multiplets write $(q,u,d,\ell,e)$ for their hypercharges in the order of Section~\ref{sec:gauge-reheating}. The four anomaly conditions are
+\begin{align*}
+ 2q+u+d&=0,&3q+\ell&=0,\\
+ 6q+3u+3d+2\ell+e&=0,&6q^3+3u^3+3d^3+2\ell^3+e^3&=0 .
+\end{align*}
+For $q\ne0$ these imply $\ell=-3q$, $e=6q$ and $\{u,d\}=\{-4q,2q\}$. Fixing $q=1/6$ excludes the separate $q=0$ branch. The Higgs is a scalar and enters the kernel test, not the chiral anomaly equations.
+
+For color triality $t=1,-1,0$ on triplets, antitriplets and singlets, let $s=1$ on weak doublets and $0$ on singlets. A central generator $(e^{2\pi i/3}I_3,-I_2,e^{i\pi/3})$ acts trivially precisely when
+\[
+ 2t+3s+6Y\equiv0\pmod6 .
+\]
+All five fermion multiplets and the $Y=1/2$ Higgs pass. The charged lepton singlet requires the phase to be a sixth root of unity. The Higgs and a quark singlet then fix the weak and color centers, leaving exactly this cyclic kernel.
+
+\subsection*{Measured couplings set the starting point for running}
+
+Use $M_Z=91.1876\,\mathrm{GeV}$, $\alpha_{\rm EM}^{-1}=127.951$, $\sin^2\theta_W=0.23122$ and $\alpha_s=0.1180$ there. For the unification convention $\alpha_1=5\alpha_Y/3$, three families, one Higgs doublet and no new thresholds, the one-loop solution is
+\[
+ \alpha_i^{-1}(\mu)=\alpha_i^{-1}(M_Z)-\frac{b_i}{2\pi}\ln\frac{\mu}{M_Z},
+ \qquad (b_1,b_2,b_3)=(41/10,-19/6,-7).
+\]
+The $(1,2),(1,3),(2,3)$ crossings occur respectively at $1.03\times10^{13}$, $2.43\times10^{14}$ and $9.71\times10^{16}\,\mathrm{GeV}$. At $1.2209\times10^{19}\,\mathrm{GeV}$ the inverse couplings are $33.29,49.46,52.41$.
+
+\subsection*{Horizon thermodynamics leaves the cosmological constant free}
+
+In units $\hbar=c=k_B=1$, Jacobson's equilibrium argument \cite{jacobson1995} assumes the Clausius relation $\delta Q=T\,dS$ for local Rindler horizons with dimensionless entropy $S=\eta A$. Under its local equilibrium and conservation hypotheses it yields
+\begin{equation}
+ R_{\mu\nu}-\tfrac12 Rg_{\mu\nu}+\Lambda g_{\mu\nu}
+ =\frac{2\pi}{\eta}T_{\mu\nu}.
+\end{equation}
+Here $\eta$ is entropy per unit area and $\Lambda$ is an integration constant. Neither this argument nor the diagonal obstruction of Section~\ref{sec:unfinished-bang} fixes its sign or magnitude. A quantitative link between limits on self-description and $\Lambda>0$ remains open.
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begingroup
+\small
+\begin{thebibliography}{39}
 
 \bibitem{albert2000}
 D.~Z. Albert, \emph{Time and Chance}. Cambridge, MA: Harvard University Press, 2000.
@@ -476,19 +719,19 @@ T.~Jacobson, ``Thermodynamics of Spacetime: The Einstein Equation of State,'' \e
 D.~J. Kleitman and B.~L. Rothschild, ``Asymptotic enumeration of partial orders on a finite set,'' \emph{Transactions of the American Mathematical Society}, vol.~205, pp.~205--220, 1975.
 
 \bibitem{lande2026foundations}
-H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
 
 \bibitem{lande2026ci}
-H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective,'' Paper~1, 2026.
 
 \bibitem{lande2026turnstile}
-H.~S. Lande, ``The Two Sides of the Turnstile: Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary,'' Paper~3, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``The Two Sides of the Turnstile: Quantum Alternatives, Gravitational Records, and Horizon Irreversibility,'' Paper~3, 2026.
 
 \bibitem{lande2026ladder}
-H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, 2026.
 
 \bibitem{lande2026witness}
-H.~S. Lande, ``Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, 2026.
 
 \bibitem{lawvere1969}
 F.~W. Lawvere, ``Diagonal arguments and cartesian closed categories,'' in \emph{Category Theory, Homology Theory and their Applications II}, Lecture Notes in Mathematics, vol.~92, pp.~134--145. Berlin: Springer, 1969.
@@ -533,5 +776,6 @@ E.~Witten, ``An $SU(2)$ anomaly,'' \emph{Physics Letters B}, vol.~117, pp.~324--
 W.~K. Wootters and W.~H. Zurek, ``A single quantum cannot be cloned,'' \emph{Nature}, vol.~299, pp.~802--803, 1982.
 
 \end{thebibliography}
+\endgroup
 
 \end{document}

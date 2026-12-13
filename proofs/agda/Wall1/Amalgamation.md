@@ -16,7 +16,7 @@ Fix the complete common history $H$. Write $P_z$ for a public commitment concern
 
 Here “$P_z$ and $B_y$ can coexist” means that *some one continuation* realizes both facts. Requiring this for $y=0$ and for $y=1$ asks for two possible continuations. It never asks one history to seal two incompatible marks. The proofs also distinguish a common realization of facts from an equality of complete histories or a universal mapping property.
 
-[Paper 0](../../../papers/foundations_reality.tex#L331) allows evaluation from current history and the immediate field. [Integration](../../../papers/foundations_reality.tex#L441) may change that field. Which portion of it is available to a particular owner is a further question. The companion book's formal appendix A, lines 84–113, 126–148 and 765–811, subjects new equations to joint checking, distinguishes free completion from acceptance, and allows incompatible records to have no common seal. Relative initiality tells us how to interpret a seal in each lawful target. It does not produce a target realizing two independently proposed commitments.
+[Paper 0](../../../papers/foundations_reality.tex#L322) allows evaluation from current history and the immediate field. [Integration](../../../papers/foundations_reality.tex#L406) may change that field. Which portion of it is available to a particular owner is a further question. The companion book's formal appendix A, lines 84–113, 126–148 and 765–811, subjects new equations to joint checking, distinguishes free completion from acceptance, and allows incompatible records to have no common seal. Relative initiality tells us how to interpret a seal in each lawful target. It does not produce a target realizing two independently proposed commitments.
 
 ## 2. A constructive amalgamation theorem for contexts
 
@@ -111,7 +111,7 @@ Consequently every next S0 step has a live question outside the inherited set. E
 
 ### Open selection
 
-The [experimental open rule](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L364) checks positive gains, a cost threshold, absence of sufficient proper parts, and competition by other prime offers. Write $G_x,G_y$ for gains at the same base and $K$ for extra tests arising only from their union. For disjoint available declaration packages with cumulative tests the residual gain satisfies
+The [experimental open rule](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L334) checks positive gains, a cost threshold, absence of sufficient proper parts, and competition by other prime offers. Write $G_x,G_y$ for gains at the same base and $K$ for extra tests arising only from their union. For disjoint available declaration packages with cumulative tests the residual gain satisfies
 
 $$
  G_{H+x}(y)=(G_y\setminus G_x)\cup K .

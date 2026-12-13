@@ -1,6 +1,6 @@
 # Commitment, public resistance and the first moving loop
 
-Research report on priorities 1 and 2 of the [Wall 1 investigation](README.md). The starting points are [Paper 0 on commitment](../../../papers/foundations_reality.tex#L365), [Paper 2 on the redundancy of flat horizons](../../../papers/paper_2_the_great_occlusion.tex#L99) and [Paper 5 on public resistance](../../../papers/paper_5_compression_is_not_a_witness.tex#L85). The [previous study](Paths.md) considered the representation of comparisons by paths.
+Research report on priorities 1 and 2 of the [Wall 1 investigation](README.md). The starting points are [Paper 0 on commitment](../../../papers/foundations_reality.tex#L338), [Paper 2 on the redundancy of flat horizons, v1.2.0](https://github.com/HalvorLande/two-laws-program/blob/v1.2.0/papers/paper_2_the_great_occlusion.tex#L99) and [Paper 5 on public resistance](../../../papers/paper_5_compression_is_not_a_witness.tex#L146). The [previous study](Paths.md) considered the representation of comparisons by paths.
 
 **Reciprocal, irreversible constraints can operate with trivial holonomy.** Even the number of alternatives open to one site can depend on another site's choice. Every permitted round trip of the shared record can still return it unchanged. The converse fails too. A system may have a moving loop on its transmitted data and no influence on another site's permissions.
 
@@ -163,13 +163,13 @@ Both mechanisms have witnesses. A second link can exchange two unchanged bits wh
 
 ## 7. Consequence for Wall 1 and the papers
 
-The unrestricted inference from zero holonomy to the redundancy of all horizons in [Paper 2 §2.3](../../../papers/paper_2_the_great_occlusion.tex#L99) has a countermodel under the operational reading above. A narrower statement supported by the proofs is
+The unrestricted inference from zero holonomy to the redundancy of all horizons in [Paper 2 §2.3, v1.2.0](https://github.com/HalvorLande/two-laws-program/blob/v1.2.0/papers/paper_2_the_great_occlusion.tex#L99) has a countermodel under the operational reading above. A narrower statement supported by the proofs is
 
 > Trivial transport around every loop permits a common description of the compared data. To replace the participating contexts by that description, their individuating records, permissions and permitted updates must also agree under the comparisons. Locally retained commitments can keep the contexts operationally distinct.
 
-[Paper 5's public resistance](../../../papers/paper_5_compression_is_not_a_witness.tex#L85) motivates a real test of interaction. The results distinguish this test from the requirement of a moving loop. They do not test self-maintenance, sentience or the physical viability of a horizon. No conclusion about cosmological dynamics follows from the countermodel alone.
+[Paper 5's public resistance](../../../papers/paper_5_compression_is_not_a_witness.tex#L146) motivates a real test of interaction. The results distinguish this test from the requirement of a moving loop. They do not test self-maintenance, sentience or the physical viability of a horizon. No conclusion about cosmological dynamics follows from the countermodel alone.
 
-For [Paper 1](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L175), a passive discrepancy forces motion **if** the comparisons must be realized as transport in one family. `Snapshot.Realize` turns this into the motion part of a fixed-jet question in every such realization. An extension to the sealed jet, the authorized origin of the question and unavailability of an adequate implementation still require evidence. None is licensed merely by the existence of interacting sites.
+For [Paper 1](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L164), a passive discrepancy forces motion **if** the comparisons must be realized as transport in one family. `Snapshot.Realize` turns this into the motion part of a fixed-jet question in every such realization. An extension to the sealed jet, the authorized origin of the question and unavailability of an adequate implementation still require evidence. None is licensed merely by the existence of interacting sites.
 
 The next discriminating question is which already authorized use could demand a new comparison that disagrees on inherited data, or a pair of new states that a return must exchange. A first cut that merely adds one value on an unchanged flat comparison graph cannot by itself achieve that. The two-site and triangle tests stipulate their sites, legal acts and observations. They establish no generation of those inputs from the founding boundary and no autonomous selection of one eligible act.
 

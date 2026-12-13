@@ -20,15 +20,14 @@ discrete-$M_{10}$-to-smooth-4D-manifold continuum bridge.
 
 ## Executive Result in One Block
 
-1. **Kinematics (35-World Tournament & Core-4 Ablation):** Exactly **1 of 35**
-   candidate worlds survives Paper~0's Theorem~2 under four minimal load-bearing
-   filters ($C_1, C_2, C_6, C_7$):
+1. **Which candidate survives the finite comparison?** Among 35 combinations,
+   the three tests $C_2,C_6,C_7$ suffice to leave just
    \[
    \boxed{(3,1)\text{ Lorentzian spacetime} \;\times\; \mathbb{C}\text{-linear Hilbert space}\;(p = 2).}
    \]
-   Vacuum Weyl curvature, 2-form Hodge closure, Huygens sharp wakes, Sorkin
-   $I_3 = 0$, Wootters–Zurek no-cloning, and quadratic finite-capacity ledger
-   efficiency all emerge afterward as **free overdetermined bonuses**.
+   Paper 2 v1.3.0 corrects the earlier four-test minimality claim. The tests are
+   physical inputs. Paper 0's eligibility conditions alone do not supply them.
+   The remaining criteria overlap, as the deletion tests in §3 show.
 2. **Parity-Cone Exhaustiveness:** Non-linear propagation breaks $C_1$ via Gisin
    superluminal signaling; odd-order PDEs suffer Hadamard blowup; non-degenerate
    even orders $n \ge 4$ suffer Ostrogradsky ghost runaway ($C_2$); non-Jordan
@@ -173,14 +172,19 @@ Reproducible script: `parity_tournament.py` (receipt: `tournament_results.json`)
   criteria: **`(3,1) x Complex (C, p=2)`**. Closest runners-up are
   `(3,1) x Real (R)` (7/8, fails \(C_7\)) and `(3,1) x Quaternionic (H)`
   (7/8, fails \(C_7\)).
-- **Minimal Core-4 check:** Dropping **all four** extra physics criteria
-  (\(C_3\) Weyl, \(C_4\) Hodge, \(C_5\) Huygens, \(C_8\) Sorkin \(I_3\)) leaves
-  **the exact same unique survivor `(3,1) x Complex (C, p=2)`**.
-- **Leave-one-out inside Core 4:**
-  - Dropping \(C_2\) admits 4 extra Lorentzian worlds: `(1,1), (2,1), (4,1), (5,1) x Complex`.
-  - Dropping \(C_6\) admits `(3,1) x Classical`.
-  - Dropping \(C_7\) admits `(3,1) x Real (R)` and `(3,1) x Quaternionic (H)`.
-  - Dropping \(C_1\) is masked only because \(C_2\) checks \(q = 1\); independently, \(C_1\) eliminates \((4,0)\) and \((2,2)\).
+- **Four-test comparison.** Dropping $C_3,C_4,C_5,C_8$ still leaves the same
+  unique survivor. The receipt's historical key `minimal_core_4` identifies this
+  comparison. The name overstates what it proves.
+- **Deleting one of the four.** Dropping $C_1$ admits no additional world
+  because $C_2$ already requires one time direction. Dropping $C_2$ adds
+  four other single-time geometries with complex amplitudes. Dropping $C_6$
+  adds the classical model. Dropping $C_7$ adds the real and quaternionic models.
+- **Deleting one of the sufficient three.** With $C_1$ absent, dropping $C_2$
+  now adds all six alternative geometries with complex amplitudes. Deleting
+  $C_6$ or $C_7$ from the triple has the same effect as above. Thus the triple
+  is minimal under deletion in this table.
+- **Deleting one of all eight.** Only removing $C_7$ adds any survivors.
+  These counts use the stored per-world scores, with no change to the simulations.
 
 ---
 

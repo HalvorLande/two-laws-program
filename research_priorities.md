@@ -2,7 +2,7 @@
 
 **13 December 2026 · Recommendation for the next four weeks**
 
-Start with [Paper 4](papers/paper_4_the_ladder_and_the_loss.tex#L175) and a deliberately narrow test of [Liam’s proposal v1.1](research_proposal_liam_grokking.tex#L199). Can a measurement of compression made **before** generalization improve a forecast of **when** generalization will occur? A clean negative result would be informative. It would constrain a concrete reading of efficient novelty while leaving the regulative law intact.
+Start with [Paper 4](papers/paper_4_the_ladder_and_the_loss.tex#L146) and a deliberately narrow test of [Liam’s proposal v1.1](research_proposal_liam_grokking.tex#L199). Can a measurement of compression made **before** generalization improve a forecast of **when** generalization will occur? A clean negative result would be informative. It would constrain a concrete reading of efficient novelty while leaving the regulative law intact.
 
 This is a research decision and pilot design. No training or preregistration has been performed.
 

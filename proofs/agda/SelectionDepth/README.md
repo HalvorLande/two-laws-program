@@ -8,7 +8,7 @@ This is a conditional connection between the two papers. A second experiment giv
 
 ## 1. What would have to be unified?
 
-[Foundations, §§1 and 3](../../../papers/foundations_reality.tex#L72) distinguishes what can be admitted from what enters realized history. Its [exhaustiveness argument](../../../papers/foundations_reality.tex#L231) is relative to a specified explanatory task and explicitly open to challenge. Its [discussion of local satisfiability](../../../papers/foundations_reality.tex#L285) places the depth theorem within the constitutive role.
+[Foundations, §§1 and 3](../../../papers/foundations_reality.tex#L83) distinguishes what can be admitted from what enters realized history. Its [exhaustiveness argument](../../../papers/foundations_reality.tex#L229) is relative to a specified explanatory task and explicitly open to challenge. Its [discussion of local satisfiability](../../../papers/foundations_reality.tex#L285) places the depth theorem within the constitutive role.
 
 [LMCS, §5](../../../papers/1_coherence_depth_LMCS.tex#L2083) counts the old opaque interfaces that an obligation irreducibly uses. The [conclusion](../../../papers/1_coherence_depth_LMCS.tex#L2960) gives $d_{\rm obl}=2$ and $d_\mu\leq 2$ for the fixed calculus. The first concerns exact spaces of witnesses. The second bounds the arity of primitive fields in minimal public signatures. Neither counts axioms, steps of time or bits of choice.
 
@@ -30,7 +30,7 @@ Q_H(x)\times\neg\sum_{y\in A_j(H)}
 \bigl(Q_H(y)\times(y\prec_H x)\bigr).
 $$
 
-This implements the [local eligibility schema](../../../papers/foundations_reality.tex#L525). The order and both filters can depend on the whole public history. Their specific content is a parameter.
+This implements the [local eligibility schema](../../../papers/foundations_reality.tex#L453). The order and both filters can depend on the whole public history. Their specific content is a parameter.
 
 Given a winning step $w$ with underlying extension $x$, set
 

@@ -2,7 +2,7 @@
 
 **A certified end to debt discharge can be followed by open structural growth.** Starting from the three supplied acts, the bounded experiment advances after the owner-specific eliminator. In some runs different histories end with exactly the same executable tests. In others they disagree, even with the grammar held fixed. No run establishes the full blind spine or a halt at $M_{10}$.
 
-This is a research implementation of [Paper 0 subsection 5.6](../../papers/foundations_reality.tex#L405) and [Paper 1, Technical Postscript 3a](../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L364). The [formal results](../../proofs/agda/Wall1/README.md) and the [machine-readable census](results.json) have different evidential roles. Agda checks the abstract theorems and the generated witnesses. Two finite programs check the histories. There is no verified translation from the full companion Rust kernel.
+This is a research implementation of [Paper 0 subsection 5.6](../../papers/foundations_reality.tex#L376) and [Paper 1, Technical Postscript 3a](../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L334). The [formal results](../../proofs/agda/Wall1/README.md) and the [machine-readable census](results.json) have different evidential roles. Agda checks the abstract theorems and the generated witnesses. Two finite programs check the histories. There is no verified translation from the full companion Rust kernel.
 
 ## The experiment in numbers
 

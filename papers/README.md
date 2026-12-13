@@ -1,25 +1,23 @@
-# Papers (00 through 5)
+# The seven papers · v1.3.0
 
-Each of the seven papers below includes a compiled PDF and full LaTeX source. The separate [coherence-depth manuscript](1_coherence_depth_LMCS.pdf) gives the formal background for sealing.
+[Read the section headings in order](reading_path.md) or choose a paper below. Each title has a PDF and a LaTeX source. The separate [coherence-depth manuscript](1_coherence_depth_LMCS.pdf) gives the formal background for sealing and retains its own edition.
 
-## Complete Paper Map
+| Paper | Title | Pages | What the paper investigates |
+|---|---|---:|---|
+| **[Paper 00](paper_00_overview_guide.pdf)** · [Source](paper_00_overview_guide.tex) | *Two Laws, One Turnstile: An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind* | 14 | A guided tour of the program: from typed code and the Curry–Howard trinity to physics, grokking, and agency. |
+| **[Paper 0](foundations_reality.pdf)** · [Source](foundations_reality.tex) | *Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation* | 24 | Why an account of possible continuations still needs a rule for eligibility. Ties may remain. |
+| **[Paper 1](paper_1_constructive_idealism_and_the_m10_horizon.pdf)** · [Source](paper_1_constructive_idealism_and_the_m10_horizon.tex) | *Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective* | 17 | [Formal results](../proofs/agda/Wall1/README.md) on public access, symmetry breaking, comparison paths and the proposed fixed-jet test. |
+| **[Paper 2](paper_2_the_great_occlusion.pdf)** · [Source](paper_2_the_great_occlusion.tex) | *The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws* | 19 | [Three tests](../verification/paper2_parity_and_continuum/DERIVATION.md) leave one survivor among 35 candidates. The origin of the physical assumptions and the continuum limit remain open. |
+| **[Paper 3](paper_3_the_two_sides_of_the_turnstile.pdf)** · [Source](paper_3_the_two_sides_of_the_turnstile.tex) | *The Two Sides of the Turnstile: Quantum Alternatives, Gravitational Records, and Horizon Irreversibility* | 11 | [Decoder audit](../output/pdf/paper_3_decoder_audit.pdf) · [Tidal readout](../output/pdf/paper_3_tidal_recovery.pdf) · [Recovery and horizons](../output/pdf/paper_3_horizon_access.pdf) · [Derivations and checks](../verification/paper3_horizon_turnstile/README.md) |
+| **[Paper 4](paper_4_the_ladder_and_the_loss.pdf)** · [Source](paper_4_the_ladder_and_the_loss.tex) | *The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity* | 10 | Can a fall in effective rank help forecast delayed generalization? [Prospective study](../research_proposal_liam_grokking.pdf). |
+| **[Paper 5](paper_5_compression_is_not_a_witness.pdf)** · [Source](paper_5_compression_is_not_a_witness.tex) | *Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind* | 10 | What a booking assistant can promise and why its commitments leave subjective experience unsettled. |
 
-| # | File | Title | Pages | Role in the Program |
-|---|---|---|---|---|
-| **00** | [`paper_00_overview_guide.pdf`](paper_00_overview_guide.pdf) | *Two Laws, One Turnstile: An Undergraduate Guide to Constructive Idealism, Fundamental Physics, and Emergent Mind* | 15 | Introduction to typing, Curry–Howard–Voevodsky, $d_{\mathrm{obl}}=2$ sealing and the status of each paper's claims |
-| **0** | [`foundations_reality.pdf`](foundations_reality.pdf) | *Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation* | 34 | Metaphysically neutral bedrock: Constitutive Law (with $d_{\mathrm{obl}}=2$ local-satisfiability witness) and Selective Law |
-| **1** | [`paper_1_constructive_idealism_and_the_m10_horizon.pdf`](paper_1_constructive_idealism_and_the_m10_horizon.pdf) | *Constructive Idealism and the $M_{10}$ Horizon: From Primitive Judgment to the Arena of Perspective* | 16 | **v1.2.0** · [Source](paper_1_constructive_idealism_and_the_m10_horizon.tex) · [Formal results](../proofs/agda/Wall1/README.md) on public access, covariant symmetry breaking, comparison paths and the fixed jet |
-| **2** | [`paper_2_the_great_occlusion.pdf`](paper_2_the_great_occlusion.pdf) | *The Great Occlusion: Cosmogenesis, 4D Continuum Condensation, and the Freeze-Out of Physical Law Under the Two Laws* | 22 | Conditional tests of $(3,1)$ Lorentzian selection, 4D continuum survival and gauge-group freeze-out, with the assumptions behind Lemmas A–C |
-| **3** | [`paper_3_the_two_sides_of_the_turnstile.pdf`](paper_3_the_two_sides_of_the_turnstile.pdf) | *The Two Sides of the Turnstile: Quantum Mechanics, General Relativity, and the One-Bit Horizon Boundary* | 12 | **v1.2.0** · [Source](paper_3_the_two_sides_of_the_turnstile.tex) · [Derivations and checks](../verification/paper3_horizon_turnstile/README.md) distinguish record readability, recovery and causal access. The calculations yield no universal mass threshold. |
-| **4** | [`paper_4_the_ladder_and_the_loss.pdf`](paper_4_the_ladder_and_the_loss.pdf) | *The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity* | 9 | **Prospective empirical test** · [Liam's research proposal v1.1](../research_proposal_liam_grokking.pdf) asks whether compression improves forecasts of delayed generalization on held-out runs. |
-| **5** | [`paper_5_compression_is_not_a_witness.pdf`](paper_5_compression_is_not_a_witness.pdf) | *Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind* | 9 | Limits of inferring subjectivity from compression and their implications for AI ethics |
+## Where to begin
 
-## Recommended Reading Tracks
-
-- **Start here (everyone):** Paper 00 $\to$ Paper 1.
-- **Physics & Cosmology track:** Paper 00 $\to$ Paper 1 $\to$ Paper 2 $\to$ Paper 3.
-- **Machine Learning, Emergence & AI Ethics track:** Paper 00 $\to$ Paper 1 $\to$ Paper 4 $\to$ Paper 5.
-- **Foundations & Formal Rigor track:** Paper 0 $\to$ Paper 1 $\to$ [`../proofs/agda/`](../proofs/agda/).
+- For an introduction, start with Paper 00. Paper 0 develops the two laws. Paper 1 adds a philosophical interpretation and formal tests.
+- For physics, start with Paper 3 on the signals a laboratory can receive. Paper 2 explores why access might be restricted in the first place.
+- For learning, start with Paper 4 on memorization and generalization. Paper 5 asks when to treat a system as an agent with continuing obligations.
+- For formal results, follow Paper 1's technical postscript into the [Agda proofs](../proofs/agda/).
 
 ## Rebuilding the PDFs
 

@@ -1,6 +1,6 @@
 # When does actualization owe a path?
 
-Research note on [Paper 0, equivalence-invariance](../../../papers/foundations_reality.tex#L253), [commitment](../../../papers/foundations_reality.tex#L365) and [Paper 1, the activation problem](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L183).
+Research note on [Paper 0, equivalence-invariance](../../../papers/foundations_reality.tex#L251), [commitment](../../../papers/foundations_reality.tex#L338) and [Paper 1, the activation problem](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L174).
 
 **Equivalence-invariance and local executability alone do not force new paths.** A stronger contractual requirement can force a path. We can even detect, before adding paths, when a proposed common realization must have *distinct* paths between the same two endpoints. The result depends on what the new context must let its users do.
 
@@ -161,7 +161,7 @@ Suppose integration carries an old return forward by a map $j$. Then any equalit
 
 Conversely, a cumulative record of occurrences of one **reversible** return gives the fourth row of the classification. Its initial record has a predecessor under inverse transport. That predecessor cannot be any of the forward records, since applying the return would identify $0$ with some $n+1$ (`Record.outside`). A bare extension of a natural-number history by one is therefore insufficient as the transport itself.
 
-This is the tension with Paper 0's [account of individuation](../../../papers/foundations_reality.tex#L213). The history can remember that two acts occurred even though the current state looks unchanged. Commitment motivates retaining this information. A further argument would have to show that the same reversible comparison acts on those records. Waiting to see which observations will later become useful would violate the stated locality of selection. A present, open contract for clients is one way to settle the issue now.
+This is the tension with Paper 0's [account of individuation](../../../papers/foundations_reality.tex#L217). The history can remember that two acts occurred even though the current state looks unchanged. Commitment motivates retaining this information. A further argument would have to show that the same reversible comparison acts on those records. Waiting to see which observations will later become useful would violate the stated locality of selection. A present, open contract for clients is one way to settle the issue now.
 
 ## 7. Consequences for Wall 1
 

@@ -4,7 +4,7 @@
 
 There is a precise reason the two routes agree when the comparisons really are paths. The square is an instance of the naturality of one open operation. It already has a filler by path induction. An action on evidence can obey considerably fewer laws than a path. We found a three-state example in which the same reversible rule is used twice, all constant readings are preserved, and the two orders give different answers. The example identifies the missing compatibility test. It supplies no second authorized Unit computation.
 
-This follows [the image investigation](Image.md#next-priority). The question for [equivalence-invariance](../../../papers/foundations_reality.tex#L253) is which data the public contract allows us to change together. The question for [activation](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L185) is which existing use would fail if an operation or an observable comparison were removed.
+This follows [the image investigation](Image.md#next-priority). The question for [equivalence-invariance](../../../papers/foundations_reality.tex#L251) is which data the public contract allows us to change together. The question for [activation](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L176) is which existing use would fail if an operation or an observable comparison were removed.
 
 ## 1. Hold both endpoints fixed
 
@@ -184,7 +184,7 @@ The inspected sources support a narrower conclusion than the semantic examples.
 
 **The lesson for activation is that the type of the request matters.** Returning the transported value, attesting which computation ran and returning a comparison of routes have different deletion tests. Treating the two histories as independently chosen paths would discard the naturality constraint when the outer computation is a single generic homotopy. Treating every comparison as unique would discard legitimate information when higher observation is actually authorized.
 
-The evidence here supplies no new mandatory path constructor and no autonomous activation rule. It leaves the [fixed-jet obligation](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L177) and the blind spine through $M_{10}$ open.
+The evidence here supplies no new mandatory path constructor and no autonomous activation rule. It leaves the [fixed-jet obligation](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L168) and the blind spine through $M_{10}$ open.
 
 ### Next priority
 

@@ -157,7 +157,7 @@ The seven-rule experiment targets a circle immediately after the joint layer. Pa
 
 ## 5. Open selection after discharge
 
-[Paper 0 §5.6](../../../papers/foundations_reality.tex#L405) allows contextual sufficiency to change when no inherited obligation remains. The existing [halt theorem](../LawV2/ContextualInternalizationAndCensus.agda) excludes a positive-cost **demand-connected** step when every question is already derivable. The new selection branch compares open offers after a certified clear census.
+[Paper 0 §5.6](../../../papers/foundations_reality.tex#L376) allows contextual sufficiency to change when no inherited obligation remains. The existing [halt theorem](../LawV2/ContextualInternalizationAndCensus.agda) excludes a positive-cost **demand-connected** step when every question is already derivable. The new selection branch compares open offers after a certified clear census.
 
 | Module | Mechanized result |
 |---|---|

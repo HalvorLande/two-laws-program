@@ -1,6 +1,6 @@
 # What does a seal actually hide?
 
-**The construction body can be private even when its operation is public.** In the companion calculus, opacity enforces a chosen export policy. The depth-two trace theorem leaves that choice open. This is the last finite access test for [Paper 1 v1.2.0, Technical Postscript 3b](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L400).
+**The construction body can be private even when its operation is public.** In the companion calculus, opacity enforces a chosen export policy. The depth-two trace theorem leaves that choice open. This is the last finite access test for [Paper 1 v1.2.0, Technical Postscript 3b](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L371).
 
 ## One test at each of two levels
 
@@ -19,7 +19,7 @@ The two checks are complementary. The first isolates policy as an independent in
 
 ## What this settles
 
-The restricted regime is realizable. Its particular restriction does not follow from a trace arity of two. The full case interface already answers the old six tests. The abstract interface gives a precise way to withhold coordinates while keeping a callable operation. Neither result says that every transparent system halts or derives a physical mechanism for [Paper 2's First Cut](../../../papers/paper_2_the_great_occlusion.tex#L79).
+The restricted regime is realizable. Its particular restriction does not follow from a trace arity of two. The full case interface already answers the old six tests. The abstract interface gives a precise way to withhold coordinates while keeping a callable operation. Neither result says that every transparent system halts or derives a physical mechanism for [Paper 2's First Cut](../../../papers/paper_2_the_great_occlusion.tex#L70).
 
 The remaining question for structural genesis concerns the verified origin of public, universe-polymorphic operations. A useful next formal test would fix one such judgment and its admissible implementations before examining which operation the verifier cannot eliminate.
 

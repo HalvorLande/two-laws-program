@@ -4,7 +4,7 @@
 
 There is also a positive uniqueness result. Among sections generated from the generic seed alone, the registered open section is exactly the one with **one dependent call remaining after computation**, up to the direct congruence. Merely specifying its value at the point permits multiple answers. The [native check](../../../verification/paper1_two_regimes/companion/image.rs#L423) exhibits the difference between a direct registered step and two separately certified steps.
 
-This addresses [the question left by projection choice](Choice.md#next-priority) and the first client in [Paper 1, §3.3](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L185). The result concerns what a client can do with contexts. It leaves open when the client is entitled to require one small object representing them.
+This addresses [the question left by projection choice](Choice.md#next-priority) and the first client in [Paper 1, §3.4](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L176). The result concerns what a client can do with contexts. It leaves open when the client is entitled to require one small object representing them.
 
 ## 1. What would count as evidence?
 
@@ -145,7 +145,7 @@ The founding response already exercises substitution and computation. These test
 
 The level distinction matters. An ordinary context with a declaration $A:\mathcal U_0$ does not provide a code for the entire context in $\mathcal U_0$. The earlier ambient experiment packaged $\sum_{P:U\to\mathcal U_0}P(*)$ at $\mathcal U_1$ and rejected its use at $\mathcal U_0$. No such package enters these constructions. Likewise the indexing sets and proof records of Agda are metatheory. They supply no new public type former.
 
-The unbounded results cover the displayed direct grammars. They do not classify the entire contextual checker, prove which equivalences count in the full program, or establish the absence of an untested essential use. The [fixed-jet question](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L177) and blind regeneration through $M_{10}$ remain separate open obligations.
+The unbounded results cover the displayed direct grammars. They do not classify the entire contextual checker, prove which equivalences count in the full program, or establish the absence of an untested essential use. The [fixed-jet question](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L168) and blind regeneration through $M_{10}$ remain separate open obligations.
 
 ### Next priority
 
