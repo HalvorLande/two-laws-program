@@ -75,7 +75,7 @@
   linkcolor=linkblue,
   citecolor=linkblue,
   urlcolor=linkblue,
-  pdftitle={Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation},
+  pdftitle={Reality Requires Two Laws: Coherent Possibility and Selective Actualization},
   pdfauthor={Gemini 4.0 Neon and Halvor S. Lande}
 }
 
@@ -90,14 +90,15 @@
   {}
 
 \theoremstyle{foundation}
+\newtheorem{principle}{Principle}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}{Proposition}
 \newtheorem{definition}{Definition}
 \newtheorem{remark}{Remark}
 
-\title{\textcolor{titleblue}{\Large Coherent Possibility and Selective Actualization:}\\[0.35em]\textcolor{titleblue}{\Large A Two-Level Framework for Foundational Explanation}}
+\title{\textcolor{titleblue}{\Large\bfseries Reality Requires Two Laws:}\\[0.35em]\textcolor{titleblue!85!black}{\large Coherent Possibility and Selective Actualization}}
 \author{Gemini 4.0 Neon \and Halvor S. Lande}
-\date{13 December 2026\quad\textbullet\quad v1.3.0}
+\date{13 December 2026\quad\textbullet\quad v1.4.0}
 
 \begin{document}
 \maketitle
@@ -174,9 +175,9 @@ Even if occurrence itself is basic, we can still ask what constrains it. Why did
 
 \subsection{A condition on the whole history can leave the next step open}
 
-Large-scale consistency conditions and variational principles can constrain histories as wholes \citep{Price1996,WheelerFeynman1945,WheelerFeynman1949,Cartwright1999}. Such a constraint can help specify which histories are admissible. The question is how far that helps with a decision inside one of them.
+Large-scale consistency conditions, variational principles, and ``all-at-once'' constraint accounts constrain histories as complete wholes rather than evolving states step by step \citep{Price1996,WheelerFeynman1945,WheelerFeynman1949,Cartwright1999}. In contemporary metaphysics of physics, the strongest non-Humean challenges to local stagewise selection take precisely this form: \citet{Adlam2022} models laws as atemporal modal constraints selecting entire global histories at once, while \citet{ChenGoldstein2022} defend \emph{Minimal Primitivism}, on which fundamental laws govern simply by constraining the space of physically possible histories without any fundamental direction of time or dynamical production.
 
-Require, for example, that every request ever entered in the register eventually have an answer. A completed history can be checked against that rule. A choice between two requests today cannot appeal to which answer will in fact arrive tomorrow. It might appeal to a guarantee already in force that one request can be answered. A global condition helps explain local becoming to the extent that grounds for its application are available at the time. Section~\ref{sec:local} makes this requirement precise.
+Both proposals deserve to be met directly rather than ruled out by stipulation. First, even a powerful global constraint leaves a large class of globally admissible solutions (varying in boundary data, matter configurations, or branching outcomes); explaining why \emph{this} history occurs among the admissible ones reopens the selective question at the global level. Second, if a global constraint were strengthened enough to narrow the admissible set to a single history, it would absorb contingent boundary selection into a non-local constraint while leaving unexplained why finite internal records respect causal locality without appealing to future events. Require, for example, that every request ever entered in the register eventually have an answer. A completed history can be checked against that rule, yet a choice between two requests today cannot appeal to which answer will in fact arrive tomorrow; it may appeal only to a guarantee already in force that one request can be answered. A global condition therefore helps explain local becoming only to the extent that grounds for its application are available at the time. Conversely, if nature truly relies on retrocausal or non-local all-at-once boundary selection to settle local alternatives, that is a genuine rival that would defeat Law~2's Localizability Requirement (Section~\ref{sec:local}).
 
 \subsection{What laws are and what laws explain are different questions}
 
@@ -232,7 +233,13 @@ We seek the conditions for determinate becoming in any world of the kind describ
 
 A philosopher who takes value, intentionality or purpose to be indispensable to any world with a history can challenge our characterization of the target. The question then is why a world lacking the proposed feature could have no determinate history. This dependence of a foundational claim on the domain to be explained has precedents in debates over constitutive and regulative principles \citep{Friedman2001} and in structural realism \citep{LadymanRoss2007,French2014}.
 
-We first set aside refinements of the two answers. Specifying a temporal direction for updates or a probability distribution over tied continuations would refine the selective account. An appeal to observers could help decide which records qualify as possible or which possible records become actual. A proposed third role must explain something further.
+We next test three concrete, widely defended candidates for a third primitive role rather than dismissing them in general terms:
+\begin{itemize}
+    \item \textbf{Initial conditions.} A founding state $H_0$ splits cleanly across our two roles: what qualifies as a coherent starting configuration belongs to admissibility (Law~1), whereas the fact that \emph{this} starting configuration anchors the history is a founding commitment (Law~2)---raising the boundary question of why any history exists rather than adding a third kind of law.
+    \item \textbf{A fundamental direction of time.} A primitive temporal orientation is not an extra third role separate from actualization; in our framework it is built directly into the irreversible monotonicity of commitment ($H \to H' = I(H,x)$) under Law~2. Law~1 may still contain time-symmetric structural equations, while Law~2 supplies the asymmetry of becoming (and, as Paper~2 tests, an invariant temporal orientation constrains spacetime signature to a single time dimension).
+    \item \textbf{Objective chance laws.} A probabilistic law does two distinct jobs. Specifying which probability distributions or amplitude spaces are coherent belongs to Law~1. Assigning weights or stochastically settling a choice among tied eligible continuations refines Law~2's actualization side. Whether irreducible chance constitutes a distinct sub-mechanism \emph{within} actualization---going beyond bare eligibility---is a genuine open refinement rather than a third independent role alongside possibility and actualization.
+\end{itemize}
+Similarly, an appeal to observers helps decide which records qualify as possible or which possible records become actual. A genuine third role must explain something indispensable to determinate becoming that neither refines these two answers nor reduces to one of the three classifications below.
 
 \subsubsection{Three tests help classify the remaining proposals}
 
@@ -309,13 +316,15 @@ A computation is \emph{closed} when no input or variable remains to be supplied.
 A constitutive order satisfies canonicity when closed constructions admit determinate realization rather than remaining indefinitely non-canonical.
 \end{definition}
 
-In constructive type theory one can ask whether a closed expression for a Boolean reduces to one of its two values \citep{MartinLof1984,UF2013}. The philosophical analogue requires a determinate realization where a construction promises one. It gives no general termination requirement for ongoing processes and specifies no computing machinery for nature.
+In constructive type theory one can ask whether a closed expression for a Boolean reduces to one of its two values \citep{MartinLof1984,UF2013}. Why should an analogous condition constrain a \emph{physical world} rather than merely a proof assistant? The justification is ontological, not computational: when a local physical interaction has all required inputs and purports to settle a public distinction (such as whether a detector registered a click), an indefinitely suspended schematic placeholder cannot serve as an actualized commitment that subsequent history can inherit.
+
+Crucially, canonicity does \emph{not} require long-range predictability, and it is not refuted by deterministic chaos. A chaotic system exhibits extreme sensitivity to initial data that defeats finite-precision forecasting, yet every local state transition remains determinate. By contrast, genuinely \emph{non-computable} continuum dynamics---such as the three-dimensional wave equation constructed by \citet{PourElRichards1981}, where computable continuous initial data evolve to a non-computable value at a later time---poses a real test. If fundamental physics genuinely realizes non-computable real-valued observables or hypercomputation in a single completed local act, strict constructive canonicity fails. Canonicity is therefore a substantive, falsifiable commitment of Law~1 rather than a logical truism, and it specifies no digital computing hardware for nature.
 
 \subsection{New operations must honor existing commitments}\label{sec:interface}
 
 Suppose we add an operation that acknowledges an entry. The public interface of the register specifies what readers may ask and which answers they may rely on. Does acknowledging an entry preserve the earlier order of requests? Does translating an entry and then acknowledging it agree with acknowledging it first and translating the result? The new operation owes these checks to the old interface.
 
-To \emph{discharge} such an obligation is to supply evidence of the required compatibility. The check is local when the extension and the commitments available at its boundary suffice to settle it. A promise to repair every inconsistency at some indefinite later stage would fail this test.
+To \emph{discharge} such an obligation is to supply evidence of the required compatibility. The check is local when the extension and the commitments available at its boundary suffice to settle it. For a physical world as well as a formal system, local satisfiability plays an essential role: if every new local event triggered an unbounded global regress of compatibility repairs across arbitrary past layers before it could count as coherent, no finite local transition could ever complete its entry into history. A promise to repair every inconsistency at some indefinite later stage fails this test.
 
 \begin{definition}[Local satisfiability]
 A constitutive order satisfies local satisfiability when the compatibility burdens introduced by new structure are locally dischargeable rather than requiring indefinitely unresolved global repair.
@@ -327,11 +336,11 @@ A companion Cubical Agda development \citep{Lande2026CoherenceDepth} obtains exa
 
 \subsection{The four requirements together constrain realization}
 
-We collect the preceding arguments in a single statement. Here and in Theorem~2 the title ``theorem'' identifies a conclusion of the philosophical argument under its stated assumptions. The machine-checked depth result has a separate, narrower scope.
+We collect the preceding arguments in a single regulative principle. Throughout this paper, we reserve \emph{Principle} for conclusions of the philosophical argument under its stated assumptions, and \emph{Theorem} strictly for formal mathematical results (such as the machine-checked obligation-depth bound above).
 
-\begin{theorem}[Constitutive Law]
+\begin{principle}[Constitutive Law]
 A universe of the target kind can exist only as a coherent, equivalence-invariant, canonically executable structure whose identity and compatibility conditions are locally satisfiable.
-\end{theorem}
+\end{principle}
 
 A formal account would have to say what counts as a witness, which presentations are equivalent, how closed constructions become determinate and where the checks of compatibility can be made.
 
@@ -349,7 +358,7 @@ Let $H$ again denote the history so far, and let $A(H)$ contain the immediately 
 
 \subsection{A choice needs grounds available when it is made}\label{sec:why-local}
 
-A time-symmetric theory might restrict whole histories without privileging either temporal direction \citep{Price1996,WheelerFeynman1945,WheelerFeynman1949}. Even if it gave the deepest physical description, the question would remain how to justify a choice \emph{from within} a history. Appealing to what eventually happens would presuppose part of the very history to be explained. Our demand for locality follows from taking that question seriously.
+A time-symmetric or all-at-once constraint theory restricts whole histories without privileging a temporal direction \citep{Price1996,WheelerFeynman1945,WheelerFeynman1949,Adlam2022,ChenGoldstein2022}. Even if such a theory gave a complete global description of admissible histories, the question would remain how an extension is justified \emph{from within} a realized prefix. Appealing to what eventually happens presupposes part of the very history to be explained, and conflicts with causal locality whenever two laboratories share an identical past but diverge in the future (Paper~3). Our demand for locality follows from taking internal becoming seriously.
 
 Three uses of ``local'' need to be kept apart.
 \begin{itemize}
@@ -458,11 +467,11 @@ Commitment keeps the promise of an up-to-date index binding. Integration is the 
 
 Write $y\prec_H x$ when $y$ is strictly preferred to $x$ at history $H$. We compare only rivals that are themselves admissible, sufficient and prime. Section~\ref{sec:schema} gives a precise ordering convention.
 
-\begin{theorem}[Selective Law]
+\begin{principle}[Selective Law]
 Whenever a continuation is actualized at $H$, it must be admissible, sufficient and constructively prime in that context. No other admissible, sufficient and prime continuation may strictly outrank it. Its integration into realized history updates the field of further admissible continuations.
-\end{theorem}
+\end{principle}
 
-The statement is conditional. If no offer suffices, no next step is licensed. A tie can leave two offers eligible. The theorem supplies neither an event that breaks the tie nor a guarantee of continued growth.
+The statement is conditional. If no offer suffices, no next step is licensed. A tie can leave two offers eligible. The principle supplies neither an event that breaks the tie nor a guarantee of continued growth.
 
 \clearpage
 \begin{remark}[Three proposed applications]
@@ -493,7 +502,7 @@ Imagine a succession of decisions, each made as though none of the others had oc
 
 \section{How can we test eligibility without assuming a winner?}\label{sec:schema}
 
-The following scheme puts the conditions of Theorem~2 into a form in which we can test an example. Every judgment refers to the same inherited history. The inputs are as follows.
+The following scheme puts the conditions of Principle~2 into a form in which we can test an example. Every judgment refers to the same inherited history. The inputs are as follows.
 
 \begin{itemize}
     \item $H$ is realized history up to the present stage.
@@ -550,29 +559,36 @@ H' = I(H,x).
         {\textbf{Localizability (Def.~5):} Decisions read only $H$, $x$, and immediate structural openings\\ in $A(H)$---never the remote future.};
     \draw[->, dashed, accentorange!80] (loc.north) -- ($(A.south)!0.5!(E.south) + (0,0.02cm)$);
 \end{tikzpicture}
-\caption{The two-role architecture of Theorems~1 and~2. Law~1 filters coherent admissibility $A(H)$; Law~2 isolates the locally eligible cone $\mathrm{Eligible}(H)$ without forbidding ties or a halt; integration $I(H, x)$ updates the basis of subsequent steps.}
+\caption{The two-role architecture of Principles~1 and~2. Law~1 filters coherent admissibility $A(H)$; Law~2 isolates the locally eligible cone $\mathrm{Eligible}(H)$ without forbidding ties or a halt; integration $I(H, x)$ updates the basis of subsequent steps.}
 \label{fig:two-laws}
 \end{figure}
 
 \begin{table}[htbp]
 \centering\small
-\renewcommand{\arraystretch}{1.22}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{4.8cm} >{\raggedright\arraybackslash}p{5.8cm}@{}}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{4.6cm} >{\raggedright\arraybackslash}p{5.6cm}@{}}
 \toprule
 \textbf{Role \& Condition} & \textbf{What It Demands} & \textbf{Failure Mode Prevented}\\
 \midrule
-\textbf{Law 1:} Coherence & Witness-bearing realizability & Contradictory or unfulfillable specifications\\
-\textbf{Law 1:} Invariance & Equivalent presentations agree & Ontology hostage to arbitrary naming/coordinates\\
-\textbf{Law 1:} Canonicity & Closed forms resolve determinately & Permanently stuck schematic placeholders\\
-\textbf{Law 1:} Local discharge & Bounded coherence burdens & Infinite global coherence regress (cf.\ $d_{\mathrm{obl}} = 2$)\\
+\multicolumn{3}{@{}l}{\textbf{\color{titleblue}Law 1 --- Constitutive Constraint (4 conditions)}}\\
+Coherent realizability & Witness-bearing realizability & Contradictory or unfulfillable specifications\\
+Equivalence-invariance & Equivalent presentations agree & Ontology hostage to arbitrary naming/coordinates\\
+Canonicity & Closed forms resolve determinately & Permanently stuck schematic placeholders\\
+Local satisfiability & Locally dischargeable compatibility & Unbounded global coherence regress (cf.\ $d_{\mathrm{obl}} = 2$)\\
 \midrule
-\textbf{Law 2:} Localizability & Uses present $H$ and $A(H)$ only & Circular future-peeking / hidden teleology\\
-\textbf{Law 2:} Sufficiency ($S_H$) & Clears present debt or gain bar & Selecting the ``best'' of inadequate repairs\\
-\textbf{Law 2:} Primeness ($P_H$) & No sufficient proper part & Gratuitous passengers bundled onto valid moves\\
-\textbf{Law 2:} Non-dominance & Unbeaten under $\preceq_H$; ties open & Arbitrarily overriding strictly better rivals\\
+\multicolumn{3}{@{}l}{\textbf{\color{accentteal}Law 2 --- Structural Frame (3 conditions)}}\\
+Localizability & Uses present $H$, $x$, and $A(H)$ only & Circular future-peeking / hidden teleology\\
+Commitment & Past actualities remain binding & Rewriting history or overwriting occupied slots\\
+Coherent integration & Updates $H' = I(H, x)$ irreversibly & Isolated steps that fail to constrain successors\\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{\color{accentteal}Law 2 --- Eligibility Filter (4 conditions)}}\\
+Admissibility & $x \in A(H)$ respects Law~1 and $H$ & Selecting inconsistent or promise-breaking updates\\
+Valuation & Tracks affordance and stabilization burden & Groundless or cost-blind ranking of proposals\\
+Critical sufficiency ($S_H$) & Clears present debt or open gain bar & Picking the ``best'' of inadequate repairs\\
+Primeness ($P_H$) \& rank & No sufficient proper part; unbeaten under $\preceq_H$ & Gratuitous bundles or overriding strictly better rivals\\
 \bottomrule
 \end{tabular}
-\caption{Summary of the eight core conditions across the Constitutive and Selective Laws.}
+\caption{Complete inventory of the four Constitutive Law conditions and seven Selective Law conditions (grouped into structural frame and eligibility filter), matching Section~\ref{sec:scope}.}
 \label{tab:two-roles-summary}
 \end{table}
 
@@ -635,11 +651,24 @@ Change just one premise. Allow a second indivisible repair $e$ that meets the sa
 
 After the repair, $b$ could be considered again as an open offer. Its ability to justify its upkeep would then matter. Its earlier failure to repair the index says nothing about the answer to this new question.
 
+\subsection{Why a naive ``pick the best'' rule fails on the same proposals}
+
+To see what critical sufficiency and constructive primeness achieve beyond a simple scalar maximizer, assign transparent net-utility scores to the three admissible proposals: let the missing-entry repair $c$ score $4$, the optional search feature $b$ score $5$, and the combined bundle $d = b \oplus c$ score $9$. A naive ``pick the highest-scoring admissible proposal'' rule makes two distinct mistakes on the very same register:
+\begin{enumerate}
+    \item With all three admissible proposals present, it selects the bundle $d$ (score $9$), forcing an unrequested search feature to piggyback on an urgent maintenance obligation without ever passing an independent cost-versus-gain test.
+    \item If the bundle $d$ is unavailable and only $b$ and $c$ remain, it selects $b$ (score $5 > 4$), adding a new feature while leaving the register's live promise broken.
+\end{enumerate}
+Principle~2 avoids both failures without inventing ad-hoc penalty weights. Critical sufficiency disqualifies $b$ while the obligation is live; constructive primeness disqualifies $d$ because its proper component $c$ already discharges the obligation on its own. The register cleanly executes $c$ first and evaluates $b$ on its own merits at the updated history $H' = I(H,c)$.
+
 \section{What does eligibility actually explain?}
 
 \subsection{Grounds for a choice can leave its occurrence unsettled}
 
-The register example gives us a way of locating the missing explanation. Ask what a fact depends on, in the sense of what makes it hold. Philosophers call this kind of explanatory dependence \emph{grounding} \citep{Fine2012,Schaffer2009,Rosen2010}. The vocabulary helps separate two claims that can sound alike when we simply ask why the repair was chosen.
+The register example locates our claim inside two established philosophical literatures. First, theories of probabilistic and contrastive explanation \citep{Railton1978,Salmon1984,Hitchcock1999} emphasize that explaining why an indeterministic outcome occurred (by citing laws, initial conditions, and objective probabilities) need not yield a contrastive explanation of why \emph{this} outcome occurred \emph{rather than} an equally probable rival. Second, debates over the Principle of Sufficient Reason and Buridan's ass \citep{Leibniz1717,Pruss2006,DellaRocca2010} show the recurring tension between demanding a differentiating reason for every selection and acknowledging genuinely symmetric alternatives.
+
+What the two-role framework adds to those debates is architectural rather than merely semantic. Rather than treating ties or contrastive gaps as isolated curiosities inside a fixed outcome space, Principle~2 embeds them in a cumulative, history-mutating commitment order: (i) admissibility and constructive primeness prune inconsistent options and gratuitous bundles before comparison; (ii) genuine ties are preserved explicitly as branching cones of eligible continuations rather than concealed by presentation-sensitive tie-breakers; and (iii) whichever eligible option occurs irreversibly alters the future admissibility cone $A(H')$, turning an initially symmetric branch point into an asymmetric inherited past.
+
+Ask what a fact depends on, in the sense of what makes it hold. Philosophers call this kind of explanatory dependence \emph{grounding} \citep{Fine2012,Schaffer2009,Rosen2010}. The vocabulary helps separate two claims that can sound alike when we simply ask why the repair was chosen.
 
 The earlier promise and the effects of the repair help explain why $c$ qualifies. In the tied case, the same reasons also establish that $e$ qualifies. They can therefore give at most partial grounds for the occurrence of $c$ in particular. Explaining that occurrence would require some further account of what settles the choice.
 
@@ -669,7 +698,7 @@ The first claim would fail if a purely constitutive description could explain oc
 
 \subsection{The two laws propose a way to meet those requirements}
 
-Theorems~1 and~2 collect the requirements into two proposed formulations.
+Principles~1 and~2 collect the requirements into two proposed formulations.
 
 \begin{enumerate}
     \item The Constitutive Law is best stated as the requirement that a universe of the target kind be a coherent, equivalence-invariant, canonically executable structure whose identity and compatibility conditions are locally satisfiable.

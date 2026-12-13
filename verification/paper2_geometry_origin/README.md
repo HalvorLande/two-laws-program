@@ -1,0 +1,97 @@
+# Why would a world of commitments need geometry?
+
+[Paper 0, §§4–5](../../papers/foundations_reality.tex) · [Paper 1 on binding uses](../../proofs/agda/Wall1/Origin.md) · [Paper 2, §§3–5](../../papers/paper_2_the_great_occlusion.tex) · [Proof modules](../../proofs/agda/RecordGeometry/README.md)
+
+**The working hypothesis.** Geometry could describe which independent commitments can be brought to bear on a new act, and what it costs to bring them together. To test this we must distinguish the records that exist, the records an act uses, and the records that could have reached it. Those distinctions matter before one has a clock, a ruler or coordinates.
+
+Two messages arrive at different offices. Each office checks both and signs its own answer. There is a combined file containing both messages. Was there necessarily a third office where the file first came together? No. The offices may have done the work independently. Much of this investigation turns on what it would cost to mistake the file for an occurrence.
+
+## What the two laws supply
+
+Law 1 requires a witness for promised operations, agreement under changes of presentation and discharge of the compatibility obligations at the interface. Law 2 makes a selected continuation part of history. It requires sufficient, prime, unbeaten proposals and a comparison grounded in current information. Neither law asserts that an admissible offer occurs, that independent actors exist, or that information has to propagate through space. Paper 0 §5.1 explicitly distinguishes checking compatibility, ranking a candidate and physical causal access.
+
+Here is a countermodel with growth. Use any number of interchangeable logs initially empty. An act appends one bit to one log, enabling one fresh indexed read at unit burden. Both bit values qualify. Require positive gain at least equal to burden and compare by inclusion of newly enabled reads at no greater cost. Every single append is prime and unbeaten. A larger admissible batch has a sufficient first component. Old reads persist, all checks terminate, disjoint updates commute on the public logs, and relabelling the logs carries the entire experiment along. One can keep choosing forever. The actual trace may be retained separately. At the symmetric start, any relabelling-invariant neighborhood graph on the logs is empty or complete, since every unordered pair can be renamed to every other. At any fixed depth exact prefix readings divide possible streams into disjoint sets. Infinite binary streams with these cylinder observations are totally disconnected. No connected spatial continuum is required.
+
+Symmetry of the initial state leaves room for a covariantly selected history to break it. This example establishes underdetermination. It does not forbid later differentiation.
+
+## What the first investigation establishes
+
+| Candidate for the underlying geometry | Test and result |
+|---|---|
+| All distinguishable continuation states | [Accounting control](accounting.md). Pooling two charges gives quadratic growth, while retaining one subtotal gives quartic growth with identical work. One realized run visits only a chain of prefixes. |
+| All parts of a single archive that can be restored | [Interpolation obstruction](cuts.md). Merge by union gives an intermediate record for any two lower and two upper records. In a Minkowski patch with two or more spatial dimensions the corresponding event can be impossible, even with small comparison errors. |
+| The actual commitments recovered from that archive | [Event reconstruction](cuts.md). Under fixed replay supports the indivisible cuts recover the event order. Minimum additive reconciliation effort gives an intrinsic metric. A local choice rule can produce independent consumers with no common intermediate event. |
+| Exactly the input events each later act used | [Source-past obstruction](pasts.md). Once every source can be reused at the same access cost, an ordinary replay economy can create more patterns of use than flat spacetime has causal pasts. The distinction survives two cost rules. |
+| What a receiver promises to answer | [Late access](standby.md). Exact independent answers after isolation cost one bit each, even if nobody asks. One available reply bit can remove the entire reserve for singleton requests. |
+| Which stations can reach one another | [Selection of a line](locality.md). The same gain in online connectivity can incur different backup obligations. Requiring each signer to stand in for a partner selects paths. Valuing each new backup as a public gain admits dense graphs. |
+| What a public read must survive | [Replay and one failed signer](public_replay.md). Source loss can be invisible. Relay loss can expose a new capability. Requiring direct local access makes a ring the cheapest way to guarantee every read through one loss. |
+| What each party can do on its own | [Reciprocal commitments](local_right.md). A binding handle need not let its holder recover a value offline. A weaker ability to check relationships after one agreement is set aside already selects a ring under the one-loss requirement. |
+| What remains valid when a signer is disputed | [Release and continuing rights](release.md). Commuting additions need not be locally reversible. One earlier audit still exercisable on the same entries can suffice for the ring minimum. |
+
+### Patterns of use can exceed the capacity of flat causal pasts
+
+Start with independently variable binary ports. Permit a new reusable comparison of any two earlier answers by exclusive-or. Count every fresh question once. Prefer the lower burden of replay from inputs. There is no diagram of where any port sits.
+
+With six inputs and work charged per gate, every maximal eligible run realizes all 63 nonempty subsets as source ancestries of installed ports, including the six original singletons. On nine inputs a different rule minimizing parallel replay depth realizes every subset on any marked six. The analytic proofs cover all tie resolutions under the specified rules.
+
+No six source events in flat 3+1 spacetime have every possible subset as a complete causal past intersection. Two complementary groups of sources with intersecting convex hulls would have to be strictly separable by an affine function. The [proof](pasts.md) derives the contradiction by subtracting two squared-interval tests. No sampling distribution is needed.
+
+A program may still run in a flat world. A physical site can ignore data that could have reached it. At fixed dimension, the difference between used and possible predecessors can approach the full number of input sources in this family. This quantifies the weakness of inferring an entire light cone from actual dependence alone.
+
+### Potential access has a cost only relative to a promise
+
+A late auditor can name one entry after the receiver has been cut off. If any of $k$ independent bits can be requested, the receiver needs $k$ bits ready. It cannot wait to see whether the auditor turns up. Allow a single further reply bit, and one requested entry costs no advance reserve. Two requested entries now require $k-1$ bits. [The proof and controls](standby.md) separate a reserved ability, an actual read and a continuing physical expense.
+
+### Keeping the same service available can select a spatial order
+
+Let any two stations sign a reciprocal forwarding agreement. Reward newly reachable ordered pairs. Require each station to keep an isolated copy of its partners' answers and to serve as a substitute for its partners' direct duties. Start with no links. A new signer joining a three-station line can open exactly the same six online reads by signing with an end or the middle. The end costs four extra bits and the middle six. The [general theorem](locality.md) shows that every maximal eligible construction ends in a line. Within $r$ handoffs at most $2r+1$ stations are accessible.
+
+Appoint at most two substitutes per station instead, filling both positions when possible. All trees can now result. The policies have identical costs along every path. Only the burden of a possible third partner separates them. Change just the gain test to value the backup replies separately and even dense graphs can win. The two laws permit this form of locality without a prior metric. They leave open which obligations and which clients count, and whether relay depth represents physical distance.
+
+### A single binding failure test can close the line
+
+[The replay investigation](public_replay.md) distinguishes equality of public service from equality of installations. If the source leaves after preparation, a partner can still forward its bit. If a relay leaves, a reader may lose access. Scoring new guaranteed reads one at a time admits stars, rings and incomplete terminal histories. Requiring all the reads as a binding obligation gives a different result.
+
+For $n\ge6$ the unique cheapest repair of a line with the earlier two-round copies is to link its ends. It costs six extra bits at every size. Even if only direct partners' bits must remain independently available, a ring minimizes the total reserve for complete one-loss service. With no separate local duty, two copies of a parity bit on a complete network can deliver the same public answers. Law 1 requires faithful answers under the specified conditions. It leaves open which claims survive separation.
+
+### A holder can compare commitments without reading either one
+
+[The reciprocal commitment test](local_right.md) gives each of two signers a valid receipt and a working online service. Neither can read the other entry alone. A local right to check any pair for agreement requires only $d-1$ bits for $d$ independent partners, leaving every individual value ambiguous. Even a weaker audit that survives one omitted name makes the ring the unique minimum at $n$ extra bits under the binding one-loss service. Without the omission right a network of diameter two can tie at the same price.
+
+### An older check can survive without a special withdrawal command
+
+[What survives a dispute?](release.md) separates the truth of other commitments from the holder's ability to certify them. If each station with three or more partners must keep even one nonconstant local check on a proper part of the current list as well as today's full audit, the ring is again the cheapest complete solution under the one-loss demand. A register that seals just once can avoid this condition. When every earlier prefix check on the same entries remains usable, $d$ partners require at least $d-1$ bits, rising to $d$ if the holder must also accept a fresh raw entry without outside help.
+
+## Plan of attack
+
+1. **Recover the order of occurrences without a coordinate system.** The first pass is complete. The cut reconstruction gives a conditional positive theorem. The three obstructions identify conditions it cannot supply.
+2. **Test access by intervention.** The [late query test](standby.md) gives a conditional reserve theorem and two channels indistinguishable by singleton challenges. It leaves the origin of guaranteed isolation and of a physical deadline open.
+3. **Test whether access has a stable dimension.** [The first positive case](locality.md) gives linear growth in relay depth for every tie resolution. The contrast with stars and dense graphs identifies the service comparison as a necessary subject of investigation. A line by itself cannot account for three spatial dimensions.
+4. **Test continuity and clocks only after access is identified.** Seek an operational reason why neighboring records admit joint reports at arbitrarily fine resolution. Exact prefixes alone fail. Compare independently composed clock counts and the surviving comparison order against the [flat calibration](../paper2_chart_free/README.md) and [curvature](../paper2_curvature/README.md) controls. Keep the physical assumptions of those experiments explicit.
+
+**Next priority.** Determine when an unfinished group of individually committed entries must issue its own independently exercisable audit. Compare incremental acknowledgment with a single final seal while holding the individual services and public order fixed.
+
+## Reproduce the investigation
+
+Run from the repository root with Python 3.10+ (standard library), Agda 2.8.0 and the registered Cubical 0.9 library.
+
+~~~powershell
+python verification/paper2_geometry_origin/verify_charges.py
+python verification/paper2_geometry_origin/verify_dependencies.py
+python verification/paper2_geometry_origin/verify_pasts.py
+python verification/paper2_geometry_origin/verify_standby.py
+python verification/paper2_geometry_origin/verify_locality.py
+python verification/paper2_geometry_origin/verify_public_replay.py
+python verification/paper2_geometry_origin/verify_local_right.py
+python verification/paper2_geometry_origin/verify_release.py
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PairCharge.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Interpolation.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Standby.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Substitutes.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PublicReplay.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/LocalRight.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/LocalRestriction.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Release.agda
+~~~
+
+The Agda proofs check the separate charge client's minimal state, the integer interpolation obstruction, the information required by late readers, the local cost comparison for substitutes, adaptive replay, local receipt rights, cancellation and the separation forced by live prefix checks. The real-valued error margin, finite cardinality arguments, network selection proofs and causal-past bounds are analytic. Python checks finite cases and controls. This investigation is separate from the published papers and their default verification runner.

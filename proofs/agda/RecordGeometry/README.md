@@ -1,0 +1,101 @@
+# Which differences must a charge record preserve?
+
+[PairCharge.agda](PairCharge.agda) checks a client with two repeatable acts. Each B costs one unit per earlier A. The public report gives length and cumulative charge. The client may ask for that report after any finite suffix, including the empty suffix.
+
+* `two-tests` and `necessary` recover the full state (length, number of A acts, charge) from agreement now and after one B. The difference in charge reveals the A count.
+* `run-correct` and `sufficient` show how those three numbers compute every future report. `minimal` proves that every exact code for this task must separate unequal reachable states.
+* `Controls` shows why the query matters. Counts alone merge AB and BA forever. Charge distinguishes them now. A and B agree now but differ after a B. ABBA and BAAB are distinct histories with identical reports under every suffix.
+
+This is minimality of distinguishable states for a specified client. It neither counts their number nor requires an observer to retain the entire history. The charging rule is an input. The proof assumes no spacetime.
+
+From the repository root with Agda 2.8.0 and Cubical 0.9, run
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PairCharge.agda
+~~~
+
+## Can every restorable cut represent a spacetime event?
+
+[Interpolation.agda](Interpolation.agda) treats a cut as a record of token membership. It assumes an executable binary union with both inclusions and a case split on membership. These are additional assumptions on which records can be restored.
+
+* `Cuts.interpolate` places the union of two lower cuts below each of two common upper cuts.
+* `cross-mm`, `cross-mp`, `cross-pm`, and `cross-pp` verify all four strict comparisons from $(0,\pm3,0)$ to $(5,0,\pm3)$ using integer Minkowski coordinates. Each squared spatial distance is 18 and the squared duration is 25.
+* `no-point` proves that no integer point lies weakly between both pairs. One of the first two legs and one of the last two would each need at least three ticks, exceeding the five available.
+* `Cuts.excludes` combines the arguments. A map from these cuts to integer events that preserves inclusion as a weak future relation and reflects strict future relations as inclusions cannot hit all four endpoints. Injectivity is unnecessary.
+
+The module checks exact comparisons on the integer lattice in 2+1 dimensions. It assumes neither a causal interpretation of a cut nor that union closure follows from the two laws. Approximate comparisons and real-valued coordinates are outside this module.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Interpolation.agda
+~~~
+
+## What must a receiver keep if it may never be asked?
+
+[Standby.agda](Standby.agda) fixes the receiver's old information, the inputs still possible and a family of questions. The encoder acts before the choice of question. No more source data arrive after that choice.
+
+* `Late.sufficient` stores the answer vector. `Late.Exact.factor` reconstructs this vector from any correct state, and `necessary` proves that inputs with equal stored states must agree on every answer.
+* `Independent.injective` specializes this to independently variable answers. `Controls.no-one-bit` rules out a one-bit code for a late choice between two bits. The early choice and cached controls give working cheaper protocols.
+
+The [note on late access](../../../verification/paper2_geometry_origin/standby.md) gives the separate finite counting argument and the trade with a restricted late reply channel.
+
+## How much more does a third partner cost?
+
+[Substitutes.agda](Substitutes.agda) takes as input the charge of one extra bit per other partner in each substitute's list. Let $s$ be the number of substitutes required with two partners, and $s+e$ the number with three.
+
+* `endpoint-balance` and `interior-balance` check the marginal substitute charges. `gap` proves that an interior join costs exactly $2e$ bits more than an end join with an arbitrary common charge on the other side.
+* `tie` and `cheaper` distinguish zero and positive excess. `cap-balance`, `cap-tie` and `cap-cheaper` specialize to appointing as many substitutes as possible up to a fixed cap.
+
+The [selection proof](../../../verification/paper2_geometry_origin/locality.md) derives the count on forests and proves the global result. Agda checks the local arithmetic. It does not formalize the graph induction or choose the public gain profile.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Standby.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Substitutes.agda
+~~~
+
+## Can an old client distinguish two realizations of a service?
+
+[PublicReplay.agda](PublicReplay.agda) fixes a deterministic total command interface and allows any terminating adaptive test. A public refusal must be represented in the answer type if it can be observed.
+
+* `Public.Related.preserve` proves that matching responses and related successor states suffice for agreement under every such test.
+* `Public.first` and `Public.suffix` prove the converse by observing the first reply and by prefixing an arbitrary continuation. `Public.all-results` lifts agreement on tests returning a reply to tests returning any result.
+* `Control.invisible` hides a backup flag through writes, reads and replay. `Control.visible` exhibits one extra public command that separates the same states.
+
+The [network experiment](../../../verification/paper2_geometry_origin/public_replay.md) uses a relay failure to separate two implementations through an ordinary read. The graph and coding arguments are separate from the machine-checked replay proof.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PublicReplay.agda
+~~~
+
+## Which rights can the holder of a receipt exercise alone?
+
+[LocalRight.agda](LocalRight.agda) models a bare claim about a Boolean value, with no issuer-supplied opening.
+
+* `Local.challenge→read`, `Local.read→challenge` and `Local.false-test` show that an exact local verdict on a bare claim is as strong as reading the bit. One fixed claim suffices.
+* `Reciprocal.receipts` and `online` establish mutual authorization and a working connected service. `no-left`, `no-right` and the two challenge controls exclude the corresponding local powers.
+
+[LocalRestriction.agda](LocalRestriction.agda) studies several partners at one receiver.
+
+* `Sensitive.injective` proves separation on an anchor slice for any pair query with a witnessed sensitive input. The counting argument fixes one peer for the proof. The checker receives no such extra input.
+* `Peers.sufficient`, `invariant`, `hidden` and `Exact.only-complement` characterize relative Boolean information. `Exact.Reset.correct` recovers an individual bit under the additional assumption that another peer can be reset locally to a known value.
+* `Drop.injective` separates four assignments on two coordinates with all others fixed. One partner may be omitted without an update from the issuer, while a third partner stays in the list. `Drop.no-one-bit` excludes even a one-bit encoding that decodes correctly only on reachable receipts.
+
+[The network argument](../../../verification/paper2_geometry_origin/local_right.md) converts those local distinctions into capacity bounds. The graph theorems are separate mathematical arguments.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/LocalRight.agda
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/LocalRestriction.agda
+~~~
+
+## When can an old judgment still be recovered?
+
+[Release.agda](Release.agda) uses an old history, a new independent payload and the receipt on which a holder must act.
+
+* `Extension.necessary` requires any executable old answer to agree across collisions in the current view. `sufficient` proves the converse with an executable choice of representatives. `left-inverse` and `from-left-inverse` characterize full return to the old receipt.
+* `Parity.exchange` and `Parity.no-return` give commuting additions that cannot be cancelled by name alone. `with-payload` works with the departing value. `Fold.remove` transports last-step cancellation through any later list of commuting updates with the requisite token.
+* `Prefix.Audit.only-complement` proves that agreement of current receipts forces agreement of the issued entries up to a common Boolean flip when all their prefix audits are still locally exercisable. Only the true and complemented claims and a last-position error are needed. The proof does not grant those rights.
+
+[The release investigation](../../../verification/paper2_geometry_origin/release.md) gives the counting argument, decoder, expiry and symmetry controls, and consequences for network capacity.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Release.agda
+~~~

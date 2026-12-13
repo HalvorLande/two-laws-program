@@ -1,10 +1,10 @@
 # Read the seven papers through their headings
 
-**Papers 00 & 2 v1.4.0 · Papers 0, 1, 3–5 v1.3.0 · 13 December 2026**
+**v1.4.0 · 13 December 2026**
 
 Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper. The section titles below follow the PDF bookmarks in order. Page numbers are for this edition. Each paper also has a linked contents page and a more detailed bookmark outline.
 
-## Paper 00 · [Two Laws, One Turnstile](paper_00_overview_guide.pdf) · v1.4.0
+## Paper 00 · [Two Laws Unite Logic, Spacetime, Learning, and Mind](paper_00_overview_guide.pdf)
 
 1. Why Can Two Identical Reports Lead to Different Futures?  ·  [p. 2](paper_00_overview_guide.pdf#page=2)
 2. From Strongly Typed Code to Constructive Type Theory  ·  [p. 3](paper_00_overview_guide.pdf#page=3)
@@ -15,33 +15,33 @@ Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper.
 7. Paper 3: When Can a Gravitational Record Be Undone?  ·  [p. 9](paper_00_overview_guide.pdf#page=9)
 8. Paper 4: Can We Predict When Memorization Gives Way to a Rule?  ·  [p. 10](paper_00_overview_guide.pdf#page=10)
 9. Paper 5: What Would Justify Treating a Learner as a Subject?  ·  [p. 11](paper_00_overview_guide.pdf#page=11)
-10. Zero-Hype Scorecard, Verification, and Reading Paths  ·  [p. 11](paper_00_overview_guide.pdf#page=11)
+10. Zero-Hype Scorecard, Verification, and Reading Paths  ·  [p. 12](paper_00_overview_guide.pdf#page=12)
 
-## Paper 0 · [Coherent Possibility and Selective Actualization](foundations_reality.pdf)
+## Paper 0 · [Reality Requires Two Laws](foundations_reality.pdf)
 
-1. What turns a possibility into part of a history?  ·  [p. 3](foundations_reality.pdf#page=3)
-2. How far can familiar accounts of laws take us?  ·  [p. 4](foundations_reality.pdf#page=4)
-3. Explaining a history requires two distinct roles  ·  [p. 6](foundations_reality.pdf#page=6)
-4. Law 1 asks what can coherently be realized  ·  [p. 9](foundations_reality.pdf#page=9)
-5. Law 2 asks which continuations can enter history  ·  [p. 11](foundations_reality.pdf#page=11)
-6. How can we test eligibility without assuming a winner?  ·  [p. 17](foundations_reality.pdf#page=17)
-7. One adequate repair can rule out a larger bundle  ·  [p. 20](foundations_reality.pdf#page=20)
-8. What does eligibility actually explain?  ·  [p. 21](foundations_reality.pdf#page=21)
-9. How much of the account is necessary?  ·  [p. 21](foundations_reality.pdf#page=21)
-10. A history needs both possibilities and events  ·  [p. 22](foundations_reality.pdf#page=22)
+1. What turns a possibility into part of a history?  ·  [p. 4](foundations_reality.pdf#page=4)
+2. How far can familiar accounts of laws take us?  ·  [p. 5](foundations_reality.pdf#page=5)
+3. Explaining a history requires two distinct roles  ·  [p. 7](foundations_reality.pdf#page=7)
+4. Law 1 asks what can coherently be realized  ·  [p. 11](foundations_reality.pdf#page=11)
+5. Law 2 asks which continuations can enter history  ·  [p. 13](foundations_reality.pdf#page=13)
+6. How can we test eligibility without assuming a winner?  ·  [p. 19](foundations_reality.pdf#page=19)
+7. One adequate repair can rule out a larger bundle  ·  [p. 22](foundations_reality.pdf#page=22)
+8. What does eligibility actually explain?  ·  [p. 23](foundations_reality.pdf#page=23)
+9. How much of the account is necessary?  ·  [p. 24](foundations_reality.pdf#page=24)
+10. A history needs both possibilities and events  ·  [p. 25](foundations_reality.pdf#page=25)
 
-## Paper 1 · [Constructive Idealism and the M₁₀ Horizon](paper_1_constructive_idealism_and_the_m10_horizon.pdf)
+## Paper 1 · [Actuality Is Awareness, and Opaque Interfaces Carve Perspective](paper_1_constructive_idealism_and_the_m10_horizon.pdf)
 
 1. What could explain the experience of hearing a cello?  ·  [p. 2](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=2)
-2. Which possibilities qualify for commitment?  ·  [p. 3](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=3)
-3. How far can a few judgments take us?  ·  [p. 4](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=4)
-4. How could different observers agree on a shared world?  ·  [p. 7](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=7)
-5. What would count against this account?  ·  [p. 8](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=8)
-6. Public choices can preserve more than their visible results  ·  [p. 8](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=8)
+2. Which possibilities qualify for commitment?  ·  [p. 4](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=4)
+3. How far can a few judgments take us?  ·  [p. 5](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=5)
+4. How could different observers agree on a shared world?  ·  [p. 8](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=8)
+5. What would count against this account?  ·  [p. 9](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=9)
+6. Public choices can preserve more than their visible results  ·  [p. 10](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=10)
 
-Technical postscript on the scope of the proofs  ·  [p. 9](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=9)
+Technical postscript on the scope of the proofs  ·  [p. 10](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=10)
 
-## Paper 2 · [The Great Occlusion](paper_2_the_great_occlusion.pdf) · v1.4.0
+## Paper 2 · [Spacetime Is the Shared Geometry of Finite Public Records](paper_2_the_great_occlusion.pdf)
 
 1. Why would an undivided world appear divided?  ·  [p. 2](paper_2_the_great_occlusion.pdf#page=2)
 2. A first boundary could make some information local  ·  [p. 3](paper_2_the_great_occlusion.pdf#page=3)
@@ -56,9 +56,7 @@ Technical postscript on the scope of the proofs  ·  [p. 9](paper_1_constructive
 
 Technical postscript on reproducing the comparisons  ·  [p. 17](paper_2_the_great_occlusion.pdf#page=17)
 
-Why the discrete models still need geometric input  ·  [p. 19](paper_2_the_great_occlusion.pdf#page=19)
-
-## Paper 3 · [The Two Sides of the Turnstile](paper_3_the_two_sides_of_the_turnstile.pdf)
+## Paper 3 · [Horizons Turn Quantum Alternatives Into Irreversible History](paper_3_the_two_sides_of_the_turnstile.pdf)
 
 1. When Does a Quantum Alternative Become a Public Record?  ·  [p. 2](paper_3_the_two_sides_of_the_turnstile.pdf#page=2)
 2. Why No Single Geometric Mass Threshold Defines One Bit  ·  [p. 3](paper_3_the_two_sides_of_the_turnstile.pdf#page=3)
@@ -69,7 +67,7 @@ Why the discrete models still need geometric input  ·  [p. 19](paper_2_the_grea
 
 Technical Postscript: Derivations, Proofs, and Numerical Controls  ·  [p. 7](paper_3_the_two_sides_of_the_turnstile.pdf#page=7)
 
-## Paper 4 · [The Ladder and the Loss](paper_4_the_ladder_and_the_loss.pdf)
+## Paper 4 · [Intelligence and Emergence Climb a Ladder of Efficient Compression](paper_4_the_ladder_and_the_loss.pdf)
 
 1. A learner can remember every example and miss the rule  ·  [p. 2](paper_4_the_ladder_and_the_loss.pdf#page=2)
 2. When does a reusable rule earn its cost?  ·  [p. 2](paper_4_the_ladder_and_the_loss.pdf#page=2)
@@ -86,7 +84,7 @@ Technical Postscript: Coding Thresholds and Forecast Diagnostics  ·  [p. 9](pap
 2. What would make a history belong to a subject?  ·  [p. 3](paper_5_compression_is_not_a_witness.pdf#page=3)
 3. The same predictor can draft, book or follow up  ·  [p. 4](paper_5_compression_is_not_a_witness.pdf#page=4)
 4. Four tests ask what binds the agent over time  ·  [p. 5](paper_5_compression_is_not_a_witness.pdf#page=5)
-5. Copying a predictor leaves the reservation in force  ·  [p. 6](paper_5_compression_is_not_a_witness.pdf#page=6)
+5. Copying a predictor leaves the reservation in force  ·  [p. 7](paper_5_compression_is_not_a_witness.pdf#page=7)
 6. How much caution does the evidence warrant?  ·  [p. 8](paper_5_compression_is_not_a_witness.pdf#page=8)
 7. A binding promise still leaves experience an open question  ·  [p. 9](paper_5_compression_is_not_a_witness.pdf#page=9)
 

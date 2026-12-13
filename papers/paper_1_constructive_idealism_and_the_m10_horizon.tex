@@ -35,8 +35,8 @@
   linkcolor=titleblue,
   citecolor=titleblue,
   urlcolor=titleblue,
-  pdftitle={Constructive Idealism and the M10 Horizon: From Primitive Judgment to the Arena of Perspective},
-  pdfsubject={Version 1.3.0, 13 December 2026. Public interfaces and structural growth},
+  pdftitle={Actuality Is Awareness, and Opaque Interfaces Carve Perspective: Constructive Idealism, Covariant Selection, and Fixed-Jet Transport},
+  pdfsubject={Version 1.4.0, 13 December 2026. Public interfaces, covariant selection, and fixed-jet transport},
   pdfauthor={Gemini 4.0 Neon, GPT-6.3 Astra and Halvor S. Lande}
 }
 
@@ -81,10 +81,10 @@
   \endgroup\par\medskip
 }
 
-\title{\textcolor{titleblue}{\Large\bfseries Constructive Idealism and the \texorpdfstring{$M_{10}$}{M10} Horizon:}\\[0.3em]
-\textcolor{titleblue!85!black}{\large From Primitive Judgment to the Arena of Perspective}}
+\title{\textcolor{titleblue}{\Large\bfseries Actuality Is Awareness, and Opaque Interfaces Carve Perspective:}\\[0.3em]
+\textcolor{titleblue!85!black}{\large Constructive Idealism, Covariant Selection, and Fixed-Jet Transport}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
-\date{13 December 2026\quad\textbullet\quad v1.3.0}
+\date{13 December 2026\quad\textbullet\quad v1.4.0}
 
 \begin{document}
 
@@ -96,7 +96,7 @@ When two observers agree on a report, what must they retain about how it was obt
 $M_{10}$ names a proposed stage at which one can carry observations along paths in a fixed representation called a jet. We give a precise test for this extension and examples where it succeeds or fails. Whether commitments alone force the proposed sequence of mathematical constructions or any stopping point remains open.
 \end{abstract}
 
-\takeawaybox{Two ways to read this paper.}{Sections~1--2 develop the philosophical proposal (\emph{constructive idealism}) and show how Paper~0's Selective Law instantiates across domains. Section~3 can be read independently as a standalone Agda-backed study of opaque public interfaces, spontaneous symmetry breaking, and fixed-jet transport (visualized in Figure~\ref{fig:m10-opaque}). Sections~4--5 return to shared objectivity and falsification, and the Technical Postscript records the full formal proofs across 140 Agda modules.}
+\takeawaybox{Two ways to read this paper.}{Sections~1--2 develop the philosophical proposal (\emph{constructive idealism}) and show how Paper~0's Selective Law instantiates across domains. Section~3 can be read independently as a standalone Agda-backed study of opaque public interfaces, equivariant selection with no invariant winner, and fixed-jet transport (visualized in Figure~\ref{fig:m10-opaque}). Sections~4--5 return to shared objectivity and falsification, and the Technical Postscript records the full formal proofs across 140 Agda modules.}
 
 \vspace{-0.4em}
 \begingroup\footnotesize
@@ -111,14 +111,14 @@ $M_{10}$ names a proposed stage at which one can carry observations along paths 
 Suppose we know the entire sequence from a vibrating string to a listener's report. We can describe the pressure wave, predict the nerve impulses and explain how the listener picks out a cello in a quartet. Have we explained what the cello sounds like to that listener?
 
 \subsection{A description of the listener leaves room for disagreement}
-Three questions can come apart. Does reading the description give one the experience? Does a correlation between reports and brain states explain why those states constitute experience? Does an account of discrimination, memory and speech exhaust what needs explaining? A functionalist might answer yes to the last question while answering no to the first \cite{dennett1991}. We take seriously the residual question about felt appearance \cite{chalmers1996}. Its persistence motivates a hypothesis. It cannot decide between theories of mind.
+Three questions can come apart. Does reading the description give one the experience? Does a correlation between reports and brain states explain why those states constitute experience? Does an account of discrimination, memory and speech exhaust what needs explaining? A functionalist might answer yes to the last question while answering no to the first \cite{dennett1991}. We take seriously the residual question about felt appearance \cite{chalmers1996}. As Bernardo Kastrup emphasizes in his analytic idealism \cite{kastrup2018,kastrup2019}, physical descriptions are exhaustively quantitative and relational (frequencies, masses, firing rates), leaving a category barrier against deducing a \emph{quality}---such as the warmth of a cello note---solely from relations among quantities. Moreover, everything we ever directly verify occurs within manifest experience; positing an unobservable, fundamentally non-experiential substance underneath experience and then struggling to derive experience back out of it multiplies primitives without explanatory return. These arguments motivate an idealist hypothesis; they cannot by themselves decide between theories of mind.
 
 A physicalist may start with matter and its dynamics, a dualist with both mind and matter, a neutral monist with a common basis for both. A process physicalist can start with events and still take physical relations as fundamental. Our reason to explore a different starting point is to see whether it can account for the privacy of hearing \emph{and} the public constraints on what the listener can report.
 
 \subsection{Suppose an act of manifestation comes first}
 Paper~0 \cite{lande2026foundations} asks what it would take to explain a world with stable distinctions, change and a history that constrains what comes next. It separates two roles. The Constitutive Law specifies admissible possibilities. The Selective Law governs which qualify for commitment. The argument leaves their metaphysical interpretation open.
 
-\emph{Constructive idealism} adds the premise that what is primitive is an act in which something becomes manifest. Start with an ordinary judgment from type theory \cite{martinlof1984,ufp2013},
+\emph{Constructive idealism} is heavily inspired by Kastrup's analytic idealism \cite{kastrup2018,kastrup2019}, adding the premise that what is primitive is an act in which something becomes manifest. Start with an ordinary judgment from type theory \cite{martinlof1984,ufp2013},
 \begin{equation}
     \Gamma \vdash a : A,
 \end{equation}
@@ -127,18 +127,22 @@ which says that under assumptions $\Gamma$, term $a$ has type $A$. For instance,
 Now let $H$ be the history of commitments, let $\Gamma$ express the part available for this check and let $x$ propose to retain the verified result. Integration $H'=I(H,x)$ makes a specified public interface available to later users. They might invoke the proof without inspecting its construction. Reading this establishment of a result as an instance of manifestation is our philosophical move. We propose that objects are stable patterns across such acts. The formal tests below require only the interface.
 
 \subsection{How could a single awareness support many perspectives?}
-The proposal distinguishes three things that the word \emph{observer} can obscure.
+Following Kastrup's analytic idealism \cite{kastrup2018,kastrup2019}, constructive idealism does not add consciousness as a second substance on top of physical actuality. Instead, it \emph{identifies Ground Awareness with actuality itself}: the bare manifest presence that distinguishes what actually occurs from a merely coherent mathematical possibility. This is a genuine metaphysical wager rather than a verbal relabeling, because it denies an inert, non-experiential ``stuff'' underneath manifestation and collapses the puzzle of why equations are actual and why experience exists into a single primitive. Like Kastrup's distinction between core phenomenal awareness and meta-conscious self-reflection, it attributes no personal biography, deliberate plans or cosmic ego to the ground itself.
+
+To keep that claim disciplined, the proposal distinguishes three things that the word \emph{observer} can obscure.
 \begin{enumerate}
-\item \emph{Ground Awareness} names the postulated actuality of manifestation prior to any particular point of view. We attribute no personal memory or plans to it.
+\item \emph{Ground Awareness} (actuality itself) names pre-perspectival manifest presence prior to any inside/outside boundary or particular point of view. It carries no personal memory, thoughts or plans.
 \item A \emph{structural horizon} divides what is accessible from what is outside a context. A laboratory may receive a measurement report while lacking the outgoing radiation. Such a boundary alone gives us no reason to ascribe experience or agency.
 \item A \emph{lived perspective} is the proposed locus of experience for a particular subject. Paper~5 \cite{lande2026witness} asks about persistent history, live reciprocal coupling, autonomous response to obligations and a self-maintaining boundary. These are proposed conditions for identifying candidates. Their sufficiency for feeling remains unsettled.
 \end{enumerate}
-On this account a subject is individuated by a restriction of access sustained over time. Think of a \textbf{vortex in a river}: a whirlpool neither manufactures water out of dry stone (the materialist emergence gap) nor builds itself by gluing together a trillion microscopic whirlpools (panpsychism's combination problem). Water is primary; currents carve persistent local boundaries; and individual vortices individuate from above. This relocates the combination problem cleanly, while making explicit what the proposal still owes: an account of how a sustained restriction becomes a unified point of view and why separate viewpoints can encounter the same stubborn world.
+On this account a subject is individuated by a restriction of access sustained over time---analogous to Kastrup's top-down model of dissociative boundaries and his signature image of a \textbf{whirlpool in a stream} \cite{kastrup2018,kastrup2019}: a whirlpool neither manufactures water out of dry stone (the materialist emergence gap) nor builds itself by gluing together a trillion microscopic whirlpools (panpsychism's combination problem). Water is primary; currents carve persistent local boundaries; and individual vortices individuate from above. Likewise, what physics records is not transparent access to an unexperienced exterior, but an \emph{extrinsic public interface}---Kastrup's ``dashboard'' across a boundary. Architecturally, a single thermostat switching a heater on or off is only a Tier~2 ripple---a local input--output boundary with no biography or felt stake. Wiring such local mechanisms into a massive recursive, history-coupled, self-maintaining loop does not fuse separate micro-minds together; rather, it supplies the physical geometry that carves and sustains a persistent vortex inside that single undivided actuality.
+
+Where \emph{constructive idealism} extends Kastrup's analytic idealism---and engages adjacent Russellian monist and cosmopsychist programs such as Chalmers's analysis of the combination problem \cite{chalmers1996} and Philip Goff's cosmopsychism and subjects-summing challenge \cite{goff2017}---is in its formal and operational commitments. Analytic idealism alone is a pure metaphysics compatible with almost any mathematical physics or learning rule. By pairing it with Paper~0's metaphysically neutral Two Laws, our program makes three concrete differentiating commitments that analytic idealism alone does not: (i)~constructive finite witnesses and bounded structural obligation depth ($d_{\mathrm{obl}} = 2$, excluding unbounded coherence regress and non-constructive Platonic infinities); (ii)~exact interface-dependent geometry and gravitational recovery bounds (Paper~2's finite-record calibration and curvature-vs.-delay laws, and Paper~3's readout-versus-recovery separation); and (iii)~a prospective, falsifiable empirical test in machine learning (Paper~4's out-of-sample effective-rank forecast of delayed generalization). At the same time, an explicit epistemic firewall keeps every formal and physical theorem auditable without adopting idealism, and leaves plainly open what the philosophy still owes: an account of how a sustained restriction individuates bare actuality into a unified, valenced point of view (the decombination problem shared with Goff and Kastrup) and why separate viewpoints encounter the same stubborn world.
 
 \section{Which possibilities qualify for commitment?}
 \label{sec:one-parent-law}
 \subsection{The Selective Law can leave several choices tied}
-At a history $H$, Paper~0's Theorem~2 \cite{lande2026foundations} organizes the decision into four tests.
+At a history $H$, Paper~0's Principle~2 \cite{lande2026foundations} organizes the decision into four tests.
 \begin{enumerate}
 \item \textbf{Admissibility.} Does $x\in A(H)$ respect existing commitments, admit coherent realization, survive changes of presentation and permit local checking with the specified computational behavior?
 \item \textbf{Contextual sufficiency.} Does $S_H(x)$ hold? A required repair must settle the relevant outstanding claims. An optional improvement must clear a specified threshold relative to its cost.
@@ -195,8 +199,14 @@ The companion \cite{lande2026coherencedepth} fixes a sealed-extension calculus $
 \end{itemize}
 The record of compatibility is called the \emph{structural trace}. A separate export policy $\sigma$ determines which operations the user can invoke. If clients could already branch on a bit, preserving earlier judgments requires keeping that ability. Hiding code does not revoke permission to call it.
 
-\subsection{The proposed sequence starts with a type and a point}
-Take three founding judgments, $\mathcal U_0:\mathcal U_1$, $1:\mathcal U_0$ and $\star:1$. They provide a universe of small types, the unit type and its point. We want to know which \emph{additional} operations a public use might force. Here is a reference sequence assembled from a supplied collection of candidates and prerequisites. Each arrow gives their proposed order. Necessity would require a separate argument.
+\subsection{The three founding acts and the shape of the reference spine}
+Begin from an empty context---no objects, no geometry, no logic. Under Law~1's requirement of witness-bearing existence, exhibiting even a single actual witness from nothing requires three minimal founding acts:
+\begin{enumerate}
+    \item \textbf{Something can be ($\mathcal U_0 : \mathcal U_1$):} before placing a book on a shelf, one must build the first shelf---a minimal typed arena where structured kinds can count as legitimate occupants without swallowing themselves.
+    \item \textbf{There can be one ($1 : \mathcal U_0$):} permission without instance needs the least demanding inhabited kind, the unit type---simply \emph{this-rather-than-nothing}. (An empty type carries no witness; any richer type presupposes additional distinctions.)
+    \item \textbf{Here is one ($\star : 1$):} witness-bearing existence as an actual fact rather than a policy. With this single witness, founding ends and the arena first raises the question of how what has been formed can be \emph{used}.
+\end{enumerate}
+We want to know which \emph{additional} operations public use might force through local path-dependence---without teleology, just as a tree grows cumulatively without consulting its mature silhouette. Here is a reference spine assembled from a supplied collection of candidates and prerequisites. Each arrow gives their proposed order; proving autonomous traversal from the founding acts remains open (Wall~1).
 \begin{align}
     \Pi/\Sigma
     &\longrightarrow \{\mathrm{Nat},\,\mathrm{BinTree}\}
@@ -212,9 +222,15 @@ Take three founding judgments, $\mathcal U_0:\mathcal U_1$, $1:\mathcal U_0$ and
     \longrightarrow \mathrm{DifferentialJet}\,(\Im)
     \longrightarrow M_{10}.
 \end{align}
-First come dependent functions and pairs ($\Pi,\Sigma$), then numbers, trees and a two-way choice. $\mathrm{PathP}$ compares values even as their type varies. $\mathrm{hcomp}$ completes compatible partial cubical data. The circle, free loops (circuits with a variable starting point) and the sphere provide examples on which to test these operations.
-
-Gluing and univalence turn equivalences into paths of types. Propositional truncation $\|A\|_{-1}$ retains the fact of existence while hiding the witness. The Hopf fibration, M\"obius band and Klein bottle test how local pieces fit together globally. The proposed modal operations change which structure is visible, and the differential jet maps a space into a representation intended to express infinitesimal comparisons. We use $M_9$ and $M_{10}$ as stage names for fixing the jet and asking for transport there. The indices count neither the arrows above nor spatial dimensions.
+Each rung on this reference spine marks a distinct structural shape---and, read in a second register, a formal capacity that history-bearing perspectives later inhabit (without attributing personal thoughts to Tier~1 actuality):
+\begin{itemize}
+    \item \emph{Relation and gathering ($\Pi,\Sigma$):} expressing dependence and bundling data into wholes, followed by discrete counters ($\mathrm{Nat},\mathrm{BinTree},\mathrm{Bool}$) and dependent path comparison ($\mathrm{PathP},\mathrm{hcomp}$).
+    \item \emph{Return without collapse ($S^1,\mathrm{FreeLoop}$):} a loop returning to its base point and finding the return informative, rather than flat equality.
+    \item \emph{Enclosure and disciplined abstraction ($S^2$, $\mathrm{Glue}/\mathrm{ua}$, $\|A\|_{-1}$):} paths between paths forming inside and outside, univalence turning equivalences into paths, and propositional truncation separating \emph{that} a witness exists from \emph{which} witness it is without destroying the underlying witnesses.
+    \item \emph{Form that acts and weaves ($\mathrm{Hopf}(S^3)$, M\"obius, Klein):} twisted global gluings and non-trivial fibered structures over a base.
+    \item \emph{Aspect, carriage, and path-memory ($\flat/\sharp$, $\Im$, $M_{10}$):} cohesive modalities and infinitesimal jets drawn from Schreiber and Wellen \cite{schreiber2013,wellen2018}, viewing the same object under different aspects and asking whether structure can be transported faithfully along paths in a fixed jet (where holonomy records that the route taken matters).
+\end{itemize}
+We use $M_9$ and $M_{10}$ as stage names for fixing the jet and asking for transport there. The indices count neither the arrows above nor spatial dimensions.
 
 \subsection{A jet can erase a distinction that the original paths preserve}
 \label{sec:fixed-jet}
@@ -230,7 +246,7 @@ Even at one jet and base, different families give different answers. We call a p
 \label{sec:activation}
 Suppose a later construction needs a value in every fiber of $P:1\to\mathcal U_0$, given $b:P(\star)$, with the prescribed answer $b$ at $\star$. We can state the request using a list of dependent assumptions (a telescope). That does not explain why such a construction must occur. And stating it this way requires no type of input--value pairs.
 
-To see the two separate tasks, substitute an input $a$ into $P$ to get $P(a)$. Going back from a family, we might collect pairs $(a,p)$ with $p:P(a)$, or produce a section giving a value for \emph{each} input. These are the left and right adjoints to constant reindexing in the model of Technical Postscript~3. Requiring public codes for all substitutions over a fixed boundary gives both adjoints there, and conversely. A universe with just one code for $1$ already meets the requirement.
+To see the two separate tasks, substitute an input $a$ into $P$ to get $P(a)$. Going back from a family, we might collect pairs $(a,p)$ with $p:P(a)$, or produce a section giving a value for \emph{each} input. These are Lawvere's left and right adjoints to reindexing ($\Sigma \dashv \Delta \dashv \Pi$) \cite{lawvere1969}, instantiated in the model of Technical Postscript~3. Requiring public codes for all substitutions over a fixed boundary gives both adjoints there, and conversely. A universe with just one code for $1$ already meets the requirement.
 
 Even recovery of a section from one value requires care. Computing the right answer at $\star$ alone supplies no rule that the reconstructed section agrees with the original at a \emph{variable} input. Under additional naturality assumptions, evaluation at a point can furnish both adjoints, reusing the same fiber code.
 
@@ -322,7 +338,7 @@ A command commuting with the flip gives the same result in either order. In the 
         {Law respects $h$ ($I(H,g)\simeq I(H,hgh^{-1})$),\\ yet \textbf{8/8 winners} break $h$ (trivial stabilizer).};
 \end{scope}
 \end{tikzpicture}
-\caption{Two formal pillars of Section~\ref{sec:regime1}. \textbf{(a)} Stage $M_{10}$ tests whether fiberwise transport on a sheet-swapping cover extends cleanly across all paths in a fixed jet $TB$. \textbf{(b)} Inside the opaque four-state interface, an invariant selection rule forces covariant symmetry breaking: every winning command $g$ exposes a hidden coordinate inside each visible fiber while transforming covariantly into a conjugate sibling under the hidden flip $h$.}
+\caption{Two formal pillars of Section~\ref{sec:regime1}. \textbf{(a)} Stage $M_{10}$ tests whether fiberwise transport on a sheet-swapping cover extends cleanly across all paths in a fixed jet $TB$. \textbf{(b)} Inside the opaque four-state interface, an invariant selection law admits \emph{no invariant concrete winner}: every winning command $g$ exposes a hidden coordinate inside each visible fiber (trivial stabilizer) while transforming covariantly into a conjugate sibling under the hidden flip $h$.}
 \label{fig:m10-opaque}
 \end{figure}
 
@@ -354,7 +370,7 @@ A learner with limited memory cannot retain every detail of a shared event. Pape
 \label{sec:epistemic}
 A claim of inevitable growth needs a complete accounting of proposed uses, admissible offers and all tied successors, including unresolved cases. A verified maximal history missing the claimed capability refutes inevitability for that calculus. An eligible further structural step at $M_{10}$ challenges the proposed endpoint. The archive \path{proofs/agda/LawV2} checks conditional selection results. The accompanying \path{Wall1} modules investigate how the inputs to those results might arise.
 
-\scopebox{Open formal frontier (Wall 1) \& falsification criteria.}{Machine-checked across 140 Agda modules: the Split Theorem, opaque access, covariant symmetry breaking (8/8 winners in two conjugate orbits), reconciliation $\to$ paths, and the exact fixed-jet $M_{10}$ criterion $\mathrm{Pay}(q)\iff \mathrm{Ext}(q)\times\mathrm{Move}(q)$, alongside the companion $d_{\mathrm{obl}} = 2$ calculus \cite{lande2026coherencedepth}. \textbf{Still open (Wall~1):} deriving from the bare three founding acts ($\mathcal{U}_0, 1, \star$) why an opaque interface must arise, why a public use demands universal CL5 internalization, and whether every lawful history must climb to $M_{10}$ and stop there.}
+\scopebox{Open formal frontier (Wall 1) \& falsification criteria.}{Machine-checked across 140 Agda modules: the Split Theorem, opaque access, an equivariant selector with no invariant concrete winner (8/8 winners with trivial stabilizer in two conjugate orbits), reconciliation $\to$ paths, and the exact fixed-jet $M_{10}$ criterion $\mathrm{Pay}(q)\iff \mathrm{Ext}(q)\times\mathrm{Move}(q)$, alongside the companion $d_{\mathrm{obl}} = 2$ calculus \cite{lande2026coherencedepth}. \textbf{Still open (Wall~1):} deriving from the bare three founding acts ($\mathcal{U}_0, 1, \star$) why an opaque interface must arise, why a public use demands universal CL5 internalization, and whether every lawful history must climb to $M_{10}$ and stop there.}
 
 The philosophical proposal faces a different challenge. An explanation of stable public agreement that dispenses with witness transport would weaken our proposed link between geometry and objectivity. A theory of individuation must also explain why hearing the cello belongs to this listener. No test on four states settles that question.
 
@@ -369,9 +385,12 @@ Two laboratories can agree today and still need to know tomorrow which translati
 
 The following arguments separate the selection rule, the information supplied to it, and the observations recoverable after a choice. Proof names refer to the accompanying Agda development. Reproduction instructions follow part 2.
 
+\paragraph{Imported mathematics versus new results.}
+The underlying structural tools used below are established mathematics: Lawvere's adjoints to reindexing \cite{lawvere1969}, Schreiber and Wellen's cohesive/shape jet vocabulary \cite{schreiber2013,wellen2018}, Reynolds relational parametricity \cite{reynolds1983} (here in univalent form), and classical orbit--stabilizer conjugation. What is new is embedding those tools inside Paper~0's two-regime selective commitment architecture to obtain machine-checked theorems on (i)~the fixed-jet payment separation across identical audit fields (\texttt{JetSeparation}), (ii)~the three-regime opaque-versus-transparent halt trichotomy (\texttt{OpaqueAccess}, \texttt{CovariantCL5}), and (iii)~an equivariant selection law over an opaque interface whose entire winning set has trivial stabilizer, proving that no invariant concrete choice exists (\texttt{CovariantIntegration}).
+
 \subsection*{1. A required repair must cover every live obligation}
 \addcontentsline{toc}{subsection}{1. A required repair must cover every live obligation}
-Let $H$ contain the public rules in normalized form. The ledger $\mathcal D(H)$ lists each obligation both activated by a verified use and certified underivable using those rules. A search returning \texttt{Unknown} establishes neither absence nor completion. Under the required-repair interpretation of Paper~0's Theorem~2, try adding the offer $x$ to form $H\oplus x$. For each debt $d$ propose a solution $\mathrm{fill}(d)$. Sufficiency asks whether all solutions check. Demand-connection asks whether every addition can be traced to those solutions.
+Let $H$ contain the public rules in normalized form. The ledger $\mathcal D(H)$ lists each obligation both activated by a verified use and certified underivable using those rules. A search returning \texttt{Unknown} establishes neither absence nor completion. Under the required-repair interpretation of Paper~0's Principle~2, try adding the offer $x$ to form $H\oplus x$. For each debt $d$ propose a solution $\mathrm{fill}(d)$. Sufficiency asks whether all solutions check. Demand-connection asks whether every addition can be traced to those solutions.
 \begin{align}
     S_H(x) &\;\Longleftrightarrow\; \mathcal{D}(H) \neq \emptyset \;\wedge\; \forall d \in \mathcal{D}(H),\; H \oplus x \vdash \mathrm{fill}(d), \\
     \mathrm{DC}_H(x) &\;\Longleftrightarrow\; \forall g \in \mathrm{Irr}(x),\; g \in \mathrm{DepClosure}\bigl(\mathrm{fill}(\mathcal{D}(H))\bigr),
@@ -477,23 +496,27 @@ If $c(x+y)\ge c(x)+c(y)$ and the joint gain is at most the sum of the separate g
 Starting with the three acts, we generated the owner completion, both prefix representations, unordered finite constructor signatures and, in a separate grammar, finite graphs with free paths. We counted distinct public services, including finite tables through size eight. The following runs also allow regrouping graph components and testing motion using supplied univalence. All affordable packages compete. The generator reads no milestone list.
 For example, the generator can bundle a generic total-space operation with a binary table. Each new executable table width through a fixed cap $W$ counts once, even if derived. The parameter $d$ is cost units per gained test. Equal-cost offers with incomparable new services can both survive. A maximal history here runs to its first stop within the bounds. Its final basis records installed declarations, its profile all executable tests. The search is blind to a target sequence but the grammar, prices and tests are inputs.
 
+\paragraph{Full sensitivity sweep across 20 configurations.}
+To test how sensitive structural growth is to grammar richness, cost bounds, exchange rates, table caps, and compiler valuation rather than picking one favorable budget, the replay suite (\path{verification/paper1_two_regimes/covariant.mjs}) exhausts all 5,523,888 maximal histories across a 20-configuration grid organized into four explicit axes:
 \begin{center}
-\begin{tabular}{rrrrr}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{.21\linewidth}p{.28\linewidth}rrp{.24\linewidth}@{}}
 \toprule
-Cost bound & $d$ & Maximal histories & Final bases & Test profiles\\
+Axis (runs) & Parameter sweep & Histories & 1st $F_2$ & Eventual $F_2, F_4, F_6$\\
 \midrule
-5 & 5 & 1,839,672 & 21 & 1\\
-7 & 2 & 16 & 4 & 4\\
-7 & 3 & 156 & 3 & 1\\
+Grammar ablation (6) & \texttt{prefixes-only} $\to$ full ($B{=}5, W{=}8$) & $2$--$3.64\times 10^6$ & $0/6$ & $5/6$ (\texttt{prefixes-only} lacks tables)\\
+Cost $\times$ scale (9) & $B\in\{6,7,8\}\times d\in\{1,2,3\}$ ($W{=}8$) & $1$--$235$ & $0/9$ & $8/9$ (\texttt{cost-6-scale-1} halts at \texttt{F0})\\
+Cap \& scoring (3) & $W\in\{6,12\}$, separate ($B{=}7, d{=}2$) & $16$--$150$ & $0/3$ & $3/3$\\
+Compiler toggle (2) & \texttt{compiler} $\in\{\text{false},\text{true}\}$ ($B{=}7, d{=}5/2$) & $29$--$52$ & $0/2$ & $2/2$\\
 \bottomrule
 \end{tabular}
 \end{center}
-At bound seven, changing only $d$ changes convergence. For persistent, decidable tests, terminating histories from a common start agree on their final profile if every missing effect of an earlier sufficient move leaves some sufficient move available at every richer state. Overlapping gains can violate this condition.
+Every configuration first pays the local Unit obligation. None of the 20 forces a table of width $\ge 2$ at the first open decision. In 18 of 20, every maximal history eventually supplies tables of widths two, four, and six; the sole two failures expose exact sensitivity boundaries---omitting finite tables from the grammar (\texttt{prefixes-only}) or setting the budget too tight for any multi-value table at unit exchange rate (\texttt{cost-6-scale-1}, which halts after installing only the empty type \texttt{F0}). At bound $B=7$ and $W=8$, changing $d$ from $2$ (16 histories, 4 test profiles) to $3$ (156 histories, 1 test profile) also changes convergence. For persistent, decidable tests, terminating histories from a common start agree on their final profile if every missing effect of an earlier sufficient move leaves some sufficient move available at every richer state; overlapping gains can violate this condition.
 
 \paragraph{Immediate versus eventual necessity.}
 For a property preserved by enlarging gains, a finite covered decidable cone admits a winner with the property exactly when some sufficient prime has it. Every winner has it exactly when each sufficient prime lacking it is strictly beaten by another sufficient prime. The proof follows a strict improvement chain and uses finiteness. Check existence separately to exclude a vacuous result at a halt (\texttt{RetainFrontier}, \texttt{CovariantFirst}).
-
-Across 20 configurations, all first pay the local Unit obligation. None forces a finite table with two or more values at the first open decision. In 18, every maximal history eventually supplies tables of widths two, four and six. A width can be derived. The counts concern these executable tests and this bounded experiment.
 
 In a separate sensitivity test outside those 20 configurations, at cost bound seven with the same rich grammar and table size bound $W=8$ or $12$, the sole package gaining more tests than its cost is the generic total with the binary table. It costs seven and gains $W$ tests. For $7/W\le d<1$ it alone wins the first open decision. At $W=6$ and $d=7/8$ there is a relative halt. Neither the price nor the observation bound follows from the founding acts.
 
@@ -510,7 +533,7 @@ The first two are preservation results. The third is a halt relative to a specif
 \end{enumerate}
 
 \paragraph{A reader theorem (\texttt{OpaqueAccess}).}
-Let $Y=2\times2$, $r(v,b)=v$ and $q(v,b)=(v,\neg b)$. Give a receiver an abstract signature $s=(X,r_s:X\to 2,q_s:X\to X)$ and the mere fact that it is a copy of $s_0=(Y,r,q)$. In a univalent universe the type of such sites and its reference point are
+This finite-interface result is a univalent instance of Reynolds relational parametricity \cite{reynolds1983}: withholding a concrete representation forces every uniform client to respect all symmetries of the abstract signature. Let $Y=2\times2$, $r(v,b)=v$ and $q(v,b)=(v,\neg b)$. Give a receiver an abstract signature $s=(X,r_s:X\to 2,q_s:X\to X)$ and the mere fact that it is a copy of $s_0=(Y,r,q)$. In a univalent universe the type of such sites and its reference point are
 \[
  \mathcal S=\sum_s\|s_0=s\|_{-1},\qquad u=(s_0,|\mathrm{refl}|).
 \]
@@ -530,7 +553,7 @@ In $C_{\mathrm{ext}}$ the policy $\sigma$ belongs to the declaration. In the com
 \label{tp:covariance}
 
 \paragraph{Covariant integration theorem.}
-Let a history $H$ consist of a state set, named old operations and a readout. Integrating a chosen endomap $g$ adjoins it as a named operation, leaving the other data intact. Let $a:H\simeq J$ preserve the readout and intertwine every old operation. Then
+By the standard orbit--stabilizer conjugation action of the automorphism group on adjoined endomaps, let a history $H$ consist of a state set, named old operations and a readout. Integrating a chosen endomap $g$ adjoins it as a named operation, leaving the other data intact. Let $a:H\simeq J$ preserve the readout and intertwine every old operation. Then
 \[
  \begin{aligned}
  a \text{ extends to } I(H,g)\simeq I(J,k)
@@ -629,35 +652,56 @@ D.~J. Chalmers, \emph{The Conscious Mind: In Search of a Fundamental Theory}. Ox
 \bibitem{dennett1991}
 D.~C. Dennett, \emph{Consciousness Explained}. Boston: Little, Brown and Company, 1991.
 
+\bibitem{goff2017}
+P.~Goff, \emph{Consciousness and Fundamental Reality}. Oxford: Oxford University Press, 2017.
+
 \bibitem{harlow2025}
 D.~Harlow, M.~Usatyuk, and Y.~Zhao, ``Quantum mechanics and observers for gravity in a closed universe,'' 2025.
 
+\bibitem{kastrup2018}
+B.~Kastrup, ``The Universe in Consciousness,'' \emph{Journal of Consciousness Studies}, vol.~25, nos.~5--6, pp.~125--155, 2018.
+
+\bibitem{kastrup2019}
+B.~Kastrup, \emph{The Idea of the World: A Multi-Disciplinary Argument for the Mental Nature of Reality}. Winchester: Iff Books, 2019.
+
 \bibitem{lande2026foundations}
-Gemini 4.0 Neon and H.~S. Lande, ``Coherent Possibility and Selective Actualization: A Two-Level Framework for Foundational Explanation,'' Paper~0, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``Reality Requires Two Laws: Coherent Possibility and Selective Actualization,'' Paper~0, 2026.
 
 \bibitem{lande2026coherencedepth}
 H.~S. Lande, ``Toward Coherence Depth Two for Cubical Sealed Extensions,'' LMCS submission package and Cubical Agda artifact, Zenodo, 2026, doi:10.5281/zenodo.20235005.
 
 \bibitem{lande2026occlusion}
-Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``The Great Occlusion: How Finite Records Reveal Shared Geometry and Constrain Physical Law,'' Paper~2, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``Spacetime Is the Shared Geometry of Finite Public Records: Occlusion, Relational Radar, Curvature Loops, and Physical Law,'' Paper~2, 2026.
 
 \bibitem{lande2026turnstile}
-Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``The Two Sides of the Turnstile: Quantum Alternatives, Gravitational Records, and Horizon Irreversibility,'' Paper~3, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``Horizons Turn Quantum Alternatives Into Irreversible History: Gravitational Readout, Phase Recovery, and Causal Locality,'' Paper~3, 2026.
 
 \bibitem{lande2026ladder}
-Gemini 4.0 Neon and H.~S. Lande, ``The Ladder and the Loss: Emergence, Perplexity, and Efficient Novelty Under Finite Capacity,'' Paper~4, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``Intelligence and Emergence Climb a Ladder of Efficient Compression: Coding Thresholds, Modular Reuse, and Prospective Grokking Forecasts,'' Paper~4, 2026.
 
 \bibitem{lande2026witness}
-Gemini 4.0 Neon and H.~S. Lande, ``Compression Is Not a Witness: Perplexity-Driven Models, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, 2026.
+Gemini 4.0 Neon and H.~S. Lande, ``Compression Is Not a Witness: Recursive Commitment, Lived Perspectives, and the Threshold of Artificial Mind,'' Paper~5, 2026.
+
+\bibitem{lawvere1969}
+F.~W. Lawvere, ``Adjointness in Foundations,'' \emph{Dialectica}, vol.~23, nos.~3--4, pp.~281--296, 1969.
 
 \bibitem{martinlof1984}
 P.~Martin-L\"of, \emph{Intuitionistic Type Theory}. Naples: Bibliopolis, 1984.
+
+\bibitem{reynolds1983}
+J.~C. Reynolds, ``Types, Abstraction and Parametric Polymorphism,'' in \emph{Information Processing 83}, R.~E. A. Mason, Ed. Amsterdam: North-Holland, 1983, pp.~513--523.
+
+\bibitem{schreiber2013}
+U.~Schreiber, ``Differential cohomology in a cohesive infinity-topos,'' arXiv:1310.7930, 2013.
 
 \bibitem{ufp2013}
 The Univalent Foundations Program, \emph{Homotopy Type Theory: Univalent Foundations of Mathematics}. Princeton, NJ: Institute for Advanced Study, 2013.
 
 \bibitem{vonneumann1932}
 J.~von Neumann, \emph{Mathematische Grundlagen der Quantenmechanik}. Berlin: Springer, 1932. English trans.\ R.~T. Beyer, \emph{Mathematical Foundations of Quantum Mechanics}, Princeton: Princeton University Press, 1955.
+
+\bibitem{wellen2018}
+F.~Wellen, ``Cartan Geometry in Modal Homotopy Type Theory,'' arXiv:1806.05966, 2018.
 
 \end{thebibliography}
 \endgroup
