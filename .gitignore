@@ -24,3 +24,6 @@ venv/
 _build/
 .DS_Store
 Thumbs.db
+
+# Third-party reference papers kept locally (cited by arXiv ID)
+quantum mechanics and observers in a closed universe.pdf

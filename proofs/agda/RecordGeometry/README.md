@@ -141,3 +141,73 @@ The word proofs use nonnegative counts. The [economic comparison](../../../verif
 ~~~powershell
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/OrderReplay.agda
 ~~~
+
+## Must a winning exchange leave a stable outcome?
+
+[Exchange.agda](Exchange.agda) distinguishes comparing proposals at the inherited history from improving the outcome of a chosen proposal.
+
+* `Selection.Variation.equilibrium` proves stability if each improving exchange has a qualifying rival at the original decision and the ranking favors its outcome.
+* `Ring.conserved`, `unique-step`, `current`, `period` and `trail` give a unique forward transfer of one excitation at every activation. After three transfers the holder returns and the record has grown. Reversing a handoff requires an extra countersignature under this public protocol.
+* `Ring.Test.no-lift` and `misaligned` witness the two obstructions. `Ring.no-descent` excludes strict descent on every step of the projected three-state cycle.
+
+The energy account covers the excitation alone. [The equilibrium investigation](../../../verification/paper2_curvature/exchange_equilibrium.md) treats stochastic sampling and the cost of retaining independent answers separately.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Exchange.agda
+~~~
+
+## Can each region exercise a right while its population stays nonthermal?
+
+[LocalEquilibrium.agda](LocalEquilibrium.agda) encodes two local bits by an ordered pair of levels with total energy three.
+
+* `Regions` verifies nondestructive reads, writes, an involutive swap with a port, commutation at distinct indices, reversal of local equivalences and energy conservation. `Reindex.natural` changes indexing along an injection.
+* `Reservation.same-budgets` transfers feasible exact standby plans between full-support populations on this interface. It does not constrain average running costs.
+* `Examples.matched` and `persistent` check equal mass and mean for three populations that survive repeated physical mirror swaps. `transitive-action` requires uniform weights if the full cycle also preserves the population.
+* `Products.common-ratio` extracts the equalities for positive independent product weights to be geometric. `Examples.hidden-nongeometric` shows why balancing just one shell falls short.
+
+[The cost comparison](../../../verification/paper2_curvature/local_equilibrium.md) adds the noise model, actual correction charges and the difference between visible and replayed levels.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/LocalEquilibrium.agda
+~~~
+
+## How much history does an exact read require?
+
+[HistoryAccess.agda](HistoryAccess.agda) tracks permutations of independently readable pair registers at fixed energy.
+
+* `Routing.update` and `one-read` maintain the current address of a pre-named site without a transcript.
+* `Routing.Tests.Service.named` and `late` show that a history-only message must distinguish conflicting destinations for any promised query. The decoder may inspect the whole final state.
+* `Control.distinct`, `size` and `untouched` give exponentially many exchange histories with the same endpoint action. `Control.lost` shows how retaining the address of one site can lose a second site's answer.
+
+[The observer calculation](../../../verification/paper2_curvature/history_equilibrium.md) treats distributional mixing, physical readout and finite memory. The Agda proof concerns exact deterministic recovery.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/HistoryAccess.agda
+~~~
+
+## When does refreshing an old commitment require a new physical read?
+
+[Refresh.agda](Refresh.agda) treats exact recovery with a complete physical word and a bounded observer memory.
+
+* `Cut.no-repair` and `capacity` bound what can survive a collision, including all future interrogation without an outside copy.
+* `Full.Now.masked` and `live` prove that if both answers can reach every word and memory has two states, the decoder must use a binary mask. `Signal.necessary` and `sufficient` characterize precisely which sensor transcripts permit the required change of mask.
+* `Full.Blind.Connected.protected` rules out one fully blind step without a protected copy under the connectivity and fixed-point assumptions. `Active.retained` gives an active alternative. `Flip.aligned` tests the fixed-point assumption.
+
+[The access calculation](../../../verification/paper2_curvature/active_observation.md) adds random tickets, read costs, imperfect recovery and an entropy budget. The rates and the probabilistic bounds are analytical results with Python checks.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Refresh.agda
+~~~
+
+## How far can a boundary intervention change cumulative energy?
+
+[BoundaryOrder.agda](BoundaryOrder.agda) compares two paths of bounded cell levels with a common sequence of directed exchange attempts.
+
+* `decide`, `order` and `translate` verify the local update, preservation of order and compatibility with adding a constant to a height profile.
+* `PathModel.discrepancy` bounds both differences of every prefix sum by $3(k-1)$ for $k\ge1$ throughout arbitrary finite traces from a common word. A controller may change any of the first $k$ cells while preserving their total. Either path may leave them alone.
+
+[The stationary calculation](../../../verification/paper2_curvature/boundary_equilibrium.md) proves the equivalence of the probability kernels, takes the stationary limit and derives the entropy and Gibbs results. The deterministic formalization needs neither a probability law nor stationarity.
+
+~~~powershell
+agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/BoundaryOrder.agda
+~~~

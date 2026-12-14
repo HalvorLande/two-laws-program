@@ -83,7 +83,7 @@
 \title{\textcolor{titleblue}{\Large\bfseries Spacetime Is the Shared Geometry of Finite Public Records:}\\[0.3em]
 \textcolor{titleblue!85!black}{\large Occlusion, Relational Radar, Curvature Loops, and Physical Law}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
-\date{13 December 2026\quad\textbullet\quad v1.5.0}
+\date{14 December 2026\quad\textbullet\quad v1.6.0}
 
 \begin{document}
 \maketitle
@@ -95,7 +95,7 @@ Rather than attempting to condense a smooth manifold out of random discrete grap
 
 Independently of those optical experiments, we audit 35 candidate worlds crossing seven spacetime signatures with five probability rules. Remarkably, \textbf{just three minimal requirements}---stable bound systems, continuous reversible pure-state transformations, and exact local tomography---uniquely isolate $(3,1)$ Lorentzian spacetime paired with complex quantum mechanics, while octonionic stabilizer geometry and anomaly cancellation isolate the faithful Standard Model group $S(U(3)\times U(2))$.
 
-Every open wall is kept in full view. Discrete causal-set, triangulation, and renormalization-group studies appear as honest technical controls (documenting the $2^{N^2/4}$ two-layer poset loophole), a companion study (\path{verification/paper2_geometry_origin/}) explores emergent 1D rings, 2D/3D cubic lattices, and discrete area-dependent holonomy from commitments without a prior metric, and the ultimate origin of the continuous arena, fermion families, and Standard Model constants remains squarely open.
+Every open wall is kept in full view. Discrete causal-set, triangulation, and renormalization-group studies appear as honest technical controls (documenting the $2^{N^2/4}$ two-layer poset loophole). Companion investigations explore emergent lattices and discrete holonomy from metric-free commitments (\path{verification/paper2_geometry_origin/}), conditional recovery of Einstein's equation from equal-energy cross-lab comparisons, and finite-memory thermalization with a 3D entropy-export floor (\path{verification/paper2_curvature/}). The ultimate origin of the continuous arena, quantum vacuum entanglement balance, fermion families, and Standard Model constants remains squarely open.
 \end{abstract}
 
 \takeawaybox{Two ways into the argument.}{Sections~1--2 ask why access might be limited. Sections~3--5 ask what laboratories could establish by exchanging records. The experiments can be assessed independently of the cosmological proposal. The technical postscript also tests attempts to obtain geometry from discrete orders.}
@@ -142,9 +142,15 @@ If time measures relations among records, asking how long transparency lasted pr
 
 \subsection{A boundary can restrict access without being a subject}
 
-In the observer construction \cite{harlow2025}, write $S_{\mathrm{Ob}}$ for the dimensionless entropy counting accessible observer states, measured in nats with $k_B=1$. A space of order $\exp S_{\mathrm{Ob}}$ distinguishable states would allow many more relational descriptions than a single ray. We hypothesize that a finite boundary $\Gamma$ could play an analogous role with capacity $S_\Gamma$. The example of two bits shows why this needs justification. A restricted view can simply discard distinctions.
+In the closed-universe observer construction \cite{harlow2025}, write $S_{\mathrm{Ob}}$ for the dimensionless entropy counting accessible observer states, measured in nats with $k_B=1$. A space of order $\exp S_{\mathrm{Ob}}$ distinguishable states allows far richer relational descriptions than a single global ray. Crucially, the construction also explains why bare restriction of access is not enough---the two-bit warning above. Simply tracing out part of a closed universe still collapses the inner product to one dimension. What breaks that factorization is passing the observer through a quantum-to-classical channel in a stable pointer basis, equivalently cloning the observer's classical pointer record into its environment so that redundant macroscopic agreement becomes possible. In our vocabulary, occlusion alone discards distinctions; \emph{occlusion paired with redundantly readable public commitments} opens an effective world.
 
-A \emph{structural horizon} restricts a region's access. Recording a result there needs an interaction. A lived perspective would require still more. Paper~5 \cite{lande2026witness} proposes a persistent active context, two-way coupling to an environment, autonomous response to obligations and a boundary the system maintains. A horizon alone supplies no evidence for these capacities.
+The same construction exposes a two-sided \emph{Goldilocks bandwidth window},
+\begin{equation}
+ 1 \ll S_{\mathrm{Ob}} \ll S_{\mathrm{cosmos}} .
+\end{equation}
+An effective physical observer cannot be too small: in the non-isometric encoding of \cite{harlow2025}, inner-product fluctuations scale as $e^{-S_2(\omega_{\mathrm{Ob}'})} \sim e^{-S_{\mathrm{Ob}}}$, so a few-bit physical system suffers $O(1)$ wormhole-like noise rather than crisp quantum mechanics. Yet $S_{\mathrm{Ob}}$ cannot grow without bound either: taking $S_{\mathrm{Ob}}\to\infty$ drives unbounded observer mass and catastrophic gravitational backreaction on the closed cosmology (unless $G\to0$) \cite{harlow2025}, and, as Section~\ref{sec:record-thermo} shows in a classical exchange model, an observer whose memory matches the entire microscopic energy shell ($D \ge M$) loses emergent local thermal equilibrium altogether.
+
+This window also draws a sharp line against anthropocentrism. A \emph{structural horizon} or bounded physical instrument already satisfies $1 \ll S_{\mathrm{Ob}} \ll S_{\mathrm{cosmos}}$ without possessing a nervous system or a mind (Tier~2 physical occlusion). A lived biological perspective adds a second, far tighter compression bottleneck \emph{inside} that macroscopic physical body---focal working memory holds roughly $4\pm1$ chunks \cite{cowan2001} and conscious throughput runs near $\sim 10\,\text{bits/s}$ out of $\sim 10^9\,\text{bits/s}$ of sensory intake \cite{zheng2024} (Tier~3 cognitive occlusion; see Papers~1 and~5 \cite{lande2026ci,lande2026witness}). Macroscopic geometry and local thermodynamics require the physical bottleneck, not the cognitive one. We hypothesize that a finite boundary $\Gamma$ with capacity $S_\Gamma$ could supply a pre-subjective physical anchor, while noting that turning a horizon into a lived subject still demands Paper~5's persistent history, reciprocal coupling, autonomous response, and self-maintained boundary.
 
 \subsection{When would multiplying boundaries look like inflation?}
 
@@ -475,6 +481,8 @@ A nonlinear evolution that distinguishes two ensembles with the same density mat
 
 Composition also depends on the class chosen. Reconstructions using symmetry, classical decomposability and absence of higher interference impose further postulates \cite{barnum2014}. We separately test extending the Hermitian matrix construction to octonions. For two two-level systems it would require $4\times4$ matrices. Their symmetrized product fails the Jordan identity, an algebraic consistency condition satisfied by ordinary Hermitian observables. This is why the attempted extension sits outside the 35 entries. These failures leave open other choices of states, dynamics and composite rules.
 
+A subtle global-versus-local compatibility deserves explicit notice. In a closed universe with gravity, CRT is gauged and the fundamental one-dimensional encoding can carry a \emph{real} orthogonal structure $O\in O(d)$ \cite{harlow2025}. That global real structure does not contradict the selection of \emph{complex} amplitudes ($\mathbb{C}$) for local subsystems here: in the observer-inclusive code, the CRT-conjugate real-structure fluctuation term $\operatorname{Tr}(\omega_{\mathrm{Ob}}\omega_{\mathrm{Ob}}^T)|\langle\phi^*|\psi\rangle|^2$ is itself exponentially suppressed by $e^{-S_2(\omega_{\mathrm{Ob}'})}$, leaving local complex quantum mechanics intact for any macroscopic internal observer. Moreover, because the closed-universe map into $\mathcal{H}_{\mathrm{Ob}'}$ is non-isometric, approximately linear observables emerge only on states of sub-exponential computational complexity in $S_{\mathrm{Ob}}$ \cite{harlow2025}---echoing Law~2's focus on efficiently realizable continuations while leaving high-complexity interior physics inherently nonlinear.
+
 \section{Which symmetries preserve complex amplitudes?}
 \label{sec:gauge-reheating}
 
@@ -568,7 +576,71 @@ The labels A--C identify research questions in the accompanying files. Each asks
  \item[C. Where would the triangulations come from?] A network with no prescribed dimension or global slicing must explain why the shallow orders in the \hyperlink{discrete-controls}{postscript} fail to dominate and why the surviving configurations support local fields. A continuum limit of an already sliced model would still leave this question.
 \end{description}
 
-A companion investigation (\href{https://github.com/HalvorLande/two-laws-program/blob/main/verification/paper2_geometry_origin/README.md}{\path{verification/paper2_geometry_origin/}}, backed by 12 Python scripts and 11 safe Cubical Agda modules in \path{proofs/agda/RecordGeometry/}) opens a first constructive beachhead on this origin question without assuming coordinates, distances, or a degree cap. On the negative side, it rules out three naive shortcuts: pooled versus separate accounting can manufacture apparent $\Theta(N^4)$ growth from serial dynamics; union-closed archives satisfy an interpolation property violated by Minkowski space in $d \ge 2$ spatial dimensions (\texttt{Interpolation.agda}); and unrestricted XOR cooperation generates all $2^k-1$ dependency subsets, exceeding the flat-spacetime causal-past ceiling $M(k,D) \le \sum_{j=0}^{D+1}\binom{k}{j}$. On the positive side, promising counterfactual standby access imposes an irreducible local storage burden even when unused (\texttt{Standby.agda}), and requiring joint exercise of independent rights over a 1-bit reply bottleneck automatically forces relational storage (\texttt{Pending.agda}): under step-by-step Law~2 selection in the valuation band $b + a/2 \le v < 2b$, every completed connected installation is necessarily a 1D ring. Moving beyond 1D, multi-failure tolerance alone still leaves thin rings, whereas order-independent routing (\texttt{Routing.agda}) paired with latency reduction generates exact 2D square ($\Theta(r^2)$) and 3D cubic ($\Theta(r^3)$) lattice neighborhoods across a positive fraction of the diameter. Dropping the commutativity assumption altogether, preserving execution order across all reversible permutations costs exactly $B(G) = \lceil\log_2|[G,G]|\rceil$ bits (\texttt{OrderReplay.agda}) and splits Law~2 into three sharp regimes: commuting flat lattices (high order cost $\lambda > 7/589$ or a $0$--$3$ hop correction deadline), an intermediate one-bit central commutator ($AB = ZBA$, $Z^2 = 1$) exhibiting exact area-dependent $\mathbb{Z}_2$ holonomy $A^i B^j A^{-i} B^{-j} = Z^{ij}$ ($5/1783 < \lambda < 7/589$), and fast noncentral expanders ($\lambda < 5/1783$ or $\ge 4$ hops). Deriving continuous spacetime, universal $d = 3$, and Einstein's field equations from these discrete operational commitments remains open.
+A companion investigation (\href{https://github.com/HalvorLande/two-laws-program/blob/main/verification/paper2_geometry_origin/README.md}{\path{verification/paper2_geometry_origin/}}, backed by 13 Python scripts and 11 safe Cubical Agda modules in \path{proofs/agda/RecordGeometry/}) opens a first constructive beachhead on this origin question without assuming coordinates, distances, or a degree cap. On the negative side, it rules out three naive shortcuts: pooled versus separate accounting can manufacture apparent $\Theta(N^4)$ growth from serial dynamics; union-closed archives satisfy an interpolation property violated by Minkowski space in $d \ge 2$ spatial dimensions (\texttt{Interpolation.agda}); and unrestricted XOR cooperation generates all $2^k-1$ dependency subsets, exceeding the flat-spacetime causal-past ceiling $M(k,D) \le \sum_{j=0}^{D+1}\binom{k}{j}$. On the positive side, promising counterfactual standby access imposes an irreducible local storage burden even when unused (\texttt{Standby.agda}), and requiring joint exercise of independent rights over a 1-bit reply bottleneck automatically forces relational storage (\texttt{Pending.agda}): under step-by-step Law~2 selection in the valuation band $b + a/2 \le v < 2b$, every completed connected installation is necessarily a 1D ring. Moving beyond 1D, multi-failure tolerance alone still leaves thin rings, whereas order-independent routing (\texttt{Routing.agda}) paired with latency reduction generates exact 2D square ($\Theta(r^2)$) and 3D cubic ($\Theta(r^3)$) lattice neighborhoods across a positive fraction of the diameter. Dropping the commutativity assumption altogether, preserving execution order across all reversible permutations costs exactly $B(G) = \lceil\log_2|[G,G]|\rceil$ bits (\texttt{OrderReplay.agda}) and splits Law~2 into three sharp regimes: commuting flat lattices (high order cost $\lambda > 7/589$ or a $0$--$3$ hop correction deadline), an intermediate one-bit central commutator ($AB = ZBA$, $Z^2 = 1$) exhibiting exact area-dependent $\mathbb{Z}_2$ holonomy $A^i B^j A^{-i} B^{-j} = Z^{ij}$ ($5/1783 < \lambda < 7/589$), and fast noncentral expanders ($\lambda < 5/1783$ or $\ge 4$ hops). A soldered-mesh control (\path{soldered_holonomy.md}) adds an important caution: turning internal state permutations into directional angle defects or transport curvature requires identifying shared physical ports and edge weights beyond abstract state swaps.
+
+\subsection{From optical loops to the Einstein tensor}
+\label{sec:einstein-bridge}
+
+A second extension in \href{https://github.com/HalvorLande/two-laws-program/blob/main/verification/paper2_curvature/einstein.md}{\path{verification/paper2_curvature/einstein.md}} tests how close finite public records can come to Riemannian geometry and gravitational field equations without smuggling them in as unexamined assumptions. Four conditional results stand out:
+\begin{enumerate}
+ \item \emph{Distinguishability geometry and combinatorial Bianchi.} Asking laboratories to distinguish nearby public reports across independent repetitions with invariance under reversible refinements yields the Fisher metric $ds^2 = C\sum_i dp_i^2/p_i$; combining one ternary and one binary record recovers the spatial sphere geometry $S^2_{2\sqrt{C}}\times\mathbb{R}$ of Section~\ref{sec:loops}, though identifying statistical distinguishability with physical spatial distance remains an open bridge. On the transport side, \path{proofs/agda/Wall1/InfinitesimalCurvature.agda} machine-checks a combinatorial Bianchi identity---exact cancellation of six ordered triangular curvature faces around a cube built from twelve independent reversible edges---with a noncommuting counterexample showing that ordered base-point transport is indispensable.
+ \item \emph{All 20 Riemann components from three optical rings.} Correcting freely falling radar clocks for their local tidal shift turns a sum of three orthogonal rings into the normalized fixed-volume area deficit of a small ball,
+ \begin{equation}
+  \mathcal{A}_p(u) = G_{\mu\nu}(p)\,u^\mu u^\nu ,
+ \end{equation}
+ where $u^\mu$ is the observer's four-velocity and $G_{\mu\nu}$ is the Einstein tensor. Combining ten observer velocities recovers all $10/10$ Einstein components, rotating two instruments recovers all $20/20$ Riemann components, exterior Schwarzschild yields zero in every frame, and a uniform-density star matches $8\pi T_{\mu\nu}$ exactly (backed by finite-radius rational light-propagation enclosures on spheres and de Sitter space).
+ \item \emph{Einstein's equation from equal-energy sufficiency and cross-lab reconciliation.} Impose a single operational principle: whenever two freely falling observers at $p$ measure the same local matter energy density, they must measure the same leading geometric area deficit at fixed volume,
+ \begin{equation}
+  T(u,u) = T(v,v) \quad\Longrightarrow\quad \mathcal{A}_p(u) = \mathcal{A}_p(v) .
+ \end{equation}
+ Without assuming linearity, a gravitational action, or an entropy--area law, this implication forces $G_{\mu\nu} + \Lambda_p g_{\mu\nu} = \kappa_p T_{\mu\nu}$ at each point $p$. Crucially, a conserved counterexample proves that within-site comparisons alone still allow the gravitational coupling $\kappa_p$ to vary across space. Requiring overlapping laboratories in a connected network to reconcile their readings at \emph{two shared calibration energies} eliminates that freedom and locks in universal constants,
+ \begin{equation}
+  G_{\mu\nu} + \Lambda g_{\mu\nu} = \kappa T_{\mu\nu} .
+ \end{equation}
+ \item \emph{Explicit limits.} A complementary Lovelock symbol check confirms that covariance and local conservation leave a single second-order coupling, yet higher-derivative gravity ($R + \alpha R^2$) survives both constraints; Paper~1's coherence depth $d_{\mathrm{obl}}=2$ has not been proved to forbid it. Equal-energy sufficiency itself, along with the numerical values of $G_N$ and $\Lambda$, remains an open physical target.
+\end{enumerate}
+
+\subsection{Finite-memory thermalization and the three-dimensional entropy floor}
+\label{sec:record-thermo}
+
+Because the first variation of Shannon entropy satisfies $\delta H = \beta\,\delta\langle E\rangle$ for every normalized perturbation if and only if the reference distribution is Gibbs ($p_i = e^{-\beta E_i}/Z$), deriving local thermal equilibrium from the Two Laws is a natural bridge toward Jacobson's entanglement-equilibrium route \cite{jacobson2015}. Five sequential investigations in \path{verification/paper2_curvature/} (verified across 26 Python scripts and five safe Cubical Agda modules in \path{proofs/agda/RecordGeometry/}: \texttt{Exchange}, \texttt{LocalEquilibrium}, \texttt{HistoryAccess}, \texttt{Refresh}, and \texttt{BoundaryOrder}) map out both the obstructions and a sharp conditional mechanism:
+
+\begin{itemize}
+ \item \emph{Exact commitments favor nonthermal islands, not equilibrium.} Law~2 eligibility alone permits persistent energy circulation (\texttt{Exchange.agda}). Worse for naive derivations, when an apparatus must preserve independently exercisable exact records under reversible disturbances, the minimum expected repair cost $C(p)$ is concave in the state frequencies $p$: an interior Gibbs state can never be the unique exact-recovery cost minimum, and concentrating records in outer energy levels cuts exact repair cost by $16.7\%$ (\texttt{LocalEquilibrium.agda}). Persistent commitments and thermal equilibrium pull in \emph{opposite} directions.
+ \item \emph{Finite-memory occlusion forces local Gibbs equilibrium.} Consider $n$ connected cells with energy levels $\{0,1,2,3\}$ and conserved total energy $E$, undergoing reversible random nearest-neighbor exchanges. An observer that sees every exchange instruction as it arrives, yet holds $D$ distinguishable memory states strictly below the energy-shell cardinality $M = |S_{n,E}|$, necessarily loses predictive power under \emph{any} online memory algorithm:
+ \begin{equation}
+  D < M \quad\Longrightarrow\quad P_{X_t, R_t} \longrightarrow U_{S_{n,E}} \otimes P_{R_t}
+ \end{equation}
+ in total variation, while the underlying micro-history remains completely reversible and distinguished (\texttt{HistoryAccess.agda}). Every fixed-size local region therefore approaches the Gibbs law with $\delta S_{\mathrm{local}} = \beta\,\delta E_{\mathrm{local}}$ ($\beta \approx 0.419618$ at unit mean energy). Ordinary decoding accuracy also decouples from thermodynamic survival: retaining one coordinate yields $75\%$ recovery accuracy with $0\%$ entropy response, whereas retaining parity yields $50\%$ accuracy with $100\%$ entropy response.
+ \item \emph{Closed reversible active observers still equilibrate; escaping equilibrium costs continuous entropy export.} Allowing the observer to measure the physical levels repeatedly does not save it if its memory is finite, its operations are reversible, and it has no external entropy outlet: the joint entropy satisfies $J_{t+1} - J_t \ge H(p_t T) - H(p_t) \ge 0$, vanishing only at equilibrium (\texttt{Refresh.agda}). Sustaining a physical departure between two neighboring exchange-linked configurations with probabilities $A,B$ requires exporting physical entropy at a locally certifiable rate
+ \begin{equation}
+  \Phi_n \;\ge\; \frac{(A-B)^2}{9(A+B)} .
+ \end{equation}
+ \item \emph{Spatial dimension sets an irreducible 3D cost floor.} Place an actively intervening, energy-preserving controller of reach $r$ in the corner of an open $d$-dimensional lattice $[L]^d$ (\path{lattice_equilibrium.md}). Even with unlimited memory and adaptive feedback, energy density concentrates (\texttt{BoundaryOrder.agda} in 1D; spatial one-block estimates in 2D and 3D) and every fixed observation window receding to distance $s$ from the controller converges to the same Gibbs product distribution. Crucially, the minimum physical entropy export $\Phi_{\mathrm{required}}$ needed to sustain a fixed local nonthermal distinction obeys the reciprocal boundary-area sum
+ \begin{equation}
+  \Phi_{\mathrm{required}} \;=\; \Theta\!\left(\left[\sum_{t < r}\frac{1}{A_t}\right]^{-1}\right),
+ \end{equation}
+ where $A_t = d\,t^{d-1}$ is the cut area at radius $t$ (Table~\ref{tab:dim-entropy-floor}). In 1D and 2D the sum diverges, allowing wider spatial reach to make local nonthermal structure arbitrarily cheap to maintain. In 3D the reciprocal area sum converges, creating an \emph{irreducible $\Theta(1)$ entropy-export floor}: three dimensions is the first spatial dimension where expanding reach cannot make persistent nonthermal structure asymptotically free.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5.5pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Dimension & Cut area $A_t$ & Min.\ entropy cost $\Phi_{\mathrm{required}}$ & Exterior bound $J(s)$ ($s \ge 2r$) \\
+\midrule
+1D path & $1$ & $\Theta(1/r)$ & $O\bigl(1/(s-r)\bigr)$ \\
+2D square lattice & $2t$ & $\Theta(1/\log r)$ & $O\bigl((1+\log(s/r))^{-6}\bigr)$ \\
+3D cubic lattice & $3t^2$ & $\mathbf{\Theta(1)}$ & $O\bigl(r/(1+\log(s/r))\bigr)$ \\
+\bottomrule
+\end{tabular}
+\caption{Dimensional transition for maintaining a fixed local nonthermal distinction against reversible nearest-neighbor energy exchanges (\texttt{lattice\_equilibrium.md}). Far-field windows relax to local Gibbs equilibrium in all three dimensions, while 3D is the first dimension with an irreducible $\Theta(1)$ physical entropy-export floor regardless of controller reach $r$.}
+\label{tab:dim-entropy-floor}
+\end{table}
+
+These thermodynamic theorems give the Great Occlusion a concrete two-regime mechanism---occluded backgrounds thermalize while protected nonthermal islands pay a continuous entropy-export bill (a physical backbone for the self-maintaining vortices of Paper~5 \cite{lande2026witness}). Their boundaries remain explicit: they assume supplied lattice exchange dynamics and conserved energy, and they establish neither spatial dimensionality, nor quantum vacuum modular entanglement, nor a gravitational area--entropy proportionality $S = \eta A$.
 
 \subsection{The internal carriers and numerical constants still need an origin}
 
@@ -606,7 +678,7 @@ These nine checks use the Python standard library. Look under \path{verification
 \begin{itemize}
 \item \path{paper2_cohesive_pilot/} tests delayed tangent probes, smooth overlapping reports and finite coverage. In the underlying smooth model taking discrete global points supplies neither a bit budget nor a measurement. A tangent probe $TX=X^{\mathbb D}$ has evaluation at zero. Equating it to unrestricted guarded delay would turn evaluation $T0\to0$ into a fixed point $1\to0$. The staged alternative $(NX)_0=1$, $(NX)_{j+1}=T X_j$ keeps recursion one stage behind \cite{finite}.
 \item \path{paper2_chart_free/} tests optical calibration, unknown poses, shared transponders and the false cycle from rounded offsets. A proof of the dependence on bit budgets and the separate case of live references appears in \cite{radar}.
-\item \path{paper2_curvature/} gives the bearing derivation in \path{holonomy.md}, range thresholds in \path{ranges.md} and the moving-lab proof in \path{README.md}. The scripts \path{holonomy.py}, \path{ranges.py} and \path{motion.py} use rational bounds. The continuous theorems are analytic. All costs refer to retained records in fixed, labelled schedules. They exclude hardware, temporary arithmetic and the work of establishing error bounds.
+\item \path{paper2_curvature/} gives the bearing derivation in \path{holonomy.md}, range thresholds in \path{ranges.md} and the moving-lab proof in \path{README.md}. The scripts \path{holonomy.py}, \path{ranges.py} and \path{motion.py} use rational bounds. The continuous theorems are analytic. All costs refer to retained records in fixed, labelled schedules. They exclude hardware, temporary arithmetic and the work of establishing error bounds. The extended gravity and record-thermodynamics studies of Sections~\ref{sec:einstein-bridge}--\ref{sec:record-thermo} live in the same directory (\path{einstein.md}, \path{exchange_equilibrium.md}, \path{local_equilibrium.md}, \path{history_equilibrium.md}, \path{active_observation.md}, \path{boundary_equilibrium.md}, and \path{lattice_equilibrium.md}, totaling 26 Python scripts), paired with safe Cubical Agda modules in \path{proofs/agda/Wall1/InfinitesimalCurvature.agda} and \path{proofs/agda/RecordGeometry/} (\path{Exchange}, \path{LocalEquilibrium}, \path{HistoryAccess}, \path{Refresh}, and \path{BoundaryOrder}). The metric-free commitment studies and soldered-mesh control live in \path{verification/paper2_geometry_origin/}.
 \end{itemize}
 The separate Cubical Agda checks in \path{proofs/agda/CohesivePilot/} and \path{proofs/agda/RelationalRadar/} cover the guard, rotation and two-receiver order arguments. They assume the specified geometric inputs. The fixed jet of Paper~1 concerns an extension to dependent data. The loops tested here supply no proof of that extension.
 
@@ -918,6 +990,9 @@ S.~M. Carroll, \emph{From Eternity to Here: The Quest for the Ultimate Theory of
 \bibitem{cheeger1984}
 J.~Cheeger, W.~M\"uller, and R.~Schrader, ``On the curvature of piecewise flat spaces,'' \emph{Communications in Mathematical Physics}, vol.~92, pp.~405--454, 1984.
 
+\bibitem{cowan2001}
+N.~Cowan, ``The magical number 4 in short-term memory: A reconsideration of mental storage capacity,'' \emph{Behavioral and Brain Sciences}, vol.~24, no.~1, pp.~87--114, 2001.
+
 \bibitem{ehrenfest1917}
 P.~Ehrenfest, ``In what way does it become manifest in the fundamental laws of physics that space has three dimensions?'' \emph{Proceedings of the Royal Netherlands Academy of Arts and Sciences}, vol.~20, pp.~200--209, 1917.
 
@@ -934,7 +1009,7 @@ A.~H. Guth, ``Inflationary universe: A possible solution to the horizon and flat
 L.~Hardy, ``Quantum theory from five reasonable axioms,'' arXiv:quant-ph/0101012, 2001.
 
 \bibitem{harlow2025}
-D.~Harlow, M.~Usatyuk, and Y.~Zhao, ``Quantum mechanics and observers for gravity in a closed universe,'' 2025.
+D.~Harlow, M.~Usatyuk, and Y.~Zhao, ``Quantum mechanics and observers for gravity in a closed universe,'' \href{https://arxiv.org/abs/2501.02359}{arXiv:2501.02359}, 2025.
 
 \bibitem{harst2011}
 U.~Harst and M.~Reuter, ``QED coupled to QEG,'' \emph{Journal of High Energy Physics}, vol.~05, p.~119, 2011.
@@ -944,6 +1019,9 @@ S.~W. Hawking, ``Particle Creation by Black Holes,'' \emph{Communications in Mat
 
 \bibitem{jacobson1995}
 T.~Jacobson, ``Thermodynamics of Spacetime: The Einstein Equation of State,'' \emph{Physical Review Letters}, vol.~75, no.~7, pp.~1260--1263, 1995.
+
+\bibitem{jacobson2015}
+T.~Jacobson, ``Entanglement Equilibrium and the Einstein Equation,'' \emph{Physical Review Letters}, vol.~116, no.~20, p.~201101, 2016 (\href{https://arxiv.org/abs/1505.04753}{arXiv:1505.04753}).
 
 \bibitem{kastrup2018}
 B.~Kastrup, ``The Universe in Consciousness,'' \emph{Journal of Consciousness Studies}, vol.~25, nos.~5--6, pp.~125--155, 2018.
@@ -1010,6 +1088,9 @@ E.~Witten, ``An $SU(2)$ anomaly,'' \emph{Physics Letters B}, vol.~117, pp.~324--
 
 \bibitem{wootters1982}
 W.~K. Wootters and W.~H. Zurek, ``A single quantum cannot be cloned,'' \emph{Nature}, vol.~299, pp.~802--803, 1982.
+
+\bibitem{zheng2024}
+J.~Zheng and M.~Meister, ``The unbearable slowness of being: Why do we live at 10 bits/s?'' \emph{Neuron}, vol.~113, no.~2, pp.~192--204, 2025 (\href{https://arxiv.org/abs/2408.10234}{arXiv:2408.10234}).
 
 \end{thebibliography}
 \endgroup

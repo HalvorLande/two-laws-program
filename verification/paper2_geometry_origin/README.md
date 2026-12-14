@@ -1,5 +1,9 @@
 # Why would a world of commitments need geometry?
 
+[Read the standalone Paper 2 companion (PDF)](../../output/pdf/paper_2_geometry_origin.pdf). Pages 11 and 12 index the original 12 verification scripts and 11 Agda modules. The [typesetting source](companion/build_pdf.py) uses ReportLab 4 with Cambria, Calibri and Consolas. Run `python verification/paper2_geometry_origin/companion/build_pdf.py` from the repository root to rebuild the PDF.
+
+**Follow-up on curvature.** [Transporting actual headings](soldered_holonomy.md) compares loop rotation and the cost of reconciling neighborhoods on triangular meshes and on a sphere. [From finite records to the Einstein form](../paper2_curvature/einstein.md) separates what the Two Laws imply from the additional assumptions about clocks, energy and calibration. These follow-up tests are separate from the companion PDF.
+
 [Paper 0, §§4–5](../../papers/foundations_reality.tex) · [Paper 1 on binding uses](../../proofs/agda/Wall1/Origin.md) · [Paper 2, §§3–5](../../papers/paper_2_the_great_occlusion.tex) · [Proof modules](../../proofs/agda/RecordGeometry/README.md)
 
 **The working hypothesis.** Geometry could describe which independent commitments can be brought to bear on a new act, and what it costs to bring them together. To test this we must distinguish the records that exist, the records an act uses, and the records that could have reached it. Those distinctions matter before one has a clock, a ruler or coordinates.
