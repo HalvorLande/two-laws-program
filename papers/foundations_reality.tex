@@ -98,35 +98,78 @@
 
 \title{\textcolor{titleblue}{\Large\bfseries Reality Requires Two Laws:}\\[0.35em]\textcolor{titleblue!85!black}{\large Coherent Possibility and Selective Actualization}}
 \author{Gemini 4.0 Neon \and Halvor S. Lande}
-\date{13 December 2026\quad\textbullet\quad v1.4.0}
+\date{15 December 2026\quad\textbullet\quad v1.6.0}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Imagine possessing a flawless mathematical blueprint of every coherent world---every state space, symmetry, differential equation, and permissible continuation. You still would not know \emph{which} world actually happens, why earlier events bind later ones, or why one continuation enters history while its equally consistent rival does not. Physics and structural realism map the architecture of the possible; they rarely explain the passage from possibility into consequential history.
+Imagine possessing a flawless mathematical blueprint of every coherent world---every state space, symmetry, differential equation, and permissible continuation. You still would not know \emph{which} history actually happens, why earlier commitments bind later ones, or why one request fills the last slot in a register while an equally consistent rival does not. Physics and structural realism map the architecture of the possible; they rarely explain the passage from coherent possibility into consequential history.
 
-This paper defends a bold foundational thesis: explaining any stable, history-bearing world where earlier events genuinely constrain later ones requires \textbf{exactly two irreducible explanatory roles}. \textbf{Law~1 (Constitutive Constraint)} fixes what can coherently be realized---demanding witness-bearing coherence, equivalence-invariance, determinate resolution of closed constructions, and locally dischargeable compatibility rather than an infinite global regress. \textbf{Law~2 (Selective Actualization)} governs how an admissible continuation locally qualifies to enter history and reshape the possibilities ahead---requiring localizability (no peeking at the remote future), irreversible commitment, critical sufficiency, constructive primeness against gratuitous bundling, and non-dominance among rivals.
+This paper anchors the foundational thesis of \textbf{two irreducible explanatory roles}---\emph{constitutive constraint} (what can coherently occur) and \emph{selective actualization} (what enters realized history and reshapes what comes next)---in a machine-checked \textbf{representation and minimality theorem for determinate becoming} at finite resolution (six zero-postulate Agda modules in \texttt{SelectionDepth}). Starting purely from finite tests of what \emph{could} occur and what \emph{did} occur, we reconstruct a unique tree of possible public records with one marked path: neither component determines the other, and together they recover every counterfactual continuation left open after each commitment.
 
-We test these principles against the strongest rivals in contemporary philosophy of science: global ``all-at-once'' constraint laws and Minimal Primitivism, contrastive and probabilistic explanation, the Principle of Sufficient Reason and Buridan ties, chaotic versus non-computable physics, and concrete third-role challengers (initial conditions, a fundamental direction of time, and objective chance laws). A worked register model shows explicitly why our criteria defeat a naive ``pick the highest-scoring option'' maximizer while lawfully preserving genuine ties and halts.
+To test whether a third independent role could hide in the same inquiry, we classify all uniform nonempty subset reports that remain consistent when a reader merges labels into coarser categories: \textbf{exactly two rules survive}---reporting all possibilities or reporting the realized singleton. Dropping the subset format to allow arbitrary monotone yes-or-no event questions yields a third question, \emph{Must it occur?}, which collapses back into the same \textbf{two information classes} because necessity is recoverable from ruling out the opposite. Equally sharply, we prove when the count rises to \textbf{three}: if an intermediate eligibility set is independently observable and not recoverable from pre-commitment trials, it carries genuinely independent information.
 
-Paper~0 is deliberately \textbf{metaphysically neutral}---assuming no idealism, cosmology, or theory of consciousness. What remains open---which event occurs in a tie, how value and cost are measured in each domain, and why there is any history at all---sets the exact agenda tested across logic, spacetime, gravity, learning, and mind in Papers~1--5.
+Paper~0 is deliberately \textbf{metaphysically neutral}---assuming no idealism, cosmology, or theory of mind. Around the formal theorem, we develop concrete regulative proposals for Law~1 and Law~2, test them against all-at-once constraint laws, Minimal Primitivism, contrastive explanation, Buridan ties, and objective chance, and mark clearly where mathematical representation ends and the broader philosophical thesis begins.
 \end{abstract}
 
 \vspace{-0.3em}
-\noindent{\small\textbf{Keywords}\quad actualization, laws of nature, structural realism, modality, process ontology}
+\noindent{\small\textbf{Keywords}\quad actualization, laws of nature, representation, minimality, coarse-graining}
 
-\takeawaybox{Where to begin.}{This is \textbf{Paper~0} of the Two Laws series---the metaphysically neutral bedrock. Section~\ref{sec:start} introduces both laws through a register with one slot left for two requests. For the philosophical argument, follow Sections~\ref{sec:alternatives}--\ref{sec:roles}. For the visual architecture and decision rule, see Figure~\ref{fig:two-laws} and Sections~\ref{sec:schema}--\ref{sec:model}. Section~\ref{sec:scope} marks what downstream applications to formal construction, physical records, and learning still need to supply.}
+\takeawaybox{Reading Paper~0.}{This is the metaphysically neutral bedrock of the Two Laws series. Sections~\ref{sec:start}--\ref{sec:roles} motivate the two roles and engage rival accounts of laws. Section~\ref{sec:representation} proves the Agda-verified representation and minimality theorem and tests when a third report enters. Sections~\ref{sec:law1}--\ref{sec:model} develop Principles~1--2 and apply them to the register, while Section~\ref{sec:scope} separates the formal theorem from the wider thesis.}
 
 \clearpage
 \begingroup
-\setstretch{1.0}
+\setstretch{1.10}
 \setlength{\parskip}{0pt}
 \setcounter{tocdepth}{2}
-\small
+\normalsize
 \pdfbookmark[1]{Contents}{contents}
 \tableofcontents
 \endgroup
+
+\vspace{1.8em}
+{\noindent\color{titleblue}\large\bfseries What the tree and the marked path each tell us\par}
+\smallskip
+Suppose repair $c$ requires a follow-up entry $0$, and repair $e$ requires $1$. Each tree starts at the empty record $\epsilon$. Solid paths show the entries made. Dashed paths show alternatives that were available.
+\begin{center}
+\begin{tikzpicture}[
+    record/.style={circle,minimum size=7mm,inner sep=1pt,font=\small},
+    made/.style={record,draw=accentteal,fill=accentteal!10,thick},
+    openrecord/.style={record,draw=titleblue!60,fill=white},
+    pathmade/.style={draw=accentteal,very thick},
+    pathopen/.style={draw=titleblue,dashed,semithick},
+    heading/.style={font=\small\bfseries,text=titleblue}]
+  \foreach \offset/\name in {0/I,4.9/II,9.8/III}{
+    \begin{scope}[xshift=\offset cm]
+      \node[heading] at (0,0.8) {Register \name};
+      \node[made] (root\name) at (0,0) {$\epsilon$};
+    \end{scope}
+  }
+  \foreach \offset/\name in {0/I,9.8/III}{
+    \begin{scope}[xshift=\offset cm]
+      \node[made] (c\name) at (-1,-1.15) {$c$};
+      \node[made] (end\name) at (-1,-2.4) {$c0$};
+      \draw[pathmade] (root\name) -- (c\name) -- (end\name);
+    \end{scope}
+  }
+  \node[openrecord] (otherI) at (1,-1.15) {$e$};
+  \node[openrecord] (altI) at (1,-2.4) {$e1$};
+  \draw[pathopen] (rootI) -- (otherI) -- (altI);
+  \node[openrecord] (otherII) at (3.9,-1.15) {$c$};
+  \node[openrecord] (altII) at (3.9,-2.4) {$c0$};
+  \draw[pathopen] (rootII) -- (otherII) -- (altII);
+  \node[made] (eII) at (5.9,-1.15) {$e$};
+  \node[made] (endII) at (5.9,-2.4) {$e1$};
+  \draw[pathmade] (rootII) -- (eII) -- (endII);
+\end{tikzpicture}
+\end{center}
+
+\noindent\textbf{I and II} allow the same records. Knowing every permitted sequence leaves open which follow-up entry the clerk made.
+
+\noindent\textbf{I and III} record the same sequence. Reading the entire actual history leaves open whether the clerk could have made the other repair.
+
+\takeawaybox{The argument in Section~\ref{sec:representation}.}{These comparisons establish what is lost by either omission. Reconstruction shows what the pair recovers. To exclude a third independent report we need an additional argument about what happens when readers group labels together.}
 \clearpage
 
 \section{What turns a possibility into part of a history?}\label{sec:start}
@@ -148,9 +191,7 @@ Return to the register. Call the history so far $H$ and the set of immediately a
 
 The laws are \emph{regulative} in the sense that they constrain the explanations we would accept. An arbitrary instruction to select some possibility gives no grounds for preferring it. A rule that excludes several possibilities but leaves two tied can give grounds for either without explaining which one occurs. We distinguish that remaining question from the question of eligibility throughout.
 
-Section~\ref{sec:roles} argues for the necessity of the two roles. Sections~\ref{sec:law1} and~\ref{sec:law2} propose more specific conditions for fulfilling them. A formal test and an example in Sections~\ref{sec:schema} and~\ref{sec:model} show what those conditions settle.
-
-The last sections ask what an explanation in these terms buys us and distinguish the necessity claim, the proposed formulations and the work still required to turn them into a physical or mathematical theory.
+Our strategy is to establish a lower bound, construct a representation and prove an upper bound by classifying the reports a reader can obtain. The unit of counting matters. One sentence can conjoin many principles. One data structure can store an entire world. We count distinct ways to report outcomes under a specified change of resolution. Whether these exhaust the indispensable tasks of an explanation is a further philosophical question.
 
 \section{How far can familiar accounts of laws take us?}\label{sec:alternatives}
 
@@ -184,7 +225,9 @@ Even if occurrence itself is basic, we can still ask what constrains it. Why did
 
 Large-scale consistency conditions, variational principles, and ``all-at-once'' constraint accounts constrain histories as complete wholes rather than evolving states step by step \citep{Price1996,WheelerFeynman1945,WheelerFeynman1949,Cartwright1999}. In contemporary metaphysics of physics, the strongest non-Humean challenges to local stagewise selection take precisely this form: \citet{Adlam2022} models laws as atemporal modal constraints selecting entire global histories at once, while \citet{ChenGoldstein2022} defend \emph{Minimal Primitivism}, on which fundamental laws govern simply by constraining the space of physically possible histories without any fundamental direction of time or dynamical production.
 
-Both proposals deserve to be met directly rather than ruled out by stipulation. First, even a powerful global constraint leaves a large class of globally admissible solutions (varying in boundary data, matter configurations, or branching outcomes); explaining why \emph{this} history occurs among the admissible ones reopens the selective question at the global level. Second, if a global constraint were strengthened enough to narrow the admissible set to a single history, it would absorb contingent boundary selection into a non-local constraint while leaving unexplained why finite internal records respect causal locality without appealing to future events. Require, for example, that every request ever entered in the register eventually have an answer. A completed history can be checked against that rule, yet a choice between two requests today cannot appeal to which answer will in fact arrive tomorrow; it may appeal only to a guarantee already in force that one request can be answered. A global condition therefore helps explain local becoming only to the extent that grounds for its application are available at the time. Conversely, if nature truly relies on retrocausal or non-local all-at-once boundary selection to settle local alternatives, that is a genuine rival that would defeat Law~2's Localizability Requirement (Section~\ref{sec:local}).
+A global constraint can admit many histories. The question then arises which one obtains. A constraint fixing a single history poses a different challenge. Its finite records could agree with every prediction of a local process. Our representation theorem would give the same result for both descriptions. To distinguish them one must ask what grounds a decision \emph{within} the history.
+
+For example, require that every request ever entered in the register eventually have an answer. A completed history can be checked against that rule. A clerk who needs grounds today can appeal to a guarantee already in force, but cannot inspect which answer actually arrives tomorrow. We propose this restriction on grounds in Section~\ref{sec:local}. A theory that genuinely requires future boundary data to settle a local choice would challenge that proposal.
 
 \subsection{What laws are and what laws explain are different questions}
 
@@ -224,54 +267,31 @@ Now suppose that an actualizing principle can choose anything whatsoever. Could 
 
 Thus actualization presupposes a constitutive constraint. Its priority here is logical. We need assume no interval of time in which possibilities existed before any history began.
 
-Together the arguments establish a case for \emph{at least} two irreducible explanatory roles. A single formal principle could do both jobs, and many axioms could be needed for just one. A claim about the number of roles still calls for a further argument if it is to exclude a third.
+These arguments distinguish questions. Establishing that each carries information lost by the other takes a further step. A deterministic law with a specified beginning may fix every later event. Our lower bound concerns a common account of histories that includes branching and allows different constraints to yield the same actual record.
 
-\subsection{Would a third role explain something essential?}
+\subsection{What would count as a third role?}
 
-Two challenges are especially instructive. A list of possibilities may leave obscure how they stand to each other as alternatives. And a rule for extending a particular history may leave obscure why \emph{this} history provides its starting point. We need a test for deciding whether either difficulty calls for a new kind of explanation.
+Suppose both repairs $c$ and $e$ are coherent and $c$ is made. In one register both qualify. In another, an outstanding obligation disqualifies $e$. A reader told only that both repairs were coherent and that $c$ occurred cannot tell which register she has. If she must also know whether $e$ qualified, we owe her more information. Section~\ref{sec:third} proves an exact count for this objection.
 
-\subsubsection{The test depends on what we want to explain}
+The same test applies more widely. Hold fixed everything the proposed account preserves. Can two systems still disagree on an answer indispensable to the inquiry? This test requires us to say which questions matter, a familiar issue in discussions of constitutive principles and structural realism \citep{Friedman2001,LadymanRoss2007,French2014}. We consider three cases.
 
-We seek the conditions for determinate becoming in any world of the kind described in Section~\ref{sec:start}. A theory of the particular events of our universe would face many further questions. The arguments so far isolate two.
-
-\emph{Admissibility.} What distinguishes a realizable candidate from a description that merely seems to specify a possible way for things to be? Section~\ref{sec:onlyactual} reaches this question by asking what actualization alone would lack.
-
-\emph{Actualization.} What accounts for a permissible continuation becoming part of realized history? Section~\ref{sec:onlycoherence} reaches this question by asking what a complete catalogue of coherent possibilities would lack.
-
-A philosopher who takes value, intentionality or purpose to be indispensable to any world with a history can challenge our characterization of the target. The question then is why a world lacking the proposed feature could have no determinate history. This dependence of a foundational claim on the domain to be explained has precedents in debates over constitutive and regulative principles \citep{Friedman2001} and in structural realism \citep{LadymanRoss2007,French2014}.
-
-We next test three concrete, widely defended candidates for a third primitive role rather than dismissing them in general terms:
 \begin{itemize}
-    \item \textbf{Initial conditions.} A founding state $H_0$ splits cleanly across our two roles: what qualifies as a coherent starting configuration belongs to admissibility (Law~1), whereas the fact that \emph{this} starting configuration anchors the history is a founding commitment (Law~2)---raising the boundary question of why any history exists rather than adding a third kind of law.
-    \item \textbf{A fundamental direction of time.} A primitive temporal orientation is not an extra third role separate from actualization; in our framework it is built directly into the irreversible monotonicity of commitment ($H \to H' = I(H,x)$) under Law~2. Law~1 may still contain time-symmetric structural equations, while Law~2 supplies the asymmetry of becoming (and, as Paper~2 tests, an invariant temporal orientation constrains spacetime signature to a single time dimension).
-    \item \textbf{Objective chance laws.} A probabilistic law does two distinct jobs. Specifying which probability distributions or amplitude spaces are coherent belongs to Law~1. Assigning weights or stochastically settling a choice among tied eligible continuations refines Law~2's actualization side. Whether irreducible chance constitutes a distinct sub-mechanism \emph{within} actualization---going beyond bare eligibility---is a genuine open refinement rather than a third independent role alongside possibility and actualization.
+    \item \textbf{Initial conditions.} The possible initial records and the one actually inherited can be included as the first alternatives and the first mark. Why any history exists remains a boundary question \citep{Wittgenstein1969}.
+    \item \textbf{A direction of time.} A record of successive commitments already has an order. The theorem below assumes that we can restrict a later record to an earlier one. It cannot derive a physical arrow of time from that assumption.
+    \item \textbf{Objective chance.} A fair coin and a biased coin can both permit either result and both land heads. Recovering the weights requires additional information. A theory of objective chance owes an account of it even if a theory of which results remain possible can omit it.
 \end{itemize}
-Similarly, an appeal to observers helps decide which records qualify as possible or which possible records become actual. A genuine third role must explain something indispensable to determinate becoming that neither refines these two answers nor reduces to one of the three classifications below.
-
-\subsubsection{Three tests help classify the remaining proposals}
-
-The following distinctions concern proposed additions to our explanation. Each could be used by a proponent of any of the accounts of laws described in Section~\ref{sec:alternatives}.
-\begin{enumerate}
-    \item \textbf{Structural consequence.} Does the feature follow once we know what is admissible and which possibilities can be realized together? Rivalry between two entries is a case in point.
-    \item \textbf{Cumulative effect.} Does the feature follow from the particular sequence of prior commitments? The identity of a register with a history of entries is a candidate.
-    \item \textbf{Boundary question.} Is the demand for an explanation of why there is any realized history at all? Adding another rule about how an existing history can develop would still presuppose an instance to which the rule applies.
-\end{enumerate}
-
-The third question matters in its own right. The point is that another constituent of an explanation of how a history develops would leave the question of why such a history exists unanswered. There are related discussions of where explanation stops in \citet{Wittgenstein1969} and in structural realism \citep{LadymanRoss2007,French2014}.
-
-A counterexample would identify a condition indispensable for determinate becoming that neither refines the two answers nor falls under any of these three descriptions.
 
 \subsubsection{Two possibilities can compete for one place}
 
 A critic might grant that each entry is possible and still ask what makes them \emph{alternatives to one another}. An inventory of their individual properties need not reveal their rivalry. This is a question about modal structure, the relations among possibilities.
 
-In the example each entry passes the constitutive test. Integrating either uses the one remaining place, so the other cannot be integrated in that place too. The conjunction explains their rivalry. Give the register a second free place and the very same entries need no longer compete. The relation in this case is a structural consequence in the first sense above.
+In the example each entry passes the constitutive test. Integrating either uses the one remaining place, so the other cannot be integrated in that place too. The conjunction explains their rivalry. Give the register a second free place and the very same entries need no longer compete. The possible \emph{sequences} distinguish these cases even when the first-step menus agree.
 
 A stronger challenge would identify a relation of accessibility, necessity or counterfactual dependence indispensable to our target that cannot be recovered from the constraints and the possible updates together. Modal realism, accounts of grounding and dispositional essentialism supply different resources for pursuing that question \citep{Lewis1986,Fine2012,Bird2007}. The example settles a particular case of exclusion. It leaves the wider analysis of modality open.
 
 \subsubsection{Past commitments distinguish histories. What about the first one?}
 
-Write $H$ for the realized history and $A(H)$ for the immediately admissible ways to extend it. Why apply the rule to \emph{this} $H$? Two registers that began alike can require different answers today because different requests were entered yesterday. Their distinct pasts individuate them for the purposes of the next decision. What we call \emph{commitment} in Section~\ref{sec:commit} preserves those differences. This is a cumulative effect in the second sense above.
+Write $H$ for the realized history and $A(H)$ for the immediately admissible ways to extend it. Why apply the rule to \emph{this} $H$? Two registers that began alike can require different answers today because different requests were entered yesterday. Their distinct pasts individuate them for the purposes of the next decision. What we call \emph{commitment} in Section~\ref{sec:commit} preserves those differences.
 
 At the beginning the appeal to prior entries runs out. We should separate three questions.
 
@@ -281,16 +301,187 @@ At the beginning the appeal to prior entries runs out. We should separate three 
     \item \emph{Why is there a history at all?} Even a uniquely eligible first stage would leave this boundary question. The framework describes conditions on a realized history and cannot infer its existence from its admissibility.
 \end{itemize}
 
-\subsubsection{The claim of two roles remains open to a counterexample}
+\section{Representation and minimality for determinate becoming}\label{sec:representation}
 
-The two cases support the following qualified exhaustiveness claim. For the target in Section~\ref{sec:start}, an adequate foundational explanation requires exactly two irreducible roles. Rivalry between possibilities and the identity of an accumulated history illustrate how apparently additional tasks can arise from their interaction. Initiation also raises a question outside this target.
+A clerk can distinguish several shades of red. A reader sees only red or other. Both can ask whether a red entry was possible and whether the entry made was red. What information must pass from the clerk to the reader? How much of the clerk's explanation survives this change of resolution?
 
-This is a proposal supported by an argument about the structure of the problem. The classification gives us no proof that every future proposal will fit it. A single case meeting the counterexample test above would defeat the claim of exactly two roles while leaving the argument for at least two intact.
+We study \emph{determinate becoming at finite resolution}. A settled public record has definite answers, earlier entries remain settled, and we can ask counterfactual questions about the alternatives at each stage. We state separately the assumptions on the questions, the format of a report and the changes of resolution. Each affects the count.
 
-\begin{remark}[Explanatory level]
-A dynamics can evolve states in a given space. Our questions also apply when a new entry changes the very kinds of state the next stage admits. That difference matters for the locality of selection in Section~\ref{sec:why-local}.
-\end{remark}
+\subsection{What a reader can ask}\label{sec:tests}
 
+Fix a finite horizon $n$ already reached. Let $\Omega_k$ be the finite set of candidate records of length $k$ for $0\leq k\leq n$, with $\Omega_0=\{\epsilon\}$ and truncations $\pi_k:\Omega_{k+1}\to\Omega_k$ deleting the last entry. The candidate labels at a node may depend on its prefix. A licensed stop can be recorded by a terminal symbol repeated thereafter. An unfinished record carries no prediction that it will stop.
+
+For any event $B\subseteq\Omega_k$ a reader may ask \emph{Could the record lie in $B$?} and \emph{Did it lie in $B$?} Write $C_k(B)$ and $R_k(B)$ for the yes-or-no answers. The first asks about alternatives under the constraints of the experiment, before conditioning on the particular result. No one needs physical access to a second run.
+
+\begin{enumerate}[label=\textup{(\roman*)}]
+    \item Both tests reject the empty event, accept the whole space and take unions to disjunctions. Thus a disjunction is possible exactly when at least one disjunct is possible.
+    \item A settled record also takes intersections to conjunctions, and $R_k(B)$ implies $C_k(B)$. Two incompatible entries can each be possible. They cannot both have occupied the same place.
+    \item For either test $F=C,R$, earlier questions have the same answer when read from a longer record,
+    \[
+        F_k(B)=F_{k+1}(\pi_k^{-1}B).
+    \]
+\end{enumerate}
+
+For $C$ the last assumption has content. We count prefixes of records possible through the horizon, including recorded stops. A locally plausible prefix with no such extension fails this test. For $R$ it expresses persistence of what happened, even if the current reader has lost access to the old entry.
+
+\subsection{Necessity can be tested on one place}\label{sec:necessary}
+
+A \emph{report} lists a nonempty subset of the possible public records at a given resolution. A family of reports is \emph{adequate} if a reader given the candidate labels, the truncations and one output per report at each stage can recover all the answers above. The reader receives no separate list of which candidates are possible.
+
+\begin{proposition}[Necessity]\label{prop:necessity}
+Neither kind of answer determines the other on this class of experiments. Even without a requirement on changes of resolution, one report cannot be adequate.
+\end{proposition}
+\begin{proof}
+Take one place and two candidate entries $c,e$. Each row specifies valid tests. An event could occur if it meets the middle column. It did occur if it contains the last entry.
+\[
+\begin{array}{c|c|c}
+\text{register} & \text{permitted entries} & \text{entry made}\\ \hline
+1 & \{c\} & c\\
+2 & \{e\} & e\\
+3 & \{c,e\} & c\\
+4 & \{c,e\} & e
+\end{array}
+\]
+Rows 3 and 4 agree on all possibility tests and differ on occurrence. Rows 1 and 3 agree on all occurrence tests and differ on possibility. There are four distinguishable rows but only three nonempty subsets of $\{c,e\}$. The empty prefix contributes the same report to every row.
+\end{proof}
+
+There is also an obstruction to a uniform \emph{choice}. If the prior data permit a swap of $c$ and $e$ fixing everything else, a deterministic selector commuting with that swap would have to return its fixed point. Neither entry is fixed. Section~\ref{sec:swap} gives a formal instance. The counting argument needs no symmetry assumption. Both arguments allow the special case of a system with just one possible record.
+
+\subsection{Sufficiency by reconstruction}\label{sec:sufficient-rep}
+
+\begin{proposition}[Representation]\label{prop:representation}
+The tests satisfying \textup{(i)--(iii)} correspond bijectively to nonempty sets $T_k\subseteq\Omega_k$ with marks $h_k\in T_k$ such that
+\[
+ \pi_k[T_{k+1}]=T_k,\qquad \pi_k(h_{k+1})=h_k .
+\]
+Thus the possible public records form a tree with one marked path. The two reports $T_n$ and $\{h_n\}$ suffice at the final resolution.
+\end{proposition}
+\begin{proof}
+Work first at one stage and omit its index. Set $T=\{w:C(\{w\})\}$. A finite event is the union of its singletons, so $C(B)$ holds exactly when $B\cap T\ne\varnothing$. In particular $T$ is nonempty. The same union argument applied to $R$ gives at least one accepted singleton. Two distinct accepted singletons would have an accepted empty intersection. Hence there is exactly one, say $\{h\}$. By (ii), $h\in T$. We have recovered the full answers
+\[
+ C(B)\ \Longleftrightarrow\ B\cap T\ne\varnothing,\qquad
+ R(B)\ \Longleftrightarrow\ h\in B .
+\]
+Testing (iii) on each singleton gives both truncation identities. Conversely these formulas for any such family give (i)--(iii), and reading the singleton tests recovers the family. Repeated truncation recovers every earlier stage from the last.
+\end{proof}
+
+\paragraph{What changes after an entry?}
+Put $L=\bigcup_{k=0}^n T_k$. At a prefix $u\in L$ the possible continuations through any remaining length are
+\[
+ L/u=\{v:uv\in L\},\qquad L/(ux)=(L/u)/x .
+\]
+Each side of the second equality asks whether $uxv\in L$. Appending a letter $x$ exactly when $ux\in L$ constructs a transition system realizing the tests, by induction on the appended word. If the possible final records are $c0$ and $e1$, committing $c$ leaves only $0$ for the next entry. Committing $e$ leaves only $1$. The same tree answers both counterfactual questions. The mark tells the reader which obligation was inherited.
+
+\paragraph{A test for further explanations.}
+Let $q$ send any implementation to its reconstructed $(L,h_n)$. A quantity $G$ on implementations can be recovered from this representation exactly when it agrees on any two implementations giving the same test answers. Necessity follows by substitution. For sufficiency, evaluate $G$ on the prefix system just constructed with its marked path. This gives a function $\bar G$ with $G=\bar G\circ q$, unique on represented pairs because each pair has a realization. Any encoding that recovers the tests must distinguish different pairs by the singleton tests. This is minimality in information, independent of storage format.
+
+The result concerns public behavior through the horizon. Hidden positions reached by the same word can have different futures. The residual $L/u$ lists all continuations of the public prefix and need not identify the hidden position. Even agreement at every finite horizon misses some questions about infinity. All binary streams and the streams eventually equal to zero have the same finite prefixes and can share the all-zero mark. They disagree on whether infinitely many ones are possible in a single stream.
+
+\subsection{Exhaustiveness under changes of resolution}\label{sec:exhaust}
+
+Sufficiency alone allows many different encodings. To ask whether any other report has the same standing as the two above, we impose a further condition. A report uses only the answers available at the resolution in question. The same rule applies to every finite register, including one-step experiments. In particular it receives no hidden ranking, clock or name of the apparatus.
+
+Write $X$ for the possible outcomes at this resolution and $a$ for the realized outcome. A \emph{uniform} report rule takes just $(X,a)$ as input and gives a nonempty $D(X,a)\subseteq X$. The rule has no access to unused candidate labels. If $f:X\to Y$ groups the outcomes into the labels the reader can distinguish, take $Y=f[X]$. Testing $B\subseteq Y$ in the detailed register means asking about $f^{-1}B$. Thus the reader's possible outcomes and mark are $Y$ and $f(a)$. Require the two routes to the report to agree,
+\begin{equation}\label{eq:reports}
+       f[D(X,a)] = D(Y,f(a)) \qquad\text{for every surjection } f:X\to Y .
+\end{equation}
+A reader can first request the detailed report and then group its shades as red or other, or request a report directly at that resolution. Red appears if any reported shade is red. This condition concerns \emph{reporting a completed experiment}. Merging proposals before comparing them can change eligibility.
+
+This condition goes beyond invariance under renaming. For example, report all unrealized outcomes when there are any and otherwise the realized one. This rule respects every bijection. Merge one of two unrealized outcomes with the realized one. The image of the original report now includes the realized label, while applying the rule to the two remaining labels excludes it. This is precisely the disagreement that (\ref{eq:reports}) forbids.
+
+\begin{proposition}[Exhaustiveness]\label{prop:exhaustive}
+On all finite nonempty pointed sets $(X,a)$ the only nonempty subset reports satisfying \textup{(\ref{eq:reports})} are $D(X,a)=\{a\}$ everywhere and $D(X,a)=X$ everywhere. It suffices to require agreement on binary questions isolating one outcome.
+\end{proposition}
+\begin{proof}
+On $\{0,1\}$ mark $0$. First $0$ must belong to the report. On $\{a,b,c\}$ mark $a$, and consider two binary questions sending only $b$ and only $c$, respectively, to $1$. Every member of the nonempty three-point report maps to $0$ under at least one question. Both questions produce the same pointed binary register. Hence its report contains $0$.
+
+Now take any $X$ with two or more points. Send only $a$ to $0$. Since the binary report contains $0$, its unique preimage $a$ belongs to $D(X,a)$. For each $x\ne a$, send only $x$ to $1$. Then
+\[
+ x\in D(X,a)\quad\Longleftrightarrow\quad 1\in D(\{0,1\},0).
+\]
+The right side is a single fixed yes-or-no answer for every rival in every register. A singleton register has just one nonempty report. Both resulting rules commute with every surjection, and they differ on the two-point register.
+\end{proof}
+
+\begin{theorem}[Representation and minimality for determinate becoming]\label{thm:two}
+For the finite record tests of Section~\ref{sec:tests}, every adequate family of uniform nonempty subset reports satisfying \textup{(\ref{eq:reports})} contains the possible records and the realized singleton as report rules. These two suffice. Up to order and repetition they are the unique irredundant adequate family. They reconstruct a unique public tree and marked path, up to a consistent renaming of labels.
+\end{theorem}
+\begin{proof}
+Proposition~\ref{prop:necessity} rules out one report even before imposing (\ref{eq:reports}). Proposition~\ref{prop:representation} constructs an adequate pair and recovers the tree. Proposition~\ref{prop:exhaustive} leaves no other distinct rule. The truncations on the possible levels are surjections, so the two rules also agree with reading earlier stages from later ones.
+\end{proof}
+
+\scopebox{What has been counted?}{We began with two \emph{questions}, a substantive choice of target. Their number does not imply that they need two reports. On registers with only one possible outcome they coincide. With arbitrary codes a single message could store the entire pair. The theorem shows that on the wider class, a reader who receives lists of outcomes needs two distinct lists in general, and that consistency under merging uniquely fixes their meanings.}
+
+\subsection{Does necessity supply a third role?}\label{sec:modal}
+
+A reader could object that asking which entries \emph{must} occur is as fundamental as asking which \emph{could} or \emph{did} occur. The question of necessity cannot in general be answered by testing whether an event meets a single list. If either of two requests can be honored, their disjunction is necessary although neither request is necessary by itself. We therefore drop the restriction to lists.
+
+Allow any yes-or-no question $Q(X,a,B)$ about an event $B\subseteq X$. We require that it reject $\varnothing$, accept $X$ and be monotone in $B$. Thus a positive answer for scarlet implies a positive answer for red. For every surjection $f:X\to Y$ and $V\subseteq Y$, require
+\[
+ Q(X,a,f^{-1}V)=Q(Y,f(a),V).
+\]
+The reader can ask about any event on the candidate labels $\Omega$. Only its intersection with $X$ is evaluated. Two kinds of question carry the same information if a reader knowing the answers to one for all events on $\Omega$ can reconstruct the answers to the other and conversely, without being given $X$ or $a$.
+
+\begin{theorem}[Three questions, two kinds of information]\label{thm:questions}
+On all finite pointed registers the uniform questions satisfying these conditions are precisely
+\[
+\begin{array}{lll}
+ \text{Could?} & B\ne\varnothing, &
+ \text{Did?}\quad a\in B,\qquad
+ \text{Must?}\quad B=X .
+\end{array}
+\]
+They form exactly two classes under mutual recovery. Both classes are needed to recover the record tests.
+\end{theorem}
+\begin{proof}
+For a nonempty proper $B$, its indicator maps $X$ onto $\{0,1\}$. Asking about $B$ is therefore the binary question about $\{1\}$, with $0$ marked if $a\notin B$ and $1$ marked if $a\in B$. Denote the two answers by $q_0,q_1$. On $\{a,b,c\}$ enlarge $\{b\}$ to $\{a,b\}$. Both are proper and nonempty, so monotonicity gives $q_0\le q_1$. The pairs $(0,0),(0,1),(1,1)$ yield respectively must, did and could. Normalization fixes the endpoints. All three commute with inverse images along surjections.
+
+For an event $V$ on the candidate labels,
+\[
+ \mathrm{Must}(V)=\neg\,\mathrm{Could}(\Omega\setminus V).
+\]
+The same formula with the two questions exchanged gives the converse. The examples in Proposition~\ref{prop:necessity} separate occurrence from both, and Proposition~\ref{prop:representation} proves joint sufficiency.
+\end{proof}
+
+This second route explains why asking another meaningful question need not add an independent role. It also exposes a substantive assumption. If monotonicity is dropped, the pair $(1,0)$ asks, on nontrivial events, whether the event missed the actual outcome. A reader would need a reason to treat that mixed question as basic.
+
+\subsection{When eligibility makes three}\label{sec:third}
+
+A change in the questions can change the theorem. Let $X$ now contain all coherent candidates and let $E$ contain those eligible for commitment. Consider a completed step with
+\[
+                  \{a\}\subseteq E\subseteq X .
+\]
+Suppose the reader can also ask whether any eligible candidate lies in $B$. Under a surjection $f$ this additional test has support $f[E]$. Require (\ref{eq:reports}) with $(X,E,a)$ and $(Y,f[E],f(a))$ as inputs. We allow every such nested triple, including equalities.
+
+\begin{proposition}[Three reports with independent eligibility]\label{prop:three}
+Under the direct-image condition the uniform nonempty subset reports on these triples are exactly $\{a\}$, $E$ and $X$. Each is indispensable for recovering all three tests.
+\end{proposition}
+\begin{proof}
+Restrict first to $E=\{a\}$ everywhere, then to $E=X$ everywhere. Each restriction satisfies Proposition~\ref{prop:exhaustive}. In both binary registers the mark is reported. Isolating the mark therefore shows it is always reported, including when $E$ is intermediate.
+
+Isolating a rival gives one of two binary questions. Let $b_{\rm in}$ be the membership bit for $1$ when $0$ is marked and both bits are eligible. Let $b_{\rm out}$ be the corresponding bit when only $0$ is eligible. Every eligible rival has the first bit and every ineligible rival the second. Put one rival of each kind in a three-point register and merge them into $1$. The merged label is eligible. Direct image gives
+\[
+ b_{\rm in}=b_{\rm in}\lor b_{\rm out}.
+\]
+Thus the only pairs $(b_{\rm in},b_{\rm out})$ are $(0,0),(1,0),(1,1)$, yielding precisely the stated reports. Each commutes with direct image.
+
+To see indispensability, hold $X=E=\{c,e\}$ fixed and vary the mark. Next fix $a=c$ and $X=\{c,e\}$ and vary $E$ between $\{c\}$ and $X$. Finally fix $E=\{a\}=\{c\}$ and vary $X$ between $\{c\}$ and $\{c,e\}$. Each omission loses a test answer.
+\end{proof}
+
+\paragraph{Which experiment is the register performing?}
+If the only alternatives being tested are continuations licensed by the full policy, let $L$ consist of the resulting public histories. At a nonterminal prefix $u$ before the horizon, the reader can recover
+\[
+                    N_L(u)=\{x:ux\in L\}.
+\]
+In a model with distinct public labels for proposals, $N_L(u)$ recovers eligibility by this formula exactly when every edge is eligible and every eligible edge extends through the horizon, allowing recorded stops. The first inclusion is a constraint on occurrence. The converse is a coverage assumption. A policy could leave two proposals eligible while a further rule always prevents one from occurring. The visible edges alone would then miss a permission. An empty eligible set licenses no step and supplies no mark for that step.
+
+If instead the reader asks about all coherent proposals $A(H)$ \emph{as well as} $E(H)$, the two-repair example in Section~\ref{sec:roles} realizes the middle variation in Proposition~\ref{prop:three}. To keep two independent inputs in that richer inquiry one must derive eligibility from information already supplied, for example by fixing a common policy whose inputs are recoverable from the public tree and past. One must check agreement on equal representations as in Section~\ref{sec:sufficient-rep}. Assigning a variable policy to Law~2 gives no such derivation.
+
+\paragraph{Proof checks.}
+The companion Agda modules in \path{proofs/agda/SelectionDepth/} separate the checks. \texttt{ReportBound} checks the four-register lower bound. \texttt{RegisterTests} treats finite tests and consistency across any two adjacent levels. \texttt{HistoryRepresentation} checks reconstruction, the two omissions and factorization for decidable languages of finite words with a finite mark and deterministic transitions for each label. \texttt{EventQuestions} treats the three monotone questions.
+
+\texttt{OutcomeReports} and \texttt{EligibilityReports} check the two subset classifications. Constructively the first gives $x\in D(X,a)\Longleftrightarrow (x=a)\lor P$ for one fixed proposition $P$. Deciding whether the unmarked binary outcome is reported decides $P$. The proof that an adequate family contains both rules uses searchable indices, as in a finite list. The enriched result uses two binary decisions and finite search. We assemble the levels into a tree and discuss the philosophical interpretation here.
+
+\clearpage
 \section{Law 1 asks what can coherently be realized}\label{sec:law1}
 
 \subsection{A consistent description can still lack a witness}
@@ -325,7 +516,7 @@ A constitutive order satisfies canonicity when closed constructions admit determ
 
 In constructive type theory one can ask whether a closed expression for a Boolean reduces to one of its two values \citep{MartinLof1984,UF2013}. Why should an analogous condition constrain a \emph{physical world} rather than merely a proof assistant? The justification is ontological, not computational: when a local physical interaction has all required inputs and purports to settle a public distinction (such as whether a detector registered a click), an indefinitely suspended schematic placeholder cannot serve as an actualized commitment that subsequent history can inherit.
 
-Crucially, canonicity does \emph{not} require long-range predictability, and it is not refuted by deterministic chaos. A chaotic system exhibits extreme sensitivity to initial data that defeats finite-precision forecasting, yet every local state transition remains determinate. By contrast, genuinely \emph{non-computable} continuum dynamics---such as the three-dimensional wave equation constructed by \citet{PourElRichards1981}, where computable continuous initial data evolve to a non-computable value at a later time---poses a real test. If fundamental physics genuinely realizes non-computable real-valued observables or hypercomputation in a single completed local act, strict constructive canonicity fails. Canonicity is therefore a substantive, falsifiable commitment of Law~1 rather than a logical truism, and it specifies no digital computing hardware for nature.
+Determinate realization, prediction and effective computation are different requirements. Sensitivity to initial data can defeat finite-precision forecasting even when each transition is determined. The wave equation example of \citet{PourElRichards1981} raises a separate question about non-computable values arising from computable data. A non-computable value could still be uniquely determined. Requiring an effective procedure for every such value would strengthen the demand that a settled record have definite answers. Theorem~\ref{thm:two} makes no such demand.
 
 \subsection{New operations must honor existing commitments}\label{sec:interface}
 
@@ -343,10 +534,10 @@ A companion Cubical Agda development \citep{Lande2026CoherenceDepth} obtains exa
 
 \subsection{The four requirements together constrain realization}
 
-We collect the preceding arguments in a single regulative principle. Throughout this paper, we reserve \emph{Principle} for conclusions of the philosophical argument under its stated assumptions, and \emph{Theorem} strictly for formal mathematical results (such as the machine-checked obligation-depth bound above).
+We now state the stronger regulative proposal. The depth bound above counts interfaces used by one structural obligation. Theorem~\ref{thm:two} counts reports on records. Neither count implies the other.
 
 \begin{principle}[Constitutive Law]
-A universe of the target kind can exist only as a coherent, equivalence-invariant, canonically executable structure whose identity and compatibility conditions are locally satisfiable.
+An account of realization should exhibit a coherent, equivalence-invariant, canonically executable structure whose identity and compatibility conditions are locally satisfiable.
 \end{principle}
 
 A formal account would have to say what counts as a witness, which presentations are equivalent, how closed constructions become determinate and where the checks of compatibility can be made.
@@ -365,7 +556,7 @@ Let $H$ again denote the history so far, and let $A(H)$ contain the immediately 
 
 \subsection{A choice needs grounds available when it is made}\label{sec:why-local}
 
-A time-symmetric or all-at-once constraint theory restricts whole histories without privileging a temporal direction \citep{Price1996,WheelerFeynman1945,WheelerFeynman1949,Adlam2022,ChenGoldstein2022}. Even if such a theory gave a complete global description of admissible histories, the question would remain how an extension is justified \emph{from within} a realized prefix. Appealing to what eventually happens presupposes part of the very history to be explained, and conflicts with causal locality whenever two laboratories share an identical past but diverge in the future (Paper~3). Our demand for locality follows from taking internal becoming seriously.
+A time-symmetric or all-at-once constraint can restrict whole histories without privileging a direction of time \citep{Price1996,WheelerFeynman1945,WheelerFeynman1949,Adlam2022,ChenGoldstein2022}. The tree in Proposition~\ref{prop:representation} can be obtained from just such a constraint. Its existence gives no assurance that a clerk inside the process can construct it or use it to decide what to do. We add a demand for grounds available \emph{from within} a realized prefix. Appealing to what actually happens tomorrow would presuppose part of the history the decision is meant to explain.
 
 Three uses of ``local'' need to be kept apart.
 \begin{itemize}
@@ -379,7 +570,7 @@ The continuation cone is a set of admissible extensions. Its shape may itself ch
 \subsection{A rule may use what a step enables, even if nobody uses it}\label{sec:local}
 
 \begin{definition}[Localizability Requirement]
-Any viable Selective Law must order admissible continuations by properties encoded in the realized history it inherits, in the candidate continuation itself, and in the immediate structural relations between the candidate and the admissible field opened by its hypothetical integration.
+Under the proposed Selective Law, grounds for comparing admissible continuations must be available in the inherited history, the candidates and the immediate structural relations between each candidate and the field opened by its hypothetical integration.
 \end{definition}
 
 For example, a lemma may permit a new inference as soon as it has been proved. We can check the inference against the lemma and the previous assumptions. We need know nothing about which proof anyone will write next. In this sense ``if we add this lemma, that inference becomes available'' is a \emph{structural counterfactual}.
@@ -478,7 +669,7 @@ Write $y\prec_H x$ when $y$ is strictly preferred to $x$ at history $H$. We comp
 Whenever a continuation is actualized at $H$, it must be admissible, sufficient and constructively prime in that context. No other admissible, sufficient and prime continuation may strictly outrank it. Its integration into realized history updates the field of further admissible continuations.
 \end{principle}
 
-The statement is conditional. If no offer suffices, no next step is licensed. A tie can leave two offers eligible. The principle supplies neither an event that breaks the tie nor a guarantee of continued growth.
+The statement is conditional. If no offer suffices, no next step is licensed. A tie can leave two offers eligible. The principle supplies neither an event that breaks the tie nor a guarantee of continued growth. In Theorem~\ref{thm:two} the mark represents a commitment already made. Principle~2 restricts what may receive the mark.
 
 \clearpage
 \begin{remark}[Three proposed applications]
@@ -535,7 +726,7 @@ For the rest of this paper, define $x\in\mathrm{Eligible}(H)$ to mean that \emph
 \end{aligned}
 \]
 
-The second line excludes a strictly better rival that also passes the first line. These conditions define eligibility in this scheme. For occurrence they give only necessary conditions. If an eligible $x$ is actualized, the next history is
+Write $E(H)=\mathrm{Eligible}(H)$. The second line excludes a strictly better rival that also passes the first line. These conditions define eligibility in this scheme. For occurrence they give only necessary conditions. If an eligible $x$ is actualized, the next history is
 
 \[
 H' = I(H,x).
@@ -555,18 +746,18 @@ H' = I(H,x).
     \node[stage, minimum width=2.25cm] (H) {\textbf{History $H$}\\\footnotesize Inherited\\commitments};
     \node[law1, right=0.5cm of H] (A) {\textbf{Law 1: $A(H)$}\\\footnotesize Coherent, invariant,\\canonical, local};
     \node[law2, right=0.5cm of A] (E) {\textbf{Law 2: $\mathrm{Eligible}(H)$}\\\footnotesize Sufficient ($S_H$),\\prime ($P_H$), unbeaten ($\preceq_H$)};
-    \node[outbox, right=0.5cm of E] (Hp) {\textbf{Next $H' = I(H, x)$}\\\footnotesize Irreversible update\\(ties or halt allowed)};
+    \node[outbox, right=0.7cm of E] (Hp) {\textbf{Next $H' = I(H, x)$}\\\footnotesize Given occurrence of $x$\\the history extends};
 
     \draw[arr] (H) -- (A);
     \draw[arr] (A) -- (E);
-    \draw[arr] (E) -- (Hp);
+    \draw[arr,dashed] (E) -- (Hp);
 
     % Localizability note cleanly centered below the entire diagram
     \node[font=\footnotesize, text=accentorange!90!black, align=center, below=0.55cm of $(A.south)!0.5!(E.south)$] (loc)
         {\textbf{Localizability (Def.~5):} Decisions read only $H$, $x$, and immediate structural openings\\ in $A(H)$---never the remote future.};
     \draw[->, dashed, accentorange!80] (loc.north) -- ($(A.south)!0.5!(E.south) + (0,0.02cm)$);
 \end{tikzpicture}
-\caption{The two-role architecture of Principles~1 and~2. Law~1 filters coherent admissibility $A(H)$; Law~2 isolates the locally eligible cone $\mathrm{Eligible}(H)$ without forbidding ties or a halt; integration $I(H, x)$ updates the basis of subsequent steps.}
+\caption{The proposed laws at a single step. Law~1 constrains $A(H)$ and Law~2 tests eligibility. The dashed arrow requires an occurrence. A tie leaves several eligible arguments for $I$, and an empty eligible set licenses no update.}
 \label{fig:two-laws}
 \end{figure}
 
@@ -595,14 +786,14 @@ Critical sufficiency ($S_H$) & Clears present debt or open gain bar & Picking th
 Primeness ($P_H$) \& rank & No sufficient proper part; unbeaten under $\preceq_H$ & Gratuitous bundles or overriding strictly better rivals\\
 \bottomrule
 \end{tabular}
-\caption{Complete inventory of the four Constitutive Law conditions and seven Selective Law conditions (grouped into structural frame and eligibility filter), matching Section~\ref{sec:scope}.}
+\caption{The proposed conditions on realization and selection. Theorem~\ref{thm:two} allows different mechanisms to produce the same public records.}
 \label{tab:two-roles-summary}
 \end{table}
 
 The expression $I(H,x)$ needs $x$ as an argument. Listing eligible arguments, even listing exactly one, does not perform the update.
 
 \clearpage
-\subsection{A comparison can remove the only uniform choice}
+\subsection{A comparison can remove the only uniform choice}\label{sec:swap}
 The Cubical Agda development \texttt{SelectionDepth}\footnote{The repository directory \path{proofs/agda/SelectionDepth/} contains the proofs and a guide to the hypotheses.} gives an example. Let $U$ have two points interchanged by $s$, with neither marked as first. Consider maps $f:U\to\{0,1\}$. Treat each as indivisible and sufficient, and stipulate a preference for the constant zero map over all other maps, which tie. With only the individual checks on each map, constant zero wins uniquely.
 
 Now include a comparison between two actions. The input action $s$ exchanges the points. The output action $t$ exchanges the bits, so $t(z)=1-z$. Applying the input action before the map must agree with applying the output action after it. Thus
@@ -610,6 +801,8 @@ Now include a comparison between two actions. The input action $s$ exchanges the
 f(sx)=t(f(x))=1-f(x).
 \]
 Both constants fail. The two remaining maps tie. Exchanging the input points exchanges the survivors, so no rule respecting this relabeling can pick a single map uniformly over the unmarked inputs. Marking a point supplies exactly the missing information. Send that point to zero and the other to one. Conversely each surviving map marks its unique zero. The nonconstant maps became eligible because a rival disappeared.
+
+There is a precise test for residual information in this example. Attach to each surviving alignment $f$ an arbitrary type $T(f)$ of further obligations while keeping the ranking through $f$. Each available lift still wins. Reading the unique zero recovers the full certified step up to equivalence exactly when each $T(f)$ is contractible, meaning that it has a solution unique up to coherent identification. Indeed the map factors as the projection from $\sum_f T(f)$ followed by the equivalence between alignments and their zeros. Its fibers are the $T(f)$. The two directions are checked in \texttt{Commitment.agda}. An extra independent bit fails this test even if every recorded zero is unchanged. Whether the bit matters depends on what later questions may read.
 
 \subsection{When do pairwise comparisons preserve all finite runs?}
 
@@ -665,7 +858,24 @@ To see what critical sufficiency and constructive primeness achieve beyond a sim
     \item With all three admissible proposals present, it selects the bundle $d$ (score $9$), forcing an unrequested search feature to piggyback on an urgent maintenance obligation without ever passing an independent cost-versus-gain test.
     \item If the bundle $d$ is unavailable and only $b$ and $c$ remain, it selects $b$ (score $5 > 4$), adding a new feature while leaving the register's live promise broken.
 \end{enumerate}
-Principle~2 avoids both failures without inventing ad-hoc penalty weights. Critical sufficiency disqualifies $b$ while the obligation is live; constructive primeness disqualifies $d$ because its proper component $c$ already discharges the obligation on its own. The register cleanly executes $c$ first and evaluates $b$ on its own merits at the updated history $H' = I(H,c)$.
+Under Principle~2, sufficiency disqualifies $b$ while the obligation is live, and primeness disqualifies $d$ because $c$ already discharges the obligation. If the register makes a repair, it performs $c$ first and can then evaluate $b$ at $H'=I(H,c)$. A different objective could favor batching the changes. The example distinguishes the policies without proving that a world permitting bundles could have no determinate history.
+
+\subsection{Can the reader recover eligibility without being told it?}\label{sec:audit}
+
+Here is a positive case of the test in Section~\ref{sec:third}. Consider a register in which requests and acknowledgments carry public identifiers. The inherited entries determine the finite set $J$ of requests still owed an index entry. Take $J\ne\varnothing$. A proposal lists the edits it would perform. The register permits a trial on a copy followed by a lookup of any $j\in J$. Each trial returns one definite answer. Suppose all these experiments are available before commitment and the remaining horizon includes the lookup.
+
+Let $L$ now describe the possible records of these experiments, including a trial for every admissible proposal. Distinguish trial labels from committed entries. Write
+\[
+ U_H(x)=\{j\in J:H\,\mathrm{trial}(x)\,\mathrm{found}(j)\in L\}.
+\]
+A trial returning a miss for $j$ cannot also return a hit for that $j$. Take the proper components of $x$ to be admissible proposals whose edit lists are strict subsets of its own, and tie all prime repairs. Then the eligible repairs are precisely
+\[
+ \left\{x\in A(H): U_H(x)=J\ \land\
+       \nexists\,y\in A(H)\ \bigl(y\subsetneq x\ \land\ U_H(y)=J\bigr)\right\},
+\]
+where inclusion compares edit sets. Indeed the trial menu recovers $A(H)$, the lookup answers recover sufficiency and the smaller edit sets test primeness. Tying the survivors removes any additional comparison. In the example $b$ misses the outstanding request, $c$ finds it and $d$ contains $c$. The reader recovers $\{c\}$ without an eligibility label.
+
+This derivation uses independently readable operations. It would fail if the reader could inspect only the committed repair. It would also fail for an unreported ranking that sometimes prefers $c$ to $e$ and sometimes ties them, even if both trials and the actual repair $c$ stay fixed. The distinction between the two cases is empirical in a concrete application. Which tests does its public interface actually support?
 
 \section{What does eligibility actually explain?}
 
@@ -673,7 +883,7 @@ Principle~2 avoids both failures without inventing ad-hoc penalty weights. Criti
 
 The register example locates our claim inside two established philosophical literatures. First, theories of probabilistic and contrastive explanation \citep{Railton1978,Salmon1984,Hitchcock1999} emphasize that explaining why an indeterministic outcome occurred (by citing laws, initial conditions, and objective probabilities) need not yield a contrastive explanation of why \emph{this} outcome occurred \emph{rather than} an equally probable rival. Second, debates over the Principle of Sufficient Reason and Buridan's ass \citep{Leibniz1717,Pruss2006,DellaRocca2010} show the recurring tension between demanding a differentiating reason for every selection and acknowledging genuinely symmetric alternatives.
 
-What the two-role framework adds to those debates is architectural rather than merely semantic. Rather than treating ties or contrastive gaps as isolated curiosities inside a fixed outcome space, Principle~2 embeds them in a cumulative, history-mutating commitment order: (i) admissibility and constructive primeness prune inconsistent options and gratuitous bundles before comparison; (ii) genuine ties are preserved explicitly as branching cones of eligible continuations rather than concealed by presentation-sensitive tie-breakers; and (iii) whichever eligible option occurs irreversibly alters the future admissibility cone $A(H')$, turning an initially symmetric branch point into an asymmetric inherited past.
+The register adds a consequence for later decisions. Both repairs may be eligible, yet a later reader may need to consult the particular method recorded. The eligibility test retains the alternatives, and the actual entry supplies a new premise for the next question. Sometimes the alternatives lead to precisely the same future options. Distinct pasts can then matter to a question about what happened even when their residual possibilities agree.
 
 Ask what a fact depends on, in the sense of what makes it hold. Philosophers call this kind of explanatory dependence \emph{grounding} \citep{Fine2012,Schaffer2009,Rosen2010}. The vocabulary helps separate two claims that can sound alike when we simply ask why the repair was chosen.
 
@@ -689,30 +899,21 @@ A structural description can represent this entire dependence, including all pos
 
 \section{How much of the account is necessary?}\label{sec:scope}
 
-There are three levels of commitment in the argument. They differ in what evidence could count against them.
+Three levels of claim require different arguments.
 
-\subsection{The necessity claim depends on the explanatory target}
+\subsection{What the representation establishes}
 
-For a stable world with determinate becoming, understood as in Section~\ref{sec:start}, we have argued for the following requirements.
+Theorem~\ref{thm:two} establishes necessity, sufficiency and exhaustiveness for public record tests with the specified reporting convention. Theorem~\ref{thm:questions} recovers two classes of information even when readers can ask any normalized monotone question compatible with the same changes of resolution. Without any convention on encoding, every adequate description must still recover the possible tree and the marked path.
 
-\begin{enumerate}
-    \item Reality requires both a constitutive law and a selective law.
-    \item The constitutive law must at least require coherent realizability, equivalence-invariance, canonical executability, and local satisfiability of compatibility burdens.
-    \item The selective law must at least require localizability, commitment, admissibility, valuation, critical sufficiency, constructive primeness understood regulatively, and coherent integration.
-\end{enumerate}
+\subsection{What the two laws add}
 
-The first claim would fail if a purely constitutive description could explain occurrence in the relevant sense, or if actualization made sense in the absence of any constraint on possibility. The more specific claims depend on the arguments about realizability and the failures examined in Sections~\ref{sec:law1} and~\ref{sec:law2}.
+To infer exactly two explanatory roles we would need to defend three further claims. The roles must jointly settle the public tests. Each basic role must be expressible by a uniform report of Theorem~\ref{thm:two} or a question of Theorem~\ref{thm:questions}. Finally, mutually recoverable answers must count as one role. With these premises the two classes are forced. An account of causal production could reject the second premise, and an account of grounding could reject the third.
 
-\subsection{The two laws propose a way to meet those requirements}
+Section~\ref{sec:sufficient-rep} gives a test for a stronger objection. Exhibit two systems with identical answers at every relevant resolution but different answers to a further indispensable question. The difference establishes independence. To establish necessity one must explain why omitting that answer leaves the phenomenon itself unexplained.
 
-Principles~1 and~2 collect the requirements into two proposed formulations.
+The case for this approach is strongest when the question is how earlier events bind later ones. Changing the recorded prefix can change the continuations available to its successors. The residual formula explains this dependence. It leaves open what produces an event or fixes its chance. Proposition~\ref{prop:three} shows the price of demanding independent eligibility, while Section~\ref{sec:audit} derives it for one class of registers.
 
-\begin{enumerate}
-    \item The Constitutive Law is best stated as the requirement that a universe of the target kind be a coherent, equivalence-invariant, canonically executable structure whose identity and compatibility conditions are locally satisfiable.
-    \item The Selective Law permits integration only of an admissible, sufficient and constructively prime continuation with no strictly better rival satisfying the same conditions. Either a complete repair or a justified open offer can meet the sufficiency test in its appropriate context. Integration updates the basis of further choices.
-\end{enumerate}
-
-One could accept the need for both roles and challenge the comparison in Section~\ref{sec:schema}. One could also argue for a third irreducible role by the test in Section~\ref{sec:roles}. These objections would affect different parts of the account.
+Principles~1 and~2 go further still. They propose witnesses, local compatibility and determinate execution for constitution, and present grounds, critical sufficiency, primeness and comparison for selection. A register that regularly commits an adequate repair together with a redundant feature can keep a perfectly determinate history. It violates our primeness requirement. To defend that requirement one needs an additional reason to insist that each optional commitment be justified separately. Similar arguments are owed for the other proposed conditions.
 
 \subsection{Each application still needs a concrete test}
 
@@ -730,7 +931,7 @@ Other questions remain open. How should a theory represent a decomposition into 
 
 The register had room for one entry and two equally good proposals. Knowing why both qualified could tell us why either would have been defensible. It could never tell a later reader which request to honor. For that, the reader would need the result of an actual commitment.
 
-The distinction scales to the problem with which we began. Coherent possibility gives a world its order of form. Local actualization gives it an order of becoming. An explanation of a determinate history must connect the two. The open question for each application is what, in that setting, makes one eligible possibility an event whose consequences the next stage inherits.
+For the finite record tests, the possible tree and the marked path are both indispensable and jointly sufficient. A reader who groups outcomes consistently has exactly those two basic reports. For an explanation of becoming, the decisive question is whether the grounds of a choice can themselves be recovered. The trial register shows how this can happen. Two registers with the same trials and the same entry but different rankings show where the argument can fail.
 
 \phantomsection
 \addcontentsline{toc}{section}{References}

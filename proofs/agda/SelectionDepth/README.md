@@ -1,4 +1,30 @@
-# When does a coherence check force a choice?
+# What must a record preserve, and when does a coherence check force a choice?
+
+## Representation and minimality
+
+[Paper 0 §4](../../../papers/foundations_reality.pdf#page=9) starts with questions about events at finite resolution. The reader knows the candidate labels. A report may reveal which labels are possible, which one was realized or both in combination with other reports. The reader gets neither the possible set nor the realized label as side information.
+
+| Result | Checked argument |
+|---|---|
+| Necessity | [ReportBound](ReportBound.agda) checks four legal registers, separation by singleton events and a pigeonhole proof. Even arbitrary decoders of one nonempty subset cannot recover all answers (`one-impossible`). |
+| Sufficiency | [RegisterTests](RegisterTests.agda) reconstructs a unique support and mark from finite Boolean tests and proves the converse. `Adjacent.to-image` and `Adjacent.from-image` equate consistency under pullback with projection of supports and marks. |
+| Histories | [HistoryRepresentation](HistoryRepresentation.agda) reconstructs a prefix system for a decidable language with a valid finite mark. `System.residual` handles continuations when a label has at most one successor per state. `Factor` proves unique factorization of invariant observations. `Register` witnesses both losses of information. |
+| Exhaustiveness | [OutcomeReports](OutcomeReports.agda) classifies nonempty subset reports commuting with surjections. `Minimality.Family.Necessity.necessary` finds both kinds in every adequate searchable family. `pair-adequate` proves sufficiency. |
+| Independent check | [EventQuestions](EventQuestions.agda) drops the subset format. The normalized monotone Boolean questions commuting with pullback are could, did and must. The two complement decoders and four non-recovery results yield exactly two information classes. |
+| Changed target | [EligibilityReports](EligibilityReports.agda) permits an independently visible eligible subset containing the mark. `Enriched.exactly-three` classifies reports as the mark, eligible set or full support. |
+
+The subset proofs compare membership by mutual implication. On discrete carriers the unmarked binary membership test determines every report. The two-way classification assumes this one test is decidable. Extracting witnesses from an adequate family uses searchable indices and a decision per report. The enriched classification uses a Boolean eligibility predicate, two binary decisions and finite search. The paper combines the adjacent-level calculations into a finite tree. Its [trial register](../../../papers/foundations_reality.pdf#page=28) and the further premises connecting reports to explanation are arguments in the manuscript.
+
+To replay these six modules from `proofs/agda` with Agda 2.8.0, run the following PowerShell commands. They use only built-ins and sibling modules.
+
+```powershell
+foreach ($name in 'RegisterTests','ReportBound','HistoryRepresentation','OutcomeReports','EventQuestions','EligibilityReports') {
+    agda --no-libraries --safe --without-K --ignore-interfaces -i . "SelectionDepth/$name.agda"
+    if ($LASTEXITCODE -ne 0) { throw "Agda failed on $name" }
+}
+```
+
+## Selection depth and uniform choice
 
 **A binary comparison can destroy the last uniform way to select a continuation.** In the example below the unary problem has a unique winner. Imposing the comparison leaves two valid seals, yet no presentation-independent function can pick one over all unmarked inputs. A single point of the input is exactly enough to make the choice. All the higher trace in the example can then be reconstructed up to contractible choice.
 
@@ -8,7 +34,7 @@ This is a conditional connection between the two papers. A second experiment giv
 
 ## 1. What would have to be unified?
 
-[Foundations, §§1 and 3](../../../papers/foundations_reality.tex#L83) distinguishes what can be admitted from what enters realized history. Its [exhaustiveness argument](../../../papers/foundations_reality.tex#L229) is relative to a specified explanatory task and explicitly open to challenge. Its [discussion of local satisfiability](../../../papers/foundations_reality.tex#L285) places the depth theorem within the constitutive role.
+[Foundations, §§1 and 3](../../../papers/foundations_reality.tex#L175) distinguishes what can be admitted from what enters realized history. Its [exhaustiveness theorem](../../../papers/foundations_reality.tex#L405) concerns uniform reports on finite records. Its [discussion of local satisfiability](../../../papers/foundations_reality.tex#L521) places the depth theorem within the constitutive role.
 
 [LMCS, §5](../../../papers/1_coherence_depth_LMCS.tex#L2083) counts the old opaque interfaces that an obligation irreducibly uses. The [conclusion](../../../papers/1_coherence_depth_LMCS.tex#L2960) gives $d_{\rm obl}=2$ and $d_\mu\leq 2$ for the fixed calculus. The first concerns exact spaces of witnesses. The second bounds the arity of primitive fields in minimal public signatures. Neither counts axioms, steps of time or bits of choice.
 
@@ -30,7 +56,7 @@ Q_H(x)\times\neg\sum_{y\in A_j(H)}
 \bigl(Q_H(y)\times(y\prec_H x)\bigr).
 $$
 
-This implements the [local eligibility schema](../../../papers/foundations_reality.tex#L453). The order and both filters can depend on the whole public history. Their specific content is a parameter.
+This implements the [local eligibility schema](../../../papers/foundations_reality.tex#L701). The order and both filters can depend on the whole public history. Their specific content is a parameter.
 
 Given a winning step $w$ with underlying extension $x$, set
 
@@ -161,7 +187,7 @@ The proof assumes a request for one concrete outcome. It cannot explain why ther
 
 A stronger unification would have to explain why the relevant histories necessarily expose a family with no uniform choice, why one outcome must be retained, and why every further structural obligation has a free face or an equivalent reconstruction. The two papers supply different parts of that picture. The bounded counterexample shows exactly where a general derivation still needs a premise.
 
-## Replay
+## Replay the four selection depth modules
 
 From `proofs/agda` with Agda 2.8.0 and `cubical-0.9` registered, run
 

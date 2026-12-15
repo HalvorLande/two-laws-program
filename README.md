@@ -1,10 +1,10 @@
 # The Two Laws & Constructive Idealism Program
 
-**v1.6.0 · 14 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
+**v1.6.0 · 15 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
 
 Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series and GPT-6.3 Astra on Papers 00, 1, 2 and 3.
 
-> **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (15 pages). An undergraduate-accessible guided tour of the entire program—from strongly typed code and the Curry--Howard--Voevodsky trinity through constructive idealism, spacetime kinematics, gravitational records, neural grokking, and artificial agency.
+> **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (16 pages). An undergraduate-accessible guided tour of the entire program—from strongly typed code and the Curry--Howard--Voevodsky trinity through constructive idealism, spacetime kinematics, gravitational records, neural grokking, and artificial agency.
 
 **Active empirical priority · [Paper 4](papers/paper_4_the_ladder_and_the_loss.pdf)**
 
@@ -22,8 +22,8 @@ All seven papers share a unified monograph layout with prose-first main narrativ
 
 | Paper | Title | Pages | What the paper investigates |
 |---|---|---:|---|
-| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws Unite Logic, Spacetime, Learning, and Mind: An Undergraduate Guide to Constructive Idealism and the Two-Laws Program* | 15 | A guided tour of the program: from typed code and the Curry–Howard trinity to operational geometry, gravity, grokking, and agency. |
-| **[Paper 0](papers/foundations_reality.pdf)** · [Source](papers/foundations_reality.tex) | *Reality Requires Two Laws: Coherent Possibility and Selective Actualization* | 28 | Why explaining a determinate history requires two irreducible roles (Principles 1–2); engages contrastive explanation, PSR, Adlam, and Chen–Goldstein. |
+| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws Unite Logic, Spacetime, Learning, and Mind: An Undergraduate Guide to Constructive Idealism and the Two-Laws Program* | 16 | A guided tour of the program: from typed code and the Curry–Howard trinity to operational geometry, gravity, grokking, and agency. |
+| **[Paper 0](papers/foundations_reality.pdf)** · [Source](papers/foundations_reality.tex) | *Reality Requires Two Laws: Coherent Possibility and Selective Actualization* | 33 | [Representation and minimality](papers/foundations_reality.pdf#page=9) for finite public records. Exactly two uniform reports survive grouping outcomes. Independently visible eligibility can require a third. [Agda proofs](proofs/agda/SelectionDepth/README.md#representation-and-minimality) |
 | **[Paper 1](papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf)** · [Source](papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) | *Actuality Is Awareness, and Opaque Interfaces Carve Perspective: Constructive Idealism, Covariant Selection, and Fixed-Jet Transport* | 20 | [Formal results](proofs/agda/Wall1/README.md) on opaque access, invariant selection with no invariant winner, comparison paths, fixed-jet transport, and nested occlusion. |
 | **[Paper 2](papers/paper_2_the_great_occlusion.pdf)** · [Source](papers/paper_2_the_great_occlusion.tex) | *Spacetime Is the Shared Geometry of Finite Public Records: Occlusion, Relational Radar, Curvature Loops, and Physical Law* | 30 | [Optical loops, equal-energy Einstein bridge & 3D entropy floor](verification/paper2_curvature/README.md); [metric-free rings, lattices & holonomy](verification/paper2_geometry_origin/README.md); [35-world kinematic corridor](verification/paper2_parity_and_continuum/DERIVATION.md). |
 | **[Paper 3](papers/paper_3_the_two_sides_of_the_turnstile.pdf)** · [Source](papers/paper_3_the_two_sides_of_the_turnstile.tex) | *Horizons Turn Quantum Alternatives Into Irreversible History: Gravitational Readout, Phase Recovery, and Causal Locality* | 12 | [Decoder audit](output/pdf/paper_3_decoder_audit.pdf) · [Tidal readout](output/pdf/paper_3_tidal_recovery.pdf) · [Recovery and horizons](output/pdf/paper_3_horizon_access.pdf) · [Derivations and checks](verification/paper3_horizon_turnstile/README.md) |
@@ -77,7 +77,7 @@ two-laws-program/
 ├── proofs/
 │   ├── agda/LawV2/                            # 13 self-contained Agda 2.8.0 (--safe --without-K) proof modules
 │   ├── agda/Wall1/                            # 128 research modules on public use, selection, transport & cube Bianchi
-│   ├── agda/SelectionDepth/                   # 4 Cubical Agda modules on finite selection depth
+│   ├── agda/SelectionDepth/                   # 10 safe Agda modules on representation, reports and selection
 │   ├── agda/CohesivePilot/                    # 3 Cubical Agda modules on guarded clocks and time orientation
 │   ├── agda/RelationalRadar/                  # 1 Cubical Agda module on clock-free 1+1 causal order
 │   └── agda/RecordGeometry/                   # 16 Cubical Agda modules on locality, lattices, holonomy & thermodynamics

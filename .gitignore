@@ -25,5 +25,6 @@ _build/
 .DS_Store
 Thumbs.db
 
-# Third-party reference papers kept locally (cited by arXiv ID)
+# Third-party reference papers & personal correspondence kept locally
 quantum mechanics and observers in a closed universe.pdf
+*.eml
