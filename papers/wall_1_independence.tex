@@ -1,0 +1,195 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,array,xcolor,tikz,fancyhdr,xurl}
+\usepackage{hyperref}
+\definecolor{navy}{HTML}{173C57}
+\definecolor{teal}{HTML}{116C63}
+\definecolor{rust}{HTML}{98471D}
+\definecolor{pale}{HTML}{EEF5F4}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=navy,pdftitle={Does continuing history force higher types?}}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{navy}TWO LAWS\quad / \quad FOUNDATIONS}
+\fancyhead[R]{\small\sffamily\color{teal}WALL 1\quad / \quad INDEPENDENCE}
+\fancyfoot[L]{\small\sffamily\color{navy}Research supplement to Papers 0 and 1 \quad / \quad 16 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\newcommand{\topic}[2]{\clearpage\pdfbookmark[1]{#2}{topic.\thepage}%
+{\small\bfseries\sffamily\color{teal}#1\par}
+{\Large\bfseries\sffamily\color{navy}#2\par}\smallskip}
+\newcommand{\lead}[1]{\par\smallskip{\bfseries\sffamily\color{navy}#1}\par\nobreak}
+\newcommand{\result}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+\colorbox{pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{navy}#1}}\endgroup\par}
+\newcommand{\file}[1]{\textsf{\small\color{teal}#1}}
+\newcommand{\bits}{\{0,1\}}
+\raggedbottom
+
+\begin{document}
+\pdfbookmark[1]{The independence result}{start}
+{\sffamily\bfseries\color{navy}\fontsize{24}{28}\selectfont
+Does continuing history\\force higher types?\par}
+{\large\color{teal}A growing record with a fixed set of operations\par}
+\medskip
+
+A history can remember every decision, use each decision again indefinitely and still have no occasion to internalize a general function space. This gives a negative answer to one precise version of the activation problem in Paper~1. The decisive distinction is between the capacity of the record and the expressive power of a single public type.
+
+\result{\textbf{Countermodel theorem.} There is an interpretation of both principles of Paper~0, with the founding judgments
+$\mathcal U_0:\mathcal U_1,\ 1:\mathcal U_0,\ \star:1$,
+in which every infinite binary stream marks a lawful history. Every step is irreversible, sufficient, constructively prime and unbeaten. It adds a public distinction that all later stages retain and that constrains infinitely many later decisions. The rule signature is fixed. After the first step no small type has more than two values. General small $\Pi$ and $\Sigma$ are impossible there. No public use requires an informative circle or the fixed-jet transport service $M_{10}$.}
+
+\lead{What grows}
+At depth $n$ there are exactly $2^n$ distinguishable continuation behaviours. A lossless summary needs $n$ bits even if its decoder knows the depth. Thus a history with bounded \emph{total} state is ruled out for this example. The lower bound comes from future admissibility alone. It holds if direct access to old entries is withdrawn.
+
+\lead{What stays bounded}
+The transition uses a fixed alphabet and three tape heads. Each moves by at most two cells. In units of one local update, the ratio of new independent observations to stabilization cost is one at every depth. Full replay as a condition of every write produces a different answer. Section~5 shows exactly where the unit-gain version stops and which broader valuation permits it to continue.
+
+\lead{The quantifier that matters}
+The founding judgments fix the initial small universe. Paper~0 also needs a continuation space, an account of public use, a cost and a comparison. This supplement gives one such interpretation. It does not derive a tape or binary choice from $\star$. A necessity claim over \emph{every} permitted interpretation must cover this one. A claim about a particular stronger founding calculus needs a separate model check.
+
+\topic{02 \quad THE CONSTRUCTION}{Two old answers constrain each new choice}
+
+A record $h=b_1\ldots b_n$ is a rooted ordered chain, with one of two distinguishable orientations at each occupied position. The empty root carries the founding witness. A cursor sits at a position $a$ with $0\leq a\leq n$. Write $b_0=0$ for the public convention at the left boundary. This convention assigns no additional inhabitant to Unit.
+
+A proposed seal has three binary fields. The first two are public claims about the tip and the cursor. A candidate whose claims are wrong is refused. The legal choices are
+\[
+ (b_n,b_a,0)\qquad\text{and}\qquad (b_n,b_a,1).
+\]
+The two claims can be reconstructed from the past. Only the last field $x$ contributes fresh information. On acceptance write $b_{n+1}=x$ and set
+\[
+ a'=\begin{cases}a-1 & a>0,\\ n+1 & a=0.\end{cases}
+\]
+No previous cell changes. The bit just entered is the required first claim at the next step. The two successors therefore have disjoint menus of legal seals.
+
+\begin{center}
+\begin{tikzpicture}[x=1.25cm,y=.77cm,every node/.style={font=\small\sffamily}]
+\foreach \i/\v in {0/root,1/1,2/0,3/1,4/1,5/0}{
+ \draw[navy!55,fill=pale] (\i-.46,-.45) rectangle (\i+.46,.45);
+ \node[text=navy] at (\i,0) {\v};
+ \node[text=navy!80] at (\i,-.86) {\i};}
+\foreach \i/\v in {1/audit,4/standby,5/tip}{
+ \draw[->,teal,thick] (\i,1.1)--(\i,.48);
+ \node[teal,above] at (\i,1.1) {\v};}
+\draw[dashed,rust] (5.54,-.45) rectangle (6.46,.45);
+\node[text=rust] at (6,0) {$x$};
+\end{tikzpicture}
+
+\small At depth five the permitted seals are $(0,1,0)$ and $(0,1,1)$.
+\end{center}
+
+\lead{A reset without a jump}
+Maintain a standby head at $j=n-a$. If $a>0$, move the audit head one cell left, the standby head two right and the writer one right. Then $(a-1)+(j+2)=n+1$. If $a=0$, the standby head is already at the tip. Advance it once and exchange the two roles. The former audit head is now the standby head at the root. These operations preserve $a+j=n$ without computing either numerical address.
+
+Only a left boundary marker, the two exposed bits and the proposal are needed by the control. The model charges for bounded access to several heads, even when their physical separation grows. It assumes no bound on signal travel in a spatial implementation.
+
+\topic{03 \quad THE MEMORY THEOREM}{Every choice stays relevant}
+
+\lead{Recurrence on the actual path}
+Fix any stored position $i\geq1$ and any later time $n\geq i$. The cursor reaches zero after finitely many decrements. Its next reset puts it at the new tip, past or at $i$. It then visits $i$ on the way back. Every legal seal at that visit must give $b_i$ as its second claim. The argument works after any proposed deadline and for every sequence of new bits. No reader has to request an audit.
+
+\lead{A single family of experiments separates all histories}
+Let $L(h)$ be the language of finite sequences of \emph{complete public seals} legal after $h$. The cursor schedule depends only on depth. For each length-$n$ record $h$, issue $2n+2$ further legal seals using zero for every new bit. Call the resulting word $Z(h)$. Then
+\[
+ |h|=|g|=n\quad\Longrightarrow\quad
+       Z(h)\in L(g)\ \Longleftrightarrow\ h=g .
+\]
+To prove the forward direction let the initial cursor be $a$. The first $a$ steps read the oldest $a$ cells in reverse order. After one reset the tip is $n+a+1$. The next $n+1$ readings descend through position $a+1$, covering the remaining original cells. The total $a+1+n+1$ is at most $2n+2$. All forced readings must agree. The reverse direction follows by construction.
+
+\lead{Minimum storage}
+Suppose a recorder gives the same code to $h$ and $g$ only when every continuation legal at $h$ is legal at $g$. Testing $Z(h)$ forces injectivity on the $2^n$ words. Keeping the word suffices because the cursor can be reconstructed. The bound holds even when only the particular probes $Z(h)$ must be respected. It continues to separate distinct prefixes after equal amounts of arbitrary further growth on either side.
+
+\result{\textbf{Hide all three fields.} Let a lamp show only the conjunction $b_a\wedge x$ of the audit and the new choice. Darkness is always possible. For every old position $i$ and every deadline, there is a later decision time, the same on \emph{all} paths, when light is possible exactly if $b_i=1$. Indeed the cursor visits $i$ then, and both choices of $x$ are eligible. A dark interval followed by light therefore distinguishes any two equal-length histories that differ at $i$. Observing $x$ alone would lose this distinction.}
+
+\lead{Finite horizons}
+At each depth every binary word occurs and extends both ways. Deleting the last entry maps the possible records onto the previous set. Choosing one stream marks compatible prefixes. Possibility is nonempty intersection with the set of records, actuality is membership of the mark. These satisfy Paper~0's two report laws at every finite horizon.
+
+\topic{04 \quad THE PUBLIC INTERFACE}{A distinction that old computations cannot supply}
+
+Storing a new answer by itself need not create a reusable operation. Specify a fixed experiment. A challenger supplies an alternative sequence $u$ in a sealed comparison device. Every finite binary sequence is a possible sequence of free marks. The client sees the matches released at occupied cells, with no independent access to the unreleased input coordinates. The claim at position $i$ is
+\[
+                 q_i^h(u)=[u_i=b_i].
+\]
+An answer can be requested repeatedly with different challenges. Reading against a $1$ recovers the stored bit. The experiment uses finite probes. A longer probe can be presented to an old device, which still sees only its old prefix.
+
+\lead{Non-redundancy under arbitrary old computation}
+For a fixed record of length $n$, every match vector of length $n$ is realizable. Choose the stored bit at a desired match and its opposite elsewhere. Take two probes of length $n+1$ agreeing on the first $n$ coordinates and differing on the last. Every computation of the old answers agrees on these probes. The new comparator separates them. Conversely, all $n+1$ answers are fixed by the old ones and that single extra match. This is an exact one-bit increase in independent observations.
+
+\lead{Two explicit valuations}
+Credit a service once up to equality of answers on all probes. An alternative spelling earns nothing. Either count just the single comparisons, or count the specified requests $q_i\wedge q_j$ with $i\leq j$, including $q_i$ on the diagonal. The latter catalogue is fixed in advance. Distinct supports give distinct functions. Start with all matches true and flip a coordinate in the symmetric difference. The count is therefore exact.
+\[
+\begin{array}{lcc}
+\toprule
+ \text{Credited services} & \text{At depth }n & \text{Gained on one write}\\
+\midrule
+ \text{Individual comparisons} & n & 1\\
+ \text{One or two comparisons together} & n(n+1)/2 & n+1\\
+\bottomrule
+\end{array}
+\]
+
+Every new conjunction can separate two probes identical on the old prefix. The $n+1$ new functions still depend on just one fresh coordinate. Counting useful functions and counting independent information answer different questions.
+
+\result{\textbf{Where the gain comes from.} If the old basis could already inspect every probe coordinate, this proof of new access would fail. If only new operation \emph{schemas} earned credit, the repeated comparison schema would soon earn zero. Paper~0 leaves the valuation to the interpretation.}
+
+\topic{05 \quad THE TWO LAWS}{When is a write eligible?}
+
+\lead{Constitutive Law}
+A word, its cursor and the comparison device give simultaneous witnesses. An order-preserving relabelling of the rooted chain transports both heads and each addressed comparison. Changing the spelling of the two orientations transports the decoding key and boundary convention as well. Decoding recovers the same transition and eligibility. Closed tests compute by finite traversal and Boolean comparison. A fresh write preserves every old comparison on a common probe. Verifying this compatibility uses the append rule and its local invariant.
+
+\lead{Selective Law}
+The inherited contracts cover Unit use and computation, the promised comparisons and their preservation, and validation of proposed seals. The proof supplies an implementation for every contract. There is no outstanding debt. Optional extensions therefore compete in the open branch of Paper~1, Technical Postscript~3a. All finite sequences of seals compete at the same predecessor. Admissibility checks each seal at its own turn. A self-standing component is an earlier prefix. A later operation depends on the intervening positions. Removing its predecessors and rebasing it would change the proposal.
+
+Use $G$ for newly available tests, $\gamma=|G|$ and $\kappa$ for the stabilization cost. Require $G\ne\varnothing$ and $\kappa\leq d\gamma$. Prefer a superset of gains at no greater cost, with a strict improvement in at least one comparison. At $d=1$ the following two policies both support indefinite growth.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Policy at depth $n$ & $\gamma$ & $\kappa$ & $\gamma/\kappa$\\
+\midrule
+Local update, individual tests & $1$ & $1$ & $1$\\
+Replay after each write, one- and two-place tests & $n+1$ & $n+1$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+A unit is a bounded cell operation. Charging $K$ elementary operations for local work gives a lower bound $1/K$. Both legitimate seals are sufficient. The idle proposal gains nothing. Every longer admissible proposal contains its sufficient first write. This proves primeness and excludes every longer rival without a search bound. The two remaining alternatives tie. Occurrence supplies a choice and append makes it irreversible.
+
+\lead{Holding the one-bit valuation fixed}
+Charge full replay while crediting only single comparisons. Then $\gamma/\kappa=1/(n+1)$. Once $n\geq d$, a batch of $k>0$ seals gains at most $k$ such services and costs $\sum_{r=1}^k(n+r)>dk$. This policy reaches a genuine halt. The result assumes separate verification of each intermediate commitment. A different batch price requires another audit.
+
+\topic{06 \quad SELF-CONTAINMENT}{Can the history apply its own rule?}
+
+The implementation distinguishes small public values from the metalanguage in which the model is described. At the root a Tarski universe has just the code for Unit and its one decoded value. The two orientations enter as alternatives of the external transition relation. The first live comparison exposes a binary response. Give the public system a code for that response and elementary operations on it. This is the result sort of the first service. Adding a bare code with no issued comparison gains no test under either valuation.
+
+\lead{A finite test of its own eligibility}
+After the first write, a circuit on four separate response wires can compare the two public claims with the two old readings and conjoin the results. A reader can obtain a stored bit by comparison against true. For a proposed list, inspect whether it has exactly one member, then run the circuit. By the primeness proof this decides eligibility even against proposals of unbounded length. The root uses the same finite control externally. The structure of a proposed list and movement of the heads remain operations of the transition system.
+
+\lead{Remembering how to act}
+Take a unary Boolean expression $t$. Retain $t(0)$ and $t(1)$ in separate slots. A fixed Boolean circuit applied to those slots and a new input reproduces $t$ even after its syntax is gone. This internalizes a limited form of replay. It supplies neither a universal interpreter nor a requirement to store every action as one small value.
+
+The difference is provable. The two constants, identity and negation give four distinct graphs. A single small value with an evaluator recovering these graphs would have to distinguish four cases. Every available decoded carrier has at most two values. Thus even this restricted coding is impossible. The four ordered pairs give the same obstruction to a single code with both projections. Consequently general small $\Pi$ and $\Sigma$ fail at every positive stage. At the root, the single Unit code can already represent the degenerate instances of both constructions.
+
+\lead{Return and transport}
+Small carriers have unique equality proofs. No base loop can move a value, including through a normalized connection on a chosen image. An external identity jet admits direct transport. No informative circle or fixed-jet comparison is owed in this interface. These results concern the absence of a forced new operation. They do not exclude degenerate semantics for a circle or transport.
+
+\result{\textbf{The extra premise.} A request for a reusable \emph{single} small code with application would create a real deficit. The ability to reuse earlier judgments, even to check eligibility, leaves this packaging demand unexplained.}
+
+\topic{07 \quad SCOPE AND REPRODUCTION}{Which necessity claim fails?}
+
+\lead{The result}
+Within the range of interpretations allowed by the two principles, continuing productive commitment does not entail traversal of the reference spine. The same implementation handles the registered uses with all four proposed additions absent. Any activation test requiring failure of such a replay is therefore false here. This is a counterexample to entailment. Full logical independence in both directions would also require an appropriate positive model of the stronger conclusion.
+
+\lead{What the interpretation supplies}
+The founding acts alone specify neither an experiment nor an offer grammar. This interpretation supplies a rooted append boundary, a fixed comparison interface, separately meaningful public claims and an explicit tariff. Probe indices, tapes, contexts and Agda functions used to give semantics are external. Cost counts incremental work or revalidation as stated on page~5. It is distinct from the price of declarations in a particular native checker. Old queries may require long traversals. A bounded signature permits unbounded accumulated data.
+
+The result can survive larger menus. Any dominating proposal must supply the new comparison. If that costs at least the seal price and at that price can add at most the seal's gains, no competitor dominates. A sufficient prime alternative covering the gain and giving an extra service at the same cost would change the verdict. Nothing here proves that every native market has the first property.
+
+\lead{Verification record}
+The proof entry point is \file{Wall1.FlatIndependence.independence}. Its argument is any stream of occurrences. The proof covers all finite stages together. The associated thirteen Agda modules use safe checking without K. The model uses the existing two-regime selection interface. It introduces no new rewriting rule.
+
+The independent finite audit checked 8,191 prefixes through depth 12, accepted 16,382 one-step offers and rejected 49,146 malformed offers. Each of 32,764 legal two-step proposals had a sufficient proper component. The prescribed futures separated all 11,180,715 equal-length unordered pairs. A separate 100,000-step run checked bounded physical head movement in the tape model.
+
+\lead{Sources in this repository}
+Paper~0, \emph{Representation and minimality for determinate becoming}, the Constitutive and Selective Laws and their eligibility scheme. Paper~1, \emph{What makes a missing operation necessary?} and Technical Postscript~3a. The proof map and exact reproduction commands are in \path{proofs/agda/Wall1/Independence.md}. The finite audit is \path{verification/wall1_independence.py}.
+
+\end{document}

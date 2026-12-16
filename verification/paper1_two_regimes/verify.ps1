@@ -39,6 +39,27 @@ if ($OpenSeeds) {
     & (Join-Path $PSScriptRoot 'companion/handoff.ps1') -Repository $OpenSeeds -Choice
     & (Join-Path $PSScriptRoot 'companion/handoff.ps1') -Repository $OpenSeeds -Image
     & (Join-Path $PSScriptRoot 'companion/handoff.ps1') -Repository $OpenSeeds -Routes
+    & (Join-Path $PSScriptRoot 'companion/selector.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/downstream.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/functional.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/link.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/observe.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/retention.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/positive.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/consumer.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/branches.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/specialize.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/fork.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/generic.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/transport.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/point-return.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/reflect.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/coverage.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/readout.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/fun-index.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/project.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/represent.ps1') -Repository $OpenSeeds
+    & (Join-Path $PSScriptRoot 'companion/behave.ps1') -Repository $OpenSeeds
 }
 Push-Location (Join-Path $PSScriptRoot '../..')
 try {

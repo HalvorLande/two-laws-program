@@ -1,0 +1,39 @@
+# What survives when the issuer is gone?
+
+**Finding.** The two calls leave exactly the same saved CRP-1 module state. The experiment also records different substitutions and answers. The receiver can check a later supplied expression. I found no obligation to recover the result of this past call from the module state and its endpoint indices alone. A separate registered-family rule protects the use of the same filler under specified maps. It does not require forgetting those maps.
+
+This is a source audit of [the native test](observe.md#can-both-endpoints-stay-fixed), the local Agda results and the contracts below. Companion paths refer to `C:/DEV/old atomic folders/atomic-m1-integrated` at core commit `2f7145be3ce89fa282378fb5fd59014fc309363a`. The three experimental Rust sources used here match [the driver’s SHA-256 pins](observe.ps1#L17). The companion’s `docs/app_a_two_laws_formal_axioms.tex` lines 3–8 retire its old chronological rule and point to `C:/DEV/book/appendices/app_a_two_laws_formal_axioms.tex`. Appendix references below use that local text, SHA-256 `C2E77B77234B1C8AD3F16C5CB304217335E71D619D64AF73DF4FCBDF3E143341`. Its requirements are conditional on the chosen manifest and registration.
+
+## Two calls, one projection
+
+Fix $u=S(\star,\star)$, $x=T(\star,\star)$, $y=T(u,u)$ and commit to
+$M=\operatorname{elim}(t\mapsto Q(T(t,t)),d,u)$ from $d:Q(x)$ to $Q(y)$.
+Set $T$ constantly to $\star$. Then choose $S$ constantly $w$ or constantly $R(\star,w)$. Keep $Q$ constant Unit and $d=\star$ for the observation. Write $r=R(\star,w)$.
+
+| Data available | First history | Second history |
+|---|---|---|
+| Public modules and both endpoint indices | Four grants, $(\star,\star)$ | Same |
+| First substitution image | Constant $w$ | Constant $r$ |
+| Specialized result $v$ | $r$ | $R(\star,r)$ |
+| Submit $R(v,\star)=r$ with fixed expectation | Accepted | Refused |
+
+[The driver](observe.rs#L339) checks the original expression, the two stages and their direct composites. [Lines 460–483](observe.rs#L460) compare the actual image vectors and save the maps and specialized terms in `two.json`. [The observer](observe.rs#L105) takes both results as input. It can distinguish them **once supplied**. Returning $d$ once $T$ is known answers a fresh typing request. It changes the program selected earlier.
+
+## Which loss and which right?
+
+* **Publication.** In `experiments/pen-contextual-rules/src/main.rs` lines 296–345, publication reconstructs a module certificate and appends a bundle. Lines 350–379 check a caller’s schema with read-only access to the world. Lines 386–401 save and replay the compiler identity, publications and grants. Thus these calls add nothing to the serialized world. That projection omits both call histories completely. No rule here deletes the caller’s copies, forces retirement of the answer, or turns the world into a lookup table for past calls. See also `docs/open_s0/pen_contextual_rules/contract.md` lines 33–50.
+* **Receipts and reopening.** The same Rust file at lines 233–249 returns the schema, compiled judgment and proof separately. Lines 469–489 resubmit each full registered schema after reopening. In `experiments/pen-unit-audit/src/proof.rs` lines 241–290 an authenticated beta instance retains its own images and conclusion. These are images of that beta instance, with no promise to capture arbitrary surrounding substitutions. The [earlier fixed-choice trial](handoff.rs#L28) stores the selected premise separately. [Its receiver](handoff.rs#L315) also reads the later arguments.
+* **Old history.** Appendix lines 53–81 require checked predecessor links, origins, snapshots and an export index at sealing. Lines 275–305 preserve positive activations under admissible extension and require weakening to replay earlier derivations. Even the separate generative log in `crates/pen-generative-audit/src/linear_append_log.rs` lines 101–135 retains exact candidate signatures for replay while dropping cumulative verification tokens. A use of an existing rule is not thereby a new sealed event.
+* **A real conditional commitment.** Appendix lines 317–339 require total specialization for registered families and the same section for a shared premise key under each required typed context map. If this transfer were such a port, independently choosing a new filler on learning $T$ would violate that discipline. Distinct maps can legitimately give distinct specialized sections. [LawV2](../../../proofs/agda/LawV2/GenericSubstitutionNaturality.agda#L774) reindexes the demanded telescope and contracts, then [the actual fillers](../../../proofs/agda/LawV2/GenericSubstitutionNaturality.agda#L803). The driver supplies $M$ as a user expression. It never registers this transfer as an outstanding family or an endpoint-only replay service.
+
+## What the bounds identify
+
+[Paper 0](../../../papers/foundations_reality.tex#L590) permits loss of access while preserving the fact of an earlier commitment. [Sealing](../../../papers/foundations_reality.tex#L523) fixes the public signature. [A code for the chosen translation](../../../papers/foundations_reality.tex#L545) can suffice for later replay. Appendix lines 98–112 require a checked equivalence preserving ports, equations, support and the conclusions used in audits. Matching two indices gives no such proof. The [structural descent theorem](SealingWitness.agda#L42) applies to its specific collapse with an inverse up to paths. The [raw policy example](SealingWitness.agda#L152) even permits changing an algebraic export while retaining the same structural clauses and trace decision in that archived record type.
+
+Finite support (Appendix lines 170–175, 275–282) limits the dependencies of each obligation. A single field can hold a term of unbounded depth. [The capability quotient](../../../proofs/agda/LawV2/CapabilityCarrierAndQuotient.agda#L289) omits birth coordinates while retaining role, payload and equation provenance. [The bound $7\kappa+\mathrm{GenReq}$](../../../proofs/agda/LawV2/WeakeningMarginalProvenance.agda#L524) counts provenance slots for new capabilities with an injective assignment. Neither bounds the number of replies to calls of one capability. A genuine fixed resource ceiling may instead reject larger inputs. The sealed-log policy explicitly treats exhaustion as failure (`crates/pen-sealed-history/README.md` lines 48–56).
+
+By [Paper 0’s factorization test](../../../papers/foundations_reality.tex#L375), a receiver answering the fixed comparison from the retained data alone must distinguish these two histories. Two distinguishable states suffice for this binary test on the pair. [Unboundedly many replies](../../../proofs/agda/Wall1/EndpointCapacity.md#3-two-independent-operations) matter for exact replay or a family of surviving tests separating those replies. To infer a new public debt would require one prior contract imposing the loss and the later use at the **same boundary**, plus the essentiality checks of Appendix lines 189–202. Combining omission from the module file with a test that reads the separately retained answer does not establish that contract.
+
+## A weaker requirement to look for
+
+[PositiveReplay](../../../proofs/agda/Wall1/PositiveReplay.agda) shows that a verifier can force the same distinction with one positive equation on the generic reply, provided it rejects the point and the receiver cannot see the separate reference before delivery. The constructor rule with both sides built from the supplied expression passes when that expression is replaced throughout by the point. The caller's independently fixed goal in the [three-issuer experiment](retention.md) does reject the point, but the goal itself can disclose the required reply. Neither observation establishes the ordering and information restriction needed for the lower bound.

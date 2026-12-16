@@ -1,0 +1,37 @@
+# What can be transported through a nested Unit use?
+
+[Paper 1, 3af.1–3af.10](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=91) follows the [generic query](Generic.md) after closing its argument. The [authority audit](../../../verification/paper1_two_regimes/companion/transport-audit.md) locates the original instance, the judgmental mode of the admitted equation and the scope of the recorded proof rule. The [native reproduction](../../../verification/paper1_two_regimes/companion/transport.md) tests which compositions are accepted.
+
+Fix $R(a,b)=E\,(\lambda z.U)\,a\,b$, $r=R(\star,\star)$, $P:U\to\mathcal U_0$, $m:P(r)$ and $v:P(\star)$. Write $B(x)=E\,P\,v\,x$. For $t=L=R(\star,u)$ or $t=D=R(u,u)$ take $A=E\,(\lambda z.P(t(z)))\,m\,\star$. Use one spelling of each motive throughout a derivation. The contextual checker expands the motive of $B$.
+
+| Interface | What follows |
+|---|---|
+| Stock conversion | $A$ and $B(r)$ have type $P(r)$ and distinct normal forms. |
+| Authenticated constructor steps | $A\to m$, $r\to\star$ and $B(\star)\to v$ each have the required literal scrutinee. $B(r)$ does not. |
+| Predicate instantiation and composition | For each permitted $F$, use the inner step at $z\mapsto F(z,B(z))$ and the outer step at $F(\star,-)$. This sends $F(r,B(r))$ to $F(\star,v)$. |
+| Judgmental congruence | $P(r)\equiv P(\star)$ and $A\equiv B(r)$ precisely when $m\equiv v$ in the converted type. The open generic extension for $L\to D$ is still impossible. |
+| Small functions and sections at all seeds | There is a coherent return map for every index. A supplied action agrees with it up to predicate comparison iff it passes the tests on the original sections. |
+
+## Three claims about a particular transport action
+
+Read $a\leadsto b$ as the external ability to send $Q(a)$ to $Q(b)$ for every small predicate $Q$. The quantified comparison lives in the next universe. The proofs track which small predicates are supplied to it.
+
+* [TransportLeibniz](TransportLeibniz.agda) follows the graph using two predicate instances. With the indicated small dependent functions, success for every dependent client starting at $m$ is equivalent to $m\leadsto B(r)$. The test `Graph.Probe` recovers this comparison from one form of client per predicate. For a specified map $\tau$, obtaining $\tau(m)\leadsto v$ from those clients requires precisely preservation of the section value. The converse then needs reflection only at that value.
+* [TransportCanonical](TransportCanonical.agda) builds $h_P(x)=E\,(\lambda z.P(z)\to P(\star))\,\mathrm{id}\,x$. The proof `at` works even at a free $x$. It uses one small arrow motive per predicate, without taking an identity family or a pre-existing comparison $x\leadsto\star$ as input. At a certified $x$ the proof `three` follows the three steps in the native experiment.
+* [TransportLeibnizCover](TransportLeibnizCover.agda) shows that the old seeds $j_P(v)=E\,P\,v\,x$ suffice. Its small predicate `Trial` extends coverage to every $m:P(x)$. The tests $\tau_P(j_P(v))\leadsto v$ characterize naturality with respect to all fibre maps up to comparison. `TransportCanonical.Build.At.Compare` proves equivalence with pointwise agreement with $h$ and gives a single sufficient seed for a specified $m$.
+* [TransportLeibnizSection](TransportLeibnizSection.agda) gives the semantic version with small identity families and pointwise equality. [TransportLeibnizModel](TransportLeibnizModel.agda) separates the graph result from action on the given family in a coded finite universe. Even an invertible action invariant under bijective recoding can fail. In the full universe on Unit, requiring every bare witness to pass is equivalent to pointwise identity of every polymorphic endomap. The full-size separator assumes an explicit classifier. The native proof lambda is fixed independently of this model.
+
+## Directed cost and conversion answer different questions
+
+[TransportCost](TransportCost.agda) counts applications of a single specified constructor equation in a single predicate, allowing repeated occurrences, arbitrary raw bodies and free stock conversion. [TransportReceipt](TransportReceipt.agda) tracks one fixed method under binders and reflects a marked application along parallel stock reduction. This keeps arbitrary beta and projection detours in scope. [TransportTree](TransportTree.agda) simultaneously contracts every bottom fork with one use of $r\to\star$ per level. [TransportGraph](TransportGraph.agda) proves the exact cost for fresh $P,v,F$. Following the graph from $F(t,B(t))$ to $F(\star,v)$ costs height plus one on ground trees. A live index or an unrelated method variable prevents such a trace. The lower bound does not count proofs using symmetry or alternative programs for the target.
+
+[TransportParallel](TransportParallel.agda) proves a separate diamond for parallel Unit contraction and commutation with stock reduction. [TransportJoin](TransportJoin.agda) derives confluence of the strengthened raw calculus. [TransportCongruence](TransportCongruence.agda) compares the two closed applications. [TransportIndex](TransportIndex.agda) gives a complete normal form $N$ on trees. Every ground subtree collapses to the point. When the right child normalizes to the point the whole node returns its normalized left child. Open $L$ and $D$ stay distinct.
+
+* [TransportGuard](TransportGuard.agda) constrains the first argument of the marked family through arbitrary reductions. [TransportPreimage](TransportPreimage.agda) extracts a tree filler and decides the criterion. [TransportExtension](TransportExtension.agda) proves the exact result for a reader on all applications. An edit $t\to s$ commutes with every later substitution under the stronger conversion iff $N(t[c])=N(s)$ for some tree $c$. Even one generic preimage forces this condition. At $L\to D$ no arbitrary raw reply can supply it.
+* [TransportObservation](TransportObservation.agda) proves that just the normal method and result types suffice iff $N(t)=N(s)$ or $N(s)=\star$. The two projections suffice in those cases. No naturality premise enters necessity. This changes [the earlier theorem](GenericObservation.agda) because normalization now erases the method distinction. A reader retaining the original source can still reissue with its known assignments.
+
+## Reproduction and next test
+
+The [default runner](../../../verification/paper1_two_regimes/verify.ps1) checks these seventeen safe modules and an [independent enumeration](../../../verification/paper1_two_regimes/transport.mjs). The latter uses reverse breadth-first search on all 677 ground trees of height at most four. Sharing shortened 661 schedules. Across 184 open normal forms, 593 ordered pairs admit the application extension and 367 admit recovery from the two types. The [separate native run](../../../verification/paper1_two_regimes/companion/transport.ps1) checks both chains with explicit premises. All ten nonempty replacements by receipt lambdas fail ordinary stock typing. The checker offers no general dependent cut through this interface. A general Rust-to-Agda adequacy theorem remains open.
+
+**[Follow-up completed](Return.md).** At a free $x$ ask whether the four-rule contextual syntax can produce a term of $P(\star)$ from $P$ and $m:P(x)$ alone. No comparison $x\to\star$ is supplied. Separate this from replay at a closed tree, from a fresh explicit transport premise and from formation of a function object. Test whether any existing rule requires the open answer.

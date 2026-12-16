@@ -1,0 +1,41 @@
+# Which positive equation is already owed?
+
+**One real test rejects the point.** The registered B3 computation requires the chosen section to return the supplied method at the constructor. At constant Unit, a fresh method $w$ makes a point reply fail. The method is an input to the section. I found no requirement to answer this test after losing that input, nor a registered equation specifying how this section acts at an arbitrary neutral argument.
+
+This is a source audit of the one-nullary registration and its controls. It uses the [same book appendix and companion checkout](retention-audit.md) as the earlier audit. Short paths below are relative to that companion. The concrete source report is `docs/open_s0/consumer_scope/source.json`, SHA-256 `6266B4BCD31CC4599445774AFE51999FC1BCD6E0C14112BE42A53F459224E438`. I inspected the recorded evidence without rerunning its experiments.
+
+## From the registered index to the checked result
+
+1. In `crates/pen-law/assets/law_v2a_registered_bootstrap_export_index_v1.json` lines 23–82 the owner and introduction carry one closed singleton code, one nullary constructor, no boundary ports and judgmental fresh-head computation. The source report lines 9–68 records exhaustive coverage of this cutoff under its grammar, one frame, two families and two ports.
+2. The **Use** term port appears at lines 1505–1610. With $\Gamma=(P:U\to\mathcal U_0,m:P(\star))$ the output is $s:\prod_{t:U}P(t)$. Here $U$ denotes Unit. The compiler builds the parameter context first and asks for a section in that context (`crates/pen-demand/src/gsc/compiler.rs` lines 26–75).
+3. The **Compute** equation port at lines 208–265 and 293–322 names that very Use key via the identity map. Its two typing judgments in $\Gamma,s$ at lines 322–441 have sides $s(\star)$ and $m$ at $P(\star)$. The equation code requires $s(\star)=m$. The two typing judgments alone would leave the equality open.
+4. The manifest at lines 1419–1420 and 1475–1486 specifies a bodyless head closed over the Use context, applied to **all** context variables in binder order. The verifier checks the reference and sides, then substitutes this filler for $s$ (`crates/pen-gf2/src/rewrite.rs` lines 332–404 and 425–474). The source report lines 484–487 and 1051–1078 records the substitution and linked discharges. The scope of the substitution theorem is expressly limited to this generated step (`rewrite.rs` lines 89–94). The [native replay](retention.md) tests additional substitutions separately.
+
+## Keep the reply slot fixed
+
+At constant Unit write $r$ for the *value* returned at the constructor. Replacing a whole polymorphic section with $\star$ would be ill-typed. The following point tests are in the [constructor congruence](../../../proofs/agda/Wall1/OpenNormalization.agda#L14), after the indicated specializations.
+
+| Comparison | Substitute $r=\star$ | What fixed the reference? |
+|---|---|---|
+| $r=m$ with $m=w$ a fresh Unit variable | Fails, since $w$ and $\star$ have different normal forms | The generic Compute clause, with the method supplied in $\Gamma$ |
+| $r=m$ with $m=\star$ | Passes | The same clause at a different input |
+| $R(r,\star)=r$ | Passes for every $r$ | The returned value is used as the method on both sides of a new instance |
+| $R(r,\star)=H(w)$ | Fails when $H(w)$ is live | A separate commitment must identify $H$ or supply the earlier method as a reference |
+
+The last row follows by beta **if** the old method is already fixed to $H(w)$ and the receiver must reproduce it. Replacing the method slot in an ordinary instance also changes the expected answer. Keeping just the expectation frozen requires an independent source for it.
+
+For the two-operation transfer, take $P(t)=Q(T(t,t))$ and $u=S(\star,\star)$. The direct call uses $s(u)$. Compute still speaks about $s(\star)=d$. Setting $T$ constantly to the point makes the endpoint types agree. It leaves $u$ free. At $Q=U,d=\star$ the mandatory constructor answer is the point. On the two live choices $u=w,R(\star,w)$, this same constructor equation poses no test at either argument.
+
+## Two ways an apparent conflict disappears
+
+**Reuse under a map.** Appendix A lines 309–346 require total specialization and a common filler for an earlier key under its prescribed maps. In a calculus of substitutions, maps agreeing on every free parameter of that filler give the same specialized result up to congruence. For application one must include the argument. If the maps differ on a parameter read by the application, totality supplies each image individually. It does not identify the two images. The registration fixes the section before later assignments, while application has access to its inputs. There is no requirement that a receiver surrender the method and argument before producing a value for a verifier who keeps them.
+
+**One test for every implementation.** In the direct fragment a single mixed Unit equation accepting two different live replies at the *same* open reference accepts the point as well, by [MixedQuery.rigid](../../../proofs/agda/Wall1/MixedQuery.agda#L132). For example, after Unit elimination is available one may append an elimination with a constant motive at the current index. For the original call and this longer program the observed values can be $R(\star,w)$ and $R(R(\star,w),w)$. Both compute at the constructor. [UseSection](../../../proofs/agda/Wall1/UseSection.agda#L55) classifies the possible normalized replies and proves the constructor equation with arbitrary family and method. This is a control on derived sections, outside the frozen single-head candidate grammar. A strict test of one of these values either restricts the eligible implementations or uses a reference that follows the choice. [PositiveReplay](../../../proofs/agda/Wall1/PositiveReplay.agda#L39) separates seeing that reference from having to commit without it.
+
+## Other possible sources of a duty
+
+* The companion’s `docs/open_s0/consumer_scope/RESULT.md` lines 16–39 and 43–66 distinguishes actual consumption from an added universal transport requirement. Its actual-consumer detector finds no consumed comparison argument in this source. The stronger profile adds the constructor comparison. Four further inverse schemas require another amendment. These tests leave the original fresh-head admission intact.
+* In `C:/DEV/pen` (HEAD `be4a82915fafdce92f10b5905efdc2acfe9ac712`), `1_coherence_depth.tex` lines 194–215 protects exported behavior while hiding internal derivations. In `agda/Metatheory/GlobalActionSemantics.agda` lines 28–51 determinism is a field for one action at one site. `ActiveBasisContract.agda` lines 28–55 uses it with totality. Applying that result here would require showing that the two calls restrict to the same covered site with the same readout. Equality of two indices establishes neither premise.
+* The local `C:/DEV/atomic` checkout has the same byte content for the bootstrap export index and the GSC compiler, family and manifest sources as the companion. Its additional working files are a separate control. `docs/261124_synchronized_6cell_manifest_v6.json` lines 1–12 and 139–153 registers a blind selection and later decoding protocol. `crates/pen-contextual-completion/src/compiler_manifest.rs` lines 85–104, 145–174 and 300–310 classifies polarity and equation kinds from declaration shapes. Blindness to the target of a selection exercise supplies no rule hiding a Unit method from a caller. The [local Agda compiler](../../../proofs/agda/LawV2/ContextualInternalizationAndCensus.agda#L136) takes essentiality data and produces port kinds. The adjunction unit there is unrelated to the point of the singleton type.
+
+**Remaining CL5 test.** Trace a verified export that actually needs reindexing at a generic context projection. Show that removing that operation breaks verification and that no public realization survives the adopted quotient, then establish polarity from use (Appendix A lines 189–245). A contextual evaluator may suffice for value queries. It would still owe a separate argument for the registered section type and linked computation. Compulsory loss of the data needed by a delayed client would be a different obstruction. The inspected sources do not put that loss and the positive obligation at the same boundary.

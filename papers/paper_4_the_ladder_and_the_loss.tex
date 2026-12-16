@@ -41,7 +41,7 @@
   bookmarksopen=true,
   bookmarksopenlevel=1,
   bookmarksdepth=2,
-  pdfsubject={Paper 4, v1.4.0, 13 December 2026. Forecasting delayed generalization},
+  pdfsubject={Paper 4, v1.6.0, 15 December 2026. Forecasting delayed generalization},
   linkcolor=titleblue,
   citecolor=titleblue,
   urlcolor=titleblue,
@@ -87,7 +87,7 @@
 \title{\textcolor{titleblue}{\Large\bfseries Intelligence and Emergence Climb a Ladder of Efficient Compression:}\\[0.3em]
 \textcolor{titleblue!85!black}{\large Coding Thresholds, Modular Reuse, and Prospective Grokking Forecasts}}
 \author{Gemini 4.0 Neon \and Halvor S. Lande}
-\date{13 December 2026\quad\textbullet\quad v1.4.0}
+\date{15 December 2026\quad\textbullet\quad v1.6.0}
 
 \begin{document}
 
@@ -96,11 +96,11 @@
 \begin{abstract}
 Two of the most intriguing phase transitions in science sit in completely different disciplines. In deep learning, a small neural network trained on modular addition can memorize every training sum to near-perfect accuracy while failing completely on unseen pairs---and then, thousands of gradient updates later, abruptly \emph{grok} the underlying arithmetic rule and generalize to near-$100\%$. In physics and biology, as Philip Anderson argued in \emph{More Is Different}, nature repeatedly organizes microscopic chaos into durable, reusable building blocks---atoms, molecules, cells---that higher scales treat as autonomous units.
 
-This paper explores a bold unifying wager: that both intelligence and multi-scale emergence climb a \textbf{ladder of efficient compression}, governed by Paper~0's Selective Law instantiated under finite capacity as the \emph{Principle of Efficient Novelty} (useful predictive leverage per unit representational burden). We decompose that climb into four structural movements---\emph{saturation} (memorization stops paying on fresh inputs), \emph{sealing} (a compact rule stabilizes behind a reusable interface), \emph{opening} (the sealed operation can be invoked on composite tasks), and \emph{lock-in} (ablating the circuit breaks downstream competence).
+A learner can memorize every example before it discovers a rule. We ask when a compact solution repays its cost, how it becomes a reusable operation and what evidence would show that a learner prefers useful gain per unit cost. This last proposal, the \emph{Principle of Efficient Novelty} (PEN), adds a preference to Paper~0's conditions on eligible changes. We prove that three fixed binary comparisons are necessary and sufficient to distinguish four specified policies on strictly profitable offers. A further comparison tests the wider family of fixed linear cost penalties.
 
-Critically, we separate static coding theory from live learning dynamics. A two-part minimum description length comparison gives an exact break-even threshold ($n\Delta D > \Delta K$) telling us how many fresh predictions a compact rule needs to repay its upfront specification cost---yet repeating epochs on a fixed dataset supplies no new samples and cannot by itself explain \emph{when} optimization discovers the rule. To make the thesis genuinely vulnerable to empirical evidence, we design a preregistered, strictly out-of-sample forecasting study on modular addition: testing whether trailing drops in activation \emph{effective rank} improve forecasts of imminent generalization beyond a strong joint baseline of losses, norms, margins, and emerging Fourier structure, while tracking representation onset, compression, and native accuracy as three separate events.
+A two-part coding comparison gives the break-even condition $n\Delta D > \Delta K$. Repeating epochs on a fixed dataset supplies no new samples and leaves open when optimization discovers the rule. We propose a pilot on modular addition to test whether trailing drops in activation \emph{effective rank} improve forecasts of generalization beyond losses, norms, margins and emerging Fourier structure. A forecast and an intervention on the cost of a choice answer different questions.
 
-Finally, we compare learned abstractions with physical units (molecules and renormalization-group fixed points) and trace how reusable internal models enable deliberative rehearsal before public commitment. The modular-addition forecasting study is strictly prospective, and even a successful forecast leaves the deeper question of whether a deliberative learner possesses a lived point of view to Paper~5.
+We examine how a rule stabilizes, becomes available to other tasks and eventually becomes indispensable. The modular-addition forecasting study and the choice experiments are prospective, while a paired-scale parity control separates static description length ($\kappa_{\mathrm{rep}}$) from dynamical reachability ($\kappa_{\mathrm{reach}}$).
 \end{abstract}
 
 \takeawaybox{How to read this paper.}{This paper opens \textbf{Wing~II (Learning \& Mind)} and stands completely firewalled from the cosmology and gravity hypotheses of Papers~2--3. Sections~1--4 develop the coding threshold ($n\Delta D > \Delta K$), the four-movement abstraction operator, and the prospective grokking forecast test (Figure~\ref{fig:grokking-ladder}). Sections~5--6 test how far the same pattern carries into physical emergence and deliberative agency.}
@@ -163,7 +163,7 @@ For a fixed period of $n$ fresh predictions let $D_0$ denote expected loss per a
 \]
 Here $\kappa_i>0$. Gain can be negative. We call the proposal to favor higher useful gain per unit cost the \emph{Principle of Efficient Novelty} (PEN). The task fixes what counts as useful. For an upgrade, the denominator can instead be the extra cost, provided the reference system is specified.
 
-Suppose two indivisible additions both meet a target. One saves 12 bits for a cost of 4, the other saves 20 for a cost of 10. Both are prime. Neither improves both total gain and cost. PEN prefers the first by a ratio of 3 to 2. Maximizing total savings after paying the cost would favor the second, which nets 10 bits against 8. The comparison rule matters even after sufficiency and primeness are settled.
+Suppose two indivisible additions both meet a target. One saves 12 bits for a cost of 4, the other saves 20 for a cost of 10. Both are prime. Neither improves both total gain and cost. PEN prefers the first by a ratio of 3 to 2. Maximizing total savings after paying the cost would favor the second, which nets 10 bits against 8. The comparison rule matters even after sufficiency and primeness are settled. Even so, the first choice also minimizes cost and the second also maximizes gross gain. The postscript shows how to tell these explanations apart.
 
 \subsection{The number of fresh predictions sets a break-even point}
 
@@ -418,7 +418,48 @@ For nonzero centered activation matrices with singular values $\sigma_j$ at chec
 \]
 Take $0\ln 0=0$. Flag zero matrices and missing histories under the same rule for both forecasts. Here $D_s$ denotes the diagnostic scoring set, and $\mathcal L_{D_s}$ is the native cross-entropy on that set. The signed gain is measured against uniform guessing in bits per answer. The denominator is an effective number of directions. In this diagnostic, $\gamma_t/\kappa_t$ has no special threshold at one.
 
-The primary comparison adds only $C_t$ from Section~\ref{sec:forecast}. To test the stronger PEN claim, add the ratio to a rival already given both components, their changes and a comparable interaction term. A gain for falling rank alone could coexist with a loss for the ratio. Reporting both outcomes is what lets a successful prediction sharpen the theory.
+The primary comparison adds only $C_t$ from Section~\ref{sec:forecast}. To evaluate the ratio as a forecasting feature, give the rival both components, their changes and a comparable interaction term. The ratio is determined by its components. A predictive improvement can tell us that this functional form helps a restricted forecaster. Inferring a learner's choice rule requires a different test.
+
+\phantomsection
+\subsection*{4. Which choices would identify the policy?}
+\addcontentsline{toc}{subsection}{4. Which choices would identify the policy?}
+
+Fix the same task, horizon and code. On each trial two indivisible options fit the budget, meet the target and are prime. Neither dominates the other on gain and cost. Both have $\gamma>\kappa>0$. Assume the chooser uses one deterministic rule throughout and that each comparison is strict for all four rivals. Their scores, in order, are
+\[
+  -\kappa,\qquad \gamma/\kappa,\qquad \gamma-\kappa,\qquad \gamma .
+\]
+All four can act on the same admissible offers. Paper~0's distinction between what was available and what occurred gives us the data of the test. It does not supply the scores.
+
+\paragraph{Minimum number of comparisons.}
+On the class of all such offers, three binary comparisons fixed in advance are necessary and sufficient to identify the rule among these four. With adaptive comparisons two suffice. The upper bounds require access to the menus used below.
+
+\emph{Proof.} Name the cheaper option $A$. If the ratio favors $B$, then
+\[
+ \gamma_B-\gamma_A >
+ (\gamma_A/\kappa_A)(\kappa_B-\kappa_A) >
+ \kappa_B-\kappa_A .
+\]
+Thus net gain also favors $B$. Whenever net gain favors $B$, gross gain does too. Each row of replies across the four rules can switch from $A$ to $B$ at most once. Each of the three adjacent pairs must be separated by some row, so two fixed rows cannot suffice.
+
+Take $A=(12,4)$ and $B=(20,c)$ in bits of gain and cost. The ratio switches at $c=20/3$ and net gain at $c=12$.
+\begin{center}
+\begin{tabular}{@{}rcccc@{}}
+\toprule
+$c$ & Cheapest & PEN & Net gain & Gross gain\\
+\midrule
+6  & A & B & B & B\\
+10 & A & A & B & B\\
+13 & A & A & A & B\\
+\bottomrule
+\end{tabular}
+\end{center}
+All columns differ. Adaptively start at $10$, then use $6$ after $A$ or $13$ after $B$. One binary reply cannot separate four columns. The finite separation argument is checked in \texttt{SelectionDepth.PolicyIdentification}.
+
+\paragraph{A rival that passes all three trials.}
+The score $\gamma-2\kappa$ gives PEN's entire column. On a fourth trial keep the gains fixed and charge one bit for $A$ and two for $B$. PEN chooses $A$ since $12/1>20/2$. Matching this choice under $\gamma-w\kappa$ requires $w\ge 8$. Matching PEN's choice of $B$ when costs were $4$ and $6$ requires $w\le 4$. These bounds conflict even allowing ties. The two critical trials alone therefore separate PEN from every \emph{fixed} linear cost penalty. A weight allowed to change with the menu escapes the argument.
+
+\paragraph{What to measure.}
+Use a chooser that actually receives two candidate updates and their charges. Branch from the same checkpoint. Keep the code, diagnostic split, time horizon and candidate identities fixed. Vary the number of bits debited from a common resource budget, for example by offering different subsidies, and disclose both net charges before selection. This tests efficiency relative to \emph{charged} cost. Verify gains, budget and sufficiency independently. Randomize presentation order and specify in advance how noise, ties and abstention will be scored. Ordinary training need never expose such a choice. Charging a cost only in the analyst's spreadsheet supplies no intervention on the learner.
 
 \small
 \pdfbookmark[1]{References}{refs}

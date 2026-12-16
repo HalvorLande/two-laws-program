@@ -145,6 +145,10 @@ There is a more immediate obstruction. With public access to both coordinates an
 
 Thus the interesting regime requires a public **access restriction** with a positive origin. A represented four-state object can be rich enough internally while a receiver initially has only the visible reading and the hidden flip. Simply discarding already exported case eliminators to manufacture a fresh gain would change the earlier commitments.
 
+### Which uses can force a continuation?
+
+[Continuation and late substitution](Continuation.md) checks exactly when input calibration and inversion together recover the output extension. It derives a Boolean predicate service from the word grammar with independently supplied command variables, and tests a fixed capacity bound against growing trees and reconstructed programs. The activation kind remains independent of storage adequacy.
+
 ### Next priority
 
 The [bounded test of opacity](Opaque.md) proves what a uniform receiver can recover and checks the export policy in the pinned companion representation. Automatic extraction of the selected interface from the founding acts remains open.

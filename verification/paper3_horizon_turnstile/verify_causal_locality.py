@@ -82,6 +82,38 @@ def recovery(tau, receipt, k, v):
     return (1 + aligned.real)/2
 
 
+def check_certificates(before, after):
+    """At the common record, lack of delivery is still possible.
+
+    The values are optimal overlaps for the fixed one-bit model at tau=5.
+    Enumerate every sound positive/negative report on reachable fibers.
+    """
+    scores = (before, after, before)  # accelerator, delivered, dropped
+
+    def certify(indices, target):
+        assert indices
+        blocked = [scores[i] < target for i in indices]
+        return all(blocked), not any(blocked)
+
+    coarse = (0, 1, 2)
+    assert certify(coarse, 0.80) == (False, True)
+    assert certify(coarse, 0.83) == (False, False)
+    assert certify(coarse, 0.85) == (True, False)
+    assert certify((0, 2), 0.83) == (True, False)
+    assert certify((1,), 0.83) == (False, True)
+    for target in (0.8, before, 0.83, after, 0.85, 1.0):
+        for mask in range(1, 8):
+            cell = [i for i in coarse if mask & (1 << i)]
+            yes, no = certify(cell, target)
+            for pos in (False, True):
+                for neg in (False, True):
+                    if all((not pos or scores[i] < target) and
+                           (not neg or scores[i] >= target) for i in cell):
+                        assert (not pos or yes) and (not neg or no)
+            assert all(not flag or finer for flag, finer in
+                       zip(certify(coarse, target), (yes, no)))
+
+
 def main():
     k, v = 1.0, 0.8  # Illustrative channel, no mass calibration.
     check_meter(k, v)
@@ -103,6 +135,7 @@ def main():
     for tau in (0, distance, distance+delay, nextafter(coast, 0)):
         assert recovery(tau, coast, k, v) == recovery(tau, accel, k, v) == before
     after = recovery(coast, coast, k, v)
+    check_certificates(before, after)
     for tau in (coast, coast+1, 1e6):
         assert before == recovery(tau, accel, k, v) < recovery(tau, coast, k, v) == after < 1
         assert recovery(tau, inf, k, v) == before  # Missed packet or dropped report.

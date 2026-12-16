@@ -4,6 +4,29 @@ import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {explore} from './explore.mjs'
 import {laboratory,dominates,sieve,table} from './model.mjs'
+import {checkContinuation} from './continuation.mjs'
+import {checkSubstitution} from './substitution.mjs'
+import {checkEvaluation} from './evaluation.mjs'
+import {checkOpenNormalization} from './open-normalization.mjs'
+import {checkContextualReceipt} from './contextual-receipt.mjs'
+import {checkDirectedEvidence} from './directed-evidence.mjs'
+import {checkObservation} from './observation.mjs'
+import {checkRetention} from './retention.mjs'
+import {checkPositive} from './positive.mjs'
+import {checkConsumer} from './consumer.mjs'
+import {checkBranches} from './branches.mjs'
+import {checkSpecialize} from './specialize.mjs'
+import {checkFork} from './fork.mjs'
+import {checkGeneric} from './generic.mjs'
+import {checkTransport} from './transport.mjs'
+import {checkPointReturn} from './point-return.mjs'
+import {checkReflection} from './reflect.mjs'
+import {checkCoverage} from './coverage.mjs'
+import {checkReadout} from './readout.mjs'
+import {checkFunIndex} from './fun-index.mjs'
+import {checkProject} from './project.mjs'
+import {checkRepresent} from './represent.mjs'
+import {checkBehave} from './behave.mjs'
 const receipt=JSON.parse(readFileSync(new URL('results.json',import.meta.url)))
 const acts=receipt.boundary
 
@@ -52,6 +75,85 @@ for(const x of all) {
 assert.deepEqual([changes.length,eligible.length,orbit.size],[4,8,2])
 for (const group of orbit.values()) assert.equal(group.length,4)
 console.log('Covariant integration',JSON.stringify([...orbit.values()]))
+
+// Read one state repeatedly, keeping the chosen command fixed. Do not
+// feed the traces or the orbit labels back into the original selection.
+const prefixSets = [], parityClasses = new Set(), replay = new Map()
+for (const group of orbit.values()) {
+  const parity = new Set(), pairs = new Set()
+  for (const id of group) {
+    const [g] = byId.get(id).items
+    const pair = x => [read[x], read[g[x]]]
+    const triple = x => [...pair(x), read[g[g[x]]]]
+    assert.equal(new Set(four.map(x => key(pair(x)))).size, 4)
+    for (const x of four) {
+      const [u,v,w] = triple(x), e = u ^ v ^ w
+      pairs.add(key([u,v]))
+      parity.add(e)
+      const code = key([u,v,e])
+      // Checking the two generators closes the simulation for every word.
+      const row = {read:u, q:key(triple(q[x])), g:key(triple(g[x]))}
+      assert.equal(row.q, key([u,1-v,1-w]))
+      assert.equal(row.g, key([v,w,u]))
+      if (replay.has(code)) assert.deepEqual(row,replay.get(code))
+      replay.set(code,row)
+    }
+  }
+  assert.equal(parity.size,1)
+  parityClasses.add([...parity][0])
+  prefixSets.push(pairs)
+}
+assert.deepEqual(prefixSets[0],prefixSets[1])
+assert.equal(parityClasses.size,2)
+assert.equal(replay.size,8)
+console.log('Orbit history: 32 starts, 4 shared pairs, 2 parities, 8 replay classes')
+
+// Store a prefix before either its future suffix or the input is known.
+// Compute the entire action from the original permutations on 8 x 4 starts.
+// Reading now and reading after appending one g already separate the actions.
+const identity = eligible.flatMap(() => four)
+const appendQ = t => t.map(x => q[x])
+const appendG = t => t.map((x,i) => eligible[Math.floor(i/4)].items[0][x])
+const actions = new Map([[key(identity),identity]])
+for (const t of actions.values()) {
+  for (const next of [appendQ(t),appendG(t)]) actions.set(key(next),next)
+}
+const finalRow = t => key(then(t,read))
+const extensions = new Map()
+for (const t of actions.values()) {
+  const now = finalRow(t), later = finalRow(appendG(t))
+  if (!extensions.has(now)) extensions.set(now,new Set())
+  extensions.get(now).add(later)
+}
+assert.equal(finalRow(identity),finalRow(appendQ(identity)))
+assert.notEqual(finalRow(appendG(identity)),finalRow(appendG(appendQ(identity))))
+assert.equal(actions.size,12)
+assert.equal(extensions.size,6)
+for (const options of extensions.values()) assert.equal(options.size,2)
+console.log('Word actions: 6 final answers, 12 extendible prefixes, 2 per answer')
+checkContinuation(eligible.map(o=>o.items[0]))
+checkSubstitution(eligible.map(o=>o.items[0]))
+checkEvaluation()
+checkOpenNormalization()
+console.log('Contextual receipt', JSON.stringify(checkContextualReceipt()))
+console.log('Directed evidence', JSON.stringify(checkDirectedEvidence()))
+console.log('Endpoint observation', JSON.stringify(checkObservation()))
+console.log('Retention', JSON.stringify(checkRetention()))
+console.log('Positive obligations', JSON.stringify(checkPositive()))
+console.log('Consumer access', JSON.stringify(checkConsumer()))
+console.log('Branch menus', JSON.stringify(checkBranches()))
+console.log('Authenticated replay', JSON.stringify(checkSpecialize()))
+console.log('Shared commitment', JSON.stringify(checkFork()))
+console.log('Generic access', JSON.stringify(checkGeneric()))
+console.log('Certified transport', JSON.stringify(checkTransport()))
+console.log('Free return', JSON.stringify(checkPointReturn()))
+console.log('Reflection', JSON.stringify(checkReflection()))
+console.log('Coverage', JSON.stringify(checkCoverage()))
+console.log('Readout', JSON.stringify(checkReadout()))
+console.log('FunIndex', JSON.stringify(checkFunIndex()))
+console.log('Project', JSON.stringify(checkProject()))
+console.log('Represent', JSON.stringify(checkRepresent()))
+console.log('Behave', JSON.stringify(checkBehave()))
 
 // D0 + F2 with public nested cases. Six codes are built as two
 // copies of (2 + 1). Compare the same 24 offers to this richer old basis.

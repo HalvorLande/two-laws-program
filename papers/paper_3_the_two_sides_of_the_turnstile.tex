@@ -32,7 +32,7 @@
 
 \hypersetup{
   linktoc=all, bookmarksdepth=2, colorlinks=true,
-  pdfsubject={Version 1.4.0. Gravitational readout, phase recovery, and causal locality},
+  pdfsubject={Version 1.6.0. Gravitational readout, phase recovery, and causal locality},
   linkcolor=titleblue,
   citecolor=titleblue,
   urlcolor=titleblue,
@@ -86,7 +86,7 @@
 \title{\textcolor{titleblue}{\Large\bfseries Horizons Turn Quantum Alternatives Into Irreversible History:}\\[0.3em]
 \textcolor{titleblue!85!black}{\large Gravitational Readout, Phase Recovery, and Causal Locality}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
-\date{13 December 2026\quad\textbullet\quad v1.4.0}
+\date{15 December 2026\quad\textbullet\quad v1.6.0}
 
 \begin{document}
 
@@ -99,7 +99,7 @@ Inside linearized quantum gravity (backed by 16 reproducible Python checks), thi
 
 Second, tracking outgoing mass-octupole gravitational radiation over a full opening--holding--recombination cycle across four spacetimes uncovers a sharp structural divide. In flat inertial Minkowski space, late-time visibility loss saturates to a finite plateau ($\Gamma_{\mathrm{flat}}=0$), and pre-positioned collectors intercepting the radiation restore $100\%$ of the phase. Across persistent horizons---supported Rindler acceleration, de Sitter space (at an exact $9/37$ rate ratio to Rindler at equal horizon frequency, proving supporting stresses matter alongside temperature), and a distant Schwarzschild tide---the visibility exponent $N=-2\ln V$ grows linearly with holding duration. Once the escaping pulse passes, we prove that the optimal future corrective pulse can remove at most a uniformly bounded amount ($\sup_H \Delta N_{\mathrm{opt}}(H)<\infty$), leaving linear horizon growth intact forever.
 
-Finally, an identical-past thought experiment reveals a decisive causal constraint: two laboratories with identical histories through recombination---one that subsequently accelerates forever and one that coasts---hold identical local records at recombination, proving that future-asymptotic horizons cannot retroactively certify an earlier local seal without violating Paper~0's Localizability Requirement. While calculated cosmological rates for tabletop masses remain extraordinarily small, these theorems sharpen the exact physical meaning of irreversible actualization and define the open frontier for nonlinear strong-field gravity.
+Finally, we characterize which recovery claims a laboratory can certify from its present record. An exact verdict exists precisely when all compatible histories agree. A relay experiment gives the same measurement statistics through recombination and different later recovery limits. We derive the strongest sound partial verdict and a sufficient inequality for excluding a recovery target within a specified class of later corrections. These conclusions concern operational access and leave the origin of definite outcomes open.
 \end{abstract}
 
 \takeawaybox{How to read this paper.}{Sections~1--6 carry the complete physical story in accessible prose with key boxed results and a spacetime comparison diagram (Figure~\ref{fig:horizons}). Every full linearized-GR integral, stress-tensor construction, Fourier kernel, and Minkowski-inequality proof lives in the optional \textbf{Technical Postscript} at the end, linked directly to 16 reproducible Python checks.}
@@ -202,7 +202,7 @@ Crucially, the \emph{same} gravitational coupling $g = Q T_p/\hbar$ controls bot
 \end{equation}
 Measuring $Y$ achieves the optimal binary error $e_*$ ($10\%$ error at $x = 0.606888, \varphi = 1.293369$, carrying $0.531004$ bits). Even with geometry and sampling duration held fixed, reshaping the temporal window alone improves the $90\%$-accuracy mass threshold by a factor of $5.7$ (from $153.19\,m_P$ down to $26.86\,m_P$, within analytical optimum bounds $19.83\text{--}28.24\,m_P$).
 
-\subsection{The Decisive Irreversibility Theorem: Readability $\neq$ Sealing}
+\subsection{A Readable Record Can Still Allow Phase Recovery}
 Now comes the paper's sharpest conceptual surprise. Suppose the laboratory holds our tidal probe at the exact operating point giving \textbf{$90\%$ path-reading accuracy}. Does that mean the mass's quantum phase has already been irreversibly lost?
 
 \textbf{No.} Suppose a branch-preserving interaction maps $|b\rangle \mapsto |b\rangle |D_b\rangle_{AE}$, where $A$ is everything still under the laboratory's control and $E$ is everything that has escaped (including emitted gravitational radiation and any purifiers of noise). Write $\tau_b = \operatorname{tr}_A |D_b\rangle\langle D_b|$ for the conditional states of the escaped exterior. Feed half of a maximally entangled Bell pair into the path input and ask for the largest possible Bell overlap $F_{\mathrm{rec}}$ achievable by any deterministic local recovery operation on the retained systems ($F_{\mathrm{rec}} = 1$ means perfect quantum restoration; $F_{\mathrm{rec}} = 1/2$ means complete dephasing).
@@ -355,15 +355,15 @@ Let $\mathcal{K}$ be the closed real subspace of field modes under the laborator
       \lim_{H \to \infty} \frac{N_{\mathrm{res}}(H)}{H} = \Gamma.}
       \label{eq:bound}
     \end{equation}
-    Because the maximum repairable exponent is bounded uniformly in $H$ (for $H = T$, optimal later corrections recover only $18.43\,\mathrm{ppm}$ in flat space, $3.585\,\mathrm{ppm}$ in Rindler, and $1.511\,\mathrm{ppm}$ in de Sitter at $k = 1$), \textbf{the linear horizon decoherence slope $\Gamma$ survives arbitrary unlimited future repair.}
+    Because the maximum repairable exponent is bounded uniformly in $H$ (for $H = T$, optimal later corrections recover only $18.43\,\mathrm{ppm}$ in flat space, $3.585\,\mathrm{ppm}$ in Rindler, and $1.511\,\mathrm{ppm}$ in de Sitter at $k = 1$), \textbf{the linear horizon decoherence slope $\Gamma$ survives all later corrections in this class, even without a deadline.}
 \end{itemize}
 
 \section{A Future Horizon Cannot Certify an Earlier Local Event}
 \label{sec:locality}
 
-Equation~\eqref{eq:bound} invites a tempting definition for the Two Laws: \emph{``Declare a quantum record sealed at recombination if no future recovery protocol can ever restore it.''} Figure~\ref{fig:horizons}(b) reveals why relativistic causality blocks that shortcut.
+Fix a target Bell overlap $F_*$, a deadline and a class of recovery operations. Can a laboratory at recombination certify that no permitted protocol can reach the target? This is a question about the information available at a particular time. An assertion about permanent loss further requires allowing every later deadline.
 
-Keep two laboratories on the \emph{exact same} Minkowski background, with identical initial states, trajectories, source motions, and instruments all the way through recombination at $(t, X) = (0, 0)$. Only \emph{after} recombination does an independent drive choice either maintain uniform acceleration forever or cut the engines and coast. By standard trace-preserving causal locality (\hyperref[tp:locality]{Technical Postscript~5}), every outcome probability recorded at or before recombination is strictly identical in both branches; no predictor reading the recombination record can identify the later drive choice with probability above $1/2$.
+Consider two continuations on the same Minkowski background, with identical preparation, trajectories, source motions and instruments through recombination at $(t,X)=(0,0)$. An independent later drive choice either maintains uniform acceleration forever or cuts the engines. By trace preservation (\hyperref[tp:locality]{Technical Postscript~5}), the two choices induce identical distributions on all earlier local records. This permits matching on the same recorded outcome. Independent repetitions need not give identical samples. With a fair independent choice no predictor using that record succeeds with probability above $1/2$.
 
 Yet if a pre-armed relay at $X = -2$ captures a noisy one-bit quadrature correlation from the escaping pulse and beams it back along $t - X = 5$, that returning bit crosses the coasting lab at $\tau = 5$ while remaining permanently behind the accelerating lab's Rindler horizon ($t - X = 1 - e^{-\tau} < 1$ forever). Evaluating our one-bit relay model at illustrative strength $N = 1, v = 0.8$ (\audit{verify_causal_locality.py}{causal-locality check}):
 
@@ -381,17 +381,39 @@ Coasting, relay report dropped & $0.803265$ & $0.803265$ \\
 \end{tabular}
 \end{center}
 
-This sharpens the connection straight back to \textbf{Paper~0's Localizability Requirement (Definition~5)} \cite{lande2026foundations}. A local decision rule at recombination may evaluate present structure and conditional counterfactuals, but it \textbf{cannot peek at whether the laboratory will stop accelerating later} to decide whether a local seal has already occurred.
+\subsection{The strongest verdict supported by a local record}
+Let $W$ consist of possible preparations and access histories, such as the three rows above. For $w\in W$ write $R_t(w)$ for the accessible record, including any standing guarantees, and $S(w)$ for the assertion that no allowed recovery reaches the target. Score each protocol by its ensemble Bell overlap. It may use the delivered reports but must average over unresolved phase noise. Optimizing separately for every hidden quadrature value would grant extra access. For a reachable record $r$ let $W_r=\{w:R_t(w)=r\}$.
+
+\textbf{Local certification theorem.} In classical logic an exact yes-or-no verdict from $R_t$ exists precisely when $S$ is constant on every $W_r$. Even without exactness the most permissive sound certificates for exclusion and attainability are respectively
+\[
+ C_+(r)=\forall w\in W_r\,S(w),\qquad
+ C_-(r)=\forall w\in W_r\,\neg S(w).
+\]
+Indeed a function of the record has the same value throughout a fiber. Conversely a common truth value defines that function. Any sound positive answer must establish $S$ for every compatible history, and that condition itself suffices. The negative case follows by exchanging the predicates. Refining records shrinks the sets of compatible histories and preserves either certificate for the same target. A mixed set warrants neither verdict. The logical characterization gives no finite decision procedure for an unrestricted future. \path{SelectionDepth/LocalCertification.agda} checks the underlying logic.
+
+With $\tau=5$ as deadline and only the source qubit and any delivered bit accessible, the three rows above agree on attainability of $0.80$ and exclusion of $0.85$. At $F_*=0.83$ they disagree. Learning whether the bit arrived resolves that question at the deadline. Even the predicate that recovery will \emph{ever improve} differs between the ideal delivered and inaccessible continuations. Neither reaches unit fidelity in this one-bit model. Their difference therefore cannot establish a difference in perfect recovery.
+
+A further distinction matters. Each compatible history might admit some successful operation without there being a single operation that works for every history. The latter requires a common protocol, possibly conditioned on later observations. A laboratory with two indistinguishable cases demanding opposite corrections has the first property alone.
+
+\paragraph{A positive certificate from the radiation bound.}
+For the coherent displacements in Protocol~2, suppose the present record guarantees $N(H)\ge N_0$ and $\Delta N_{\rm opt}(H)\le B_0$ throughout its compatible histories, with interception excluded. For $1/2<F_*\le1$,
+\[
+ N_0-B_0>-2\ln(2F_*-1)
+ \quad\Longrightarrow\quad C_+(r).
+\]
+Indeed the optimal overlap is at most $(1+\exp[-(N_0-B_0)/2])/2$. The bound in Technical Postscript~4 can supply $B_0$ if the access class and its parameters are already guaranteed. In a fixed positive-rate model $N(H)$ grows without bound while the correction bound stays finite, so any fixed target above $1/2$ eventually fails even for unlimited later correction in that class. This gives a conditional application of Paper~0's localizability requirement. A horizon whose existence depends on a later decision cannot by itself supply the guarantee.
 
 \scopebox{Conclusions, open frontiers, and reproducibility.}{Inside linearized quantum gravity, any operational record threshold requires specifying the field state, full supporting stresses, accessible observables, receiver noise, and deadline. Holding geometry fixed in a horizon-dominated regime ($\Gamma H$), a fixed loss target $N_{\mathrm{res}} = N_*$ scales as $m \propto H^{-1/2}$; a duration-independent tabletop sealing mass would require new physics beyond linearized GR. Even vanishing recoverable coherence in the unitary description does not by itself select a single definite outcome without an additional actualization rule. \textbf{Reproducibility:} Run \texttt{python verify\_all.py} from the repository root to execute all 16 Paper~3 checks in \audit{README.md}{\texttt{verification/paper3\_horizon\_turnstile/}} (covering symbolic identities, adaptive quadrature, and finite-window controls).}
 
 \bigskip
+\phantomsection
 \section*{Technical Postscript: Derivations, Proofs, and Numerical Controls}
 \addcontentsline{toc}{section}{Technical Postscript: Derivations, Proofs, and Numerical Controls}
 \label{sec:technical-postscript}
 
 This postscript collects the full linearized-GR derivations, asymptotic proofs, and exact formulas behind Sections~\ref{sec:naive-fail}--\ref{sec:locality} so technical readers can check every coefficient independently.
 
+\phantomsection
 \subsection*{1. Weyl Multipoles, Logarithmic Area Tail, and Coherent-Mode Bounds}
 \addcontentsline{toc}{subsection}{1. Weyl Multipoles, Logarithmic Area Tail, and Coherent-Mode Bounds}
 \label{tp:area}
@@ -424,6 +446,7 @@ The annular weight in \eqref{eq:K} is $2\pi (D/z)\, d\rho/\rho$ times $\int^U (r
 
 For the single calibrated coherent mode $\rho_b = |\psi_b\rangle\langle\psi_b|$ with $|\psi_b\rangle = |(2b-1)s/4\rangle$ (\audit{decoder.md}{decoder derivation}), optimal accessible information for equiprobable pure states is $1 - h_2(e_*)$: writing $p_j = p(y\mid j)$, $w = (p_0 + p_1)/2$, and $t = \sqrt{p_0 p_1}/w$, completeness gives $\mathbb{E}_w t \ge |\langle\psi_0|\psi_1\rangle|$, and convexity of $h_2((1-\sqrt{1-t^2})/2)$ yields Jensen's bound, attained by Helstrom's symmetric projection ($0.166036$ bits at $s^2 = 1$).
 
+\phantomsection
 \subsection*{2. Conserved Tidal Detector Stress, Vacuum Variance, and Bell Recovery Proof}
 \addcontentsline{toc}{subsection}{2. Conserved Tidal Detector Stress, Vacuum Variance, and Bell Recovery Proof}
 \label{tp:tidal}
@@ -447,8 +470,9 @@ To prove the Bell-recovery theorem \eqref{eq:rec} (\audit{record_recovery.md}{re
 \]
 Tracing out $G$ and an escaping $Y$-copy $C$ of overlap $\kappa$ yields cross operator $\frac{1}{2}(\cos\varphi\, I + \kappa v X - i\kappa\sin\varphi\, Z)$, whose trace norm is $\lambda_{G,C} = \sqrt{\cos^2\varphi + \kappa^2\sin^2\varphi}$.
 
+\phantomsection
 \subsection*{3. Octupole Stress Supports, Four-Environment Spectra, and the $9/37$ Ratio}
-\addcontentsline{toc}{subsection}{3. Octupole Stress Supports, Four-Environment Spectra, and the $9/37$ Ratio}
+\addcontentsline{toc}{subsection}{3. Octupole Stress Supports, Four-Environment Spectra, and the 9/37 Ratio}
 \label{tp:rates}
 
 Define the smooth trajectory $z(t) = z_0 F(t/T)^{1/3}$ with $F(u) = P(u) - P(u - L_h)$, $L_h = 1 + H/T$, and $P$ the $\mathrm{Beta}(15,15)$ CDF on $[0, 1]$. For inertial or axial Rindler motion with lapse $n = 1 + \beta Z/c$ ($\beta = a_{\mathrm{acc}}/c$), choose a compact spatial kernel $\partial_Z^2 K_s = \Delta\rho$ (compact because zeroth and first moments of $\Delta\rho$ vanish on every transverse line). Varying $-\int K_s n E\, dt\, d^3X$ gives conserved stress and difference Hamiltonian $\Delta H_{\mathrm{int}} = (J/6) F(t/T)\mathcal{A}$ with $\mathcal{A} = (\partial_Z + \beta/c)E\big|_{Z=0}$. For a central de Sitter geodesic ($\beta = c/R_{\mathrm{dS}}$, $\alpha = \beta/c$, $n = \cos(\alpha Z)$), solve $K_s'' + \alpha^2 K_s = \Delta\rho$ with compact support by adding an odd frame redistribution $m_f = [M\sin(\alpha q z) - m\sin(\alpha z)]/\sin(\alpha z_f)$ at $\pm z_f$ ($z_f = z_0/2$), leaving $n'(0) = 0$.
@@ -462,6 +486,7 @@ with $j = 37$ for supported Rindler and $j = 9$ for de Sitter (\audit{rindler_sp
 
 For a distant Schwarzschild hole of gravitational radius $r_g = G M_{\mathrm{BH}}/c^2$ at distance $D_{\mathrm{BH}} \gg r_g, d$ (\audit{schwarzschild_rate.md}{Schwarzschild tide}), the applied axial octupole tide is $\Delta E = \frac{10 G J}{D_{\mathrm{BH}}^6}\operatorname{diag}(1, 1, -2)$, slow tidal heating \cite{taylor} gives $\hbar C_H = \frac{16 r_g^6}{45 G c}\Delta E_{ij}\Delta E_{ij}$, and multiplying by the zero-frequency horizon weight $\kappa_H/\pi = c/(4\pi r_g)$ yields $\Gamma_{\mathrm{BH}} = 160 G J^2 r_g^5 / (3\pi\hbar D_{\mathrm{BH}}^{12})$.
 
+\phantomsection
 \subsection*{4. Proof of the Bounded-Recovery Theorem}
 \addcontentsline{toc}{subsection}{4. Proof of the Bounded-Recovery Theorem}
 \label{tp:bound}
@@ -481,6 +506,7 @@ Applying Minkowski's integral inequality with $\int_0^\infty r^{2l+1}(1 + r\zeta
 \]
 bounding $\Delta N_{\mathrm{opt}}(H) \le B C_3 / T^6$ (flat and de Sitter) and $B(C_3 + 28 k^2 C_2)/T^6$ (Rindler), proving \eqref{eq:bound}.
 
+\phantomsection
 \subsection*{5. Causal Locality and the One-Bit Relay Model}
 \addcontentsline{toc}{subsection}{5. Causal Locality and the One-Bit Relay Model}
 \label{tp:locality}
@@ -497,6 +523,8 @@ Averaging before magnitude gives $\chi(k_0)$; aligning phase per received bit $s
 
 \pdfbookmark[1]{References}{refs}
 \begin{thebibliography}{22}
+\setlength{\itemsep}{2pt}
+\setlength{\parsep}{0pt}
 
 \bibitem{bekenstein1973}
 J.~D. Bekenstein, ``Black Holes and Entropy,'' \emph{Physical Review D}, vol.~7, no.~8, pp.~2333--2346, 1973.

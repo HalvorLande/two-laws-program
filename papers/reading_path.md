@@ -1,6 +1,6 @@
 # Read the seven papers through their headings
 
-**v1.5.0 · 13 December 2026**
+**v1.6.0 · 16 December 2026**
 
 Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper. The section titles below follow the PDF bookmarks in order. Page numbers are for this edition. Each paper also has a linked contents page and a more detailed bookmark outline.
 
@@ -9,18 +9,18 @@ Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper.
 1. Why Can Two Identical Reports Lead to Different Futures?  ·  [p. 2](paper_00_overview_guide.pdf#page=2)
 2. From Strongly Typed Code to Constructive Type Theory  ·  [p. 3](paper_00_overview_guide.pdf#page=3)
 3. Beyond the Mathematical Universe Hypothesis  ·  [p. 5](paper_00_overview_guide.pdf#page=5)
-4. How Could One Shared World Support Private Experiences?  ·  [p. 5](paper_00_overview_guide.pdf#page=5)
+4. How Could One Shared World Support Private Experiences?  ·  [p. 7](paper_00_overview_guide.pdf#page=7)
 5. Paper 1: Can Mathematical Structure Grow From a Single Point?  ·  [p. 7](paper_00_overview_guide.pdf#page=7)
 6. Paper 2: Which Physical Worlds Could Sustain a Shared Record?  ·  [p. 9](paper_00_overview_guide.pdf#page=9)
-7. Paper 3: When Can a Gravitational Record Be Undone?  ·  [p. 10](paper_00_overview_guide.pdf#page=10)
-8. Paper 4: Can We Predict When Memorization Gives Way to a Rule?  ·  [p. 11](paper_00_overview_guide.pdf#page=11)
-9. Paper 5: What Would Justify Treating a Learner as a Subject?  ·  [p. 11](paper_00_overview_guide.pdf#page=11)
-10. Zero-Hype Scorecard, Verification, and Reading Paths  ·  [p. 12](paper_00_overview_guide.pdf#page=12)
+7. Paper 3: When Can a Gravitational Record Be Undone?  ·  [p. 11](paper_00_overview_guide.pdf#page=11)
+8. Paper 4: Can We Predict When Memorization Gives Way to a Rule?  ·  [p. 12](paper_00_overview_guide.pdf#page=12)
+9. Paper 5: What Would Justify Treating a Learner as a Subject?  ·  [p. 12](paper_00_overview_guide.pdf#page=12)
+10. Zero-Hype Scorecard, Verification, and Reading Paths  ·  [p. 13](paper_00_overview_guide.pdf#page=13)
 
 ## Paper 0 · [Reality Requires Two Laws](foundations_reality.pdf)
 
 1. What turns a possibility into part of a history?  ·  [p. 4](foundations_reality.pdf#page=4)
-2. How far can familiar accounts of laws take us?  ·  [p. 5](foundations_reality.pdf#page=5)
+2. How far can familiar accounts of laws take us?  ·  [p. 4](foundations_reality.pdf#page=4)
 3. Explaining a history requires two distinct roles  ·  [p. 7](foundations_reality.pdf#page=7)
 4. Representation and minimality for determinate becoming  ·  [p. 9](foundations_reality.pdf#page=9) · [Proofs](../proofs/agda/SelectionDepth/README.md#representation-and-minimality)
 5. Law 1 asks what can coherently be realized  ·  [p. 16](foundations_reality.pdf#page=16)
@@ -35,12 +35,12 @@ Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper.
 
 1. What could explain the experience of hearing a cello?  ·  [p. 2](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=2)
 2. Which possibilities qualify for commitment?  ·  [p. 4](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=4)
-3. How far can a few judgments take us?  ·  [p. 5](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=5)
-4. How could different observers agree on a shared world?  ·  [p. 8](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=8)
-5. What would count against this account?  ·  [p. 9](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=9)
-6. Public choices can preserve more than their visible results  ·  [p. 10](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=10)
+3. How far can a few judgments take us?  ·  [p. 6](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=6)
+4. How could different observers agree on a shared world?  ·  [p. 9](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=9)
+5. What would count against this account?  ·  [p. 10](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=10)
+6. Public choices can preserve more than their visible results  ·  [p. 11](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=11)
 
-Technical postscript on the scope of the proofs  ·  [p. 10](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=10)
+Technical postscript on the scope of the proofs  ·  [p. 11](paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=11)
 
 ## Paper 2 · [Spacetime Is the Shared Geometry of Finite Public Records](paper_2_the_great_occlusion.pdf)
 
@@ -50,12 +50,14 @@ Technical postscript on the scope of the proofs  ·  [p. 10](paper_1_constructiv
 4. Independent laboratories pay once to align their frames  ·  [p. 6](paper_2_the_great_occlusion.pdf#page=6)
 5. Which optical loops rule out a flat explanation?  ·  [p. 7](paper_2_the_great_occlusion.pdf#page=7)
 6. Which laws allow stable records and reversible choices?  ·  [p. 11](paper_2_the_great_occlusion.pdf#page=11)
-7. Which symmetries preserve complex amplitudes?  ·  [p. 13](paper_2_the_great_occlusion.pdf#page=13)
-8. What could a horizon hide from an observer today?  ·  [p. 15](paper_2_the_great_occlusion.pdf#page=15)
-9. What evidence could settle the remaining questions?  ·  [p. 16](paper_2_the_great_occlusion.pdf#page=16)
-10. Agreement on geometry still leaves the fate of a record open  ·  [p. 19](paper_2_the_great_occlusion.pdf#page=19)
+7. Which symmetries preserve complex amplitudes?  ·  [p. 15](paper_2_the_great_occlusion.pdf#page=15)
+8. What could a horizon hide from an observer today?  ·  [p. 16](paper_2_the_great_occlusion.pdf#page=16)
+9. What evidence could settle the remaining questions?  ·  [p. 17](paper_2_the_great_occlusion.pdf#page=17)
+10. Agreement on geometry still leaves the fate of a record open  ·  [p. 22](paper_2_the_great_occlusion.pdf#page=22)
 
-Technical postscript on reproducing the comparisons  ·  [p. 19](paper_2_the_great_occlusion.pdf#page=19)
+Technical postscript on reproducing the comparisons  ·  [p. 22](paper_2_the_great_occlusion.pdf#page=22)
+
+Why the discrete models still need geometric input  ·  [p. 24](paper_2_the_great_occlusion.pdf#page=24)
 
 ## Paper 3 · [Horizons Turn Quantum Alternatives Into Irreversible History](paper_3_the_two_sides_of_the_turnstile.pdf)
 
@@ -66,7 +68,7 @@ Technical postscript on reproducing the comparisons  ·  [p. 19](paper_2_the_gre
 5. Interception Can Restore a Phase That Later Corrections Cannot  ·  [p. 6](paper_3_the_two_sides_of_the_turnstile.pdf#page=6)
 6. A Future Horizon Cannot Certify an Earlier Local Event  ·  [p. 7](paper_3_the_two_sides_of_the_turnstile.pdf#page=7)
 
-Technical Postscript: Derivations, Proofs, and Numerical Controls  ·  [p. 7](paper_3_the_two_sides_of_the_turnstile.pdf#page=7)
+Technical Postscript: Derivations, Proofs, and Numerical Controls  ·  [p. 8](paper_3_the_two_sides_of_the_turnstile.pdf#page=8)
 
 ## Paper 4 · [Intelligence and Emergence Climb a Ladder of Efficient Compression](paper_4_the_ladder_and_the_loss.pdf)
 
@@ -83,10 +85,10 @@ Technical Postscript: Coding Thresholds and Forecast Diagnostics  ·  [p. 9](pap
 
 1. Who made the promise to the other laboratory?  ·  [p. 2](paper_5_compression_is_not_a_witness.pdf#page=2)
 2. What would make a history belong to a subject?  ·  [p. 3](paper_5_compression_is_not_a_witness.pdf#page=3)
-3. The same predictor can draft, book or follow up  ·  [p. 4](paper_5_compression_is_not_a_witness.pdf#page=4)
+3. The same predictor can draft, book or follow up  ·  [p. 5](paper_5_compression_is_not_a_witness.pdf#page=5)
 4. Four tests ask what binds the agent over time  ·  [p. 5](paper_5_compression_is_not_a_witness.pdf#page=5)
 5. Copying a predictor leaves the reservation in force  ·  [p. 7](paper_5_compression_is_not_a_witness.pdf#page=7)
-6. How much caution does the evidence warrant?  ·  [p. 8](paper_5_compression_is_not_a_witness.pdf#page=8)
-7. A binding promise still leaves experience an open question  ·  [p. 9](paper_5_compression_is_not_a_witness.pdf#page=9)
+6. How much caution does the evidence warrant?  ·  [p. 10](paper_5_compression_is_not_a_witness.pdf#page=10)
+7. A binding promise still leaves experience an open question  ·  [p. 11](paper_5_compression_is_not_a_witness.pdf#page=11)
 
 [All PDFs and LaTeX sources](README.md) · [Proofs and verification](../README.md)

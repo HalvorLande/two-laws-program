@@ -1,5 +1,7 @@
 # Paper 3 | Which gravitational records survive recovery?
 
+[Local certification](../finite_reports/README.md) adds a target-dependent check to [the causal relay](verify_causal_locality.py). At the common record the three scenarios agree on attainability of 0.80 and exclusion of 0.85. They disagree at 0.83. The test checks both equality boundaries and all nonempty subsets of scenarios.
+
 **The answer depends on two times.** Increasing the time between splitting and recombination can produce more radiation that distinguishes the paths. Increasing the time allowed for recovery can give the observer more control over records already produced. They are different operations. For the mirror source studied here, even the best correction begun after recombination cannot cancel the persistent horizon models' growth with the hold. For a fixed finite history the residual coherence is nonzero.
 
 [Two-page comparison](../../output/pdf/paper_3_horizon_access.pdf) · [Paper 3 v1.2.0](../../papers/paper_3_the_two_sides_of_the_turnstile.tex) · [Earlier decoder audit](decoder.md) · [Tidal detector and recovery](tidal_channel.md)

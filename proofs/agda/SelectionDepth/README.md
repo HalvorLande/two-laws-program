@@ -24,6 +24,17 @@ foreach ($name in 'RegisterTests','ReportBound','HistoryRepresentation','Outcome
 }
 ```
 
+## Applications to Papers 2–5
+
+| Checked module | Scope |
+|---|---|
+| [NaturalProbability](NaturalProbability.agda) | Natural probability on bare finite registers, obstruction without a mark and recovery from a fixed source |
+| [LocalCertification](LocalCertification.agda) | Strongest positive and negative certificates, refinement, finite classification and the difference between individual and uniform recovery |
+| [AgencyMemory](AgencyMemory.agda) | Minimal deterministic future profiles, adaptive public experiments and a targeted reset |
+| [PolicyIdentification](PolicyIdentification.agda) | Three fixed or two adaptive comparisons given the ordered row forms, including the strict numerical examples |
+
+The [research log](../../../verification/finite_reports/README.md) gives replay commands and separates these four applications from the six representation modules above. The two related Paper 1 proofs use the existing [Wall 1](../Wall1/README.md) interface.
+
 ## Selection depth and uniform choice
 
 **A binary comparison can destroy the last uniform way to select a continuation.** In the example below the unary problem has a unique winner. Imposing the comparison leaves two valid seals, yet no presentation-independent function can pick one over all unmarked inputs. A single point of the input is exactly enough to make the choice. All the higher trace in the example can then be reconstructed up to contractible choice.
