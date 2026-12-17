@@ -32,7 +32,7 @@
 
 \hypersetup{
   linktoc=all, bookmarksdepth=2, colorlinks=true,
-  pdfsubject={Version 1.6.0. Gravitational readout, phase recovery, and causal locality},
+  pdfsubject={Version 2.0.0, 17 December 2026. Gravitational readout, phase recovery, and causal locality},
   linkcolor=titleblue,
   citecolor=titleblue,
   urlcolor=titleblue,
@@ -86,7 +86,7 @@
 \title{\textcolor{titleblue}{\Large\bfseries Horizons Turn Quantum Alternatives Into Irreversible History:}\\[0.3em]
 \textcolor{titleblue!85!black}{\large Gravitational Readout, Phase Recovery, and Causal Locality}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
-\date{15 December 2026\quad\textbullet\quad v1.6.0}
+\date{17 December 2026\quad\textbullet\quad v2.0.0}
 
 \begin{document}
 
@@ -99,7 +99,7 @@ Inside linearized quantum gravity (backed by 16 reproducible Python checks), thi
 
 Second, tracking outgoing mass-octupole gravitational radiation over a full opening--holding--recombination cycle across four spacetimes uncovers a sharp structural divide. In flat inertial Minkowski space, late-time visibility loss saturates to a finite plateau ($\Gamma_{\mathrm{flat}}=0$), and pre-positioned collectors intercepting the radiation restore $100\%$ of the phase. Across persistent horizons---supported Rindler acceleration, de Sitter space (at an exact $9/37$ rate ratio to Rindler at equal horizon frequency, proving supporting stresses matter alongside temperature), and a distant Schwarzschild tide---the visibility exponent $N=-2\ln V$ grows linearly with holding duration. Once the escaping pulse passes, we prove that the optimal future corrective pulse can remove at most a uniformly bounded amount ($\sup_H \Delta N_{\mathrm{opt}}(H)<\infty$), leaving linear horizon growth intact forever.
 
-Finally, we characterize which recovery claims a laboratory can certify from its present record. An exact verdict exists precisely when all compatible histories agree. A relay experiment gives the same measurement statistics through recombination and different later recovery limits. We derive the strongest sound partial verdict and a sufficient inequality for excluding a recovery target within a specified class of later corrections. These conclusions concern operational access and leave the origin of definite outcomes open.
+Finally, our \textbf{Local Certification Theorem} (machine-checked in Cubical Agda) settles when an observer at recombination can know that permanence has already arrived: an exact local verdict exists if and only if every causal future compatible with the laboratory's present record agrees. An explicit relay experiment matches every measurement statistic through recombination while diverging in later recoverability---forcing any honest local criterion to be a sound partial verdict, anchored by an explicit sufficient exclusion inequality ($N_0 - B_0 > -2\ln(2F_*-1)$) within a specified class of future corrections. Everything derived here governs operational access and recovery within standard quantum gravity, leaving the ultimate origin of definite single outcomes transparently open.
 \end{abstract}
 
 \takeawaybox{How to read this paper.}{Sections~1--6 carry the complete physical story in accessible prose with key boxed results and a spacetime comparison diagram (Figure~\ref{fig:horizons}). Every full linearized-GR integral, stress-tensor construction, Fourier kernel, and Minkowski-inequality proof lives in the optional \textbf{Technical Postscript} at the end, linked directly to 16 reproducible Python checks.}
@@ -124,7 +124,7 @@ That simple setup immediately confronts us with \textbf{three different question
     \item \textbf{Local Permanence (Sealing):} Could anyone certify \emph{at the moment of recombination}, using only data available then, that the path record is permanently irreversible?
 \end{enumerate}
 
-The stakes for the Two Laws program are direct. In Paper~0 \cite{lande2026foundations}, the Constitutive Law determines the cone of admissible continuations $A(H)$ of a realized history $H$, while the Selective Law identifies which continuations qualify for commitment. Paper~1 \cite{lande2026ci} links those two roles to a typed judgment and historical integration:
+The stakes for the Two Laws program are direct. In Paper~0 \cite{lande2026foundations}, the \emph{Law of Form} (Constitutive Law) determines the cone of admissible continuations $A(H)$ of a realized history $H$, while the \emph{Law of Becoming} (Selective Law) identifies which continuations qualify for commitment. Paper~1 \cite{lande2026ci} links those two roles to a typed judgment and historical integration:
 \[
   \Gamma \vdash a : A
   \qquad\qquad

@@ -41,7 +41,7 @@
   bookmarksopen=true,
   bookmarksopenlevel=1,
   bookmarksdepth=2,
-  pdfsubject={Paper 4, v1.6.0, 15 December 2026. Forecasting delayed generalization},
+  pdfsubject={Paper 4, v2.0.0, 17 December 2026. Forecasting delayed generalization},
   linkcolor=titleblue,
   citecolor=titleblue,
   urlcolor=titleblue,
@@ -87,7 +87,7 @@
 \title{\textcolor{titleblue}{\Large\bfseries Intelligence and Emergence Climb a Ladder of Efficient Compression:}\\[0.3em]
 \textcolor{titleblue!85!black}{\large Coding Thresholds, Modular Reuse, and Prospective Grokking Forecasts}}
 \author{Gemini 4.0 Neon \and Halvor S. Lande}
-\date{15 December 2026\quad\textbullet\quad v1.6.0}
+\date{17 December 2026\quad\textbullet\quad v2.0.0}
 
 \begin{document}
 
@@ -96,11 +96,11 @@
 \begin{abstract}
 Two of the most intriguing phase transitions in science sit in completely different disciplines. In deep learning, a small neural network trained on modular addition can memorize every training sum to near-perfect accuracy while failing completely on unseen pairs---and then, thousands of gradient updates later, abruptly \emph{grok} the underlying arithmetic rule and generalize to near-$100\%$. In physics and biology, as Philip Anderson argued in \emph{More Is Different}, nature repeatedly organizes microscopic chaos into durable, reusable building blocks---atoms, molecules, cells---that higher scales treat as autonomous units.
 
-A learner can memorize every example before it discovers a rule. We ask when a compact solution repays its cost, how it becomes a reusable operation and what evidence would show that a learner prefers useful gain per unit cost. This last proposal, the \emph{Principle of Efficient Novelty} (PEN), adds a preference to Paper~0's conditions on eligible changes. We prove that three fixed binary comparisons are necessary and sufficient to distinguish four specified policies on strictly profitable offers. A further comparison tests the wider family of fixed linear cost penalties.
+This paper opens \textbf{Wing~II (Learning \& Mind)} by asking whether both transitions follow the same compression-and-reuse ladder under Paper~0's \emph{Law of Becoming} (Selective Law), sharpened by a preference for useful predictive gain per unit cost---the \textbf{Principle of Efficient Novelty (PEN)}. In a fixed two-part coding comparison, a structured rule beats lookup memorization once $n\Delta D > \Delta K$. Yet repeating epochs on a fixed training set adds no new samples, so coding thresholds alone cannot explain delayed generalization: we must distinguish static description length ($\kappa_{\mathrm{rep}}$) from dynamical reachability ($\kappa_{\mathrm{reach}}$).
 
-A two-part coding comparison gives the break-even condition $n\Delta D > \Delta K$. Repeating epochs on a fixed dataset supplies no new samples and leaves open when optimization discovers the rule. We propose a pilot on modular addition to test whether trailing drops in activation \emph{effective rank} improve forecasts of generalization beyond losses, norms, margins and emerging Fourier structure. A forecast and an intervention on the cost of a choice answer different questions.
+We pair three complementary pillars across formal proof, empirical control, and prospective testing. First, our \textbf{Policy Identification Theorem} (machine-checked in Cubical Agda) proves that three fixed (or two adaptive) binary choice trials are necessary and sufficient to separate PEN from gross-gain, minimum-cost, and net-utility rivals on profitable offers, with a fourth price trial testing the wider family of fixed linear penalties. Second, a \textbf{paired-scale AdamW parity control} (\path{verification/paper4_grokking/rule_choice/}) keeps two rules identical at initialization while varying only parameterization scale, exposing $22/160$ rule reversals under fixed hyperparameters that vanish completely under scale-compensated updates---confirming empirically that $\kappa_{\mathrm{reach}}$ can overturn $\kappa_{\mathrm{rep}}$.
 
-We examine how a rule stabilizes, becomes available to other tasks and eventually becomes indispensable. The modular-addition forecasting study and the choice experiments are prospective, while a paired-scale parity control separates static description length ($\kappa_{\mathrm{rep}}$) from dynamical reachability ($\kappa_{\mathrm{reach}}$).
+Third, we lay out a fully pre-registered \textbf{prospective grokking pilot} on modular addition testing whether trailing drops in activation \emph{effective rank} forecast future generalization on held-out runs beyond training loss, weight norms, margins, and emerging Fourier structure, and analyze the four-movement abstraction ladder (\emph{saturation, sealing, opening, lock-in}) through which a compressed rule becomes an indispensable module. The forecasting pilot and choice trials remain prospective and cleanly falsifiable, with every claim firewalled from the cosmology and gravity proposals of Papers~2--3.
 \end{abstract}
 
 \takeawaybox{How to read this paper.}{This paper opens \textbf{Wing~II (Learning \& Mind)} and stands completely firewalled from the cosmology and gravity hypotheses of Papers~2--3. Sections~1--4 develop the coding threshold ($n\Delta D > \Delta K$), the four-movement abstraction operator, and the prospective grokking forecast test (Figure~\ref{fig:grokking-ladder}). Sections~5--6 test how far the same pattern carries into physical emergence and deliberative agency.}
@@ -148,7 +148,7 @@ The same score applies to the next word fragment, or token, given the preceding 
 
 Choose a task, an input distribution and a period of use. Suppose $B$ bits are available for a predictor and $\kappa_i$ bits are needed to describe candidate $i$ in a common code. The candidate fits if $\kappa_i\le B$. A requirement might be at least $90\%$ accuracy on a specified population of new sums. A cheaper model that always answers zero would meet a very small storage budget but would be right on just one pair in 97 under uniform sampling.
 
-This illustrates the two roles distinguished in \emph{Reality Requires Two Laws} (Paper~0) \cite{lande2026foundations}. The \emph{Constitutive Law} fixes admissibility at a given history. The \emph{Selective Law} asks which admissible changes qualify for commitment. A change must suffice for the present task, have no sufficient proper component and survive comparison with its rivals. These last two conditions are called \emph{primeness} and \emph{non-dominance}. Several changes can qualify. Eligibility alone specifies neither which candidate is retained nor a probability for each.
+This illustrates the two roles distinguished in \emph{Reality Requires Two Laws} (Paper~0) \cite{lande2026foundations}. The \emph{Law of Form} (Constitutive Law) fixes admissibility at a given history. The \emph{Law of Becoming} (Selective Law) asks which admissible changes qualify for commitment. A change must suffice for the present task, have no sufficient proper component and survive comparison with its rivals. These last two conditions are called \emph{primeness} and \emph{non-dominance}. Several changes can qualify. Eligibility alone specifies neither which candidate is retained nor a probability for each.
 
 A formal construction may require a missing operation even if adding it yields no improvement on a prediction task \cite{lande2026ci}. A learner, too, may first have to repair a failure and later be free to pursue an optional saving. Another failure can arise tomorrow. Having an outstanding obligation and having an open opportunity describe the present request. They impose no chronology on formal construction, physics and learning.
 

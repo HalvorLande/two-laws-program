@@ -1,10 +1,10 @@
 # The Two Laws & Constructive Idealism Program
 
-**v1.6.0 · 16 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
+**v2.0.0 · 17 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
 
 Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series and GPT-6.3 Astra on Papers 00, 1, 2 and 3.
 
-> **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (16 pages). An undergraduate-accessible guided tour of the entire program—from strongly typed code and the Curry--Howard--Voevodsky trinity through constructive idealism, spacetime kinematics, gravitational records, neural grokking, and artificial agency.
+> **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (17 pages). An undergraduate-accessible guided tour of the entire program—from strongly typed code and the Curry--Howard--Voevodsky trinity through constructive idealism, spacetime kinematics, gravitational records, neural grokking, and artificial agency.
 
 **[Wall 1 supplement](output/pdf/wall_1_independence.pdf)** · Continuing public growth with bounded local work and a fixed rule signature. [Proof map](proofs/agda/Wall1/Independence.md) · [Finite audit](verification/wall1_independence.py)
 
@@ -28,7 +28,7 @@ All seven papers share a unified monograph layout with prose-first main narrativ
 
 ## What does a public commitment change?
 
-1. The **Constitutive Law** constrains which possibilities count as coherent. The **Selective Law** asks which admissible continuations qualify for commitment. Several choices can remain tied.
+1. **Law 1 — The Law of Form** (*Constitutive Constraint*) constrains which possibilities count as coherent. **Law 2 — The Law of Becoming** (*Selective Actualization*) asks which admissible continuations qualify for commitment. Several choices can remain tied.
 2. Typed construction, physical records and learning under a budget each need their own test of adequacy. The papers investigate how far a shared principle can go.
 3. In one formal model every winning choice breaks a symmetry even though the rule respects all the old symmetries. What a receiver can learn depends on the operations already available.
 
@@ -36,7 +36,7 @@ All seven papers share a unified monograph layout with prose-first main narrativ
 
 | Paper | Title | Pages | What the paper investigates |
 |---|---|---:|---|
-| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws Unite Logic, Spacetime, Learning, and Mind: An Undergraduate Guide to Constructive Idealism and the Two-Laws Program* | 16 | A guided tour of the program: from typed code and the Curry–Howard trinity to operational geometry, gravity, grokking, and agency. |
+| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws Unite Logic, Spacetime, Learning, and Mind: An Undergraduate Guide to Constructive Idealism and the Two-Laws Program* | 17 | A guided tour of the program: from typed code and the Curry–Howard trinity to operational geometry, gravity, grokking, and agency. |
 | **[Paper 0](papers/foundations_reality.pdf)** · [Source](papers/foundations_reality.tex) | *Reality Requires Two Laws: Coherent Possibility and Selective Actualization* | 33 | [Representation and minimality](papers/foundations_reality.pdf#page=9) for finite public records. Exactly two uniform reports survive grouping outcomes. Independently visible eligibility can require a third. [Agda proofs](proofs/agda/SelectionDepth/README.md#representation-and-minimality) |
 | **[Paper 1](papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf)** · [Source](papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) | *Actuality Is Awareness, and Opaque Interfaces Carve Perspective: Constructive Idealism, Covariant Selection, and Fixed-Jet Transport* | 23 | Core monograph on opaque access, invariant selection with no invariant winner, comparison paths, fixed-jet transport, and nested occlusion. Extended Wall 1 proofs live in two standalone supplements: **[Flat Independence Theorem (7 pp.)](output/pdf/wall_1_independence.pdf)** and **[Wall 1 Proof Theory & Non-Linear Projection Archive (142 pp., Postscripts 3e–3an)](output/pdf/paper_1_wall1_proof_theory.pdf)** · [Agda index](proofs/agda/Wall1/README.md). |
 | **[Paper 2](papers/paper_2_the_great_occlusion.pdf)** · [Source](papers/paper_2_the_great_occlusion.tex) | *Spacetime Is the Shared Geometry of Finite Public Records: Occlusion, Relational Radar, Curvature Loops, and Physical Law* | 31 | [Probability under grouping](papers/paper_2_the_great_occlusion.pdf#page=12) · [Optical loops, equal-energy Einstein bridge & 3D entropy floor](verification/paper2_curvature/README.md); [metric-free rings, lattices & holonomy](verification/paper2_geometry_origin/README.md); [35-world kinematic corridor](verification/paper2_parity_and_continuum/DERIVATION.md). |
@@ -107,7 +107,9 @@ two-laws-program/
 │   │   ├── lemmas_gemini/                     # Independent adversarial audit #2 (Lemmas A-C)
 │   │   └── lemmas_fable/                      # Independent adversarial audit #3 (Lemmas A-C)
 │   ├── paper2_public_ledger_capacity/         # Public ledger capacity companion + unit tests
-│   └── paper3_horizon_turnstile/              # 16 checks on geometry, readout, recovery and horizons
+│   ├── paper3_horizon_turnstile/              # 16 checks on geometry, readout, recovery and horizons
+│   ├── paper4_grokking/rule_choice/           # Paired-scale AdamW parity control (κ_rep vs. κ_reach)
+│   └── wall1_independence.py                  # Finite audit for the Flat Independence Theorem
 ├── verify_all.py                              # One-command reproducible verification runner
 └── requirements.txt                           # Python scientific dependencies
 ```

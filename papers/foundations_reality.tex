@@ -98,7 +98,7 @@
 
 \title{\textcolor{titleblue}{\Large\bfseries Reality Requires Two Laws:}\\[0.35em]\textcolor{titleblue!85!black}{\large Coherent Possibility and Selective Actualization}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
-\date{15 December 2026\quad\textbullet\quad v1.6.0}
+\date{17 December 2026\quad\textbullet\quad v2.0.0}
 
 \begin{document}
 \maketitle
@@ -106,7 +106,7 @@
 \begin{abstract}
 Imagine possessing a flawless mathematical blueprint of every coherent world---every state space, symmetry, differential equation, and permissible continuation. You still would not know \emph{which} history actually happens, why earlier commitments bind later ones, or why one request fills the last slot in a register while an equally consistent rival does not. Physics and structural realism map the architecture of the possible; they rarely explain the passage from coherent possibility into consequential history.
 
-This paper anchors the foundational thesis of \textbf{two irreducible explanatory roles}---\emph{constitutive constraint} (what can coherently occur) and \emph{selective actualization} (what enters realized history and reshapes what comes next)---in a machine-checked \textbf{representation and minimality theorem for determinate becoming} at finite resolution (six zero-postulate Agda modules in \texttt{SelectionDepth}). Starting purely from finite tests of what \emph{could} occur and what \emph{did} occur, we reconstruct a unique tree of possible public records with one marked path: neither component determines the other, and together they recover every counterfactual continuation left open after each commitment.
+This paper anchors the foundational thesis of \textbf{two irreducible explanatory roles}---\textbf{Law~1, the Law of Form} (\emph{constitutive constraint}: what can coherently occur) and \textbf{Law~2, the Law of Becoming} (\emph{selective actualization}: what qualifies to enter realized history and reshape what comes next)---in a machine-checked \textbf{representation and minimality theorem for determinate becoming} at finite resolution (six zero-postulate Agda modules in \texttt{SelectionDepth}). Starting purely from finite tests of what \emph{could} occur and what \emph{did} occur, we reconstruct a unique tree of possible public records with one marked path: neither component determines the other, and together they recover every counterfactual continuation left open after each commitment.
 
 To test whether a third independent role could hide in the same inquiry, we classify all uniform nonempty subset reports that remain consistent when a reader merges labels into coarser categories: \textbf{exactly two rules survive}---reporting all possibilities or reporting the realized singleton. Dropping the subset format to allow arbitrary monotone yes-or-no event questions yields a third question, \emph{Must it occur?}, which collapses back into the same \textbf{two information classes} because necessity is recoverable from ruling out the opposite. Equally sharply, we prove when the count rises to \textbf{three}: if an intermediate eligibility set is independently observable and not recoverable from pre-commitment trials, it carries genuinely independent information.
 
@@ -183,8 +183,8 @@ Our target is a world stable enough to preserve identity through change and dyna
 We argue that meeting this demand requires two explanatory roles. We call their proposed formulations the \emph{Two Laws}.
 
 \begin{quote}
-\textbf{Law 1. Constitutive constraint} asks which structures can be coherently realized.\\[0.3em]
-\textbf{Law 2. Selective actualization} asks how an admissible continuation can enter history and shape what comes next.
+\textbf{Law 1 --- The Law of Form (Constitutive Constraint)\footnote{Here ``Law of Form'' designates constructive, equivalence-invariant realizability in the sense of Section~\ref{sec:law1}; it should not be confused with George Spencer-Brown's 1969 calculus of indications (\emph{Laws of Form}).}} asks which structures can be coherently realized.\\[0.3em]
+\textbf{Law 2 --- The Law of Becoming (Selective Actualization)} asks how an admissible continuation locally qualifies to enter history and shape what comes next.
 \end{quote}
 
 Return to the register. Call the history so far $H$ and the set of immediately admissible extensions $A(H)$. We sometimes call this set the \emph{continuation cone}. In our example it contains two alternatives. Only the entry actually made belongs to the next history. A \emph{local} justification for making it may use $H$ and the alternatives in $A(H)$. It may not appeal to a future entry that has yet to be made. This locality concerns the information a decision can use. A physical account would also have to specify what lies within causal reach.
@@ -490,6 +490,8 @@ A specification that a place be both permanently empty and already filled contra
 
 A \emph{witness} is something that meets the specification, such as an answer whose validity can be checked. Constructive approaches make the role of witnesses particularly clear \citep{MartinLof1984,UF2013}. Our philosophical requirement is that the constituents and operations of the proposed structure be realizable together. Failure to have found a witness by itself proves no impossibility.
 
+This demand has sharp mathematical teeth even before introducing physical atoms or spacetime. Classical set theory's Banach--Tarski paradox---decomposing a solid three-dimensional ball into five pieces and rigidly reassembling them into two identical balls---depends essentially on unwitnessed classical Choice over uncountable quotient orbits (selecting representatives from mere truncated existence without any rule or witness, unlike constructive $\Sigma$-choice where a witness function is already given). Because those non-measurable pieces admit no constructive witness, the Law of Form excludes such pathologies at the level of mathematical form itself.
+
 \begin{definition}[Coherent realizability]
 A candidate structure is coherently realizable when its constituents, relations, and operations can be jointly determined without unresolved contradiction or indefinite suspension of compatibility conditions.
 \end{definition}
@@ -536,7 +538,7 @@ A companion Cubical Agda development \citep{Lande2026CoherenceDepth} obtains exa
 
 We now state the stronger regulative proposal. The depth bound above counts interfaces used by one structural obligation. Theorem~\ref{thm:two} counts reports on records. Neither count implies the other.
 
-\begin{principle}[Constitutive Law]
+\begin{principle}[Law of Form --- Constitutive Law]
 An account of realization should exhibit a coherent, equivalence-invariant, canonically executable structure whose identity and compatibility conditions are locally satisfiable.
 \end{principle}
 
@@ -665,7 +667,7 @@ Commitment keeps the promise of an up-to-date index binding. Integration is the 
 
 Write $y\prec_H x$ when $y$ is strictly preferred to $x$ at history $H$. We compare only rivals that are themselves admissible, sufficient and prime. Section~\ref{sec:schema} gives a precise ordering convention.
 
-\begin{principle}[Selective Law]
+\begin{principle}[Law of Becoming --- Selective Law]
 Whenever a continuation is actualized at $H$, it must be admissible, sufficient and constructively prime in that context. No other admissible, sufficient and prime continuation may strictly outrank it. Its integration into realized history updates the field of further admissible continuations.
 \end{principle}
 
@@ -744,8 +746,8 @@ H' = I(H,x).
     arr/.style={->, thick, titleblue!85}
 ]
     \node[stage, minimum width=2.25cm] (H) {\textbf{History $H$}\\\footnotesize Inherited\\commitments};
-    \node[law1, right=0.5cm of H] (A) {\textbf{Law 1: $A(H)$}\\\footnotesize Coherent, invariant,\\canonical, local};
-    \node[law2, right=0.5cm of A] (E) {\textbf{Law 2: $\mathrm{Eligible}(H)$}\\\footnotesize Sufficient ($S_H$),\\prime ($P_H$), unbeaten ($\preceq_H$)};
+    \node[law1, right=0.5cm of H] (A) {\textbf{Law 1 (Form): $A(H)$}\\\footnotesize Coherent, invariant,\\canonical, local};
+    \node[law2, right=0.5cm of A] (E) {\textbf{Law 2 (Becoming): $\mathrm{Eligible}(H)$}\\\footnotesize Sufficient ($S_H$),\\prime ($P_H$), unbeaten ($\preceq_H$)};
     \node[outbox, right=0.7cm of E] (Hp) {\textbf{Next $H' = I(H, x)$}\\\footnotesize Given occurrence of $x$\\the history extends};
 
     \draw[arr] (H) -- (A);
