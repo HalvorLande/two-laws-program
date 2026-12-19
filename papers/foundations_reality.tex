@@ -98,7 +98,7 @@
 
 \title{\textcolor{titleblue}{\Large\bfseries Reality Requires Two Laws:}\\[0.35em]\textcolor{titleblue!85!black}{\large Coherent Possibility and Selective Actualization}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
-\date{17 December 2026\quad\textbullet\quad v2.0.0}
+\date{19 December 2026\quad\textbullet\quad v2.1.0}
 
 \begin{document}
 \maketitle
@@ -476,10 +476,27 @@ In a model with distinct public labels for proposals, $N_L(u)$ recovers eligibil
 
 If instead the reader asks about all coherent proposals $A(H)$ \emph{as well as} $E(H)$, the two-repair example in Section~\ref{sec:roles} realizes the middle variation in Proposition~\ref{prop:three}. To keep two independent inputs in that richer inquiry one must derive eligibility from information already supplied, for example by fixing a common policy whose inputs are recoverable from the public tree and past. One must check agreement on equal representations as in Section~\ref{sec:sufficient-rep}. Assigning a variable policy to Law~2 gives no such derivation.
 
-\paragraph{Proof checks.}
-The companion Agda modules in \path{proofs/agda/SelectionDepth/} separate the checks. \texttt{ReportBound} checks the four-register lower bound. \texttt{RegisterTests} treats finite tests and consistency across any two adjacent levels. \texttt{HistoryRepresentation} checks reconstruction, the two omissions and factorization for decidable languages of finite words with a finite mark and deterministic transitions for each label. \texttt{EventQuestions} treats the three monotone questions.
+\paragraph{Monotone questions at arbitrary depth and the three-label threshold.}
+The subset classification in Proposition~\ref{prop:three} extends cleanly to normalized monotone Boolean questions on all events over any nested chain $\{a\} = S_0 \subseteq S_1 \subseteq \cdots \subseteq S_d = X$ (allowing equalities), compatible with pullback along every image-preserving surjection (\path{RecordGeometry/ThreeLabels.agda}, \path{RecordGeometry/AxiomAblation.agda}, \path{verification/paper2_geometry_origin/axiom_ablation.md}). Whenever a normalized question accepts an event $A$ and rejects a superset $B \supseteq A$, the three regions $A$, $B \setminus A$, and $X \setminus B$ are all inhabited; collapsing the support onto those three labels reproduces the violation by surjective pullback. Consequently, any family admitting variable supports through size three yields exactly $2d+1$ monotone threshold questions in $d+1$ mutual-recovery classes:
 
-\texttt{OutcomeReports} and \texttt{EligibilityReports} check the two subset classifications. Constructively the first gives $x\in D(X,a)\Longleftrightarrow (x=a)\lor P$ for one fixed proposition $P$. Deciding whether the unmarked binary outcome is reported decides $P$. The proof that an adequate family contains both rules uses searchable indices, as in a finite list. The enriched result uses two binary decisions and finite search. We assemble the levels into a tree and discuss the philosophical interpretation here.
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}lcccl@{}}
+\toprule
+\textbf{Record} & \textbf{$|X|\le 2$ (anchored)} & \textbf{$|X|\ge 3$} & \textbf{Fixed $|X|=2$} & \textbf{Role interpretation} \\
+\midrule
+$(X,a)$ ($d=1$) & $4$ Qs / $3$ classes & $\mathbf{3}$ Qs / $\mathbf{2}$ classes & $2$ classes ($1$ joint) & Form ($X$), Becoming ($a$) \\
+$(X,E,a)$ ($d=2$) & $16$ Qs / $10$ classes & $\mathbf{5}$ Qs / $\mathbf{3}$ classes & $6$ classes ($2$ joint) & Adds eligibility ($E$) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Two sharp controls govern how to read this table. First, \emph{domain and anchors matter}: on the restricted two-label alphabet $\Omega=\{0,1\}$ with both singleton records included, all interior events are singletons, yielding $4^d$ normalized questions and $(4^d+2^d)/2$ individual recovery classes via global event-duality ($4/3$ at $d=1$, $16/10$ at $d=2$; independently confirmed by raw pullback enumeration through $92$ cumulative surjections in \path{verification/probes_b/surjection_pullback_and_dag_audit.py} and \path{two_label_burnside_and_batch_audit.py}). Dropping both singleton anchors unlocks a second global swap and cuts individual classes to $(4^d+2^{d+1})/4$, while $m$ fixed joint question schemes on two labels satisfy $\binom{2^m}{2}\ge d+1$ with at least one singleton (and $\ge d$ without either), so two joint questions already recover all depth-one anchored records and all depth-two binary records. Likewise, relabeling permutations alone are strictly weaker than full surjections. Second, \emph{recoverability from the retained input decides whether eligibility adds a third class}: two prefixes differing in a forgotten flag can determine eligibility deterministically while leaving $E$ unrecoverable from the retained pair $(X,a)$, whereas retaining the rule inputs restores the two-class regime.
+
+\paragraph{Proof checks.}
+The companion Agda modules in \path{proofs/agda/SelectionDepth/} and \path{proofs/agda/RecordGeometry/} separate the complementary checks. \texttt{ReportBound}, \texttt{RegisterTests}, \texttt{HistoryRepresentation}, \texttt{EventQuestions}, \texttt{OutcomeReports}, and \texttt{EligibilityReports} verify the finite tree, subset, and depth-one question results; \texttt{ThreeLabels} checks the three-region monotonicity reduction; \texttt{AxiomAblation} checks the depth-two four-bit threshold step, binary omission/conflict witnesses, and the lossless two-bit packing control (\texttt{natural-pack}); and \path{verification/probes_b/surjection_pullback_and_dag_audit.py} independently solves the raw surjection pullback equations through $|X|\le 4$. Constructively, \texttt{OutcomeReports} gives $x\in D(X,a)\Longleftrightarrow (x=a)\lor P$ for one fixed proposition $P$, and finite search handles searchable indices. We assemble the levels into a tree and discuss the philosophical interpretation here.
 
 \clearpage
 \section{Law 1 asks what can coherently be realized}\label{sec:law1}
@@ -490,7 +507,7 @@ A specification that a place be both permanently empty and already filled contra
 
 A \emph{witness} is something that meets the specification, such as an answer whose validity can be checked. Constructive approaches make the role of witnesses particularly clear \citep{MartinLof1984,UF2013}. Our philosophical requirement is that the constituents and operations of the proposed structure be realizable together. Failure to have found a witness by itself proves no impossibility.
 
-This demand has sharp mathematical teeth even before introducing physical atoms or spacetime. Classical set theory's Banach--Tarski paradox---decomposing a solid three-dimensional ball into five pieces and rigidly reassembling them into two identical balls---depends essentially on unwitnessed classical Choice over uncountable quotient orbits (selecting representatives from mere truncated existence without any rule or witness, unlike constructive $\Sigma$-choice where a witness function is already given). Because those non-measurable pieces admit no constructive witness, the Law of Form excludes such pathologies at the level of mathematical form itself.
+This demand has sharp mathematical teeth even before introducing physical atoms or spacetime. Classical set theory's Banach--Tarski paradox---decomposing a solid three-dimensional ball into five pieces and rigidly reassembling them into two identical balls---relies on unwitnessed classical Choice over uncountable quotient orbits (selecting representatives from mere truncated existence without any rule or witness, unlike constructive $\Sigma$-choice where a witness function is already given). Distinguishing a construction's reliance on unwitnessed choices from an impossibility theorem inside a specified constructive foundation keeps the scope exact: the Law of Form declines to credit unwitnessed non-measurable pieces as coherently realized, while the finite report theorems above do not by themselves establish a set-theoretic impossibility theorem.
 
 \begin{definition}[Coherent realizability]
 A candidate structure is coherently realizable when its constituents, relations, and operations can be jointly determined without unresolved contradiction or indefinite suspension of compatibility conditions.
@@ -678,7 +695,7 @@ The statement is conditional. If no offer suffices, no next step is licensed. A 
 Paper~1, Section~2, compares three ways of making the general question concrete. In typed construction, does a proposed addition meet an outstanding demand? In physics, what conditions would make a boundary record persist? In learning under resource constraints, how much new capability does a step supply for each unit of cost? The third question motivates the \emph{Principle of Efficient Novelty}. Each application needs its own account of measurement and comparison.
 \end{remark}
 
-A theory that chooses a single outcome must explain the additional grounds it uses. A probability law would instead need to specify the distribution over eligible outcomes. Neither follows from the four eligibility conditions alone.
+A theory that chooses a single outcome must explain the additional grounds it uses. For a finite symmetry group acting on live inputs with covariant eligible sets $E(gx)=gE(x)$, an equivariant deterministic selector exists \emph{if and only if} every orbit representative possesses an eligible output fixed by its entire stabilizer (necessity and finite controls machine-checked in \path{RecordGeometry/AxiomAblation.agda}; analytic orbit construction in \path{axiom_ablation.md}). When a symmetry fixing the complete pre-choice input exchanges exactly two eligible options, no equivariant deterministic winner exists; by contrast, an inherited orientation naming one eligible option and flipping covariantly with the labels, or a third option fixed by the whole stabilizer, restores deterministic selection. A probability law likewise needs additional structure beyond support and marginal symmetry: even under global binary swap invariance and fair one-step marginals, distinct equivariant seed distributions on the exact same four-path support can yield $P(00)=1/4$ or $3/8$ (\path{verify_treatise_controls.py}). Neither a deterministic tie-breaker nor a probability law follows from the four eligibility conditions alone.
 
 \subsection{Which failures would the requirements prevent?}
 
@@ -909,7 +926,7 @@ Theorem~\ref{thm:two} establishes necessity, sufficiency and exhaustiveness for 
 
 \subsection{What the two laws add}
 
-To infer exactly two explanatory roles we would need to defend three further claims. The roles must jointly settle the public tests. Each basic role must be expressible by a uniform report of Theorem~\ref{thm:two} or a question of Theorem~\ref{thm:questions}. Finally, mutually recoverable answers must count as one role. With these premises the two classes are forced. An account of causal production could reject the second premise, and an account of grounding could reject the third.
+To infer exactly two explanatory roles we would need to defend three further claims. The roles must jointly settle the public tests. Each basic role must be expressible by a uniform report of Theorem~\ref{thm:two} or a question of Theorem~\ref{thm:questions}. Finally, mutually recoverable answers must count as one role. With these premises the two classes are forced. An account of causal production could reject the second premise, and an account of grounding could reject the third. Crucially, counting syntax symbols or conjoined axioms never establishes ontological minimality---a single structured two-bit symbol packs all four binary registers losslessly under relabeling (\texttt{natural-pack} in \path{RecordGeometry/AxiomAblation.agda}). The disciplined conclusion combining Principle~2 with these scope conditions is therefore: \emph{the public questions distinguish two kinds of information under the stated reporting convention; a symmetric live tie can lack an equivariant deterministic winner; the selective law constrains which outcomes qualify; and what settles a particular tie remains open.}
 
 Section~\ref{sec:sufficient-rep} gives a test for a stronger objection. Exhibit two systems with identical answers at every relevant resolution but different answers to a further indispensable question. The difference establishes independence. To establish necessity one must explain why omitting that answer leaves the phenomenon itself unexplained.
 

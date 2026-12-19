@@ -81,6 +81,12 @@ Three or five simultaneous failures still allow networks with linear growth at t
 
 [Order replay](order_replay.md) allows all permutations, including ones that deliver different results in either order. The scheduler can use a fixed priority for free if the service permits it. Replaying a privately ordered batch on a late input instead requires enough bits to distinguish the effects of reordering. At 1,228 sites, higher prices select commuting calls, intermediate prices select a central two-valued return action, and lower prices select noncentral operations. In the middle case, a rectangular loop returns to the same projected site and flips its sheet exactly when its area is odd. The [Agda proof](../../proofs/agda/RecordGeometry/OrderReplay.agda) checks the rectangle identity and the condition for replay from counts alone.
 
+## Can independent records stay consistent as their number grows?
+
+[Internal realization](internal_realization.md) charges moving a bit across one link. The advancing writer in the flat model needs at least $n^2$ units at a reset of length $n$, counting pre-positioned information. A different growing protocol pays bounded local work per new mark, allows independent commitments and propagates disturbances in both directions. Its paired branches have exponentially many sites within a given number of hops.
+
+[Return cost](return_cost.md) asks what an additional obligation to reunite would force. With finitely many reversible calls, sublinear worst-case return distance for balanced trips from one origin forces integer polynomial growth. A uniform bound gives a polyhedral large-scale norm. The tests distinguish local return from a stronger receipt that must reproduce any private ordering on a later input. [Proof boundaries](../../proofs/agda/RecordGeometry/README.md) separate four safe Agda checks from the analytic geometry.
+
 ## Plan of attack
 
 1. **Recover the order of occurrences without a coordinate system.** The first pass is complete. The cut reconstruction gives a conditional positive theorem. The three obstructions identify conditions it cannot supply.
@@ -95,6 +101,8 @@ Three or five simultaneous failures still allow networks with linear growth at t
 Run from the repository root with Python 3.10+ (standard library), Agda 2.8.0 and the registered Cubical 0.9 library.
 
 ~~~powershell
+python verification/paper2_geometry_origin/verify_internal.py
+python verification/paper2_geometry_origin/verify_return_cost.py
 python verification/paper2_geometry_origin/verify_charges.py
 python verification/paper2_geometry_origin/verify_dependencies.py
 python verification/paper2_geometry_origin/verify_pasts.py
@@ -107,6 +115,7 @@ python verification/paper2_geometry_origin/verify_pending.py
 python verification/paper2_geometry_origin/verify_open_rosters.py
 python verification/paper2_geometry_origin/verify_routing.py
 python verification/paper2_geometry_origin/verify_order_replay.py
+python verification/paper2_geometry_origin/verify_soldered_holonomy.py
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PairCharge.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Interpolation.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Standby.agda
@@ -118,6 +127,10 @@ agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Pending.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Routing.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/OrderReplay.agda
+agda --safe --without-K --no-libraries -i proofs/agda proofs/agda/RecordGeometry/InternalLine.agda
+agda --safe --without-K --no-libraries -i proofs/agda proofs/agda/RecordGeometry/InternalRelay.agda
+agda --safe --without-K --no-libraries -i proofs/agda proofs/agda/RecordGeometry/ReturnCost.agda
+agda --safe --without-K --no-libraries -i proofs/agda proofs/agda/RecordGeometry/ReconciliationBound.agda
 ~~~
 
 The Agda proofs check the separate charge client's minimal state, the integer interpolation obstruction, the information required by late readers, the local cost comparison for substitutes, adaptive replay, local receipt rights, cancellation, the separation forced by live prefix checks, opaque registration, a joint delivery bound, the effect of interchanging two calls and the central rectangle identity. The real-valued error margin, finite cardinality arguments, network selection proofs and causal-past bounds are analytic. Python checks finite cases and controls. This investigation is separate from the published papers and their default verification runner.

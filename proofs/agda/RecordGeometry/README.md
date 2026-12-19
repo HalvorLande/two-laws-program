@@ -14,6 +14,15 @@ From the repository root with Agda 2.8.0 and Cubical 0.9, run
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PairCharge.agda
 ~~~
 
+## Can the realization pay for its own transfers?
+
+[Internal realization](../../../verification/paper2_geometry_origin/internal_realization.md) and [return cost](../../../verification/paper2_geometry_origin/return_cost.md) include self-contained arguments and replay instructions. These four modules use Agda 2.8.0 with `--safe --without-K --no-libraries`.
+
+* [InternalLine](InternalLine.agda) uses the original flat permission relation. `sweep` forces the audit sequence. `cut` bounds binary transcript capacity under exact reconstruction and `square` sums the cut heights. The assignment of independent inputs to the cuts is analytic.
+* [InternalRelay](InternalRelay.agda) checks commutation at a shared duplex connector, startup, parity separation and the effect of a high input. The network induction and eligibility analysis are in the note.
+* [ReturnCost](ReturnCost.agda) proves confinement and a distance bound for a lifted route assuming shortest paths and linearly priced correction of counts by loops. The note supplies that estimate and proves integer growth.
+* [ReconciliationBound](ReconciliationBound.agda) constructs a stable layer of depth less than $r$ if $r$ tags suffice to distinguish the results of all words through depth $r$. The inventory argument instantiates these transitions by conjugation and multiplication by basic commutators.
+
 ## Can every restorable cut represent a spacetime event?
 
 [Interpolation.agda](Interpolation.agda) treats a cut as a record of token membership. It assumes an executable binary union with both inclusions and a case split on membership. These are additional assumptions on which records can be restored.

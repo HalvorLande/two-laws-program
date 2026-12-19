@@ -1,5 +1,9 @@
 # Research priorities
 
+**18 December 2026 · Can distributed activity force spatial structure?** [Charging transfers](verification/paper2_geometry_origin/internal_realization.md) makes one flat implementation expensive. Independent registers can still maintain consistent overlapping histories, pay for their communication and support exponential growth. [Sublinear return distance](verification/paper2_geometry_origin/return_cost.md) for trips with zero net counts forces an integer dimension under globally defined reversible calls. Every dimension remains possible. Even the strongest uniform bound gives a polyhedral travel norm for a fixed finite set of equal-time calls.
+
+**Next physical test.** Identify a public reason for a shared repertoire of moves and a vanishing relative cost of reuniting after different orderings. Require a joint decision after private route records expire. Let protocols use buffering, acknowledgement, blind retracing and alternative routes. Charge all coordination. Compare the cheapest service with a fixed positive efficiency floor against the same service with a deadline. Keep the [existing waiting experiment](verification/paper2_geometry_origin/order_replay.md) as a control. The same line can pass or fail under different choices of operation, so the labels themselves need a physical justification.
+
 **16 December 2026 · [Results following the Paper 0 upgrade](verification/finite_reports/README.md)**
 
 The formal sequence examined the four-state history, Wall 1, probability, physical certification, agency and learning policies in that order. The [Wall 1 follow-up](proofs/agda/Wall1/Continuation.md) derives an extension right from two other uses and shows how independent late substitutions defeat every fixed finite storage bound. It also supplies two possible implementations with growing storage.

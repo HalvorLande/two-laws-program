@@ -33,7 +33,7 @@
   citecolor=accentblue,
   urlcolor=accentblue,
   pdftitle={Grokking and the Two Laws: Forecasting Delayed Generalization},
-  pdfsubject={Research proposal for Liam, v1.2, 15 December 2026},
+  pdfsubject={Research proposal for Liam, v1.3, 19 December 2026},
   pdfauthor={Halvor S. Lande},
   bookmarksnumbered=true
 }
@@ -60,7 +60,7 @@
 
 \begin{document}
 \thispagestyle{plain}
-{\small\bfseries\color{accentteal} RESEARCH PROPOSAL FOR LIAM \hfill v1.2 \quad 15 DECEMBER 2026}
+{\small\bfseries\color{accentteal} RESEARCH PROPOSAL FOR LIAM \hfill v1.3 \quad 19 DECEMBER 2026}
 \par\smallskip{\color{accentteal}\hrule height 1.1pt}
 \vspace{1.15em}
 {\Huge\bfseries\color{accentblue} Grokking and the Two Laws\par}
@@ -131,6 +131,8 @@ For example, a 200-bit setup cost saving 0.5 bits per example ties at 400 fresh 
 \head{Representation cost ($\kappa_{\mathrm{rep}}$) versus reachability cost ($\kappa_{\mathrm{reach}}$)}
 
 A paired-scale parity witness (\path{verification/paper4_grokking/rule_choice/witness.py}) sharpens $\kappa$ in neural networks: when two rules (e.g.\ 2-bit vs.\ 4-bit parity) agree on all 128 training examples and disagree on all 128 unseen examples, rescaling hidden weights by $s$ and output weights by $1/s$ preserves the initial function bit-for-bit, yet \texttt{Fixed AdamW} flips 22/160 pairs onto opposite unseen rules. Scale-covariant \texttt{Compensated AdamW} (\texttt{lr}$\cdot s$, \texttt{eps}$/s$, \texttt{weight\_decay}$/s$) restores exact trajectory identity, yet scaling inputs to the longer 4-bit rule still lets it beat shorter rules. Under Law~2 we therefore separate \textbf{representation cost} $\kappa_{\mathrm{rep}}$ (compact description/rank) from \textbf{reachability cost} $\kappa_{\mathrm{reach}}$ (dynamical accessibility under the optimizer and input scale), and include \texttt{Compensated AdamW} controls below to separate genuine compression ($C_t$) from rescaling artifacts.
+
+\note{Static circuit crossovers versus dynamical learning (two new P4 transfer probes).}{Paper~1's formal opacity-and-representation suite (\path{BlindFrameComposition.agda}, \path{ProbeIsolation.agda}, \path{OrbitBlockImprimitivity.agda}) establishes \emph{static} Law~2 circuit-size crossovers $K^*$ between exponential $2^K$ lookup tables and linear uniform evaluators, which remain cleanly distinct from dynamical SGD grokking. They suggest two crisp exploratory transfer comparisons for P4: (1)~\emph{rigid group rules versus localized exceptions:} on rigid signed-permutation or modular tasks, $1+\lceil\log_2 K\rceil$ examples suffice to identify the rule, whereas on localized single-pair swaps ($T_K$), blind point-probing hits the exact minimum vertex-cover lower bound $2^K-1$ (even though an informed sender needs only $2K-1$ bits); and (2)~\emph{centralizer-breaking phase jumps:} adjoining one generator that breaks a commuting symmetry (such as global complement in $B_K$) forces one extra latent frame bit while unlocking a super-exponentially larger permutation class ($\mathbb{Z}_2\wr S_{2^{K-1}} \to S_{2^K}$), giving a controlled test of whether rank and latent width jump discontinuously at symmetry-breaking task expansions.}
 
 \head{A testable reading of Paper~4}
 

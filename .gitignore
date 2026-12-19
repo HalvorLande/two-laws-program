@@ -28,3 +28,6 @@ Thumbs.db
 # Third-party reference papers & personal correspondence kept locally
 quantum mechanics and observers in a closed universe.pdf
 *.eml
+
+# Local multi-agent collaboration workspace
+collab/
