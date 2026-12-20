@@ -32,7 +32,7 @@
 
 \hypersetup{
   linktoc=all, bookmarksdepth=2, colorlinks=true,
-  pdfsubject={Version 2.0.0, 17 December 2026. Gravitational readout, phase recovery, and causal locality},
+  pdfsubject={Version 3.0.0, 20 December 2026. Gravitational readout, phase recovery, causal locality, and Law 0 activation limits},
   linkcolor=titleblue,
   citecolor=titleblue,
   urlcolor=titleblue,
@@ -86,7 +86,7 @@
 \title{\textcolor{titleblue}{\Large\bfseries Horizons Turn Quantum Alternatives Into Irreversible History:}\\[0.3em]
 \textcolor{titleblue!85!black}{\large Gravitational Readout, Phase Recovery, and Causal Locality}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Halvor S. Lande}
-\date{19 December 2026\quad\textbullet\quad v2.1.0}
+\date{20 December 2026\quad\textbullet\quad v3.0.0}
 
 \begin{document}
 
@@ -124,7 +124,7 @@ That simple setup immediately confronts us with \textbf{three different question
     \item \textbf{Local Permanence (Sealing):} Could anyone certify \emph{at the moment of recombination}, using only data available then, that the path record is permanently irreversible?
 \end{enumerate}
 
-The stakes for the Two Laws program are direct. In Paper~0 \cite{lande2026foundations}, the \emph{Law of Form} (Constitutive Law) determines the cone of admissible continuations $A(H)$ of a realized history $H$, while the \emph{Law of Becoming} (Selective Law) identifies which continuations qualify for commitment. Paper~1 \cite{lande2026ci} links those two roles to a typed judgment and historical integration:
+The stakes for the Two Laws program are direct. In Paper~0 \cite{lande2026foundations}, \textbf{Law~1 (The Law of Form)} determines the cone of coherently admissible continuations $A(H)$ of a realized history $H$, while \textbf{Law~2 (The Law of Becoming)} identifies which continuations qualify for selective, irreversible commitment. Paper~1 \cite{lande2026ci} shows that bare Form and Becoming require constitutive activation---\textbf{Law~0 (The Law of Appearance)}: undivided actuality contracting into finite viewpoints, setting living measures among them, and playing out open choices---and links those roles to a typed judgment and historical integration:
 \[
   \Gamma \vdash a : A
   \qquad\qquad
@@ -415,7 +415,7 @@ Three companion operational controls sharpen the boundary between \emph{horizon 
   \item \emph{Readable retention versus sealed-copy reset:} Keeping a record does not by itself force an irreversible reset bill (\path{RecordGeometry/CopyAccess.agda}, \path{SelectionDepth/TwoRunResetTest.agda}, \path{CompassAndCopyReset.agda}). When the reset agent can \emph{read} a kept copy $c$ of the occupied branch, a controlled-\textsc{xor} clears the work registers reversibly with zero additional scratch ($P=1$). Only when $c$ is \emph{sealed} across an observation cut do irreversible blind-reset bounds bite: the fixed inverse yields echo $\sum_c p_c^2$ ($1/2$ for a balanced parity tag, $1985/2048$ for a rare one-bit all-zero flag at $T=6$), the optimal scratch-free blind reset succeeds with $\max_c p_c$ ($63/64$ for the rare flag), and perfect blind reset of known pure branches with no other waste sink requires Hilbert-space scratch dimension $m \ge \max_b |\{c: g(c)=b, p_c>0\}|$. Meanwhile, injective autonomous finite-state updates recur per state within their state count (\path{RecordGeometry/FiniteReturn.agda}). Retained records, blind-reset storage, thermal heat, fresh randomness, and definite single outcomes therefore remain distinct operational layers.
 \end{enumerate}
 
-\scopebox{Conclusions, open frontiers, and reproducibility.}{Inside linearized quantum gravity, any operational record threshold requires specifying the field state, full supporting stresses, accessible observables, receiver noise, and deadline. Holding geometry fixed in a horizon-dominated regime ($\Gamma H$), a fixed loss target $N_{\mathrm{res}} = N_*$ scales as $m \propto H^{-1/2}$; a duration-independent tabletop sealing mass would require new physics beyond linearized GR. Even vanishing recoverable coherence in the unitary description does not by itself select a single definite outcome without an additional actualization rule. \textbf{Reproducibility:} Run \texttt{python verify\_all.py} from the repository root to execute the 16 Paper~3 linearized-GR checks in \audit{README.md}{\texttt{verification/paper3\_horizon\_turnstile/}}; the safe Agda certification logic (\path{SelectionDepth/LocalCertification.agda}) and the companion relay, response--diffusion, and copy-access controls are verified independently in \path{proofs/agda/} and \path{verification/}.}
+\scopebox{Conclusions, open frontiers, and reproducibility.}{Inside linearized quantum gravity, any operational record threshold requires specifying the field state, full supporting stresses, accessible observables, receiver noise, and deadline. Holding geometry fixed in a horizon-dominated regime ($\Gamma H$), a fixed loss target $N_{\mathrm{res}} = N_*$ scales as $m \propto H^{-1/2}$; a duration-independent tabletop sealing mass would require new physics beyond linearized GR. Consistent with Paper~2's dual-certified Gap~2 and single-run reset audits (\path{verification/probes_b/replay_16h_full_program.py}, 121/121 strict pass, SHA-256 \texttt{7bc5158b...}), even vanishing recoverable coherence across a horizon leaves detector reset certification, independent settings, objective conditional chance, and \emph{which} single outcome becomes actual as explicit premises---belonging to Paper~1's Law~0 (\emph{The Law of Appearance}) and its operational contracts rather than bare unitary evolution alone. \textbf{Reproducibility:} Run \texttt{python verify\_all.py} from the repository root to execute the 16 Paper~3 linearized-GR checks in \audit{README.md}{\texttt{verification/paper3\_horizon\_turnstile/}}; the safe Agda certification logic (\path{SelectionDepth/LocalCertification.agda}) and the companion relay, response--diffusion, and copy-access controls are verified independently in \path{proofs/agda/} and \path{verification/}.}
 
 \bigskip
 \phantomsection
@@ -563,10 +563,10 @@ T.~Jacobson, ``Thermodynamics of Spacetime: The Einstein Equation of State,'' \e
 T.~Jacobson and M.~R. Visser, ``Gravitational Thermodynamics of Causal Diamonds in (A)dS,'' \emph{SciPost Physics}, vol.~7, 079, 2019.
 
 \bibitem{lande2026foundations}
-Gemini 4.0 Neon and H.~S. Lande, ``Reality Requires Two Laws: Coherent Possibility and Selective Actualization,'' Paper~0, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``Reality Requires Two Laws: The Law of Form and the Law of Becoming,'' Paper~0, 2026.
 
 \bibitem{lande2026ci}
-Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``Actuality Is Awareness, and Opaque Interfaces Carve Perspective: Constructive Idealism, Covariant Selection, and Fixed-Jet Transport,'' Paper~1, 2026.
+Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``The Law of Appearance: Why Bare Form and Becoming Need Constructive Idealism, Finite Viewpoints, and Living Measures,'' Paper~1, 2026.
 
 \bibitem{lande2026occlusion}
 Gemini 4.0 Neon, GPT-6.3 Astra and H.~S. Lande, ``Spacetime Is the Shared Geometry of Finite Public Records: Occlusion, Relational Radar, Curvature Loops, and Physical Law,'' Paper~2, 2026.

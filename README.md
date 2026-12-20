@@ -1,12 +1,15 @@
 # The Two Laws & Constructive Idealism Program
 
-**v2.2.0 · 19 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
+**v3.0.0 · 20 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
 
 Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series and GPT-6.3 Astra on Papers 00, 1, 2 and 3.
 
-> **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (18 pages). An undergraduate-accessible guided tour of the entire program—from strongly typed code and the Curry--Howard--Voevodsky trinity through constructive idealism, spacetime kinematics, gravitational records, neural grokking, and artificial agency.
+> **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (20 pages). An undergraduate-accessible guided tour of the entire program—from strongly typed code and the Curry--Howard--Voevodsky trinity through **Law 0 (*The Law of Appearance*)**, **Law 1 (*The Law of Form*)**, and **Law 2 (*The Law of Becoming*)**, into constructive idealism, spacetime kinematics, pathwise Born frequencies, Einstein gravity, conditional $(3+1)$ spacetime, neural grokking, artificial agency, and lawful creative agency inside open ties.
 
-**[Cross-stream verification archives]** · In addition to the 33-check core release suite (`python verify_all.py`), the repository includes a dated **88-entry cross-stream audit** ([`campaign_2026-12-19_88.sha256`](verification/paper2_geometry_origin/campaign_2026-12-19_88.sha256), 34 safe Agda + 54 Python checks) and a **19-entry opacity, representation, and Lock-and-Key verification suite** (`python -B -X utf8 verification/probes_b/replay_q1q2_sprint.py`, 9 safe zero-postulate Agda + 10 Python checks, SHA-256 `a62af2b2...`).
+**[Verification & dual-certified suites]** · In addition to the 33-check core release suite (`python verify_all.py`), the repository includes:
+- **Dual-certified 16-hour program suite (121 targets):** `python -B -X utf8 verification/probes_b/replay_16h_full_program.py --all` — **62 safe zero-postulate Agda modules** (`--warning=error`) + **59 Python scripts** (`-W error`), Master SHA-256 `7bc5158b...` (Phase-1 + Pivot A `75/75`, Gap 3A `14/14`, Gap 3B `12/12`, Gap 4 `20/20`).
+- **Dated 88-entry cross-stream audit:** [`campaign_2026-12-19_88.sha256`](verification/paper2_geometry_origin/campaign_2026-12-19_88.sha256) (34 safe Agda + 54 Python checks, SHA-256 `17eecf08...`).
+- **19-entry opacity, representation, and Lock-and-Key suite:** `python -B -X utf8 verification/probes_b/replay_q1q2_sprint.py` (9 safe zero-postulate Agda + 10 Python checks, SHA-256 `a62af2b2...`).
 
 **[Wall 1 supplement](output/pdf/wall_1_independence.pdf)** · Continuing public growth with bounded local work and a fixed rule signature. [Proof map](proofs/agda/Wall1/Independence.md) · [Finite audit](verification/wall1_independence.py)
 
@@ -32,21 +35,21 @@ All seven papers share a unified monograph layout with prose-first main narrativ
 
 ## What does a public commitment change?
 
-1. **Law 1 — The Law of Form** (*Constitutive Constraint*) constrains which possibilities count as coherent. **Law 2 — The Law of Becoming** (*Selective Actualization*) asks which admissible continuations qualify for commitment. Several choices can remain tied.
-2. Typed construction, physical records and learning under a budget each need their own test of adequacy. The papers investigate how far a shared principle can go.
-3. In one formal model every winning choice breaks a symmetry even though the rule respects all the old symmetries. What a receiver can learn depends on the operations already available.
+1. **Paper 0 (metaphysically neutral bedrock):** **Law 1 — The Law of Form** (*Constitutive Constraint*) requires that whatever appears must cohere under equivalence. **Law 2 — The Law of Becoming** (*Selective Actualization*) requires that whatever becomes actual must earn its place through selective, irreversible commitment—while allowing genuinely unbeaten ties to remain open.
+2. **Paper 1 (constitutive activation):** Because bare Form and Becoming alone admit a passive, flat countermodel (`FlatIndependence.agda`), Paper 1 introduces **Law 0 — The Law of Appearance**: *"To appear as a shared cosmos, undivided actuality contracts into finite viewpoints, sets living measures among them, and plays out open choices."*
+3. Typed construction, physical records, and learning under a budget each need explicit domain-specific operational contracts. The papers prove what follows under each contract—and mark every remaining gap plainly.
 
 ## The seven papers
 
 | Paper | Title | Pages | What the paper investigates |
 |---|---|---:|---|
-| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws Unite Logic, Spacetime, Learning, and Mind: An Undergraduate Guide to Constructive Idealism and the Two-Laws Program* | 18 | A guided tour of the program: from typed code and the Curry–Howard trinity to operational geometry, gravity, grokking, and agency. |
-| **[Paper 0](papers/foundations_reality.pdf)** · [Source](papers/foundations_reality.tex) | *Reality Requires Two Laws: Coherent Possibility and Selective Actualization* | 36 | [Representation and minimality](papers/foundations_reality.pdf#page=9) for finite public records. Exactly two uniform reports survive grouping outcomes; independently visible eligibility can require a third. [Agda proofs](proofs/agda/SelectionDepth/README.md#representation-and-minimality) |
-| **[Paper 1](papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf)** · [Source](papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) | *Actuality Is Awareness, and Opaque Interfaces Carve Perspective: Constructive Idealism, Covariant Selection, and Fixed-Jet Transport* | 28 | Core monograph on opaque access, invariant selection with no invariant winner, centralizer opacity & orbit-block imprimitivity, equivariant capability combinators, fixed-jet transport, and nested occlusion. Extended Wall 1 proofs live in two standalone supplements: **[Flat Independence Theorem (7 pp.)](output/pdf/wall_1_independence.pdf)** and **[Wall 1 Proof Theory & Non-Linear Projection Archive (142 pp., Postscripts 3e–3an)](output/pdf/paper_1_wall1_proof_theory.pdf)** · [Agda index](proofs/agda/Wall1/README.md). |
-| **[Paper 2](papers/paper_2_the_great_occlusion.pdf)** · [Source](papers/paper_2_the_great_occlusion.tex) | *Spacetime Is the Shared Geometry of Finite Public Records: Occlusion, Relational Radar, Curvature Loops, and Physical Law* | 33 | [Probability under grouping](papers/paper_2_the_great_occlusion.pdf#page=12) · [Optical loops, equal-energy Einstein bridge & 3D entropy floor](verification/paper2_curvature/README.md); [metric-free rings, lattices & holonomy](verification/paper2_geometry_origin/README.md); [35-world kinematic corridor](verification/paper2_parity_and_continuum/DERIVATION.md). |
-| **[Paper 3](papers/paper_3_the_two_sides_of_the_turnstile.pdf)** · [Source](papers/paper_3_the_two_sides_of_the_turnstile.tex) | *Horizons Turn Quantum Alternatives Into Irreversible History: Gravitational Readout, Phase Recovery, and Causal Locality* | 14 | [Local certification](papers/paper_3_the_two_sides_of_the_turnstile.pdf#page=7) · [Decoder audit](output/pdf/paper_3_decoder_audit.pdf) · [Tidal readout](output/pdf/paper_3_tidal_recovery.pdf) · [Recovery and horizons](output/pdf/paper_3_horizon_access.pdf) · [Derivations and checks](verification/paper3_horizon_turnstile/README.md) |
-| **[Paper 4](papers/paper_4_the_ladder_and_the_loss.pdf)** · [Source](papers/paper_4_the_ladder_and_the_loss.tex) | *Intelligence and Emergence Climb a Ladder of Efficient Compression: Coding Thresholds, Modular Reuse, and Prospective Grokking Forecasts* | 12 | [Policy identification](papers/paper_4_the_ladder_and_the_loss.pdf#page=10) · [Paired AdamW rule-choice control](verification/paper4_grokking/rule_choice/README.md) ($\kappa_{\mathrm{rep}}$ vs. $\kappa_{\mathrm{reach}}$) · [Prospective grokking study v1.3](research_proposal_liam_grokking.pdf). |
-| **[Paper 5](papers/paper_5_compression_is_not_a_witness.pdf)** · [Source](papers/paper_5_compression_is_not_a_witness.tex) | *Compression Is Not a Witness: Recursive Commitment, Lived Perspectives, and the Threshold of Artificial Mind* | 13 | [Minimum observable memory](papers/paper_5_compression_is_not_a_witness.pdf#page=9) · What a booking assistant can promise, fault-tolerant obligation scrubbing, and why raw syntax peeking breaks presentation invariance while leaving subjective experience open. |
+| **[Paper 00](papers/paper_00_overview_guide.pdf)** · [Source](papers/paper_00_overview_guide.tex) | *Two Laws Unite Logic, Spacetime, Learning, and Mind: An Undergraduate Guide to the Law of Appearance, the Law of Form, and the Law of Becoming* | 20 | Guided tour of the entire three-law architecture: typed code, Law 0/1/2, constructive idealism, pathwise Born frequencies, gravity, conditional $(3+1)$ spacetime, grokking, artificial agency, and creative ties. |
+| **[Paper 0](papers/foundations_reality.pdf)** · [Source](papers/foundations_reality.tex) | *Reality Requires Two Laws: The Law of Form and the Law of Becoming* | 37 | [Representation and minimality](papers/foundations_reality.pdf#page=9) for finite public records (metaphysically neutral). Exactly two uniform reports survive grouping outcomes; independently visible eligibility can require a third. [Agda proofs](proofs/agda/SelectionDepth/README.md#representation-and-minimality) |
+| **[Paper 1](papers/paper_1_the_law_of_appearance.pdf)** · [Source](papers/paper_1_the_law_of_appearance.tex) | *The Law of Appearance: Why Bare Form and Becoming Need Constructive Idealism, Finite Viewpoints, and Living Measures* | 30 | Introduces **Law 0 (*The Law of Appearance*)**, the two-step parsimony case for constructive idealism, the no-callback Common Key and `A48` Activation Boundary (Postscript 3g), opaque access, invariant selection with no invariant winner, fixed-jet transport, and nested occlusion. Extended Wall 1 proofs live in **[Flat Independence Theorem (7 pp.)](output/pdf/wall_1_independence.pdf)** and **[Wall 1 Proof Theory Archive (142 pp., Postscripts 3e–3an)](output/pdf/paper_1_wall1_proof_theory.pdf)** · [Agda index](proofs/agda/Wall1/README.md). |
+| **[Paper 2](papers/paper_2_the_great_occlusion.pdf)** · [Source](papers/paper_2_the_great_occlusion.tex) | *Spacetime Is the Shared Geometry of Finite Public Records: Occlusion, Relational Radar, Curvature Loops, and Physical Law* | 37 | [Pathwise Born & $\mathbb{C}$-vs-$\mathbb{R}$ network martingale](papers/paper_2_the_great_occlusion.pdf#page=12) · [Optical loops, equal-energy Einstein bridge, $R$ vs. $R+\alpha R^2$ Cauchy memory, modular shells & 3D entropy floor](verification/paper2_curvature/README.md); [conditional $(3+1)$ dimensional vise](papers/paper_2_the_great_occlusion.pdf#page=20); [metric-free rings, lattices & holonomy](verification/paper2_geometry_origin/README.md); [35-world kinematic corridor](verification/paper2_parity_and_continuum/DERIVATION.md). |
+| **[Paper 3](papers/paper_3_the_two_sides_of_the_turnstile.pdf)** · [Source](papers/paper_3_the_two_sides_of_the_turnstile.tex) | *Horizons Turn Quantum Alternatives Into Irreversible History: Gravitational Readout, Phase Recovery, and Causal Locality* | 14 | [Local certification](papers/paper_3_the_two_sides_of_the_turnstile.pdf#page=8) · [Decoder audit](output/pdf/paper_3_decoder_audit.pdf) · [Tidal readout](output/pdf/paper_3_tidal_recovery.pdf) · [Recovery and horizons](output/pdf/paper_3_horizon_access.pdf) · [Derivations and checks](verification/paper3_horizon_turnstile/README.md) |
+| **[Paper 4](papers/paper_4_the_ladder_and_the_loss.pdf)** · [Source](papers/paper_4_the_ladder_and_the_loss.tex) | *Intelligence and Emergence Climb a Ladder of Efficient Compression: Coding Thresholds, Modular Reuse, and Prospective Grokking Forecasts* | 12 | [Policy identification](papers/paper_4_the_ladder_and_the_loss.pdf#page=9) · [Paired AdamW rule-choice control](verification/paper4_grokking/rule_choice/README.md) ($\kappa_{\mathrm{rep}}$ vs. $\kappa_{\mathrm{reach}}$) · [Prospective grokking study v1.3](research_proposal_liam_grokking.pdf). |
+| **[Paper 5](papers/paper_5_compression_is_not_a_witness.pdf)** · [Source](papers/paper_5_compression_is_not_a_witness.tex) | *Compression Is Not a Witness: Recursive Commitment, Lived Perspectives, and the Threshold of Artificial Mind* | 15 | [Minimum observable memory](papers/paper_5_compression_is_not_a_witness.pdf#page=8) · [Escaping Hume's Fork: lawful creative agency inside open ties](papers/paper_5_compression_is_not_a_witness.pdf#page=12) · Fault-tolerant obligation scrubbing and precautionary ethics. |
 
 ### Paper 1 asks what a public interface makes possible
 
@@ -98,9 +101,12 @@ two-laws-program/
 │   ├── agda/SelectionDepth/                   # 14 modules on representation, selection and applications
 │   ├── agda/CohesivePilot/                    # 3 Cubical Agda modules on guarded clocks and time orientation
 │   ├── agda/RelationalRadar/                  # 1 Cubical Agda module on clock-free 1+1 causal order
-│   └── agda/RecordGeometry/                   # 16 Cubical and 4 non-Cubical Agda modules on geometry and record costs
+│   ├── agda/RecordGeometry/                   # Cubical and non-Cubical Agda modules on geometry, record costs & Gaps 1-4
+│   └── agda/StreamA/                          # Safe zero-postulate Agda modules for the dual-certified 16-hour Gaps 1-4 suite
 ├── verification/
 │   ├── finite_reports/                       # Research log and exact controls for Papers 2, 5 and 4
+│   ├── probes_a/                             # Stream A Python probes for the dual-certified 121-target 16-hour suite
+│   ├── probes_b/                             # Stream B Python probes + replay_16h_full_program.py (121/121) & replay_q1q2_sprint.py (19/19)
 │   ├── paper1_two_regimes/                   # Bounded generation, branch census and Agda replay
 │   ├── paper2_cohesive_pilot/                # Overlap, finite records and time orientation
 │   ├── paper2_chart_free/                     # Optical calibration and shared radar stations
@@ -129,6 +135,12 @@ Run `python verify_all.py --geometry-only` for the nine standard-library checks 
 ```bash
 pip install -r requirements.txt
 python verify_all.py
+```
+
+To also run the dual-certified **121-target 16-hour program suite** (62 safe Agda `--warning=error` + 59 Python `-W error`, Master SHA-256 `7bc5158b...`, re-auditing the frozen `88/88` and `19/19` suites intact):
+
+```bash
+python -B -X utf8 verification/probes_b/replay_16h_full_program.py --all
 ```
 
 To also run the long-running Astra & Gemini independent adversarial Lemma A–C audits:
