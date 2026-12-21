@@ -84,6 +84,7 @@ def run_agda_module(label: str, rel_path: str, isolate: bool) -> float:
     if isolate:
         # Copy into temp dir under collab/ matching module directory structure (RecordGeometry/...)
         parent_name = src.parent.name
+        (REPO_ROOT / "collab").mkdir(exist_ok=True)  # git-ignored, so absent in a fresh clone
         tmp_root = Path(tempfile.mkdtemp(prefix=f"tick7-{label.lower()}-", dir=str(REPO_ROOT / "collab")))
         try:
             sub = tmp_root / parent_name

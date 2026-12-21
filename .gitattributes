@@ -1,0 +1,64 @@
+# The replay suites compare SHA-256 hashes of these file types, so every
+# clone must check them out with the same bytes. Unix endings everywhere:
+*.agda   text eol=lf
+*.py     text eol=lf
+*.sha256 text eol=lf
+
+# These 54 files were hashed while they still held some Windows line
+# endings (campaign_2026-12-19_88.sha256 and the 19-file archive in
+# replay_16h_full_program.py). Store them byte for byte. Normalizing
+# them would change the published hashes 17eecf08... and a62af2b2....
+proofs/agda/RecordGeometry/AxiomAblation.agda -text
+proofs/agda/RecordGeometry/ClosedExchange.agda -text
+proofs/agda/RecordGeometry/CompassOrbit.agda -text
+proofs/agda/RecordGeometry/CopyAccess.agda -text
+proofs/agda/RecordGeometry/CornerGate.agda -text
+proofs/agda/RecordGeometry/Delegation.agda -text
+proofs/agda/RecordGeometry/DynamicFrames.agda -text
+proofs/agda/RecordGeometry/FiberReply.agda -text
+proofs/agda/RecordGeometry/GaussStep.agda -text
+proofs/agda/RecordGeometry/LiveTape.agda -text
+proofs/agda/RecordGeometry/LocalBrick.agda -text
+proofs/agda/RecordGeometry/ObligationRepair.agda -text
+proofs/agda/RecordGeometry/OperationalSigns.agda -text
+proofs/agda/RecordGeometry/ProbeIsolation.agda -text
+proofs/agda/RecordGeometry/ThreeLabels.agda -text
+proofs/agda/RecordGeometry/TraceRigidity.agda -text
+proofs/agda/RecordGeometry/WarpedPorts.agda -text
+verification/paper2_geometry_origin/verify_actuator_memory.py -text
+verification/paper2_geometry_origin/verify_anchor_loss.py -text
+verification/paper2_geometry_origin/verify_axiom_ablation.py -text
+verification/paper2_geometry_origin/verify_box_inventory.py -text
+verification/paper2_geometry_origin/verify_bridge_controls.py -text
+verification/paper2_geometry_origin/verify_carrier_ladder.py -text
+verification/paper2_geometry_origin/verify_charge_branches.py -text
+verification/paper2_geometry_origin/verify_compass.py -text
+verification/paper2_geometry_origin/verify_copy_access.py -text
+verification/paper2_geometry_origin/verify_corner_floor.py -text
+verification/paper2_geometry_origin/verify_cq_response.py -text
+verification/paper2_geometry_origin/verify_dynamic_frames.py -text
+verification/paper2_geometry_origin/verify_exchange_response.py -text
+verification/paper2_geometry_origin/verify_frame_cost.py -text
+verification/paper2_geometry_origin/verify_frontier.py -text
+verification/paper2_geometry_origin/verify_gate_clock.py -text
+verification/paper2_geometry_origin/verify_gauss_step.py -text
+verification/paper2_geometry_origin/verify_lapse.py -text
+verification/paper2_geometry_origin/verify_live_tape.py -text
+verification/paper2_geometry_origin/verify_local_brick.py -text
+verification/paper2_geometry_origin/verify_local_lapse_change.py -text
+verification/paper2_geometry_origin/verify_matter_cones.py -text
+verification/paper2_geometry_origin/verify_obligation_repair.py -text
+verification/paper2_geometry_origin/verify_operational_bits.py -text
+verification/paper2_geometry_origin/verify_primitive_charges.py -text
+verification/paper2_geometry_origin/verify_probe_isolation.py -text
+verification/paper2_geometry_origin/verify_relay_seal.py -text
+verification/paper2_geometry_origin/verify_retention_budget.py -text
+verification/paper2_geometry_origin/verify_rotation_floor.py -text
+verification/paper2_geometry_origin/verify_six_loads.py -text
+verification/paper2_geometry_origin/verify_slab_modes.py -text
+verification/paper2_geometry_origin/verify_staggered_adm.py -text
+verification/paper2_geometry_origin/verify_stationary_intervals.py -text
+verification/paper2_geometry_origin/verify_three_labels.py -text
+verification/paper2_geometry_origin/verify_torus_lens.py -text
+verification/paper2_geometry_origin/verify_treatise_controls.py -text
+verification/paper2_geometry_origin/verify_warped_ports.py -text

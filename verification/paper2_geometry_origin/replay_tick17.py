@@ -66,6 +66,7 @@ def run():
     assert len(before) == len(paths) == 86
     print("Python", sys.version, flush=True)
     subprocess.run(["agda", "--version"], check=True, cwd=ROOT)
+    (ROOT / "collab").mkdir(exist_ok=True)  # git-ignored, so absent in a fresh clone
     with TemporaryDirectory(dir=ROOT / "collab", prefix="a24-check-") as tmp:
         for i, p in enumerate(paths, 1):
             if p.endswith(".agda"):
