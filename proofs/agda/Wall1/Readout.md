@@ -1,6 +1,6 @@
 # Can reuse of a constructor comparison supply a readout?
 
-[Paper 1, technical postscript 3aj.1–7](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=120) continues the [selector test](Coverage.md). Put $A=P(\star)$ in the context $P:[U]\mathcal U_0$, $v,w:A$ with $n$ additional local inputs of type $A$. Here $U$ denotes Unit. A readout $d:[A]U$ retaining its input would make $E(\lambda t.A,x,d[y])$ a test retaining both inputs.
+[Paper 1, technical postscript 3aj.1–7](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=104) continues the [selector test](Coverage.md). Put $A=P(\star)$ in the context $P:[U]\mathcal U_0$, $v,w:A$ with $n$ additional local inputs of type $A$. Here $U$ denotes Unit. A readout $d:[A]U$ retaining its input would make $E(\lambda t.A,x,d[y])$ a test retaining both inputs.
 
 **Result.** In the first-order system of [ReturnSyntax](ReturnSyntax.agda), reusing constructor comparisons cannot produce that readout. Even in a finite stack of fresh comparison contexts, the old Unit and payload judgments are exactly the original judgments on the same terms. There is one Unit answer and there are exactly $n+2$ payload answers modulo the constructor congruence. The stronger occurrence theorem rules out a selector even before computing at the constructor.
 

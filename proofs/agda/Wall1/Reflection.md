@@ -1,6 +1,6 @@
 # When does a backend assignment have a public presentation?
 
-[Paper 1, 3ah.1–3ah.6](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=107) · [Previous result](Return.md) · [Native tests](../../../verification/paper1_two_regimes/companion/reflect.md)
+[Paper 1, 3ah.1–3ah.6](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=91) · [Previous result](Return.md) · [Native tests](../../../verification/paper1_two_regimes/companion/reflect.md)
 
 **One successful sample per declared slot suffices to reconstruct a typed public substitution**, provided the original backend assignment checks before any sampling and the sampling substitutions respect the condition below. The reconstructed body is unique at each slot. The theorem concerns fully supplied calls, including those occurring inside later types.
 

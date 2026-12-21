@@ -2,7 +2,7 @@
 
 **The checked open call needs a reusable answer. Its exact result can be supplied by substitution into one open body.** The selected verifier separately binds a specific section. A public evaluator which inserts a lambda around the motive checks at the right type, yet can fail exact comparison. The distinction survives arbitrary uses of the restricted syntax. Even the stronger demand for full dependent products over Unit leaves a model without general functions.
 
-[Paper 1, Technical Postscript 3aa.1–3aa.6](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=55) · [Native comparisons](../../../verification/paper1_two_regimes/companion/consumer.md) · [Source and dependency audit](../../../verification/paper1_two_regimes/companion/consumer-audit.md) · [Previous result](PositiveUse.md)
+[Paper 1, Technical Postscript 3aa.1–3aa.6](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=39) · [Native comparisons](../../../verification/paper1_two_regimes/companion/consumer.md) · [Source and dependency audit](../../../verification/paper1_two_regimes/companion/consumer-audit.md) · [Previous result](PositiveUse.md)
 
 ## 1. One receiver and two substitutions
 

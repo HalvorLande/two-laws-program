@@ -1,6 +1,6 @@
 # Which changes can one reader recover?
 
-[Paper 1, Technical Postscript 3ae.1–3ae.8](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=83) follows the [question about the generic target](Fork.md) through two assignments to one registered Use section. The generic application is available after publication. The source, its checked maps and its method can be retained. The [audit](../../../verification/paper1_two_regimes/companion/generic-audit.md) finds no requirement for a client to edit an earlier assignment solely from a later observation.
+[Paper 1, Technical Postscript 3ae.1–3ae.8](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=67) follows the [question about the generic target](Fork.md) through two assignments to one registered Use section. The generic application is available after publication. The source, its checked maps and its method can be retained. The [audit](../../../verification/paper1_two_regimes/companion/generic-audit.md) finds no requirement for a client to edit an earlier assignment solely from a later observation.
 
 ## An example that separates the requirements
 

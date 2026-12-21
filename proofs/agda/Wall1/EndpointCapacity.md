@@ -1,6 +1,6 @@
 # How many replies can one request have?
 
-**15 December 2026 · [Paper 1, 3u–3y](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=38) · [Evidence after substitution](EvidenceHandoff.md)**
+**15 December 2026 · [Paper 1, 3u–3y](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=22) · [Evidence after substitution](EvidenceHandoff.md)**
 
 The [rule audit](../../../verification/paper1_two_regimes/companion/tie-audit.md) finds a mandatory computation at the Unit constructor. It finds no rule in the inspected chain requiring identity just because two previously different indices have become equal. The [native experiment](../../../verification/paper1_two_regimes/companion/observe.md) shows that a client can detect the difference with the existing grants. We can now test a weaker demand. Even if a client tolerates several replies and never names the original witness, how many must it allow?
 

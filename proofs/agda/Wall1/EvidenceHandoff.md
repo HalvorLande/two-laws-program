@@ -1,6 +1,6 @@
 # Evidence after substitution
 
-**15 December 2026 · [Paper 1, 3p–3t](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=33) · [Previous experiment](ReceiverCost.md)**
+**15 December 2026 · [Paper 1, 3p–3t](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=17) · [Previous experiment](ReceiverCost.md)**
 
 A laboratory has an offered receipt. Another laboratory will later supply an operation $S$, a predicate $Q$ and evidence $d$ at the original index. Which changes of receipt can the first laboratory allow?
 

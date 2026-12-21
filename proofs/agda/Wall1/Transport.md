@@ -1,6 +1,6 @@
 # What can be transported through a nested Unit use?
 
-[Paper 1, 3af.1–3af.10](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=91) follows the [generic query](Generic.md) after closing its argument. The [authority audit](../../../verification/paper1_two_regimes/companion/transport-audit.md) locates the original instance, the judgmental mode of the admitted equation and the scope of the recorded proof rule. The [native reproduction](../../../verification/paper1_two_regimes/companion/transport.md) tests which compositions are accepted.
+[Paper 1, 3af.1–3af.10](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=75) follows the [generic query](Generic.md) after closing its argument. The [authority audit](../../../verification/paper1_two_regimes/companion/transport-audit.md) locates the original instance, the judgmental mode of the admitted equation and the scope of the recorded proof rule. The [native reproduction](../../../verification/paper1_two_regimes/companion/transport.md) tests which compositions are accepted.
 
 Fix $R(a,b)=E\,(\lambda z.U)\,a\,b$, $r=R(\star,\star)$, $P:U\to\mathcal U_0$, $m:P(r)$ and $v:P(\star)$. Write $B(x)=E\,P\,v\,x$. For $t=L=R(\star,u)$ or $t=D=R(u,u)$ take $A=E\,(\lambda z.P(t(z)))\,m\,\star$. Use one spelling of each motive throughout a derivation. The contextual checker expands the motive of $B$.
 

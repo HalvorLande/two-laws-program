@@ -1,6 +1,6 @@
 # Delayed application and the minimum record for later calls
 
-[Paper 1, §§3an.1–3an.8](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=151) continues [representatives inside dependent programs](Represent.md). A function need not have an old representative in order for its applications to have one. The results use the actual reductions in [ProjectStep](ProjectStep.agda), including reductions under binders. The semantic judgments below do not require an intrinsic derivation for every subterm.
+[Paper 1, §§3an.1–3an.8](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=135) continues [representatives inside dependent programs](Represent.md). A function need not have an old representative in order for its applications to have one. The results use the actual reductions in [ProjectStep](ProjectStep.agda), including reductions under binders. The semantic judgments below do not require an intrinsic derivation for every subterm.
 
 ## What the call promises
 

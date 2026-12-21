@@ -1,6 +1,6 @@
 # One commitment, two clients
 
-[Paper 1, Technical Postscript 3ad.1–3ad.8](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=75) builds on [authenticated replay](Specialize.md). The supplier chooses a source $w$ once. The two assignments are known independently. Neither needs to come from applying another substitution to the first answer.
+[Paper 1, Technical Postscript 3ad.1–3ad.8](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=59) builds on [authenticated replay](Specialize.md). The supplier chooses a source $w$ once. The two assignments are known independently. Neither needs to come from applying another substitution to the first answer.
 
 **The main separation holds on all raw terms in a two-variable syntax.** Two maps can preserve exactly the same stock equalities without either factoring through the other. The syntax of a normal answer suffices to retarget it in this example. Demanding that the reader also answer one generic open query compatibly with its special case can make that impossible.
 

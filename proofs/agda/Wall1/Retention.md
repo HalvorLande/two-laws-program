@@ -1,6 +1,6 @@
 # What must survive a change of context?
 
-**15 December 2026 · [Paper 1, Technical Postscript 3z.1–3z.6](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=43)**
+**15 December 2026 · [Paper 1, Technical Postscript 3z.1–3z.6](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=27)**
 
 **Main result.** [One positive equation](#6-one-positive-obligation-suffices-under-a-weaker-protocol) on a chosen Unit reply can force arbitrarily many distinguishable records. If the equation holds on the generic reply, test it once on the point. Either the point works throughout or every live history requires its exact reply. This conclusion requires the receiver to deliver a value from the record before seeing the verifier's separate reference. A separate comparison that succeeds on the first history and fails on the second forces arbitrarily many distinctions if the same client can repeatedly change its reference alone. With arbitrary live reference changes it separates all hidden values. When the whole comparison moves together, one bit suffices. This resolves the mathematical question about the two histories in [EndpointCapacity](EndpointCapacity.md). The [audit of the registered rules](../../../verification/paper1_two_regimes/companion/retention-audit.md) found no requirement that the distinction be lost at a boundary where the same answer is still owed.
 

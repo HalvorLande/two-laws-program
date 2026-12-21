@@ -1,6 +1,6 @@
 # Representatives inside dependent programs
 
-[Paper 1, §§3am.1–3am.8](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=143) continues [indexed projection](Project.md). The question is whether a client can replace a mixed computation by its old answer even when it duplicates the argument, works under a binder or changes the type of the result.
+[Paper 1, §§3am.1–3am.8](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=127) continues [indexed projection](Project.md). The question is whether a client can replace a mixed computation by its old answer even when it duplicates the argument, works under a binder or changes the type of the result.
 
 Write $\to_o$ for beta, pair projections and $E(M,m,\star)\to m$ everywhere, treating $R$ as inert. Its conversion is $\simeq$. Write $\to$ for the full relation with $R_\star(u)\to u$ and $R_r(C^A_r(x,y))\to x$. Write $t\downarrow u$ for a common full reduct. An **old term** omits global 1, reserved for $R$. An **old step** can occur in arbitrary mixed syntax.
 

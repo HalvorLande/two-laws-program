@@ -1,6 +1,6 @@
 # Which program was selected?
 
-[Paper 1, Technical Postscript 3ab.1–3ab.7](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=61) continues the [test of actual clients](Consumer.md). The central results are [the exact two minima](BranchOpaque.agda) and [the additional obstruction for two presentations of the motive](BranchHead.agda).
+[Paper 1, Technical Postscript 3ab.1–3ab.7](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=45) continues the [test of actual clients](Consumer.md). The central results are [the exact two minima](BranchOpaque.agda) and [the additional obstruction for two presentations of the motive](BranchHead.agda).
 
 **A choice can be made early. The verified Unit obligation still selects one filler.** The new minima apply if a caller can require the exact result of a selected program at an independent fresh argument. The [source audit](../../../verification/paper1_two_regimes/companion/branches-audit.md) and [two-process native check](../../../verification/paper1_two_regimes/companion/branches.md) separate this premise from the registered search.
 

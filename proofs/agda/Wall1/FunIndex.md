@@ -1,6 +1,6 @@
 # Function-valued motives and the free Unit index
 
-[Paper 1, technical postscript 3ak.1–8](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=127) follows [Transport and readout](Readout.md). Keep $P:[U]\mathcal U_0$, $v,w:A$ and $n$ independent payload inputs at $A=P(\star)$. In the old prefix there is no free term variable of type $U$.
+[Paper 1, technical postscript 3ak.1–8](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=111) follows [Transport and readout](Readout.md). Keep $P:[U]\mathcal U_0$, $v,w:A$ and $n$ independent payload inputs at $A=P(\star)$. In the old prefix there is no free term variable of type $U$.
 
 **A free Unit index changes what an external comparison can recover.** Over the old names, the small calculus with dependent functions and pairs has exactly $n+2$ payload answers and $n+4$ behaviours of fully supplied binary selectors under constructor comparison. Allowing one free Unit index before defining a selector lets one expression retain an arbitrary finite word. Even the first coordinate of the new selector cannot be decoded into the corresponding free name by a single term of the calculus.
 

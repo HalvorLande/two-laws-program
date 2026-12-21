@@ -1,6 +1,6 @@
 # Indexed projection and the missing second letter
 
-[Paper 1, §§3al.1–3al.8](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=135) continues [function-valued motives](FunIndex.md). There are three distinct questions. Can an observer read a represented class? Can the observer act on every old term? Can a new operation implement the observation without equating old answers?
+[Paper 1, §§3al.1–3al.8](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=119) continues [function-valued motives](FunIndex.md). There are three distinct questions. Can an observer read a represented class? Can the observer act on every old term? Can a new operation implement the observation without equating old answers?
 
 Throughout, $\simeq$ means beta, pair projections and $E(M,m,\star)\to m$, closed under all term constructors. The native checker uses a different comparison. Write $U$ for Unit and set
 

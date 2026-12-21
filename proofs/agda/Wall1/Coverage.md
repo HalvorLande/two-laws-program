@@ -1,6 +1,6 @@
 # When does a panel of substitutions detect a hidden operation?
 
-[Paper 1, 3ai.1–3ai.7](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=113) · [Public reconstruction](Reflection.md) · [Native experiments](../../../verification/paper1_two_regimes/companion/coverage.md)
+[Paper 1, 3ai.1–3ai.7](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=97) · [Public reconstruction](Reflection.md) · [Native experiments](../../../verification/paper1_two_regimes/companion/coverage.md)
 
 **For finitely many binary value selectors, a finite panel reflects public presentation exactly when one row retains both inputs of every selector at once.** This changes for a family that can be partially applied in the motive of $E$. Even a substitution that acts as the identity on every fully supplied public use can hide that difference.
 

@@ -1,6 +1,6 @@
 # What does the founding computation actually require?
 
-**15 December 2026 · [Paper 1, Technical Postscript 3z.7–3z.12](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=49)**
+**15 December 2026 · [Paper 1, Technical Postscript 3z.7–3z.12](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=33)**
 
 The [earlier positive equation theorem](Retention.md#6-one-positive-obligation-suffices-under-a-weaker-protocol) gave a test for exact replay. A new audit found a registered equation rejecting the point, with the required value already available to its producer. A different argument now removes the need to fix the producer's program. In the direct Unit fragment **every possible specialization of a generic section reveals its input**. There is also a weaker test with a sharply different cost.
 

@@ -1,6 +1,6 @@
 # What survives authenticated replay?
 
-[Paper 1, Technical Postscript 3ac.1–3ac.7](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=68) continues the [choice of a program](Branches.md). There are three different questions.
+[Paper 1, Technical Postscript 3ac.1–3ac.7](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=52) continues the [choice of a program](Branches.md). There are three different questions.
 
 | Question | Sufficient record under the stated assumptions |
 |---|---|

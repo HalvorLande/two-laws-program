@@ -32,7 +32,7 @@
 
 ## 1. Which choice can a history identify?
 
-[Paper 1, postscript 3c](../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=18) · [OrbitHistory.agda](../../proofs/agda/Wall1/OrbitHistory.agda) · [independent enumeration](../paper1_two_regimes/covariant.mjs)
+[Paper 1, postscript 3c](../../papers/paper_1_the_law_of_appearance.pdf#page=23) · [OrbitHistory.agda](../../proofs/agda/Wall1/OrbitHistory.agda) · [independent enumeration](../paper1_two_regimes/covariant.mjs)
 
 The old interface reads a bit and flips the hidden bit. Conditional on a winner in the existing four-state contest, hold that command fixed and start at an unknown state. Three consecutive readings have parity $e$. The coordinates $(u,v)=(r(x),r(gx))$ put the command into the form $(v,u\oplus v\oplus e)$. The bit classifies the command up to old symmetries. Each orbit permits all four initial pairs. Even a fixed preliminary word followed by a second word chosen from the first reading cannot guarantee identification in two readings.
 
@@ -40,7 +40,7 @@ Agda checks both directions of the orbit classification, realization of both cla
 
 ## 2. What does that force at Wall 1?
 
-[Paper 1, replay](../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=18) · [OrbitDebt.agda](../../proofs/agda/Wall1/OrbitDebt.agda)
+[Paper 1, replay](../../papers/paper_1_the_law_of_appearance.pdf#page=23) · [OrbitDebt.agda](../../proofs/agda/Wall1/OrbitDebt.agda)
 
 A common decoder must answer any later word query about the original command and state after both have been discarded. Rotating the triple and complementing its last two bits suffice. Conversely three elementary requests recover the triple. All eight triples occur. Sending the query first instead requires six distinct codes, the three coordinate projections and their complements. The two retractions prove the lower bounds.
 

@@ -1,6 +1,6 @@
 # Returning a free input to the point
 
-[Paper 1, 3ag.1–3ag.6](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=101) · [Native test](../../../verification/paper1_two_regimes/companion/point-return.md) · [Previous result with functions](Transport.md)
+[Paper 1, 3ag.1–3ag.6](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=85) · [Native test](../../../verification/paper1_two_regimes/companion/point-return.md) · [Previous result with functions](Transport.md)
 
 **Can we answer the question at $\star$ given only an answer at $x$?** With $P:[z:U]\mathcal U_0$, $x:U$, $m:P(x)$, there is no term of $P(\star)$ in the four-rule contextual calculus below. This remains true after arbitrary typed substitutions through other dependent signatures. A function-valued motive solves the task if functions are available. A contextual return operation can also solve it without giving a type of functions.
 

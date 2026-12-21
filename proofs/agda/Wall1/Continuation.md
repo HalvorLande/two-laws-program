@@ -2,7 +2,7 @@
 
 **15 December 2026 · Paper 1, Technical Postscript 3e–3f**
 
-[Read the continuation proof](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=20) · [Read the delayed substitution proof](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=21)
+[Read the continuation proof](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=4) · [Read the delayed substitution proof](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=5)
 
 The [first history result](../../../verification/finite_reports/README.md) distinguished six finished questions from twelve prefixes. This investigation asks what earlier uses force the difference, how much raw syntax a receiver can substitute for a better receipt, and what changes when the program has open command positions.
 

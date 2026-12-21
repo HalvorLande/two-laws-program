@@ -1,6 +1,6 @@
 # What must a receiver be able to do after erasure?
 
-**15 December 2026 · [Paper 1, Technical Postscript 3j–3o](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=27) · [Previous investigation](Substitution.md)**
+**15 December 2026 · [Paper 1, Technical Postscript 3j–3o](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=11) · [Previous investigation](Substitution.md)**
 
 A late operation can stay opaque and still be used successfully after the issuer has gone. The decisive distinction in this fragment is whether an external reader may inspect a response from the **early** receipt. A single expression with one local argument then suffices. If one open expression must work while the early premises are still independent unknowns, even finitely many binary premises of unbounded size are inadequate. Both results allow arbitrarily large sources.
 
@@ -44,7 +44,7 @@ The coarsest sufficient distinction is
 * **Sufficiency.** Save $K(p)$. Decode the proposed body, erase the source mark in the decoded expression, normalize and compare with the trusted key. `Verification.honest`, `accept` and `exact` prove that every honest body passes, each accepted body works for all remaining substitutions, and this check accepts precisely the bodies correct at that one test. The verifier can compare finite normal forms. It may merge $\star$ with $z$, but must separate $\star$ and $S(\star,\star)$.
 * **Meaning of the bound.** This counts observable distinctions in a trusted record. It neither builds a trusted channel nor proves that the public rules demand one. The record itself suffices to regenerate all remaining answers. An untrusted larger payload cannot reduce this information requirement under exact soundness and acceptance of every honest body. Probabilistic guarantees are outside the theorem.
 
-[Paper 1, 3o](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=32) gives the argument and the two finite controls. The single separating test used in the proof has a different body from the three requests of the native experiment.
+[Paper 1, 3o](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=16) gives the argument and the two finite controls. The single separating test used in the proof has a different body from the three requests of the native experiment.
 
 ## Registered checks and independent controls
 

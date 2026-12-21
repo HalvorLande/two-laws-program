@@ -1,6 +1,6 @@
 # What survives a public substitution?
 
-**15 December 2026 · [Paper 1, Technical Postscript 3g–3i](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.pdf#page=24) · [Previous investigation](Continuation.md)**
+**15 December 2026 · [Paper 1, Technical Postscript 3g–3i](../../../output/pdf/paper_1_wall1_proof_theory.pdf#page=8) · [Previous investigation](Continuation.md)**
 
 The strongest result uses a single open Unit variable. A verifier required to check a particular later family of constructor equations must distinguish every original selector expression. This holds even when the verifier only judges proposed answers. The conclusion is conditional on **splitting delivery**. Publishing an elimination rule, checking an instance and promising to answer questions about that instance after the issuer disappears are three different acts.
 
