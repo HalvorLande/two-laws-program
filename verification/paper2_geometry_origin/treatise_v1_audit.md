@@ -94,7 +94,7 @@ An access restriction matters when it hides a distinction the task needs. At one
 >
 > Form asks for coherent, equivalence-invariant, canonically executable structure with locally satisfiable identity and compatibility conditions. Becoming requires any actualized continuation to be admissible, sufficient, constructively prime and unbeaten among such offers. Integration changes the field of further admissible continuations. These requirements can leave a tie open. The twelve investigations identify conditional bridges and limits, including the unresolved origins of fresh draws, physical carrier activation, chirality, family number and gravitational constants.
 
-Move the existing two-sentence close at line 91 to the end. See [Paper 1, lines 96–100 and 134–138](../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) for the distinction between the ground and an individual perspective. A matched table could itself instantiate the functional property. The data provide no premise about whether either realization feels. This is a limit of these interventions, with no general impossibility theorem about studying experience.
+Move the existing two-sentence close at line 91 to the end. See [Paper 1 v2.0.0, lines 96–100 and 134–138](https://github.com/HalvorLande/two-laws-program/blob/v2.0.0/papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) for the distinction between the ground and an individual perspective. A matched table could itself instantiate the functional property. The data provide no premise about whether either realization feels. This is a limit of these interventions, with no general impossibility theorem about studying experience.
 
 ### Replay from the repository root
 

@@ -10,7 +10,7 @@ The strongest positive evidence concerns the gravitational fixed point **inside 
 
 ## What the earlier audits supply
 
-Paper 1 supplies fiberwise transport and possible nontrivial holonomy. Paper 2 §3 and Technical Postscript §2 choose realizations of that structure. The kinematic tournament tests signatures and scalar algebras within a prescribed candidate family. Its result and the parity-exhaustiveness tests supply no statistical weight on histories. The three experiments below take that separation seriously. [Paper 1](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) · [Paper 2](../../../papers/paper_2_the_great_occlusion.tex) · [Master synthesis](../DERIVATION.md) · [Tournament receipt](../tournament_results.json) · [Exhaustiveness receipt](../exhaustiveness_results.json)
+Paper 1 supplies fiberwise transport and possible nontrivial holonomy. Paper 2 §3 and Technical Postscript §2 choose realizations of that structure. The kinematic tournament tests signatures and scalar algebras within a prescribed candidate family. Its result and the parity-exhaustiveness tests supply no statistical weight on histories. The three experiments below take that separation seriously. [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex) · [Paper 2](../../../papers/paper_2_the_great_occlusion.tex) · [Master synthesis](../DERIVATION.md) · [Tournament receipt](../tournament_results.json) · [Exhaustiveness receipt](../exhaustiveness_results.json)
 
 Three details of the baseline matter for interpreting the new experiments.
 

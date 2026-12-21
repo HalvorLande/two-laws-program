@@ -1,6 +1,6 @@
 # When does actualization owe a path?
 
-Research note on [Paper 0, equivalence-invariance](../../../papers/foundations_reality.tex#L251), [commitment](../../../papers/foundations_reality.tex#L338) and [Paper 1, the activation problem](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L174).
+Research note on [Paper 0, equivalence-invariance](../../../papers/foundations_reality.tex#L251), [commitment](../../../papers/foundations_reality.tex#L338) and [Paper 1, the activation problem](../../../papers/paper_1_the_law_of_appearance.tex#L276).
 
 **Equivalence-invariance and local executability alone do not force new paths.** A stronger contractual requirement can force a path. We can even detect, before adding paths, when a proposed common realization must have *distinct* paths between the same two endpoints. The result depends on what the new context must let its users do.
 

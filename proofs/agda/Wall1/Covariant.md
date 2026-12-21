@@ -48,7 +48,7 @@ There are two classes under precisely these recodings. Counting eight ontologica
 
 ### Why commutation sometimes is mandatory
 
-A global operation on the **old unmarked family** must transport to itself around an internal old loop. In that problem the square has $k=g$. [Paper 1 on binary trace](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L136) explicitly tests this requirement. For a family of **extensions carrying a chosen parameter** the square instead relates two parameter values. This is the distinction between a section and the total family of choices. The second construction by itself gives no section of the first.
+A global operation on the **old unmarked family** must transport to itself around an internal old loop. In that problem the square has $k=g$. [Paper 1 on binary trace](../../../papers/paper_1_the_law_of_appearance.tex#L228) explicitly tests this requirement. For a family of **extensions carrying a chosen parameter** the square instead relates two parameter values. This is the distinction between a section and the total family of choices. The second construction by itself gives no section of the first.
 
 `CovariantFour.Rigid` restricts the offers before selecting again. The visible flip wins. Every word remains invariant under the hidden flip, so no such word exposes the pair. Growth in the visible coordinate survives. The [frontier criterion](RetainFrontier.agda) still applies, and its exposure premise fails. The stronger restriction is additional to equivariance of the eligible set. Whether it is required depends on the declared domain of the new operation.
 

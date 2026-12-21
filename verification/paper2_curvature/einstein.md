@@ -82,7 +82,7 @@ $$
 
 Following the six changes of route from $A$ to $H$ gives $xyz\to yxz\to yzx\to zyx\to zxy\to xzy\to xyz$. Intermediate paths cancel. **CubeGraph** verifies reflexive, symmetric, nontransitive adjacency. **Control** swaps red with green on $AB$ and green with blue on $EH$. Omitting the last change of base or interchanging the last two faces changes the observed color.
 
-This is an exact closure identity for defects made from edge actions. It requires no separate three-dimensional correction field. It cannot prohibit independent higher data or turn the logical depth of [Paper 1](../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex) into the differential order of a field equation.
+This is an exact closure identity for defects made from edge actions. It requires no separate three-dimensional correction field. It cannot prohibit independent higher data or turn the logical depth of [Paper 1](../../papers/paper_1_the_law_of_appearance.tex) into the differential order of a field equation.
 
 ### Which loops measure physical curvature?
 

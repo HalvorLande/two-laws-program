@@ -1,6 +1,6 @@
 # What does a seal actually hide?
 
-**The construction body can be private even when its operation is public.** In the companion calculus, opacity enforces a chosen export policy. The depth-two trace theorem leaves that choice open. This is the last finite access test for [Paper 1 v1.2.0, Technical Postscript 3b](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L371).
+**The construction body can be private even when its operation is public.** In the companion calculus, opacity enforces a chosen export policy. The depth-two trace theorem leaves that choice open. This is the last finite access test for [Paper 1 v1.2.0, Technical Postscript 3b](https://github.com/HalvorLande/two-laws-program/blob/v1.2.0/papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L400).
 
 ## One test at each of two levels
 

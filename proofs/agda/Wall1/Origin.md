@@ -150,7 +150,7 @@ The same module connects this to [two strict commitments](SnapshotExchange.agda)
 
 Both orders yield the same final world. `Live.no-order` proves that a decoder of that world alone cannot recover which owner committed first in both executions. A named intermediate boundary can be retained separately. The [guarded fork](GuardedFork.agda) also illustrates why having two possible first moves need not allow a crossed pair. Both fork models already have external choices.
 
-The generic history proof needs no inequality of owners. Its hypothesis is a test that keeps two strict commitments distinguishable. Thus two owners alone are insufficient, and a single history with an earlier binding commitment can face the same problem. This agrees with [Paper 1's allowance for distinct contexts with trivial loop action](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L209).
+The generic history proof needs no inequality of owners. Its hypothesis is a test that keeps two strict commitments distinguishable. Thus two owners alone are insufficient, and a single history with an earlier binding commitment can face the same problem. This agrees with [Paper 1's allowance for distinct contexts with trivial loop action, v1.2.0](https://github.com/HalvorLande/two-laws-program/blob/v1.2.0/papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L224).
 
 ## Next priority
 
@@ -158,6 +158,6 @@ The generic history proof needs no inequality of owners. Its hypothesis is a tes
 
 **Test whether the earlier seal must retain the individual actions or may retain their common answer alone.** Fix one archived public permission before a private address is chosen. Determine which changes act trivially on the shared record. Then compare a replay retaining each action with a replay storing only its earlier equivalence class. Use exactly the same later, independently authorized observation in both trials.
 
-If an old identification survives every legal extension, `unstable` excludes the proposed split. If the late test is already guaranteed and the old actions are individually owed, then identifying them loses a public distinction. The central origin question is whether both promises can be witnessed before introducing the desired capability. This is a test of [the ledger criterion](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L326), independent of which syntax eventually pays.
+If an old identification survives every legal extension, `unstable` excludes the proposed split. If the late test is already guaranteed and the old actions are individually owed, then identifying them loses a public distinction. The central origin question is whether both promises can be witnessed before introducing the desired capability. This is a test of [the ledger criterion](../../../papers/paper_1_the_law_of_appearance.tex#L528), independent of which syntax eventually pays.
 
 [Verification and finite controls](../../../verification/paper1_two_regimes/README.md#multi-site-client-origin) cover the Agda modules, the optional mixed proof and the finite enumerations.

@@ -12,7 +12,7 @@ Stream A · 19 December 2026 · A23.2 · Draft recommendations only. Line number
 
 The single structured symbol and an oriented input are the two strongest controls. Counting formulas cannot establish ontological minimality. At line 493 distinguish a construction's reliance on unwitnessed choices from an impossibility theorem in a specified constructive foundation. The report results alone cannot establish the latter.
 
-## Paper 1 · [Constructive idealism](../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex)
+## Paper 1 · [Constructive idealism, v2.0.0](https://github.com/HalvorLande/two-laws-program/blob/v2.0.0/papers/paper_1_constructive_idealism_and_the_m10_horizon.tex)
 
 **Add to “What makes a missing operation necessary?” (252–258) and the open boundary (352–357).** Put [finite tape evaluation](live_tape.md) beside the [reply intersection criterion](frame_cost.md). A fixed checker can answer finite legality queries. To require a public operation, state the task, deadline, permitted advice and usable transcript. For the three reply menus {0,1}, {0,2}, {1,2}, every one-bit readout collides. Only two of the eight maps block an exact reply. A larger archive, changing obligations and irrevocable service are separate tests.
 

@@ -111,7 +111,7 @@ Consequently every next S0 step has a live question outside the inherited set. E
 
 ### Open selection
 
-The [experimental open rule](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex#L334) checks positive gains, a cost threshold, absence of sufficient proper parts, and competition by other prime offers. Write $G_x,G_y$ for gains at the same base and $K$ for extra tests arising only from their union. For disjoint available declaration packages with cumulative tests the residual gain satisfies
+The [experimental open rule](../../../papers/paper_1_the_law_of_appearance.tex#L539) checks positive gains, a cost threshold, absence of sufficient proper parts, and competition by other prime offers. Write $G_x,G_y$ for gains at the same base and $K$ for extra tests arising only from their union. For disjoint available declaration packages with cumulative tests the residual gain satisfies
 
 $$
  G_{H+x}(y)=(G_y\setminus G_x)\cup K .

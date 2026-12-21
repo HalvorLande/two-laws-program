@@ -1,6 +1,6 @@
 # Wall 1. What can the founding questions force?
 
-Companion to [Paper 1 v1.6.0](../../../papers/paper_1_constructive_idealism_and_the_m10_horizon.tex), §3 and Technical Postscript §§1–3an.8.
+Companion to [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex), §3 and Technical Postscript §§1–3d, and to its [proof-theory archive](../../../papers/wall_1_proof_theory.tex), §§3e–3an.8.
 
 [Independence](Independence.md) links 13 safe modules. [Every stream](FlatIndependence.agda) supports continuing public growth under two explicit valuations. The [memory bound](FlatCapacity.agda), [replay cost](FlatStress.agda) and [one-value obstruction](FlatReplay.agda) separate the different restrictions on flat histories.
 
