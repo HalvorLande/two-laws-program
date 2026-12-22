@@ -38,14 +38,17 @@ Three stronger demands do exclude it. None is in the wording of Law 0.
 
 ## Consequences for the papers
 
-These passages do not hold for this formalization. The first two also rely on Paper 1's own statement that the flat model never develops spacetime, interference or gravity. No paper has been changed.
+Five passages did not hold for this formalization. They were corrected on 22 December 2026.
 
-- [Paper 1, abstract](../../../papers/paper_1_the_law_of_appearance.tex#L96): once the activation enters, opaque interfaces, symmetry breaking and the architecture of Papers 2–5 "snap into place".
-- [Paper 1, §1.4](../../../papers/paper_1_the_law_of_appearance.tex#L152): once the three moves activate, that architecture "locks tightly into place".
-- [Paper 1, §1.4](../../../papers/paper_1_the_law_of_appearance.tex#L150): the flat model is "private" and "uncalibrated".
-- [Paper 00](../../../papers/paper_00_overview_guide.tex#L259): the countermodel has "no compulsory cross-viewpoint comparisons".
+| Passage | It said | It now says |
+| --- | --- | --- |
+| [Paper 1, abstract](../../../papers/paper_1_the_law_of_appearance.tex#L96) | Once the activation enters, the architecture of Papers 2–5 "snap[s] into place" | Law 0 names what a shared world needs in addition |
+| [Paper 1, §1.4](../../../papers/paper_1_the_law_of_appearance.tex#L150) | One flat, "private", "uncalibrated" stream shows what is missing | Separate countermodels each show a different gap |
+| [Paper 1, §1.4](../../../papers/paper_1_the_law_of_appearance.tex#L152) | The architecture "locks tightly into place" | The three moves do not produce it by themselves |
+| [Paper 1, §1.4](../../../papers/paper_1_the_law_of_appearance.tex#L168) | The countermodels establish which three ingredients are missing | They do not. That these three are needed is a proposal |
+| [Paper 00](../../../papers/paper_00_overview_guide.tex#L259) | The countermodel has "no compulsory cross-viewpoint comparisons" | Claim removed |
 
-Paper 1's [scope box](../../../papers/paper_1_the_law_of_appearance.tex#L170) is consistent with the result. It says the clauses do not replace the quantitative contracts.
+Paper 1's [scope box](../../../papers/paper_1_the_law_of_appearance.tex#L170) already agreed with the result. It says the clauses do not replace the quantitative contracts.
 
 ## Limits
 

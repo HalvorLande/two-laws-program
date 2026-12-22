@@ -36,7 +36,7 @@ All seven papers share a unified monograph layout with prose-first main narrativ
 ## What does a public commitment change?
 
 1. **Paper 0 (metaphysically neutral bedrock):** **Law 1 — The Law of Form** (*Constitutive Constraint*) requires that whatever appears must cohere under equivalence. **Law 2 — The Law of Becoming** (*Selective Actualization*) requires that whatever becomes actual must earn its place through selective, irreversible commitment—while allowing genuinely unbeaten ties to remain open.
-2. **Paper 1 (constitutive activation):** Because bare Form and Becoming alone admit a passive, flat countermodel (`FlatIndependence.agda`), Paper 1 introduces **Law 0 — The Law of Appearance**: *"To appear as a shared cosmos, undivided actuality contracts into finite viewpoints, sets living measures among them, and plays out open choices."*
+2. **Paper 1 (constitutive activation):** Because bare Form and Becoming alone admit a flat countermodel (`FlatIndependence.agda`), Paper 1 introduces **Law 0 — The Law of Appearance**: *"To appear as a shared cosmos, undivided actuality contracts into finite viewpoints, sets living measures among them, and plays out open choices."*
 3. Typed construction, physical records, and learning under a budget each need explicit domain-specific operational contracts. The papers prove what follows under each contract—and mark every remaining gap plainly.
 
 ## The seven papers
