@@ -34,7 +34,7 @@ Symmetry of the initial state leaves room for a covariantly selected history to 
 | What an entry must enable before closure | [Pending commitments](pending.md). A gain can be immediate and continuing while the entry stays opaque. Having to honor two reads together changes which networks can finish connected. |
 | Which deliveries must survive reordering | [From a ring to a lattice](routing.md). If a scheduler may swap each new call with a single old step, paying for lower worst-case latency gives square and cubic lattice neighborhoods in successive stages. |
 | Which effects of ordering must survive | [Order receipts and holonomy](order_replay.md). Exact replay on a fresh input can favor either commuting calls or a one-bit return action, depending on the cost of preserving the extra record. |
-| How gain and burden are compared | [One cost scale for Law 2](record_scale.md). Count answer bits guaranteed per bit of record kept. The price interval that selected only rings is then empty. Commuting calls win if no station is a privileged record holder, and lose if only one station can replay past orders. |
+| How gain and burden are compared | [One cost scale for Law 2](record_scale.md). Count answer bits guaranteed per bit of record kept, for questions that can be stated without the step itself. No step then closes a loop. Commuting calls win if every station is owed the right to replay past orders, and lose if only one has it, or none. |
 | What counts as a commitment | [Definition of commitment](commitment.md). A kept answer with error e limits interference to 2√(e(1−e)). Commitment is relative to a group and its reach. The cost scale permits it at any mass and sets no rate. |
 
 ### Patterns of use can exceed the capacity of flat causal pasts

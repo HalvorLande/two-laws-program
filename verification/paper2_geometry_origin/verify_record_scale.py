@@ -5,6 +5,7 @@ Usage: python verify_record_scale.py [ring] [lattice] [growth] [r2]   (default: 
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction
+from functools import lru_cache
 from itertools import permutations
 from math import ceil, log2
 
@@ -15,19 +16,28 @@ from verify_routing import radius_floor, volume
 
 
 def hop_bits(n):
-    """One station's record for one call: its forward and backward next hop."""
+    """One call at one station: forward and backward next hop, kept separately."""
     return ceil(2*log2(n-1))
+
+
+def shift_bits(n):
+    """One commuting call at a station that knows its place in the ring."""
+    return ceil(log2(n-1))
 
 
 # ---------------------------------------------------------------- ring
 class Rosters:
     """Independent search of the pending.md grammar. State = (links, sealed)."""
 
-    def __init__(self, n, a, b, v, joint=True, order="inclusion", per_list=False):
+    def __init__(self, n, a, b, v, joint=True, order="inclusion",
+                 per_list=False, counted=False):
         self.n, self.a, self.b, self.v = n, a, b, v
         self.joint, self.order, self.per_list = joint, order, per_list
+        # counted: the counting rule. An audit covering a link of the same step is not a gain.
+        self.counted = counted
         self.pairs = [(i, j) for i in range(n) for j in range(i+1, n)]
         self.m = len(self.pairs)
+        self.at = [sum(1 << k for k, e in enumerate(self.pairs) if s in e) for s in range(n)]
         size = 1 << self.m
         self.deg = np.zeros((size, n), dtype=np.int64)
         for k, (i, j) in enumerate(self.pairs):
@@ -66,6 +76,8 @@ class Rosters:
             legal &= ~on | (d >= 2)
             cost = cost + np.where(on, self.b*self.reserve(d), 0)
             worth = np.where(d <= 2, 1, 1 << np.maximum(d-1, 0)) if self.per_list else 1
+            if self.counted:
+                worth = np.where((self.links & self.at[s]) == 0, worth, 0)
             gain = gain + np.where(on, worth, 0)
         enough = legal & (gain > 0) & (self.v*gain >= cost)
         # covered[B]: some proper part of B already suffices.
@@ -146,12 +158,12 @@ def run_rosters(job):
 def ring():
     published = {(5, 1, 2, 3, False): (4053, 37, 205), (5, 1, 2, 3, True): (3313, 12, 180),
                  (5, 2, 2, 2, True): (1011, 0, 125), (5, 2, 2, 3, True): (1883, 12, 160)}
-    # Five stations: each end records its partner, a = 2*log2(4) = 4, b = 1, v = 1/theta.
-    charged = [(5, 4, 1, v, True, order) for order in ("inclusion", "ratio") for v in (1, 2, 3)]
-    free = [(5, 0, 1, 1, True, order, per_list)
-            for order in ("inclusion", "ratio") for per_list in (False, True)]
-    strict = [(5, 4, 1, 1, True, order, True) for order in ("inclusion", "ratio")]
-    jobs = list(published)+charged+free+strict
+    # The counting rule, at link prices 0 and 4, theta = 1 and 1/3, both ways to count an audit.
+    ruled = [(5, a, 1, v, True, "ratio", per_list, True)
+             for a in (0, 4) for v in (1, 3) for per_list in (False, True)]
+    # Control without the rule: audits of the step's own links are credited.
+    loose = [(5, 0, 1, 1, True, "ratio", False), (5, 4, 1, 1, True, "ratio", True)]
+    jobs = list(published)+ruled+loose
     with ProcessPoolExecutor(max_workers=4) as pool:
         out = dict(zip(jobs, pool.map(run_rosters, jobs)))
     print("RING. Control: an independent search reproduces the published five-station counts.")
@@ -159,24 +171,15 @@ def ring():
         r = out[job]
         assert (r["states"], r["complete"], r["unfinished"]) == want, (r, want)
         print(f"  (a,b,v)={job[1:4]} joint={job[4]}: {want}")
-    print("Band b+a/2 <= v < 2b with b=1 needs a < 2, whatever v is.")
-    for n in (4, 5, 6, 10, 100):
-        print(f"  n={n}: a link recorded at both ends costs {2*log2(n-1):.2f} bits, "
-              f"at one end {log2(n-1):.2f}")
-    assert all(2*log2(n-1) > 2 for n in range(4, 2000))
-    # One question per roster: at theta = 1, v = b, so v < b + a/2 for ANY a > 0 and no
-    # prime step closes a cycle (routing.md, section 1, first case). The search agrees.
-    for job in charged:
-        print(f"  link 4 bits, {job[5]:9s} theta=1/{job[3]}:", out[job])
-        assert out[job]["any_cycle"] == (job[3] >= 3)
-    for job in free:
-        name = "each proposed list is a question" if job[6] else "one question per roster"
-        print(f"  links free, {job[5]:9s} {name}:", out[job])
-        assert (set(out[job]["shapes"]) == {(2,)*5}) == (not job[6])
-    # Counting every proposed list, cycles do close, but the ring never completes.
-    for job in strict:
-        print(f"  link 4 bits, {job[5]:9s} each proposed list is a question:", out[job])
-        assert out[job]["any_cycle"] and set(out[job]["shapes"]) == {(4,)*5}
+    for job in ruled:
+        r = out[job]
+        print(f"  counting rule, link {job[1]} bits, theta=1/{job[3]}, "
+              f"{'per list' if job[6] else 'per roster'}: {r}")
+        assert not r["any_cycle"] and r["complete"] == 0
+    for job in loose:
+        print(f"  control without the rule, link {job[1]} bits, "
+              f"{'per list' if job[6] else 'per roster'}: {out[job]}")
+        assert out[job]["any_cycle"] and out[job]["complete"] > 0
 
 
 # ------------------------------------------------------------- lattice
@@ -239,7 +242,8 @@ def lattice():
                               ("per-recipient delay promises", 3, start_t)):
         print(f" Gain counted as {title}:")
         gains = [(name, bits, start-row[col-2]) for name, bits, *row in rows]
-        for holders, label in ((n, "every station can replay"), (1, "one holder can replay")):
+        for holders, label in ((n, "every station can replay"), (1, "one holder can replay"),
+                               (0, "nobody can replay")):
             score = {name: Fraction(g)/(c+Fraction(holders*bits, n)) for name, bits, g in gains}
             pair = Fraction(start)/(2*c)
             top = max(score, key=score.get)
@@ -249,15 +253,25 @@ def lattice():
             assert flat or min(score["one-bit"], score["12 effects"]) > score["commuting"]
             print(f"  {label}: commuting {'wins' if flat else 'loses'}; " +
                   ", ".join(f"{k} {float(s):.3f}" for k, s in score.items()))
-        need = max(Fraction(c)*(g-gains[0][2])/(gains[0][2]*bits) for _, bits, g in gains[1:])
-        print(f"  commuting wins once more than {float(need):.4f} of stations hold the "
-              f"replay promise ({int(need*n)+1} of {n})")
+        # Rivals are charged the same c. An order-sensitive call cannot be stored more cheaply.
+        limit = min(Fraction(gains[0][2]*bits, g-gains[0][2]) for _, bits, g in gains[1:])
+        print(f"  with every station able to replay, commuting wins at any call price below "
+              f"{float(limit):.1f} bits")
+        for price in (c, shift_bits(n)):
+            assert price < limit
+            need = Fraction(price)/limit
+            print(f"  at {price} bits a call, commuting wins once more than {float(need):.4f} of "
+                  f"stations hold the replay promise ({int(need*n)+1} of {n})")
+    # Control: credit each station with the replay answers that only the new call creates,
+    # log2(orbit size) bits for each of n late inputs.
+    own = {name: Fraction(start_w-w+n*o)/(c+b) for name, w, b, o in
+           (("commuting", best[1][0], 0, 0), ("one-bit", best[2][0], 1, 1),
+            ("12 effects", best[12][0], 4, 2))}
+    assert own["12 effects"] > own["one-bit"] > own["commuting"]
+    print(" Control without the counting rule, every station can replay: " +
+          ", ".join(f"{k} {float(s):.2f}" for k, s in own.items()))
     print(f" Inclusion order: commuting guarantees deadlines from 25 at {c} bits, one-bit from 18 at "
           f"{c+1}. Neither beats the other, so both stay eligible.")
-    # Second step at n=1228: can ANY further call repay its own record?
-    assert best[1][0]-tree_floor(n, 6)[0] < c
-    print(f" Next call: at most {best[1][0]-tree_floor(n, 6)[0]} promises per station for "
-          f"{c} bits. Growth stops at two directions.")
     # Population sweep on the infinite one-bit family, all rivals bounded by quotient volume.
     print(" Fraction of stations that must hold the replay promise, as the population grows:")
     print("      n  D(commuting)  D(one-bit)  needed at least  enough at most")
@@ -287,6 +301,7 @@ def diameter(n, shifts):
     return depth
 
 
+@lru_cache(maxsize=None)
 def best_shift(n, shifts, menu=None):
     best, winners = 10**9, []
     for s in menu or range(2, n//2+1):
@@ -300,53 +315,54 @@ def best_shift(n, shifts, menu=None):
     return best, winners
 
 
+def directions(n, c, m):
+    """Calls installed when each costs c bits and each hop saved is worth m bits."""
+    k, d, hist, trail = 1, n//2, [(1,)], [n//2]
+    while True:
+        found = [(best_shift(n, h), h) for h in hist]
+        nd = min(f[0][0] for f in found)
+        # A noncommuting call at prime n has a transitive derived group: >= log2(n) bits.
+        other = Fraction(m*(d-tree_floor(n, 2*k+2)[0]), c+ceil(log2(n)))
+        pair = Fraction(m*(d-tree_floor(n, 2*k+4)[0]), 2*c)
+        mine = Fraction(m*(d-nd), c)
+        if max(mine, other, pair) < 1:
+            return k, trail
+        assert mine >= 1 and mine > max(other, pair), (n, c, m, k)
+        assert all(m*(d-f[0][0]) >= c for f in found)       # every tied history continues
+        hist = sorted({tuple(sorted(h+(s,))) for (dd, ws), h in found for s in ws if dd == nd})
+        k, d = k+1, nd
+        trail.append(d)
+
+
 def growth():
     print("GROWTH at theta = 1, prime populations, every station can replay.")
-    for n in (503, 1009, 2003, 3001, 4001):
+    want = {503: (2, 2, 2), 1009: (2, 3, 3), 2003: (2, 3, 3), 3001: (3, 3, 3), 4001: (3, 3, 3)}
+    for n, expected in want.items():
         assert all(n % q for q in range(2, int(n**.5)+1))
-        c, k, d, hist = hop_bits(n), 1, n//2, [(1,)]
-        trail = [d]
-        while True:
-            found = [(best_shift(n, h), h) for h in hist]
-            nd = min(f[0][0] for f in found)
-            # A noncommuting call at prime n has a transitive derived group: >= log2(n) bits.
-            other = Fraction(d-tree_floor(n, 2*k+2)[0], c+ceil(log2(n)))
-            pair = Fraction(d-tree_floor(n, 2*k+4)[0], 2*c)
-            mine = Fraction(d-nd, c)
-            if max(mine, other, pair) < 1:
-                break
-            note = "" if mine > max(other, pair) else "  [rival bound not beaten]"
-            assert mine >= 1 or note
-            if note:
-                trail.append(f"undecided{note}")
-                break
-            stops = sum(Fraction(d-f[0][0], c) < 1 for f in found)
-            if stops:
-                trail.append(f"{stops} of {len(found)} tied histories stop here")
-            hist = sorted({tuple(sorted(h+(s,))) for (dd, ws), h in found
-                           if Fraction(d-dd, c) >= 1 for s in ws if dd == nd})
-            k, d = k+1, nd
-            trail.append(d)
-        print(f"  n={n}: {c} bits per call, worst delays {trail} -> {k} direction(s)")
-    print("  Volume bound: k directions need about n^(1/k), a call costs 2 log2 n bits.")
-    for k in (2, 3, 4, 5):
-        n = 100
-        while radius_floor(n, k)-radius_floor(n, k+1) < hop_bits(n):
-            n = int(n*1.05)+1
-        print(f"  an ideal {k}-direction network can first afford direction {k+1} near n = {n:.1e}")
+        for (c, m), k0 in zip(((hop_bits(n), 1), (shift_bits(n), 1), (hop_bits(n), 2)), expected):
+            k, trail = directions(n, c, m)
+            assert k == k0
+            print(f"  n={n}: {c} bits per call, {m} bit(s) per hop saved, "
+                  f"worst delays {trail} -> {k} direction(s)")
+    for name, price in (("separate hops", hop_bits), ("shift only", shift_bits)):
+        for k in (3, 4):
+            n = 100
+            while radius_floor(n, k)-radius_floor(n, k+1) < price(n):
+                n = int(n*1.05)+1
+            print(f"  {name}: an ideal {k}-direction network can first afford "
+                  f"direction {k+1} near n = {n:.1e}")
 
 
 # ------------------------------------------------------------------ R^2
 def r2():
     print("R + alpha R^2, vacuum flat FLRW, |R|,|V|,|H| <= 1, error 2^-16 (A50, A51).")
-    p = 16
-    answers = 2*p                            # R and V, each 2^p cells of width 2*eps
+    # R = 6(dH/dt + 2H^2) and V = dR/dt restate the coming metric slices. GR answers those in
+    # empty space with no extra record, so the scalar's bits buy no further service.
+    print("  Counting rule: both theories answer for the coming metric slices.")
     for name, bits in (("exact H", 17), ("H known to 2^-16", 26), ("H known to 2^-10", 29)):
-        assert answers >= bits
-        print(f"  {name}: keeps {bits} bits, newly guarantees {answers} answer bits, "
-              f"G/K = {answers/bits:.2f} -> sufficient at theta = 1")
-    print("  GR: keeps 0, guarantees 0 on these questions. Inclusion leaves both eligible.")
-    # A49 witnesses: same (a,H), different next slice.
+        print(f"  {name}: GR keeps 0 extra bits, R + alpha R^2 keeps {bits}. Same service, "
+              f"so GR outranks it. Control crediting R and V as new: G/K = {32/bits:.2f}")
+    # A49 witnesses: same (a,H), different next slice, so the extra record is really needed.
     alpha = Fraction(1, 6)
     accel = []
     for R, V in ((24, 21), (36, 69)):
@@ -354,17 +370,12 @@ def r2():
         assert 3*(1+2*alpha*R)*H*H-alpha*R*R/2+6*alpha*H*V == 0
         accel.append(Fraction(R, 6)-2*H*H)
     assert accel[0] != accel[1]
-    print(f"  Fixed question 'what is the next metric slice?': R^2 gives dH/dt = "
-          f"{accel[0]} or {accel[1]} at one (a,H), so it needs extra record. GR in vacuum needs none.")
-    # Control: ordinary GR with dust and radiation under the same question.
-    # H^2 = rho (units 8 pi G/3 = 1), dH/dt = -(3/2)(rho + pressure), pressure = x/3.
-    rates = {}
-    for x in (Fraction(0), Fraction(1, 2), Fraction(1)):
-        rho = Fraction(1)
-        rates[x] = -Fraction(3, 2)*(rho+x*rho/3)
-    assert len(set(rates.values())) == 3
-    print("  Control, GR with dust and radiation at the same (a,H): radiation share 0, 1/2, 1 "
-          f"gives dH/dt = {', '.join(str(v) for v in rates.values())}. The same rule rejects it.")
+    print(f"  R^2 gives dH/dt = {accel[0]} or {accel[1]} at one (a,H), so its record cannot be dropped.")
+    # Matter: H^2 = rho (units 8 pi G/3 = 1), dH/dt = -(3/2)(rho + pressure), pressure = x/3.
+    rates = [-Fraction(3, 2)*(1+x/3) for x in (Fraction(0), Fraction(1, 2), Fraction(1))]
+    assert len(set(rates)) == 3
+    print("  GR with dust and radiation at one (a,H): radiation share 0, 1/2, 1 gives dH/dt = "
+          f"{', '.join(map(str, rates))}. A history containing radiation already asks for the share.")
 
 
 if __name__ == "__main__":
