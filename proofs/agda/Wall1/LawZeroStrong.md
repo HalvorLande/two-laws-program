@@ -35,6 +35,8 @@ The demand mentions only yes/no answers. General answer types follow because hel
 
 **Informative loops.** Every loop in a finite held type [is trivial](LawZeroStrong.agda#L400). This uses only finiteness. No further strengthening helps while each held type stays finite.
 
+**A right to replay.** Everyone comes to hold a type with room for a record of any batch of calls. The law does not say that everyone learns what happened. [Two orders of turns](LawZeroReplay.md) in the same world show the difference.
+
 ## It is consistent, and Law 2 pays
 
 [`Growing`](LawZeroStrong.agda#L693) has [the same lawful histories](LawZeroStrong.agda#L751) as the flat model, event for event. Only the types differ. They start from [Unit alone](LawZeroStrong.agda#L480). Each new type consists of the yes/no measures on the previous one, so the sizes run 1, 2, 4, 16, 65,536 and so on. The laboratories own them in turn: each one's newest type holds the measures on the other's.

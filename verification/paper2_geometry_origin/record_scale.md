@@ -104,7 +104,7 @@ Either way the service is the same and GR keeps less. GR wins even under the wea
 ## 6. What this changes
 
 * The scale replaces five free prices and three different orders with θ, one order, a counting rule, one bit per saved hop, and a declared list of promises in force.
-* The lattice result needs one premise about promises: every station, or at least the share in Section 4, is owed late replay.
+* The lattice result needs one premise about promises: every station, or at least the share in Section 4, is owed late replay. [Law 0 does not supply it](../../proofs/agda/Wall1/LawZeroReplay.md). It gives every viewpoint room for the record, but not the news of what happened.
 * The counting rule and the choice of G/K as the order are still choices. Nothing here derives them.
 
 **Corrections of 22 December.** The first version credited R + αR² with answers about its own scalar, but gave order-sensitive calls no such credit. The counting rule now applies to both. That version also named the lattice premise "no privileged record holder", which is too weak, and used 21 bits per call as if it were the least record.
