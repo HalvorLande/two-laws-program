@@ -56,7 +56,7 @@ In [OrbitDebt](../../proofs/agda/Wall1/OrbitDebt.agda), `PrefixLower.retract` us
 
 ## 3. What could determine probability?
 
-[Paper 2 §6.3](../../papers/paper_2_the_great_occlusion.pdf#page=12) · [NaturalProbability.agda](../../proofs/agda/SelectionDepth/NaturalProbability.agda)
+[Paper 2 §6.3](../../papers/paper_2_the_great_occlusion.pdf#page=13) · [NaturalProbability.agda](../../proofs/agda/SelectionDepth/NaturalProbability.agda)
 
 For assignments to all bare finite nonempty registers commuting with every grouping, the only marked law is the point mass at the mark. Without a mark no law exists. Agda checks the obstruction using additive cancellation, the point mass, and compatible readouts of a supplied source. The three-ticket example shows why retaining the preparation changes the question.
 
@@ -66,7 +66,7 @@ The manuscript also classifies positive integer multiplicities added under group
 
 ## 4. When can a laboratory certify exclusion?
 
-[Paper 3 §6.1](../../papers/paper_3_the_two_sides_of_the_turnstile.pdf#page=7) · [LocalCertification.agda](../../proofs/agda/SelectionDepth/LocalCertification.agda) · [relay control](../paper3_horizon_turnstile/verify_causal_locality.py)
+[Paper 3 §6.1](../../papers/paper_3_the_two_sides_of_the_turnstile.pdf#page=9) · [LocalCertification.agda](../../proofs/agda/SelectionDepth/LocalCertification.agda) · [relay control](../paper3_horizon_turnstile/verify_causal_locality.py)
 
 Fix the target, deadline, allowed protocols and accessible reports. Exact verdicts require agreement on each reachable record. Otherwise the strongest sound positive and negative certificates quantify over every compatible scenario. The checked logic includes refinement, a finite classifier, and a counterexample to exchanging “each scenario admits a protocol” with “one protocol works in every scenario.”
 

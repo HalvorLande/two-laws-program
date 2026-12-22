@@ -1,6 +1,6 @@
 # What does it cost two laboratories to agree on causality?
 
-[Paper 2, §4](../../papers/paper_2_the_great_occlusion.pdf#page=5) places this result between the topology experiment and the [tests of a flat fit using optical loops](../paper2_curvature/README.md).
+[Paper 2, §4](../../papers/paper_2_the_great_occlusion.pdf#page=7) places this result between the topology experiment and the [tests of a flat fit using optical loops](../paper2_curvature/README.md).
 
 [Research supplement](../../output/pdf/paper_2_relational_radar.pdf) · [LaTeX](relational_radar.tex) · [First experiment with a supplied chart](../paper2_cohesive_pilot/records.md)
 
