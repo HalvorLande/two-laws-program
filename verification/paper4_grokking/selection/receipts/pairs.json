@@ -1,0 +1,2783 @@
+{
+  "cells": [
+    {
+      "setting": {
+        "a": 1,
+        "b": 2,
+        "index": 101,
+        "scale": 1.5
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.75
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.984375
+          },
+          "minimum": 4.64132673319238,
+          "seed": 11616,
+          "small": {
+            "fit": 1.0,
+            "share": 0.5625
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.9921875
+          },
+          "minimum": 4.700339274881384,
+          "seed": 11617,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.984375
+          },
+          "minimum": 5.040749217132153,
+          "seed": 11618,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.984375
+          },
+          "minimum": 4.411166137997945,
+          "seed": 11619,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.6231549285432125,
+          "seed": 11620,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.9765625
+          },
+          "minimum": 5.0117152077848885,
+          "seed": 11621,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.534168639058061,
+          "seed": 11622,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.75
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.539482550249128,
+          "seed": 11623,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.051091157035335,
+          "seed": 11624,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.765625
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.984375
+          },
+          "minimum": 5.21367760465276,
+          "seed": 11625,
+          "small": {
+            "fit": 1.0,
+            "share": 0.53125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.156380708304193,
+          "seed": 11626,
+          "small": {
+            "fit": 1.0,
+            "share": 0.25
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.7421875
+          },
+          "minimum": 4.629467503758332,
+          "seed": 11627,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.499589082025934,
+          "seed": 11628,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.066589898416121,
+          "seed": 11629,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.8756451875306315,
+          "seed": 11630,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.631709944793586,
+          "seed": 11631,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 1,
+        "b": 2,
+        "index": 102,
+        "scale": 1.75
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.7578125
+          },
+          "minimum": 5.195567479800173,
+          "seed": 11632,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.05864609833489,
+          "seed": 11633,
+          "small": {
+            "fit": 1.0,
+            "share": 0.25
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.25
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.1171875
+          },
+          "minimum": 4.840619480792942,
+          "seed": 11634,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.75
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.464222134148901,
+          "seed": 11635,
+          "small": {
+            "fit": 1.0,
+            "share": 0.25
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.25
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.2421875
+          },
+          "minimum": 4.719887850942158,
+          "seed": 11636,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.5
+          },
+          "minimum": 5.725987371081682,
+          "seed": 11637,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.625
+          },
+          "minimum": 5.41000662219122,
+          "seed": 11638,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.75
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.592366331135894,
+          "seed": 11639,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.4921875
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.265625
+          },
+          "minimum": 4.645687531932829,
+          "seed": 11640,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.5
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0234375
+          },
+          "minimum": 4.92984502566526,
+          "seed": 11641,
+          "small": {
+            "fit": 1.0,
+            "share": 0.5
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.5
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.1328125
+          },
+          "minimum": 4.35754732557484,
+          "seed": 11642,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.9609375
+          },
+          "minimum": 4.966240116875446,
+          "seed": 11643,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.140625
+          },
+          "minimum": 4.873893125855298,
+          "seed": 11644,
+          "small": {
+            "fit": 1.0,
+            "share": 0.5
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.7265625
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.40625
+          },
+          "minimum": 5.276636381878423,
+          "seed": 11645,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.876261424357287,
+          "seed": 11646,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.5
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0390625
+          },
+          "minimum": 4.701614505874282,
+          "seed": 11647,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 1,
+        "b": 3,
+        "index": 112,
+        "scale": 5
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.852113902293538,
+          "seed": 11792,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.350084025432863,
+          "seed": 11793,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.6494551768598,
+          "seed": 11794,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.8377213361932805,
+          "seed": 11795,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.404140919724347,
+          "seed": 11796,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.387229501430265,
+          "seed": 11797,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.281883432289574,
+          "seed": 11798,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.935909319823767,
+          "seed": 11799,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.620646201544464,
+          "seed": 11800,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.570204837079295,
+          "seed": 11801,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.433704727730634,
+          "seed": 11802,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.960438571782467,
+          "seed": 11803,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.673605077173484,
+          "seed": 11804,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.55792301579295,
+          "seed": 11805,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.042311168997477,
+          "seed": 11806,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.743598272210775,
+          "seed": 11807,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 1,
+        "b": 3,
+        "index": 113,
+        "scale": 6
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.5773312168381874,
+          "seed": 11808,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.490248850867027,
+          "seed": 11809,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.064816417370703,
+          "seed": 11810,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.17170500651718,
+          "seed": 11811,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.880365585599848,
+          "seed": 11812,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.549809097104999,
+          "seed": 11813,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.001294710266026,
+          "seed": 11814,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.70314761698806,
+          "seed": 11815,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.244194145884352,
+          "seed": 11816,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.304208214497386,
+          "seed": 11817,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.9225738835414425,
+          "seed": 11818,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.681087414669582,
+          "seed": 11819,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.795607873038919,
+          "seed": 11820,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.4031022500262775,
+          "seed": 11821,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.741091651893809,
+          "seed": 11822,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 5.156945836263391,
+          "seed": 11823,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 1,
+        "b": 4,
+        "index": 119,
+        "scale": 5
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.6796875
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.1796875
+          },
+          "minimum": 4.525196028314778,
+          "seed": 11904,
+          "small": {
+            "fit": 1.0,
+            "share": 0.9375
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.046875
+          },
+          "minimum": 4.736226032684445,
+          "seed": 11905,
+          "small": {
+            "fit": 1.0,
+            "share": 0.4921875
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.4609375
+          },
+          "minimum": 4.640945741459436,
+          "seed": 11906,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0703125
+          },
+          "minimum": 5.26489792277711,
+          "seed": 11907,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0625
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.765625
+          },
+          "minimum": 4.755047736116602,
+          "seed": 11908,
+          "small": {
+            "fit": 1.0,
+            "share": 0.75
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0625
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.265625
+          },
+          "minimum": 5.308114100717139,
+          "seed": 11909,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.055422918033184,
+          "seed": 11910,
+          "small": {
+            "fit": 1.0,
+            "share": 0.9375
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.34375
+          },
+          "minimum": 4.298965039404837,
+          "seed": 11911,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.296875
+          },
+          "minimum": 5.346658458516502,
+          "seed": 11912,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.59375
+          },
+          "minimum": 4.981376226268642,
+          "seed": 11913,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.296875
+          },
+          "minimum": 4.898885421573382,
+          "seed": 11914,
+          "small": {
+            "fit": 1.0,
+            "share": 0.4453125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0078125
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "minimum": 4.646850085806775,
+          "seed": 11915,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0078125
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.203125
+          },
+          "minimum": 4.865599864204851,
+          "seed": 11916,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.5078125
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.765625
+          },
+          "minimum": 4.54173777122874,
+          "seed": 11917,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.1875
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.09375
+          },
+          "minimum": 5.118603482826025,
+          "seed": 11918,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0625
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0546875
+          },
+          "minimum": 4.921602358130748,
+          "seed": 11919,
+          "small": {
+            "fit": 1.0,
+            "share": 0.84375
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 2,
+        "b": 4,
+        "index": 131,
+        "scale": 2.5
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.976305056490319,
+          "seed": 12096,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.8125
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.793467167863181,
+          "seed": 12097,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.845145127561335,
+          "seed": 12098,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 3.880848206122594,
+          "seed": 12099,
+          "small": {
+            "fit": 1.0,
+            "share": 0.21875
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.798889406635814,
+          "seed": 12100,
+          "small": {
+            "fit": 1.0,
+            "share": 0.734375
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.636469239296625,
+          "seed": 12101,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.96875
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.877396251371113,
+          "seed": 12102,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.7734375
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.3306791989149644,
+          "seed": 12103,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.3014634968552325,
+          "seed": 12104,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.3125
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.2333788151576766,
+          "seed": 12105,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.063363689930066,
+          "seed": 12106,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.468999459388624,
+          "seed": 12107,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.672370199497077,
+          "seed": 12108,
+          "small": {
+            "fit": 1.0,
+            "share": 0.125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 1.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.891319482581913,
+          "seed": 12109,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.5546875
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.953125
+          },
+          "minimum": 4.252722413188765,
+          "seed": 12110,
+          "small": {
+            "fit": 1.0,
+            "share": 0.53125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.28125
+          },
+          "minimum": 4.798908109511448,
+          "seed": 12111,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 2,
+        "b": 4,
+        "index": 132,
+        "scale": 3
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.688663988811846,
+          "seed": 12112,
+          "small": {
+            "fit": 1.0,
+            "share": 0.625
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.840270932420203,
+          "seed": 12113,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.807367544976636,
+          "seed": 12114,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.295771956215709,
+          "seed": 12115,
+          "small": {
+            "fit": 1.0,
+            "share": 0.6875
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.446895139335478,
+          "seed": 12116,
+          "small": {
+            "fit": 1.0,
+            "share": 0.90625
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.0768878300382205,
+          "seed": 12117,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.25
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.763093542909017,
+          "seed": 12118,
+          "small": {
+            "fit": 1.0,
+            "share": 0.125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.71875
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.64442766528901,
+          "seed": 12119,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.309393903366387,
+          "seed": 12120,
+          "small": {
+            "fit": 1.0,
+            "share": 0.375
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.4609375
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 3.816465952887447,
+          "seed": 12121,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.210744084188989,
+          "seed": 12122,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.894126421456287,
+          "seed": 12123,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.94897657989801,
+          "seed": 12124,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.948537372859613,
+          "seed": 12125,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.5921474961852216,
+          "seed": 12126,
+          "small": {
+            "fit": 1.0,
+            "share": 0.53125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.950492851384586,
+          "seed": 12127,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 2,
+        "b": 4,
+        "index": 133,
+        "scale": 5
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.48482276268622,
+          "seed": 12128,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.9753989182050375,
+          "seed": 12129,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.77716373977373,
+          "seed": 12130,
+          "small": {
+            "fit": 1.0,
+            "share": 0.03125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.703063210863155,
+          "seed": 12131,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.287992797036585,
+          "seed": 12132,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.526950490291047,
+          "seed": 12133,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.576950657023746,
+          "seed": 12134,
+          "small": {
+            "fit": 1.0,
+            "share": 0.40625
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.164723713947847,
+          "seed": 12135,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.8417353464842225,
+          "seed": 12136,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.431514730070316,
+          "seed": 12137,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.176920742929908,
+          "seed": 12138,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.259658223037841,
+          "seed": 12139,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.770798185436479,
+          "seed": 12140,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.817641384719755,
+          "seed": 12141,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.678681345572822,
+          "seed": 12142,
+          "small": {
+            "fit": 1.0,
+            "share": 1.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.955769543241306,
+          "seed": 12143,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 2,
+        "b": 4,
+        "index": 134,
+        "scale": 6
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.839303499221252,
+          "seed": 12144,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.221368730507626,
+          "seed": 12145,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.353336472418137,
+          "seed": 12146,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.1775291811966335,
+          "seed": 12147,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.646146083935031,
+          "seed": 12148,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.886472019322719,
+          "seed": 12149,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.88185826935913,
+          "seed": 12150,
+          "small": {
+            "fit": 1.0,
+            "share": 0.28125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.910652249402372,
+          "seed": 12151,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.882851866368444,
+          "seed": 12152,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.559204189215382,
+          "seed": 12153,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.044773388593173,
+          "seed": 12154,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.926274491506948,
+          "seed": 12155,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.338040805563138,
+          "seed": 12156,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.671959294471987,
+          "seed": 12157,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.828798041675261,
+          "seed": 12158,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.007568929416788,
+          "seed": 12159,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 3,
+        "b": 4,
+        "index": 142,
+        "scale": 1.25
+      },
+      "trials": [
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.532402731579524,
+          "seed": 12272,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.622134449178431,
+          "seed": 12273,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.630498545986745,
+          "seed": 12274,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.30850871046039,
+          "seed": 12275,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.50786028955579,
+          "seed": 12276,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.796630367726987,
+          "seed": 12277,
+          "small": {
+            "fit": 1.0,
+            "share": 0.9609375
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.316462358729753,
+          "seed": 12278,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0078125
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.074016539178887,
+          "seed": 12279,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.126123783737931,
+          "seed": 12280,
+          "small": {
+            "fit": 1.0,
+            "share": 0.171875
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.461682466991829,
+          "seed": 12281,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.605756550066994,
+          "seed": 12282,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.300423460057703,
+          "seed": 12283,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.6356606354566345,
+          "seed": 12284,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 5.137580743240899,
+          "seed": 12285,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.505539375221896,
+          "seed": 12286,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        },
+        {
+          "base": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "large": {
+            "fit": 1.0,
+            "share": 0.0
+          },
+          "minimum": 4.666807878629912,
+          "seed": 12287,
+          "small": {
+            "fit": 1.0,
+            "share": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "plan": "a49cf245b31d6e0bc521c0284b0e40811f4b86945d355eb060561c1e18e2ca4c",
+  "screen": "ba6605268b00f0291c0aecfc7f770edd8b40b6871ade534d6e3811311918de90",
+  "summary": {
+    "cells": [
+      {
+        "a": 1,
+        "b": 2,
+        "base": 0.8916015625,
+        "failures": 0,
+        "flips": 0,
+        "index": 101,
+        "large": 0.97802734375,
+        "scale": 1.5,
+        "small": 0.833984375
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "base": 0.544921875,
+        "failures": 0,
+        "flips": 2,
+        "index": 102,
+        "large": 0.38818359375,
+        "scale": 1.75,
+        "small": 0.65625
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "base": 1.0,
+        "failures": 0,
+        "flips": 0,
+        "index": 112,
+        "large": 1.0,
+        "scale": 5,
+        "small": 1.0
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "base": 1.0,
+        "failures": 0,
+        "flips": 0,
+        "index": 113,
+        "large": 1.0,
+        "scale": 6,
+        "small": 1.0
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "base": 0.0947265625,
+        "failures": 0,
+        "flips": 2,
+        "index": 119,
+        "large": 0.33984375,
+        "scale": 5,
+        "small": 0.841796875
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "base": 0.5888671875,
+        "failures": 0,
+        "flips": 10,
+        "index": 131,
+        "large": 0.0771484375,
+        "scale": 2.5,
+        "small": 0.7880859375
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "base": 0.08935546875,
+        "failures": 0,
+        "flips": 10,
+        "index": 132,
+        "large": 0.0,
+        "scale": 3,
+        "small": 0.765625
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "base": 0.0,
+        "failures": 0,
+        "flips": 2,
+        "index": 133,
+        "large": 0.0,
+        "scale": 5,
+        "small": 0.15234375
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "base": 0.0,
+        "failures": 0,
+        "flips": 0,
+        "index": 134,
+        "large": 0.0,
+        "scale": 6,
+        "small": 0.017578125
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "base": 0.0,
+        "failures": 0,
+        "flips": 1,
+        "index": 142,
+        "large": 0.0,
+        "scale": 1.25,
+        "small": 0.0712890625
+      }
+    ],
+    "failures": 0,
+    "flips": 27,
+    "shifts": 4
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rule-choice-20261214-v1",
+  "bits": 8,
+  "orders": [[1,2],[2,3],[3,4],[2,2]],
+  "scales": [1,2,4,8],
+  "hidden": 64,
+  "updates": 800,
+  "lr": 0.01,
+  "decay": 0.1,
+  "betas": [0.9,0.999],
+  "reference_seeds": [1001,1002,1003,1004],
+  "first_blind_seed": 3000,
+  "seeds_per_cell": 16,
+  "tie_fraction": 0.02,
+  "surgery": {
+    "cells": ["A","D"],
+    "offsets_from_fit": [0,500,1000,2000,3000],
+    "end": 5000,
+    "fraction": 0.25,
+    "draws": 4096,
+    "matched": 16,
+    "tolerance": 0.02,
+    "seed": 710000
+  }
+}

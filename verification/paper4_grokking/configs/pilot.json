@@ -1,0 +1,30 @@
+{
+  "id": "mod97-pilot-20261214",
+  "proposal": "323d86c09d2d50bd405552d321627506d047bb45",
+  "steps": 5000, "interval": 100, "batch": 512, "lr": 0.0025, "betas": [0.9, 0.98],
+  "n_seeds": 5,
+  "cell_fields": ["architecture", "width", "train_fraction", "decay", "first_seed"],
+  "dev": {
+    "A": ["mlp", 64, 0.5, 1.0, 100],
+    "B": ["mlp", 64, 0.5, 0.0, 110],
+    "C": ["mlp", 64, 0.3, 0.1, 120],
+    "D": ["mlp", 64, 0.5, 0.6, 130],
+    "E": ["transformer", 64, 0.3, 0.3, 140],
+    "F": ["transformer", 32, 0.5, 1.0, 150],
+    "G": ["transformer", 64, 0.5, 0.1, 160]
+  },
+  "test": {
+    "H": ["mlp", 64, 0.5, 0.8, 200],
+    "I": ["mlp", 48, 0.5, 1.0, 210],
+    "J": ["mlp", 64, 0.3, 0.6, 220],
+    "K": ["mlp", 48, 0.5, 0.0, 230],
+    "L": ["transformer", 48, 0.5, 0.8, 240],
+    "M": ["transformer", 64, 0.5, 0.6, 250],
+    "N": ["transformer", 16, 0.3, 3.0, 260]
+  },
+  "fit": 0.99, "event": 0.9, "secondary": 0.5, "drop": 0.1, "confirm": 3,
+  "delay": 1000, "lookback": 500, "horizon": 1000,
+  "delta": 0.005, "ridge": 1.0, "bootstrap": 10000, "bootstrap_seed": 31415,
+  "fourier_k": 5, "probe_steps": 20, "probe_lr": 2.0, "probe_l2": 0.001,
+  "illustrations": ["H200", "L240"]
+}

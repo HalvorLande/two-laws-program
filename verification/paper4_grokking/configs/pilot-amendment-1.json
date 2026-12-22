@@ -1,0 +1,8 @@
+{
+  "id": "mod97-pilot-20261214-a1",
+  "reason": "Before any test training, disjointness test exposed D/M overlap and review found H/L share the same triple. Change only L and M decay so every held-out (width, fraction, decay) is unique and unseen even ignoring architecture. Preserve development runs and original configuration.",
+  "test": {
+    "L": ["transformer", 48, 0.5, 0.9, 240],
+    "M": ["transformer", 64, 0.5, 0.7, 250]
+  }
+}

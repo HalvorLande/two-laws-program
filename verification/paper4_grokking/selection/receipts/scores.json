@@ -1,0 +1,338 @@
+{
+  "advantage_on_separating": 0.2918294270833333,
+  "cells": [
+    {
+      "a": 1,
+      "b": 2,
+      "errors": {
+        "contribution": 1.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 0.0,
+        "raw": 1.0,
+        "scale": 0.5,
+        "speed": 0.0,
+        "standardized": 1.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 0,
+      "mixed": 0,
+      "scale": 1,
+      "share": 1.0
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "errors": {
+        "contribution": 0.14013671875,
+        "indifferent": 0.35986328125,
+        "norm": 0.35986328125,
+        "order": 0.85986328125,
+        "raw": 0.14013671875,
+        "scale": 0.14013671875,
+        "speed": 0.85986328125,
+        "standardized": 0.85986328125,
+        "weighted": 0.14013671875
+      },
+      "failures": 0,
+      "index": 1,
+      "mixed": 4,
+      "scale": 2,
+      "share": 0.14013671875
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 1.0,
+        "raw": 0.0,
+        "scale": 0.0,
+        "speed": 0.0,
+        "standardized": 1.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 2,
+      "mixed": 0,
+      "scale": 4,
+      "share": 0.0
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 1.0,
+        "raw": 0.0,
+        "scale": 0.0,
+        "speed": 0.0,
+        "standardized": 1.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 3,
+      "mixed": 0,
+      "scale": 8,
+      "share": 0.0
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 0.0,
+        "raw": 0.0,
+        "scale": 0.5,
+        "speed": 0.0,
+        "standardized": 0.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 4,
+      "mixed": 0,
+      "scale": 1,
+      "share": 1.0
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 0.0,
+        "raw": 0.0,
+        "scale": 1.0,
+        "speed": 0.0,
+        "standardized": 0.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 5,
+      "mixed": 0,
+      "scale": 2,
+      "share": 1.0
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "errors": {
+        "contribution": 1.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 0.0,
+        "raw": 1.0,
+        "scale": 1.0,
+        "speed": 1.0,
+        "standardized": 1.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 6,
+      "mixed": 0,
+      "scale": 4,
+      "share": 1.0
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "errors": {
+        "contribution": 1.0,
+        "indifferent": 0.5,
+        "norm": 1.0,
+        "order": 0.0,
+        "raw": 1.0,
+        "scale": 1.0,
+        "speed": 1.0,
+        "standardized": 1.0,
+        "weighted": 1.0
+      },
+      "failures": 0,
+      "index": 7,
+      "mixed": 0,
+      "scale": 8,
+      "share": 1.0
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "errors": {
+        "contribution": 0.53271484375,
+        "indifferent": 0.03271484375,
+        "norm": 0.53271484375,
+        "order": 0.53271484375,
+        "raw": 0.53271484375,
+        "scale": 0.03271484375,
+        "speed": 0.53271484375,
+        "standardized": 0.53271484375,
+        "weighted": 0.53271484375
+      },
+      "failures": 0,
+      "index": 8,
+      "mixed": 4,
+      "scale": 1,
+      "share": 0.46728515625
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 1.0,
+        "raw": 0.0,
+        "scale": 0.0,
+        "speed": 0.0,
+        "standardized": 0.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 9,
+      "mixed": 0,
+      "scale": 2,
+      "share": 0.0
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 1.0,
+        "raw": 0.0,
+        "scale": 0.0,
+        "speed": 0.0,
+        "standardized": 0.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 10,
+      "mixed": 0,
+      "scale": 4,
+      "share": 0.0
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 1.0,
+        "raw": 0.0,
+        "scale": 0.0,
+        "speed": 0.0,
+        "standardized": 0.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 11,
+      "mixed": 0,
+      "scale": 8,
+      "share": 0.0
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "errors": {
+        "contribution": 0.35888671875,
+        "indifferent": 0.14111328125,
+        "norm": 0.35888671875,
+        "order": 0.14111328125,
+        "raw": 0.35888671875,
+        "scale": 0.14111328125,
+        "speed": 0.14111328125,
+        "standardized": 0.35888671875,
+        "weighted": 0.14111328125
+      },
+      "failures": 0,
+      "index": 12,
+      "mixed": 5,
+      "scale": 1,
+      "share": 0.64111328125
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "errors": {
+        "contribution": 0.5,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 0.5,
+        "raw": 0.0,
+        "scale": 0.0,
+        "speed": 0.0,
+        "standardized": 1.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 13,
+      "mixed": 0,
+      "scale": 2,
+      "share": 0.0
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 0.5,
+        "raw": 0.0,
+        "scale": 0.0,
+        "speed": 0.0,
+        "standardized": 1.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 14,
+      "mixed": 0,
+      "scale": 4,
+      "share": 0.0
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "errors": {
+        "contribution": 0.0,
+        "indifferent": 0.5,
+        "norm": 0.0,
+        "order": 0.5,
+        "raw": 0.0,
+        "scale": 0.0,
+        "speed": 0.0,
+        "standardized": 1.0,
+        "weighted": 0.0
+      },
+      "failures": 0,
+      "index": 15,
+      "mixed": 0,
+      "scale": 8,
+      "share": 0.0
+    }
+  ],
+  "mae": {
+    "contribution": 0.283233642578125,
+    "indifferent": 0.439605712890625,
+    "norm": 0.140716552734375,
+    "order": 0.502105712890625,
+    "raw": 0.251983642578125,
+    "scale": 0.269622802734375,
+    "speed": 0.220855712890625,
+    "standardized": 0.609466552734375,
+    "weighted": 0.113372802734375
+  },
+  "primary_win": false,
+  "separating": 12
+}

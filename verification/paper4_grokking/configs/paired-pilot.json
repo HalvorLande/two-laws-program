@@ -1,0 +1,11 @@
+{
+  "id": "mod97-switch-pilot-20261214",
+  "source": "development trajectories only, after observing development diagnostic accuracy, separate exploratory intervention",
+  "pairs": [
+    {"cell": "B", "step": 1000, "switch_to": 1.0, "question": "Does turning decay on after memorization improve accuracy?"},
+    {"cell": "A", "step": 3000, "switch_to": 0.0, "question": "Does accuracy persist over 2000 more steps without decay?"}
+  ],
+  "assignment": "All five seeds per cell, unchanged control and switched branch share the saved network, AdamW moments and batch RNG. Verify that the unchanged branch reproduces the saved final weights exactly.",
+  "follow_up": "Every 100 steps to update 5000 inclusive, no early stopping, measure held-out accuracy in a separate pass after training. Primary endpoint paired final accuracy change, secondary first confirmed 90% since fork and effective rank on D_s.",
+  "interpretation": "Report each pair and the mean accuracy change. All five gain at least 0.5 supports a local switch effect. All five switched-off branches retain >=90% at every sampled step supports short-horizon stability. Neither test identifies mediation by rank."
+}

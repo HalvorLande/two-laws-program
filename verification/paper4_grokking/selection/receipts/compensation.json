@@ -1,0 +1,1712 @@
+{
+  "cells": [
+    {
+      "setting": {
+        "a": 1,
+        "b": 2,
+        "index": 101,
+        "scale": 1.5
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11616,
+          "shares": {
+            "base": 0.75,
+            "large": 0.75,
+            "small": 0.75
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11617,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11618,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11619,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11620,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11621,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11622,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11623,
+          "shares": {
+            "base": 0.75,
+            "large": 0.75,
+            "small": 0.75
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11624,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11625,
+          "shares": {
+            "base": 0.765625,
+            "large": 0.765625,
+            "small": 0.765625
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11626,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11627,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11628,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11629,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11630,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11631,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 1,
+        "b": 2,
+        "index": 102,
+        "scale": 1.75
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11632,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11633,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11634,
+          "shares": {
+            "base": 0.25,
+            "large": 0.25,
+            "small": 0.25
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11635,
+          "shares": {
+            "base": 0.75,
+            "large": 0.75,
+            "small": 0.75
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11636,
+          "shares": {
+            "base": 0.25,
+            "large": 0.25,
+            "small": 0.25
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11637,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11638,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11639,
+          "shares": {
+            "base": 0.75,
+            "large": 0.75,
+            "small": 0.75
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11640,
+          "shares": {
+            "base": 0.4921875,
+            "large": 0.4921875,
+            "small": 0.4921875
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11641,
+          "shares": {
+            "base": 0.5,
+            "large": 0.5,
+            "small": 0.5
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11642,
+          "shares": {
+            "base": 0.5,
+            "large": 0.5,
+            "small": 0.5
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11643,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11644,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11645,
+          "shares": {
+            "base": 0.7265625,
+            "large": 0.7265625,
+            "small": 0.7265625
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11646,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11647,
+          "shares": {
+            "base": 0.5,
+            "large": 0.5,
+            "small": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 1,
+        "b": 3,
+        "index": 112,
+        "scale": 5
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11792,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11793,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11794,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11795,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11796,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11797,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11798,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11799,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11800,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11801,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11802,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11803,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11804,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11805,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11806,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11807,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 1,
+        "b": 3,
+        "index": 113,
+        "scale": 6
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11808,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11809,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11810,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11811,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11812,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11813,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11814,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11815,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11816,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11817,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11818,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11819,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11820,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11821,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11822,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11823,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 1,
+        "b": 4,
+        "index": 119,
+        "scale": 5
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11904,
+          "shares": {
+            "base": 0.6796875,
+            "large": 0.6796875,
+            "small": 0.6796875
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11905,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11906,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11907,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11908,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11909,
+          "shares": {
+            "base": 0.0625,
+            "large": 0.0625,
+            "small": 0.0625
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11910,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11911,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11912,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11913,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11914,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11915,
+          "shares": {
+            "base": 0.0078125,
+            "large": 0.0078125,
+            "small": 0.0078125
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11916,
+          "shares": {
+            "base": 0.0078125,
+            "large": 0.0078125,
+            "small": 0.0078125
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11917,
+          "shares": {
+            "base": 0.5078125,
+            "large": 0.5078125,
+            "small": 0.5078125
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11918,
+          "shares": {
+            "base": 0.1875,
+            "large": 0.1875,
+            "small": 0.1875
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 11919,
+          "shares": {
+            "base": 0.0625,
+            "large": 0.0625,
+            "small": 0.0625
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 2,
+        "b": 4,
+        "index": 131,
+        "scale": 2.5
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12096,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12097,
+          "shares": {
+            "base": 0.8125,
+            "large": 0.8125,
+            "small": 0.8125
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12098,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12099,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12100,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12101,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12102,
+          "shares": {
+            "base": 0.96875,
+            "large": 0.96875,
+            "small": 0.96875
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12103,
+          "shares": {
+            "base": 0.7734375,
+            "large": 0.7734375,
+            "small": 0.7734375
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12104,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12105,
+          "shares": {
+            "base": 0.3125,
+            "large": 0.3125,
+            "small": 0.3125
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12106,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12107,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12108,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12109,
+          "shares": {
+            "base": 1.0,
+            "large": 1.0,
+            "small": 1.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12110,
+          "shares": {
+            "base": 0.5546875,
+            "large": 0.5546875,
+            "small": 0.5546875
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12111,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 2,
+        "b": 4,
+        "index": 132,
+        "scale": 3
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12112,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12113,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12114,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12115,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12116,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12117,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12118,
+          "shares": {
+            "base": 0.25,
+            "large": 0.25,
+            "small": 0.25
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12119,
+          "shares": {
+            "base": 0.71875,
+            "large": 0.71875,
+            "small": 0.71875
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12120,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12121,
+          "shares": {
+            "base": 0.4609375,
+            "large": 0.4609375,
+            "small": 0.4609375
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12122,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12123,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12124,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12125,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12126,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12127,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 2,
+        "b": 4,
+        "index": 133,
+        "scale": 5
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12128,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12129,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12130,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12131,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12132,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12133,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12134,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12135,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12136,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12137,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12138,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12139,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12140,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12141,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12142,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12143,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 2,
+        "b": 4,
+        "index": 134,
+        "scale": 6
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12144,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12145,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12146,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12147,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12148,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12149,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12150,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12151,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12152,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12153,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12154,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12155,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12156,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12157,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12158,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12159,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "setting": {
+        "a": 3,
+        "b": 4,
+        "index": 142,
+        "scale": 1.25
+      },
+      "trials": [
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12272,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12273,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12274,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12275,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12276,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12277,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12278,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12279,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12280,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12281,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12282,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12283,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12284,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12285,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12286,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        },
+        {
+          "different_comparisons": 0,
+          "max_error": 0.0,
+          "seed": 12287,
+          "shares": {
+            "base": 0.0,
+            "large": 0.0,
+            "small": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "pairs": "c5c8cbca1c421254f4ea7fb865e12f79d67826e474b92eb8beb40051d160d21b",
+  "summary": {
+    "comparisons": 256320,
+    "different": 0,
+    "max_error": 0.0,
+    "triples": 160,
+    "unequal_final_shares": 0
+  }
+}
