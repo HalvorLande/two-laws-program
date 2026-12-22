@@ -2,7 +2,7 @@
 
 21 December 2026 · [Agda module](LawZero.agda) · Tests [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L155), §1.4 · Builds on [Independence](Independence.md)
 
-**The flat history already satisfies Law 0.** Under both selection policies it has finite viewpoints, compulsory comparisons between them and open choices on every lawful history. It still has no small products, no small sums and no informative loop at any positive stage ([`still-flat`](LawZero.agda#L566)). So Law 0 as worded does not exclude the countermodel it was introduced to exclude.
+**The flat history already satisfies Law 0.** Under both selection policies it has finite viewpoints, compulsory comparisons between them and open choices on every lawful history. It still has no small products, no small sums and no informative loop at any positive stage ([`still-flat`](LawZero.agda#L581)). So Law 0 as worded does not exclude the countermodel it was introduced to exclude.
 
 ## The definition
 
@@ -11,10 +11,10 @@ A *world* is what Laws 1 and 2 hand over: states, acts, one bit written per act,
 | Words of Law 0 | Formal requirement | How the flat history meets it |
 | --- | --- | --- |
 | *undivided actuality contracts into finite viewpoints* | [`FiniteViewpoints`](LawZero.agda#L74). Nobody is blind. Everyone, on their own turn and arbitrarily late, misses a difference that later decides which acts are lawful. Together, over time, the viewers miss nothing. | Two laboratories take turns. The one acting sees two bits. The other sees nothing. |
-| *sets living measures among them* | [`LivingMeasures`](LawZero.agda#L92). For any two viewers, arbitrarily late and on every history, the second must repeat what the first wrote or cannot act. No event is ever finally beyond checking. A misquotation can always be uttered. | Each act must quote the other laboratory's last bit [at once](LawZero.agda#L384), and one older bit. Every old bit [comes round again](LawZero.agda#L404) forever. |
+| *sets living measures among them* | [`LivingMeasures`](LawZero.agda#L92). For any two viewers, arbitrarily late and on every history, the second must repeat what the first wrote or cannot act. No event is ever finally beyond checking. A misquotation can always be uttered. | Each act must quote the other laboratory's last bit [at once](LawZero.agda#L392), and one older bit. Every old bit [comes round again](LawZero.agda#L412) forever. |
 | *plays out open choices* | [`OpenChoices`](LawZero.agda#L107). At every point the other bit was also lawful, the two histories never meet again, and every viewer chooses again and again. | Either bit is eligible at every step, and the log keeps it. |
 
-Two further facts answer likely objections. No viewer with a [fixed memory](LawZero.agda#L599), even one that reads the whole record, can keep apart all histories with different lawful futures. So hiding does not depend on the chosen sights. The comparisons also [survive private codes](LawZero.agda#L604): if each viewer reports in its own code, [one shared event](LawZero.agda#L619) fixes the translation between them.
+Two further facts answer likely objections. No viewer with a [fixed memory](LawZero.agda#L614), even one that reads the whole record, can keep apart all histories with different lawful futures. So hiding does not depend on the chosen sights. The comparisons also [survive private codes](LawZero.agda#L619): if each viewer reports in its own code, [one shared event](LawZero.agda#L634) fixes the translation between them.
 
 ## The definition is not empty
 
@@ -28,13 +28,13 @@ Each control below fails the named clause for **every** choice of viewers, sight
 
 ## What the flat history does not meet
 
-Three stronger demands do exclude it. None is in the wording of Law 0.
+Three stronger demands do exclude it. None is in the wording of Law 0. [Strengthened Law 0](LawZeroStrong.md) repeats the second demand without end and proves what follows.
 
 | Demand | Result | What it would cost |
 | --- | --- | --- |
-| Every old event is rechecked within one common deadline | [Fails](LawZero.agda#L666) | Auditing $n$ unit receipts within $D$ slots takes at least $\lceil n/D\rceil$ lanes ([A62](../../../verification/probes_a/a62.md)). No fixed number of lanes meets this on a growing record. |
-| A viewer stores its four one-bit operations, with application, in one of its own small types | [Fails at every stage](LawZero.agda#L694) | A discrete four-entry table [already suffices](Independence.md#what-self-containment-buys). This alone does not force general products. |
-| A reader of the single lamp notices something on every history | [Fails](LawZero.agda#L702) | Needs a rule about which path is actual ([A48](../../../verification/probes_a/a48.md)). |
+| Every old event is rechecked within one common deadline | [Fails](LawZero.agda#L681) | Auditing $n$ unit receipts within $D$ slots takes at least $\lceil n/D\rceil$ lanes ([A62](../../../verification/probes_a/a62.md)). No fixed number of lanes meets this on a growing record. |
+| A viewer stores its four one-bit operations, with application, in one of its own small types | [Fails at every stage](LawZero.agda#L709) | A discrete four-entry table [already suffices](Independence.md#what-self-containment-buys). This alone does not force general products. |
+| A reader of the single lamp notices something on every history | [Fails](LawZero.agda#L717) | Needs a rule about which path is actual ([A48](../../../verification/probes_a/a48.md)). |
 
 ## Consequences for the papers
 

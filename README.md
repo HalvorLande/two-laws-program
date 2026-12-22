@@ -97,7 +97,7 @@ two-laws-program/
 ├── papers/                                    # Compiled PDFs + LaTeX sources for Papers 00-5
 ├── proofs/
 │   ├── agda/LawV2/                            # 13 self-contained Agda 2.8.0 (--safe --without-K) proof modules
-│   ├── agda/Wall1/                            # 461 research modules on public use, selection, transport & cube Bianchi
+│   ├── agda/Wall1/                            # 472 research modules on public use, selection, transport & cube Bianchi
 │   ├── agda/SelectionDepth/                   # 14 modules on representation, selection and applications
 │   ├── agda/CohesivePilot/                    # 3 Cubical Agda modules on guarded clocks and time orientation
 │   ├── agda/RelationalRadar/                  # 1 Cubical Agda module on clock-free 1+1 causal order

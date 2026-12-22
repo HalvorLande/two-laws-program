@@ -2,7 +2,7 @@
 
 Companion to [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex), §3 and Technical Postscript §§1–3d, and to its [proof-theory archive](../../../papers/wall_1_proof_theory.tex), §§3e–3an.8.
 
-[Independence](Independence.md) links 13 safe modules. [Every stream](FlatIndependence.agda) supports continuing public growth under two explicit valuations. The [memory bound](FlatCapacity.agda), [replay cost](FlatStress.agda) and [one-value obstruction](FlatReplay.agda) separate the different restrictions on flat histories. [Law 0, stated formally](LawZero.md), also holds of this history, so its wording does not exclude flat growth.
+[Independence](Independence.md) links 13 safe modules. [Every stream](FlatIndependence.agda) supports continuing public growth under two explicit valuations. The [memory bound](FlatCapacity.agda), [replay cost](FlatStress.agda) and [one-value obstruction](FlatReplay.agda) separate the different restrictions on flat histories. [Law 0, stated formally](LawZero.md), also holds of this history. [A stronger Law 0](LawZeroStrong.md) excludes it and forces finite products and sums.
 
 [Delayed application](Behave.md) links 17 safe modules. The [first-order record count](BehaveSpineCount.agda) is $n+k$ on admitted calls. [One generic call](BehaveAlias.agda) can miss failure after identifying two names. A [finite family of tests](BehavePanel.agda) covers inputs convertible by the old rules. [Dependent comparison](BehaveSection.agda) works even when a function has no old representative.
 
@@ -511,7 +511,7 @@ foreach ($file in Get-ChildItem -Path 'Wall1/*.agda' -File) {
 }
 ```
 
-Four hundred forty-eight modules use `--safe --without-K`, including the small `--cubical-compatible` comparison signature. The twenty-three Cubical modules use `--safe --cubical --guardedness` and require the registered `cubical-0.9` library. All 471 are separate from the thirteen production modules. The ten optional companion modules are counted separately. The numerical experiments are separate finite implementations. The optional native probes check a narrow class of Rust judgments. A Rust-to-Agda adequacy theorem and an integrated replay of autonomous selection remain open.
+Four hundred forty-nine modules use `--safe --without-K`, including the small `--cubical-compatible` comparison signature. The twenty-three Cubical modules use `--safe --cubical --guardedness` and require the registered `cubical-0.9` library. All 472 are separate from the thirteen production modules. The ten optional companion modules are counted separately. The numerical experiments are separate finite implementations. The optional native probes check a narrow class of Rust judgments. A Rust-to-Agda adequacy theorem and an integrated replay of autonomous selection remain open.
 
 ### Sources inspected
 

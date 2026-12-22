@@ -34,7 +34,7 @@ Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper.
 ## Paper 1 · [The Law of Appearance](paper_1_the_law_of_appearance.pdf)
 
 1. What could explain the experience of hearing a cello?  ·  [p. 3](paper_1_the_law_of_appearance.pdf#page=3)
-2. Which possibilities qualify for commitment?  ·  [p. 6](paper_1_the_law_of_appearance.pdf#page=6)
+2. Which possibilities qualify for commitment?  ·  [p. 7](paper_1_the_law_of_appearance.pdf#page=7)
 3. How far can a few judgments take us?  ·  [p. 9](paper_1_the_law_of_appearance.pdf#page=9)
 4. How could different observers agree on a shared world?  ·  [p. 13](paper_1_the_law_of_appearance.pdf#page=13)
 5. What would count against this account?  ·  [p. 14](paper_1_the_law_of_appearance.pdf#page=14)

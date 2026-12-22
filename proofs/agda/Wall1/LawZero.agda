@@ -211,11 +211,15 @@ import Wall1.FlatCapacity as B
 import Wall1.FlatTypes as T
 import StreamA.FlatDeadlines as D
 
+-- The events of the flat model, under any rule for which acts may come next.
+Events : (State → Seal → Set) → World
+Events Rule = record { State = State ; Act = Seal ; begin = root
+  ; writes = fresh ; grow = push ; Legal = Rule }
+
 -- The legal acts are exactly the eligible seals of the original model.
 -- `grow s (fresh a)` is by definition its integration step.
 Flat : Policy → World
-Flat p = record { State = State ; Act = Seal ; begin = root
-  ; writes = fresh ; grow = push ; Legal = λ s a → Stage.Eligible s p (single a) }
+Flat p = Events λ s a → Stage.Eligible s p (single a)
 
 data Lab : Set where
   left right : Lab
@@ -335,10 +339,14 @@ private
     go zero e = empty (cursor (path f m)) e
     go (suc j) e = trans (reads f m j e) (h j e)
 
-module Laboratories (p : Policy) where
-  open World (Flat p) hiding (State)
+-- Only two facts about the rule are used: each seal that quotes
+-- correctly is legal, with either bit, and nothing else is.
+module Turns (Rule : State → Seal → Set)
+             (may : ∀ s x → Rule s (issue s x))
+             (must : ∀ s a → Rule s a → Allowed s a) where
+  open World (Events Rule) hiding (State)
 
-  setting : Setting (Flat p)
+  setting : Setting (Events Rule)
   setting = record
     { Viewer = Lab ; Sight = Sight ; Claim = Claim
     ; one = left ; other = right ; plural = λ ()
@@ -360,20 +368,20 @@ module Laboratories (p : Policy) where
   along r (suc n) = cong (λ s → push s (fresh (r n))) (along r n)
 
   lawful : ∀ f → Lawful (seals f)
-  lawful f n = subst (λ s → Stage.Eligible s p (single (seals f n)))
-    (sym (along (seals f) n)) (Stage.winner (path f n) p (f n))
+  lawful f n = subst (λ s → Rule s (seals f n))
+    (sym (along (seals f) n)) (may (path f n) (f n))
 
-  forced : ∀ s a → Legal s a → a ≡ issue s (fresh a)
-  forced s a ok = _×_.proj₁ (Stage.legal s p
-    (fst (_×_.proj₁ (Stage.Eligible.prime-base ok))))
+  -- The number of events is the time.
+  clock : ∀ r n → height (at r n) ≡ n
+  clock r n = trans (cong height (along r n)) (depth (bits r) n)
 
   private
     here : ∀ r m a → Legal (at r m) a → a ≡ issue (path (bits r) m) (fresh a)
-    here r m a ok = trans (forced (at r m) a ok)
+    here r m a ok = trans (must (at r m) a ok)
       (cong (λ s → issue s (fresh a)) (along r m))
 
     turn-at : ∀ r n → turn (at r n) ≡ lab n
-    turn-at r n = cong lab (trans (cong height (along r n)) (depth (bits r) n))
+    turn-at r n = cong lab (clock r n)
 
     sight : ∀ r m → sees (lab m) (at r m) ≡
       shown (head (log (path (bits r) m))) (head (cursor (path (bits r) m)))
@@ -549,9 +557,16 @@ module Laboratories (p : Policy) where
                             (trans (same (lab (suc n)) (suc n)) (sight q (suc n)))))
                (tip-is (path (bits q) n) (fresh (q n))))
 
-  satisfied : Law0 (Flat p)
+  satisfied : Law0 (Events Rule)
   satisfied = record { setting = setting ; viewpoints = viewpoints
                      ; measures = measures ; choices = choices }
+
+quotes-right : ∀ p s a → Stage.Eligible s p (single a) → Allowed s a
+quotes-right p s a ok = _×_.proj₁ (Stage.legal s p
+  (fst (_×_.proj₁ (Stage.Eligible.prime-base ok))))
+
+module Laboratories (p : Policy) =
+  Turns (λ s a → Stage.Eligible s p (single a)) (λ s → Stage.winner s p) (quotes-right p)
 
 ------------------------------------------------------------------------
 -- 4. The test

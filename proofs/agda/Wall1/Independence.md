@@ -56,7 +56,7 @@ There is one independent bit in **all** three rows. The last counts distinct use
 - [FlatReplay](FlatReplay.agda) implements the eligibility test using a circuit on old and proposed answers plus list shape. The initial control and cursor mechanism belong to the transition system. After the first write two separate response wires suffice to replay every unary Boolean body. `one-impossible` excludes storing all such bodies as values of **one existing small type** even with an arbitrary decoder.
 - [FlatIndependence](FlatIndependence.agda) combines the checks. `independence` takes any stream to one coherent `History`. `Step` certifies every transition. `read-new` and `fresh-service` concern the actual successor. `direct` supplies a simultaneous implementation. `deletion` rules out triggers that would require its failure.
 
-A demand for one reusable code with application forces at least four values here. A discrete four-entry table already handles this finite test. To force general dependent products one still needs an independent reason why arbitrary changing families must be represented uniformly across contexts. This is the next activation question. The projection track remains frozen.
+A demand for one reusable code with application forces at least four values here. A discrete four-entry table already handles this finite test. To force general dependent products one still needs an independent reason why arbitrary changing families must be represented uniformly across contexts. This is the next activation question. [A stronger Law 0](LawZeroStrong.md) supplies such a reason for finite families, as tables. Uniformity across contexts remains open. The projection track remains frozen.
 
 ## Replay
 
