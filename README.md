@@ -2,7 +2,7 @@
 
 **v3.0.0 · 20 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
 
-Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series and GPT-6.3 Astra on Papers 00, 1, 2 and 3.
+Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series, and GPT-6.3 Astra and Claude Opus 5.6 on Papers 0, 00, 1, 2 and 3.
 
 > **Start with [Paper 00](papers/paper_00_overview_guide.pdf)** (20 pages). An undergraduate-accessible guided tour of the entire program—from strongly typed code and the Curry--Howard--Voevodsky trinity through **Law 0 (*The Law of Appearance*)**, **Law 1 (*The Law of Form*)**, and **Law 2 (*The Law of Becoming*)**, into constructive idealism, spacetime kinematics, pathwise Born frequencies, Einstein gravity, conditional $(3+1)$ spacetime, neural grokking, artificial agency, and lawful creative agency inside open ties.
 
