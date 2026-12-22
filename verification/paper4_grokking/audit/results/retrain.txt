@@ -1,0 +1,19 @@
+torch 2.7.1+cu126; generalization step, saved then retrained
+replication S01-0-mlp: None then None, largest accuracy difference 0.014
+replication S02-0-transformer: None then None, largest accuracy difference 0.009
+replication S03-1-mlp: 4200 then 4200, largest accuracy difference 0.018
+replication S04-1-transformer: 4100 then 3800, largest accuracy difference 0.895
+replication S05-2-mlp: 2700 then 2700, largest accuracy difference 0.008
+replication S06-2-transformer: 3000 then 3100, largest accuracy difference 0.575
+replication S07-3-mlp: None then None, largest accuracy difference 0.009
+replication S08-3-transformer: None then None, largest accuracy difference 0.018
+replication S09-4-mlp: 3200 then 3300, largest accuracy difference 0.012
+replication S10-4-transformer: 4700 then None, largest accuracy difference 0.950
+horizons T01-0-mlp: None then None, largest accuracy difference 0.099
+horizons T02-1-transformer: None then None, largest accuracy difference 0.003
+horizons T03-3-mlp: 5100 then 5100, largest accuracy difference 0.069
+horizons T04-4-transformer: None then None, largest accuracy difference 0.085
+horizons T06-1-mlp: 2500 then 2500, largest accuracy difference 0.010
+horizons T07-2-transformer: None then None, largest accuracy difference 0.005
+horizons T08-4-mlp: 4600 then 4600, largest accuracy difference 0.023
+horizons T10-0-transformer: None then None, largest accuracy difference 0.137

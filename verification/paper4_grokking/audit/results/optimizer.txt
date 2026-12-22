@@ -1,0 +1,4 @@
+49 settings, 10 selected, lowest training fit 100%
+standard: complete reversals in selected 8/60, others 6/234, all 14/294
+learning rate adjusted: complete reversals in selected 0/60, others 1/234, all 1/294
+weight decay adjusted: complete reversals in selected 13/60, others 5/234, all 18/294

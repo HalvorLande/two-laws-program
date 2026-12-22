@@ -1,0 +1,16 @@
+pilot: average rate 0.369, constant forecast scores 0.2328
+functional: average rate 0.445, constant forecast scores 0.2469
+replication: average rate 0.351, constant forecast scores 0.2278
+horizons: average rate 0.310, constant forecast scores 0.2137
+2000 updates, horizons, mlp: loss 0.1634, loss+rank 0.1512, loss+time 0.1036, loss+time+rank 0.1174; rank gain over loss+time -0.0137 [-0.0269, -0.0032]
+2000 updates, horizons, transformer: loss 0.0769, loss+rank 0.0814, loss+time 0.0666, loss+time+rank 0.0607; rank gain over loss+time +0.0059 [-0.0020, +0.0163]
+2000 updates, replication, mlp: loss 0.1872, loss+rank 0.1757, loss+time 0.1259, loss+time+rank 0.1386; rank gain over loss+time -0.0127 [-0.0272, -0.0014]
+2000 updates, replication, transformer: loss 0.0364, loss+rank 0.0388, loss+time 0.0282, loss+time+rank 0.0273; rank gain over loss+time +0.0009 [-0.0018, +0.0043]
+2000 updates, functional, mlp: loss 0.0848, loss+rank 0.0827, loss+time 0.0660, loss+time+rank 0.0675; rank gain over loss+time -0.0015 [-0.0049, +0.0009]
+2000 updates, functional, transformer: loss 0.1306, loss+rank 0.1340, loss+time 0.0944, loss+time+rank 0.0848; rank gain over loss+time +0.0096 [-0.0028, +0.0275]
+3000 updates, horizons, mlp: loss 0.1587, loss+rank 0.1141, loss+time 0.1018, loss+time+rank 0.0858; rank gain over loss+time +0.0160 [+0.0028, +0.0341]
+3000 updates, horizons, transformer: loss 0.1275, loss+rank 0.1402, loss+time 0.1284, loss+time+rank 0.1362; rank gain over loss+time -0.0078 [-0.0231, +0.0031]
+3000 updates, replication, mlp: loss 0.2179, loss+rank 0.1685, loss+time 0.1484, loss+time+rank 0.1311; rank gain over loss+time +0.0174 [+0.0001, +0.0381]
+3000 updates, replication, transformer: loss 0.0868, loss+rank 0.0902, loss+time 0.0814, loss+time+rank 0.0809; rank gain over loss+time +0.0005 [-0.0086, +0.0074]
+3000 updates, functional, mlp: loss 0.2655, loss+rank 0.2329, loss+time 0.1956, loss+time+rank 0.1860; rank gain over loss+time +0.0096 [+0.0008, +0.0204]
+3000 updates, functional, transformer: loss 0.1203, loss+rank 0.1263, loss+time 0.0697, loss+time+rank 0.0770; rank gain over loss+time -0.0072 [-0.0230, +0.0023]

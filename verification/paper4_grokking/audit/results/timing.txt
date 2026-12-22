@@ -1,0 +1,36 @@
+pilot, hidden rank: drop in 21/21 delayed runs, 8/34 fitted runs that never generalized, 0 without a rank at fit
+  median unseen accuracy when the drop first appeared 0.50
+  against 5% accuracy: before 0, tied 0, after 21, median lead -400
+  against 10% accuracy: before 0, tied 2, after 19, median lead -300
+  against 50% accuracy: before 9, tied 7, after 5, median lead 0
+  against 90% accuracy: before 21, tied 0, after 0, median lead 400
+functional, hidden rank: drop in 37/37 delayed runs, 7/29 fitted runs that never generalized, 0 without a rank at fit
+  median unseen accuracy when the drop first appeared 0.42
+  against 5% accuracy: before 0, tied 0, after 37, median lead -500
+  against 10% accuracy: before 3, tied 1, after 33, median lead -400
+  against 50% accuracy: before 21, tied 3, after 13, median lead 100
+  against 90% accuracy: before 37, tied 0, after 0, median lead 500
+functional, output rank: drop in 37/37 delayed runs, 5/29 fitted runs that never generalized, 0 without a rank at fit
+  median unseen accuracy when the drop first appeared 0.54
+  against 5% accuracy: before 6, tied 2, after 29, median lead -500
+  against 10% accuracy: before 8, tied 0, after 29, median lead -400
+  against 50% accuracy: before 18, tied 2, after 17, median lead 0
+  against 90% accuracy: before 34, tied 1, after 2, median lead 500
+replication, hidden rank: drop in 52/52 delayed runs, 3/48 fitted runs that never generalized, 0 without a rank at fit
+  median unseen accuracy when the drop first appeared 0.45
+  against 5% accuracy: before 0, tied 0, after 52, median lead -600
+  against 10% accuracy: before 3, tied 2, after 47, median lead -400
+  against 50% accuracy: before 29, tied 8, after 15, median lead 100
+  against 90% accuracy: before 51, tied 1, after 0, median lead 500
+replication, output rank: drop in 52/52 delayed runs, 12/48 fitted runs that never generalized, 0 without a rank at fit
+  median unseen accuracy when the drop first appeared 0.42
+  against 5% accuracy: before 7, tied 0, after 45, median lead -500
+  against 10% accuracy: before 7, tied 3, after 42, median lead -300
+  against 50% accuracy: before 29, tied 5, after 18, median lead 100
+  against 90% accuracy: before 50, tied 2, after 0, median lead 550
+horizons, output rank: drop in 79/93 delayed runs, 10/43 fitted runs that never generalized, 8 without a rank at fit
+  median unseen accuracy when the drop first appeared 0.32
+  against 5% accuracy: before 15, tied 1, after 63, median lead -400
+  against 10% accuracy: before 18, tied 5, after 56, median lead -200
+  against 50% accuracy: before 57, tied 5, after 17, median lead 200
+  against 90% accuracy: before 76, tied 2, after 1, median lead 700
