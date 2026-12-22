@@ -53,22 +53,22 @@ Technical postscript on the scope of the proofs  ·  [p. 16](paper_1_the_law_of_
 7. Which symmetries preserve complex amplitudes?  ·  [p. 17](paper_2_the_great_occlusion.pdf#page=17)
 8. What could a horizon hide from an observer today?  ·  [p. 19](paper_2_the_great_occlusion.pdf#page=19)
 9. What evidence could settle the remaining questions?  ·  [p. 20](paper_2_the_great_occlusion.pdf#page=20)
-10. Agreement on geometry still leaves the fate of a record open  ·  [p. 27](paper_2_the_great_occlusion.pdf#page=27)
+10. Agreement on geometry still leaves the fate of a record open  ·  [p. 28](paper_2_the_great_occlusion.pdf#page=28)
 
-Technical postscript on reproducing the comparisons  ·  [p. 27](paper_2_the_great_occlusion.pdf#page=27)
+Technical postscript on reproducing the comparisons  ·  [p. 28](paper_2_the_great_occlusion.pdf#page=28)
 
-Why the discrete models still need geometric input  ·  [p. 29](paper_2_the_great_occlusion.pdf#page=29)
+Why the discrete models still need geometric input  ·  [p. 31](paper_2_the_great_occlusion.pdf#page=31)
 
 ## Paper 3 · [Horizons Turn Quantum Alternatives Into Irreversible History](paper_3_the_two_sides_of_the_turnstile.pdf)
 
 1. When Does a Quantum Alternative Become a Public Record?  ·  [p. 3](paper_3_the_two_sides_of_the_turnstile.pdf#page=3)
 2. Why No Single Geometric Mass Threshold Defines One Bit  ·  [p. 4](paper_3_the_two_sides_of_the_turnstile.pdf#page=4)
 3. A Readable Path Can Still Leave the Phase Recoverable  ·  [p. 5](paper_3_the_two_sides_of_the_turnstile.pdf#page=5)
-4. What Escapes When the Masses Return? Four Spacetimes Compared  ·  [p. 6](paper_3_the_two_sides_of_the_turnstile.pdf#page=6)
-5. Interception Can Restore a Phase That Later Corrections Cannot  ·  [p. 7](paper_3_the_two_sides_of_the_turnstile.pdf#page=7)
-6. A Future Horizon Cannot Certify an Earlier Local Event  ·  [p. 8](paper_3_the_two_sides_of_the_turnstile.pdf#page=8)
+4. What Escapes When the Masses Return? Four Spacetimes Compared  ·  [p. 7](paper_3_the_two_sides_of_the_turnstile.pdf#page=7)
+5. Interception Can Restore a Phase That Later Corrections Cannot  ·  [p. 8](paper_3_the_two_sides_of_the_turnstile.pdf#page=8)
+6. A Future Horizon Cannot Certify an Earlier Local Event  ·  [p. 9](paper_3_the_two_sides_of_the_turnstile.pdf#page=9)
 
-Technical Postscript: Derivations, Proofs, and Numerical Controls  ·  [p. 10](paper_3_the_two_sides_of_the_turnstile.pdf#page=10)
+Technical Postscript: Derivations, Proofs, and Numerical Controls  ·  [p. 11](paper_3_the_two_sides_of_the_turnstile.pdf#page=11)
 
 ## Paper 4 · [Intelligence and Emergence Climb a Ladder of Efficient Compression](paper_4_the_ladder_and_the_loss.pdf)
 

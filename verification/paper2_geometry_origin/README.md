@@ -34,6 +34,8 @@ Symmetry of the initial state leaves room for a covariantly selected history to 
 | What an entry must enable before closure | [Pending commitments](pending.md). A gain can be immediate and continuing while the entry stays opaque. Having to honor two reads together changes which networks can finish connected. |
 | Which deliveries must survive reordering | [From a ring to a lattice](routing.md). If a scheduler may swap each new call with a single old step, paying for lower worst-case latency gives square and cubic lattice neighborhoods in successive stages. |
 | Which effects of ordering must survive | [Order receipts and holonomy](order_replay.md). Exact replay on a fresh input can favor either commuting calls or a one-bit return action, depending on the cost of preserving the extra record. |
+| How gain and burden are compared | [One cost scale for Law 2](record_scale.md). Count answer bits guaranteed per bit of record kept. The price interval that selected only rings is then empty. Commuting calls win if no station is a privileged record holder, and lose if only one station can replay past orders. |
+| What counts as a commitment | [Definition of commitment](commitment.md). A kept answer with error e limits interference to 2√(e(1−e)). Commitment is relative to a group and its reach. The cost scale permits it at any mass and sets no rate. |
 
 ### Patterns of use can exceed the capacity of flat causal pasts
 
@@ -115,6 +117,8 @@ python verification/paper2_geometry_origin/verify_pending.py
 python verification/paper2_geometry_origin/verify_open_rosters.py
 python verification/paper2_geometry_origin/verify_routing.py
 python verification/paper2_geometry_origin/verify_order_replay.py
+python verification/paper2_geometry_origin/verify_record_scale.py
+python verification/paper2_geometry_origin/verify_commitment.py
 python verification/paper2_geometry_origin/verify_soldered_holonomy.py
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/PairCharge.agda
 agda --transliterate --no-default-libraries -l cubical-0.9 -i proofs/agda proofs/agda/RecordGeometry/Interpolation.agda
