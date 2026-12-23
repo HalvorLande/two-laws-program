@@ -1,0 +1,325 @@
+{
+ "published": {
+  "rows": [
+   {
+    "N": 1000,
+    "T": 160,
+    "start": 1.8,
+    "sigma": 3.7371517994070462,
+    "sigma_centred": 3.7371516922096,
+    "ratio": 0.6645700097075461,
+    "loss": 16.66614321695756,
+    "grad": 0.009336691813203568,
+    "calls": 18354,
+    "message": "STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT"
+   },
+   {
+    "N": 4000,
+    "T": 160,
+    "start": 1.8,
+    "sigma": 5.167708944005464,
+    "sigma_centred": 5.167708901909489,
+    "ratio": 0.6498049981063971,
+    "loss": 16.74556969880096,
+    "grad": 0.022101468100196656,
+    "calls": 15134,
+    "message": "STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT"
+   },
+   {
+    "N": 16000,
+    "T": 160,
+    "start": 1.8,
+    "sigma": 7.218016194431144,
+    "sigma_centred": 7.2180161940839165,
+    "ratio": 0.6417824789942203,
+    "loss": 16.865762892098434,
+    "grad": 0.04117831059776489,
+    "calls": 15134,
+    "message": "STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT"
+   },
+   {
+    "N": 64000,
+    "T": 160,
+    "start": 1.8,
+    "sigma": 10.100824337596444,
+    "sigma_centred": 10.100824337596269,
+    "ratio": 0.6350557094724381,
+    "loss": 16.90740615304977,
+    "grad": 0.005372323155396183,
+    "calls": 15134,
+    "message": "STOP: TOTAL NO. OF F,G EVALUATIONS EXCEEDS LIMIT"
+   }
+  ],
+  "d_H": 4.1793235188755276,
+  "d_H_centred": 4.179323400249607
+ },
+ "exact": {
+  "rows": [
+   {
+    "N": 1000,
+    "T": 160,
+    "start": 1.8,
+    "sigma": 3.7231263068497173,
+    "sigma_centred": 3.723126306849535,
+    "ratio": 0.6620758852445109,
+    "loss": 16.663305782057563,
+    "grad": 2.160351377055743e-11,
+    "calls": 1152,
+    "message": "ABNORMAL: "
+   },
+   {
+    "N": 4000,
+    "T": 160,
+    "start": 1.8,
+    "sigma": 5.1078808603507815,
+    "sigma_centred": 5.107880860349419,
+    "ratio": 0.6422820148642706,
+    "loss": 16.7429461611945,
+    "grad": 1.885047893684348e-10,
+    "calls": 877,
+    "message": "ABNORMAL: "
+   },
+   {
+    "N": 16000,
+    "T": 160,
+    "start": 1.8,
+    "sigma": 7.225384109323028,
+    "sigma_centred": 7.225384109321684,
+    "ratio": 0.642437589561578,
+    "loss": 16.860620056764983,
+    "grad": 9.608331075870276e-10,
+    "calls": 5272,
+    "message": "ABNORMAL: "
+   },
+   {
+    "N": 64000,
+    "T": 160,
+    "start": 1.8,
+    "sigma": 10.107818259801805,
+    "sigma_centred": 10.107818259801805,
+    "ratio": 0.6354954290517192,
+    "loss": 16.904263820279212,
+    "grad": 1.0430552721623477e-10,
+    "calls": 1662,
+    "message": "ABNORMAL: "
+   }
+  ],
+  "d_H": 4.146792384365719,
+  "d_H_centred": 4.146792384365436
+ },
+ "exact_wide": {
+  "rows": [
+   {
+    "N": 1000,
+    "T": 160,
+    "start": 2.4,
+    "sigma": 3.7231233883895127,
+    "sigma_centred": 3.7231233883828376,
+    "ratio": 0.6620753662607417,
+    "loss": 16.663305759951967,
+    "grad": 1.2006486650815644e-10,
+    "calls": 1758,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 4000,
+    "T": 160,
+    "start": 2.4,
+    "sigma": 5.113526289458912,
+    "sigma_centred": 5.113526289458712,
+    "ratio": 0.6429918899928175,
+    "loss": 16.74296470184252,
+    "grad": 1.4088918364738265e-11,
+    "calls": 1501,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 16000,
+    "T": 160,
+    "start": 2.4,
+    "sigma": 7.226500574003397,
+    "sigma_centred": 7.226500574003396,
+    "ratio": 0.6425368588692348,
+    "loss": 16.860620429361582,
+    "grad": 3.70234219522887e-11,
+    "calls": 6511,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 64000,
+    "T": 160,
+    "start": 2.4,
+    "sigma": 10.107801472469864,
+    "sigma_centred": 10.107801472264956,
+    "ratio": 0.6354943736041003,
+    "loss": 16.904263816949275,
+    "grad": 1.8611873289992662e-11,
+    "calls": 17085,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  ],
+  "d_H": 4.147974534534641,
+  "d_H_centred": 4.147974534603402
+ },
+ "exact_narrow": {
+  "rows": [
+   {
+    "N": 1000,
+    "T": 160,
+    "start": 1.3,
+    "sigma": 3.0450481684202595,
+    "sigma_centred": 3.0450481684202595,
+    "ratio": 0.5414946460478481,
+    "loss": 16.737795983909738,
+    "grad": 5.33228455916008e-14,
+    "calls": 396,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   {
+    "N": 4000,
+    "T": 160,
+    "start": 1.3,
+    "sigma": 4.1219141675995665,
+    "sigma_centred": 4.1219141675975095,
+    "ratio": 0.5183032668623405,
+    "loss": 17.24572436734076,
+    "grad": 2.0694469228708547e-10,
+    "calls": 552,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 16000,
+    "T": 160,
+    "start": 1.3,
+    "sigma": 6.146867314475877,
+    "sigma_centred": 6.146867314475877,
+    "ratio": 0.546542379078685,
+    "loss": 17.13613083700873,
+    "grad": 9.092678396434328e-14,
+    "calls": 232,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   {
+    "N": 64000,
+    "T": 160,
+    "start": 1.3,
+    "sigma": 8.273903947266803,
+    "sigma_centred": 8.2739039472668,
+    "ratio": 0.5201941708639437,
+    "loss": 17.506696023972225,
+    "grad": 8.631952038982573e-14,
+    "calls": 244,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  ],
+  "d_H": 4.0792630517922985,
+  "d_H_centred": 4.0792630517917
+ },
+ "exact_T320": {
+  "rows": [
+   {
+    "N": 1000,
+    "T": 320,
+    "start": 1.8,
+    "sigma": 3.7231259092715896,
+    "sigma_centred": 3.7231259092715896,
+    "ratio": 0.662075814544011,
+    "loss": 16.663305789426296,
+    "grad": 1.826739668371571e-12,
+    "calls": 548,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 4000,
+    "T": 320,
+    "start": 1.8,
+    "sigma": 5.107851290903974,
+    "sigma_centred": 5.107851275686654,
+    "ratio": 0.6422782967031794,
+    "loss": 16.742946230005696,
+    "grad": 4.664636303006184e-10,
+    "calls": 1557,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 16000,
+    "T": 320,
+    "start": 1.8,
+    "sigma": 7.2253848583604166,
+    "sigma_centred": 7.225384858360416,
+    "ratio": 0.6424376561614663,
+    "loss": 16.860625148269243,
+    "grad": 5.453794168422239e-10,
+    "calls": 712,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 64000,
+    "T": 320,
+    "start": 1.8,
+    "sigma": 10.107858278434396,
+    "sigma_centred": 10.107858278434396,
+    "ratio": 0.6354979450900407,
+    "loss": 16.904263838417215,
+    "grad": 2.7836993041378587e-10,
+    "calls": 1849,
+    "message": "ABNORMAL: "
+   }
+  ],
+  "d_H": 4.146769944609715,
+  "d_H_centred": 4.14676994091429
+ },
+ "exact_large": {
+  "rows": [
+   {
+    "N": 16000,
+    "T": 640,
+    "start": 1.8,
+    "sigma": 7.225385471753164,
+    "sigma_centred": 7.225385471753158,
+    "ratio": 0.6424377107006509,
+    "loss": 16.86062027980345,
+    "grad": 1.6840422576253816e-10,
+    "calls": 1937,
+    "message": "ABNORMAL: "
+   },
+   {
+    "N": 64000,
+    "T": 640,
+    "start": 1.8,
+    "sigma": 10.10774613579782,
+    "sigma_centred": 10.107746135773466,
+    "ratio": 0.6354908944950345,
+    "loss": 16.904263914540905,
+    "grad": 1.061495775116151e-09,
+    "calls": 900,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 256000,
+    "T": 640,
+    "start": 1.8,
+    "sigma": 14.21282640091769,
+    "sigma_centred": 14.212826400917688,
+    "ratio": 0.6318594136802383,
+    "loss": 16.933502515645237,
+    "grad": 3.0672115591325695e-10,
+    "calls": 2516,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   {
+    "N": 1024000,
+    "T": 640,
+    "start": 1.8,
+    "sigma": 19.973717721183572,
+    "sigma_centred": 19.973717721183547,
+    "ratio": 0.6278905094416671,
+    "loss": 16.948767683895717,
+    "grad": 2.349110351320533e-11,
+    "calls": 2095,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  ],
+  "d_H": 4.08780488602256
+ }
+}

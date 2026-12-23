@@ -1,0 +1,123 @@
+rows 11952 short runs that never fitted training: {'mlp': 0, 'linear': 0, 'select': 0, 'lookup': 0}
+1a K=4 m50 {'bayes': [3.0, [2.746, 3.294]], 'select': [4.0, [3.302, 4.573]], 'linear': [6.7, [6.366, 7.172]], 'mlp': [8.5, [7.483, 8.834]]}
+1a K=5 m50 {'bayes': [3.8, [3.563, 4.113]], 'select': [4.4, [3.912, 5.0]], 'linear': [10.5, [9.602, 11.032]], 'mlp': [12.5, [11.668, 13.053]]}
+1a K=6 m50 {'bayes': [4.3, [4.15, 4.597]], 'select': [4.9, [4.61, 6.104]], 'linear': [14.7, [13.613, 15.648]], 'mlp': [17.4, [16.0, 18.292]]}
+1a K=7 m50 {'bayes': [5.2, [4.818, 5.381]], 'select': [5.8, [5.503, 6.41]], 'linear': [19.5, [18.112, 21.253]], 'mlp': [24.8, [22.723, 26.146]]}
+1a K=8 m50 {'bayes': [5.3, [4.922, 5.696]], 'select': [6.0, [5.561, 6.649]], 'linear': [21.7, [19.632, 23.144]], 'mlp': [27.5, [25.923, 29.649]]}
+1a K=9 m50 {'bayes': [5.6, [5.356, 6.093]], 'select': [6.0, [5.61, 7.172]], 'linear': [26.9, [25.34, 29.718]], 'mlp': [37.8, [34.471, 41.865]]}
+1a K=10 m50 {'bayes': [5.8, [5.533, 6.188]], 'select': [6.4, [5.892, 6.896]], 'linear': [32.0, [30.605, 34.868]], 'mlp': [42.3, [40.0, 43.823]]}
+1a slope bayes [0.62, [0.51, 0.73]]
+1a slope select [0.52, [0.352, 0.702]]
+1a slope linear [1.56, [1.466, 1.72]]
+1a slope mlp [1.77, [1.677, 1.895]]
+1a select/bayes {'4': 1.32, '5': 1.17, '6': 1.13, '7': 1.12, '8': 1.13, '9': 1.07, '10': 1.1}
+1a mlp/bayes K=10 [7.29, [6.637, 7.774]]
+1b completion arm one, short [0, 240, [0, 0.0158], 'rule answer instead', 1.0]
+1b completion arm random [0, 474, [0, 0.008], 'rule answer instead', 0.985]
+1b completion one, 20000 steps [0, 96, [0, 0.0385], 'rule answer instead', 1.0]
+1b many, 8 full pairs [0.0052, 'of', 192, 'hidden partners; rule answer', 0.531]
+1b many, 24 full pairs [0.0052, 'of', 192, 'hidden partners; rule answer', 0.161]
+1b many, 48 full pairs [0.0104, 'of', 192, 'hidden partners; rule answer', 0.031]
+1c K=5 m50/2^K (floor 0.707, optimum 0.293) {'random': [0.906, [0.87, 0.927]], 'aware': [0.862, [0.837, 0.881]], 'swap/rigid': 2.3, 'bayes ratio': 2.5}
+1c K=6 m50/2^K (floor 0.707, optimum 0.293) {'random': [0.867, [0.836, 0.896]], 'aware': [0.844, [0.789, 0.866]], 'swap/rigid': 3.2, 'bayes ratio': 4.3}
+1c K=7 m50/2^K (floor 0.707, optimum 0.293) {'random': [0.838, [0.778, 0.903]], 'aware': [0.726, [0.667, 0.773]], 'swap/rigid': 4.3, 'bayes ratio': 7.3}
+1c K=8 m50/2^K (floor 0.707, optimum 0.293) {'random': [0.815, [0.746, 0.838]], 'aware': [0.649, [0.566, 0.712]], 'swap/rigid': 7.6, 'bayes ratio': 14.1}
+1c K=9 m50/2^K (floor 0.707, optimum 0.293) {'random': [0.699, [0.651, 0.808]], 'aware': [0.476, [0.445, 0.528]], 'swap/rigid': 9.5, 'bayes ratio': 26.7}
+1d K=5 m=0.5n error at distance 1..4 [[0.8333, [0.69, 0.945]], [0.124, [0.075, 0.175]], [0.0172, [0.0, 0.042]], [0.0351, [0.0, 0.091]]]
+1d K=5 m=0.8n error at distance 1..4 [[1.0, [1.0, 1.0]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]]]
+1d K=5 rigid control [0.0182, 0.0082, 0.0082, 0.0167]
+1d K=6 m=0.5n error at distance 1..4 [[0.6, [0.457, 0.734]], [0.0361, [0.012, 0.061]], [0.0, [0.0, 0.0]], [0.0055, [0.0, 0.017]]]
+1d K=6 m=0.8n error at distance 1..4 [[0.4615, [0.269, 0.7]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]]]
+1d K=6 rigid control [0.0, 0.0, 0.0, 0.0]
+1d K=7 m=0.5n error at distance 1..4 [[0.4943, [0.363, 0.635]], [0.0121, [0.0, 0.032]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]]]
+1d K=7 m=0.8n error at distance 1..4 [[0.1667, [0.038, 0.318]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]]]
+1d K=7 rigid control [0.0, 0.0, 0.0, 0.0]
+1d K=8 m=0.5n error at distance 1..4 [[0.2375, [0.157, 0.342]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]]]
+1d K=8 m=0.8n error at distance 1..4 [[0.0465, [0.0, 0.119]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]]]
+1d K=8 rigid control [0.0, 0.0, 0.0, 0.0]
+1d K=9 m=0.5n error at distance 1..4 [[0.0495, [0.011, 0.09]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]]]
+1d K=9 m=0.8n error at distance 1..4 [[0.0213, [0.0, 0.073]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]], [0.0, [0.0, 0.0]]]
+1d K=9 rigid control [0.0, 0.0, 0.0, 0.0]
+1e strong grokking, short [14, 2952, [0.0028, 0.0079]]
+1e strong grokking, 20000 steps near threshold [1, 96, [0.0018, 0.0567]]
+1e by m (20000 steps): exact, unseen, at fit, median t_fit, t_gen {'16': [0.0, 0.86, 0.58, 40.0, -1.0], '20': [0.0, 0.93, 0.69, 40.0, 80.0], '24': [0.25, 0.97, 0.77, 40.0, 80.0], '28': [0.62, 0.99, 0.88, 40.0, 60.0]}
+long 'one' arm unseen accuracy {'K=6': 0.926, 'K=7': 0.968}
+controls: lookup unseen, untrained exact-match [0.0039, 0.0079]
+2a w* ('small', 'keep', 24) ['mean', 2.0, 'median', 2.0, 'range', 2.0, 2.0]
+2a w* ('small', 'keep', 48) ['mean', 4.12, 'median', 4.0, 'range', 3.0, 5.0]
+2a w* ('small', 'break', 24) ['mean', 2.12, 'median', 2.0, 'range', 2.0, 3.0]
+2a w* ('small', 'break', 48) ['mean', 5.44, 'median', 6.0, 'range', 2.0, 7.0]
+2a w* ('large', 'keep', 24) ['mean', 2.0, 'median', 2.0, 'range', 2.0, 2.0]
+2a w* ('large', 'keep', 48) ['mean', 3.0, 'median', 3.0, 'range', 3.0, 3.0]
+2a w* ('large', 'break', 24) ['mean', 1.94, 'median', 2.0, 'range', 1.0, 2.0]
+2a w* ('large', 'break', 48) ['mean', 3.94, 'median', 4.0, 'range', 2.0, 5.0]
+2a w* effect of classes [2.109, [1.891, 2.312]]
+2a w* effect of symmetry [0.578, [0.344, 0.797]]
+2a w* effect of group size [-0.703, [-0.938, -0.453]]
+2a w* natural K=3 base+antipodal ['mean', 2.0, 'median', 2.0]
+2a w* natural K=3 base+edge ['mean', 2.38, 'median', 2.0]
+2a w* natural K=2 base+antipodal ['mean', 1.0, 'median', 1.0]
+2a w* natural K=2 base+edge ['mean', 1.0, 'median', 1.0]
+2b bits* ('small', 'keep', 24) ['mean', 5.0, 'median', 5.0, 'range', 5.0, 5.0]
+2b bits* ('small', 'keep', 48) ['mean', 9.25, 'median', 9.0, 'range', 8.0, 10.0]
+2b bits* ('small', 'break', 24) ['mean', 5.0, 'median', 5.0, 'range', 5.0, 5.0]
+2b bits* ('small', 'break', 48) ['mean', 12.25, 'median', 13.5, 'range', 5.0, 15.0]
+2b bits* ('large', 'keep', 24) ['mean', 5.38, 'median', 5.0, 'range', 5.0, 6.0]
+2b bits* ('large', 'keep', 48) ['mean', 8.25, 'median', 8.0, 'range', 8.0, 9.0]
+2b bits* ('large', 'break', 24) ['mean', 5.0, 'median', 5.0, 'range', 5.0, 5.0]
+2b bits* ('large', 'break', 48) ['mean', 9.75, 'median', 11.0, 'range', 5.0, 12.0]
+2b bits* effect of classes [4.781, [4.125, 5.375]]
+2b bits* effect of symmetry [1.031, [0.219, 1.719]]
+2b bits* effect of group size [-0.781, [-1.281, -0.156]]
+2b bits* natural K=3 base+antipodal ['mean', 5.12, 'median', 5.0]
+2b bits* natural K=3 base+edge ['mean', 7.62, 'median', 8.0]
+2b bits* natural K=2 base+antipodal ['mean', 2.06, 'median', 2.0]
+2b bits* natural K=2 base+edge ['mean', 3.06, 'median', 3.0]
+post hoc: dropped relabellings [0, 11]
+post hoc w* effect of classes [2.268, [2.107, 2.429]]
+post hoc w* effect of symmetry [0.768, [0.607, 0.929]]
+post hoc w* effect of group size [-0.732, [-0.893, -0.571]]
+post hoc w* symmetry effect at 24 classes [0.07, [0.0, 0.179]]
+post hoc w* symmetry effect at 48 classes [1.46, [1.142, 1.786]]
+post hoc bits* effect of classes [5.179, [4.786, 5.5]]
+post hoc bits* effect of symmetry [1.536, [1.071, 1.965]]
+post hoc bits* effect of group size [-0.893, [-1.179, -0.571]]
+post hoc bits* symmetry effect at 24 classes [-0.14, [-0.357, 0.0]]
+post hoc bits* symmetry effect at 48 classes [3.21, [2.286, 4.071]]
+2c log hid_erank effect of classes [0.114, [0.105, 0.122]]
+2c log hid_erank effect of symmetry [0.015, [-0.001, 0.031]]
+2c log hid_erank effect of group size [-0.023, [-0.038, -0.01]]
+2c log hid_pr effect of classes [0.143, [0.13, 0.156]]
+2c log hid_pr effect of symmetry [0.022, [-0.0, 0.046]]
+2c log hid_pr effect of group size [-0.027, [-0.048, -0.008]]
+2c log out_erank effect of classes [0.439, [0.422, 0.454]]
+2c log out_erank effect of symmetry [0.167, [0.086, 0.231]]
+2c log out_erank effect of group size [-0.195, [-0.263, -0.126]]
+2c log target_rank effect of classes [0.639, [0.612, 0.662]]
+2c log target_rank effect of symmetry [0.037, [-0.033, 0.091]]
+2c log target_rank effect of group size [-0.1, [-0.16, -0.038]]
+2c min accuracy at w=16 1.0
+2d K=4 keep classes 192 0.823
+2d K=4 keep classes 384 0.533
+2d K=4 break classes 192 0.627
+2d K=4 break classes 384 0.494
+2d accuracy effect of classes [-0.211, [-0.221, -0.2]]
+2d accuracy effect of symmetry [-0.118, [-0.138, -0.098]]
+untrained accuracy K=3 0.125
+2e lambda=1e-05 eps [0.001, 0.0018, 0.0032, 0.0056, 0.01, 0.0178, 0.0316, 0.0562, 0.1]
+2e lambda=1e-05 mean S [0.01, 0.02, 0.04, 0.06, 0.08, 0.14, 0.3, 0.54, 0.7]
+2e lambda=1e-05 sign accuracy [0.5, 0.51, 0.52, 0.54, 0.57, 0.64, 0.82, 0.97, 1.0]
+2e lambda=1e-05 largest step, within-cell sd [0.24, 0.06]
+2e lambda=1e-05 eps at S=.25 [0.0265, [0.024, 0.029]]
+2e lambda=3e-05 eps [0.003, 0.0053, 0.0095, 0.0169, 0.03, 0.0534, 0.0949, 0.1687, 0.3]
+2e lambda=3e-05 mean S [0.01, 0.01, 0.03, 0.05, 0.07, 0.12, 0.27, 0.56, 0.76]
+2e lambda=3e-05 sign accuracy [0.5, 0.51, 0.52, 0.53, 0.55, 0.61, 0.82, 0.99, 1.0]
+2e lambda=3e-05 largest step, within-cell sd [0.29, 0.06]
+2e lambda=3e-05 eps at S=.25 [0.0865, [0.079, 0.096]]
+2e lambda=0.0001 eps [0.01, 0.0178, 0.0316, 0.0562, 0.1, 0.1778, 0.3162, 0.5623, 1.0]
+2e lambda=0.0001 mean S [0.0, 0.01, 0.01, 0.01, 0.02, 0.09, 0.28, 0.58, 0.79]
+2e lambda=0.0001 sign accuracy [0.5, 0.5, 0.5, 0.51, 0.52, 0.6, 0.84, 1.0, 1.0]
+2e lambda=0.0001 largest step, within-cell sd [0.3, 0.04]
+2e lambda=0.0001 eps at S=.25 [0.2852, [0.273, 0.299]]
+2e exponent [1.03, [0.988, 1.073]]
+2e min accuracy on other generators 1.0

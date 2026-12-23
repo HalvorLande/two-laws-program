@@ -1,0 +1,7 @@
+probe 1, K=7, half the domain: completed 0/20, rule's answer 20/20, error next to the exception 23/63
+probe 2, w=2, keep, 24 frames: distinct [24, 24, 24, 24], accuracy [0.997, 1.0, 1.0, 0.995]
+probe 2, w=2, break, 24 frames: distinct [24, 24, 24, 24], accuracy [0.983, 0.997, 0.995, 0.995]
+probe 2, w=2, break, 48 frames: distinct [48, 48, 24, 48], accuracy [0.863, 0.847, 1.0, 0.781]
+probe 2, w=3, keep, 24 frames: distinct [24, 24, 24, 24], accuracy [1.0, 1.0, 1.0, 1.0]
+probe 2, w=3, break, 24 frames: distinct [24, 24, 24, 24], accuracy [1.0, 1.0, 1.0, 1.0]
+probe 2, w=3, break, 48 frames: distinct [48, 48, 48, 48], accuracy [0.892, 0.713, 0.978, 1.0]

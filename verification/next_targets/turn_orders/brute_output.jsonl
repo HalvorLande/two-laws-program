@@ -1,0 +1,21 @@
+{"pair":"constant maps","good_distances":[]}
+{"pair":"S3 two transpositions","good_distances":[2,4,6,8,10,12]}
+{"pair":"S3 transposition and 3-cycle","good_distances":[]}
+{"pair":"A4 3-cycles, different cosets","good_distances":[]}
+{"pair":"A4 3-cycles, same coset","good_distances":[3,6,9,12]}
+{"pair":"Z4 commuting","good_distances":[1,2,3,4,5,6,7,8,9,10,11,12]}
+{"pair":"free words","good_distances":[]}
+{"M":1,"orders":4,"histories":4,"disagree":0}
+{"M":2,"orders":8,"histories":8,"disagree":0}
+{"M":3,"orders":16,"histories":16,"disagree":0}
+{"M":4,"orders":32,"histories":32,"disagree":0}
+{"M":5,"orders":64,"histories":64,"disagree":0}
+{"M":6,"orders":128,"histories":128,"disagree":0}
+{"M":7,"orders":256,"histories":256,"disagree":0}
+{"M":8,"orders":512,"histories":512,"disagree":0}
+{"M":9,"orders":1024,"histories":1024,"disagree":0}
+{"M":10,"orders":2048,"histories":2048,"disagree":0}
+{"M":11,"orders":4096,"histories":4096,"disagree":0}
+{"M":12,"orders":8192,"histories":8192,"disagree":0}
+{"knowledge_checks":32760,"disagreements":0,"classes_with_uneven_knowledge":0,"control_off2":17748,"control_off4":15746,"control_no_tip":29108}
+{"replay_checks":1290240,"tally_disagreements":0,"all_batches_disagreements":0,"no_tally_disagreements":0,"tally_failures":{"constant maps":14492,"S3 two transpositions":22500,"S3 transposition and 3-cycle":24566,"A4 3-cycles, different cosets":24566,"A4 3-cycles, same coset":22540,"Z4 commuting":0,"free words":24566}}

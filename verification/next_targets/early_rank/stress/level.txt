@@ -1,0 +1,13 @@
+Gain from rank level, MLP only, leave one setting out, filter F
+loss+time                          hori 0.0629 +0.0141 [+0.0057,+0.0253] 15/18  repl 0.0854 +0.0191 [+0.0079,+0.0326] 11/11  func 0.0953 +0.0264 [+0.0047,+0.0577] 8/9  pool 0.0771 +0.0185 [+0.0103,+0.0286] 34/38
++width                             hori 0.0562 +0.0108 [+0.0046,+0.0180] 16/18  repl 0.0835 +0.0190 [+0.0063,+0.0358] 11/11  func 0.1002 +0.0291 [+0.0033,+0.0711] 8/9  pool 0.0745 +0.0175 [+0.0084,+0.0302] 35/38
++fraction                          hori 0.0431 +0.0039 [+0.0006,+0.0090] 13/18  repl 0.0579 +0.0048 [+0.0000,+0.0127] 10/11  func 0.0571 +0.0030 [-0.0001,+0.0072] 6/9  pool 0.0507 +0.0040 [+0.0015,+0.0074] 29/38
++decay                             hori 0.0510 +0.0080 [+0.0024,+0.0162] 15/18  repl 0.0633 +0.0078 [+0.0001,+0.0189] 10/11  func 0.0636 +0.0061 [+0.0001,+0.0139] 7/9  pool 0.0576 +0.0075 [+0.0035,+0.0125] 32/38
++loss history, no settings         hori 0.0435 +0.0054 [+0.0006,+0.0112] 15/18  repl 0.0629 +0.0119 [+0.0023,+0.0247] 11/11  func 0.0575 +0.0091 [+0.0003,+0.0197] 6/9  pool 0.0524 +0.0082 [+0.0037,+0.0134] 32/38
++all settings                      hori 0.0389 +0.0004 [-0.0014,+0.0023] 8/18  repl 0.0473 +0.0011 [-0.0008,+0.0038] 5/11  func 0.0494 +0.0008 [-0.0005,+0.0026] 5/9  pool 0.0438 +0.0007 [-0.0004,+0.0019] 18/38
++settings+history                  hori 0.0379 -0.0002 [-0.0016,+0.0013] 6/18  repl 0.0440 +0.0006 [-0.0009,+0.0026] 4/11  func 0.0425 -0.0002 [-0.0016,+0.0011] 3/9  pool 0.0407 +0.0000 [-0.0008,+0.0010] 13/38
++weight norm (two panels)          repl 0.0548 +0.0009 [-0.0062,+0.0077] 9/11  func 0.0560 +0.0036 [-0.0002,+0.0089] 7/9  pool 0.0553 +0.0021 [-0.0024,+0.0065] 16/20
+share of variance in rank level explained linearly by settings 0.62, by settings+loss+time 0.69
+share of variance in rank 500-step fall explained linearly by settings 0.06, by settings+loss+time 0.64
+original fitting panel, mlp: windows 499, event rate 0.66, median rank fall +0.015; under F: windows 315, event rate 0.46, median rank fall -0.001
+original fitting panel, transformer: windows 408, event rate 0.20, median rank fall +0.015; under F: windows 382, event rate 0.15, median rank fall +0.014
