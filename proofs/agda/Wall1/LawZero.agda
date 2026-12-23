@@ -92,13 +92,17 @@ module _ {W : World} (S : Setting W) where
   record LivingMeasures : Set where
     field
       -- Between any two viewers, arbitrarily late, on every history:
-      -- the second must repeat what the first wrote, or cannot act.
+      -- one and the same claim forces the second to repeat what the first
+      -- wrote, whichever choice was made at time n.
       among : ∀ r → Lawful r → ∀ v w → ¬ (v ≡ w) → ∀ N →
         Σ Nat λ n → Σ Nat λ m → Σ Claim λ c → (N ≤ n) × (n < m) ×
-          (turn (at r n) ≡ v) × (turn (at r m) ≡ w) × Binds r c n m
-      -- No event is ever finally beyond checking.
+          (turn (at r n) ≡ v) × (turn (at r m) ≡ w) ×
+          (∀ q → Lawful q → (∀ i → i < n → q i ≡ r i) → Binds q c n m)
+      -- No event is ever finally beyond checking (with one uniform claim
+      -- across all lawful continuations agreeing before n).
       standing : ∀ r → Lawful r → ∀ n N → n < N →
-        Σ Nat λ m → Σ Claim λ c → (N ≤ m) × Binds r c n m
+        Σ Nat λ m → Σ Claim λ c → (N ≤ m) ×
+          (∀ q → Lawful q → (∀ i → i < n → q i ≡ r i) → Binds q c n m)
       -- The comparison can fail: a misquotation can always be uttered.
       fallible : ∀ c a → Σ Act λ b →
         (writes b ≡ writes a) × ¬ (quotes c b ≡ quotes c a)
@@ -140,7 +144,8 @@ module Unchecked where
   fails : (S : Setting world) → ¬ LivingMeasures S
   fails S L with LivingMeasures.standing L (λ _ → false , false) (λ _ → tt) 0 1 (s≤s z≤n)
   ... | m , c , _ , binds with LivingMeasures.fallible L c (false , false)
-  ...   | b , _ , differ = differ (trans (binds b tt) (sym (binds (false , false) tt)))
+  ...   | b , _ , differ = differ (trans (binds (λ _ → false , false) (λ _ → tt) (λ _ ()) b tt)
+                                         (sym (binds (λ _ → false , false) (λ _ → tt) (λ _ ()) (false , false) tt)))
 
 -- Only one act exists, so nothing is open.
 module Clockwork where
@@ -401,16 +406,19 @@ module Turns (Rule : State → Seal → Set)
     where
     among : ∀ r → Lawful r → ∀ v w → ¬ (v ≡ w) → ∀ N →
       Σ Nat λ n → Σ Nat λ m → Σ Claim λ c → (N ≤ n) × (n < m) ×
-        (turn (at r n) ≡ v) × (turn (at r m) ≡ w) × Binds r c n m
+        (turn (at r n) ≡ v) × (turn (at r m) ≡ w) ×
+        (∀ q → Lawful q → (∀ i → i < n → q i ≡ r i) → Binds q c n m)
     among r _ v w ne N with when v N | same-lab v w
     ... | n , le , e | inl same = ⊥-elim (ne same)
     ... | n , le , e | inr e' = n , suc n , last , le , ≤-refl , trans (turn-at r n) e ,
-      trans (turn-at r (suc n)) (trans (cong swap e) e') , at-once r n
+      trans (turn-at r (suc n)) (trans (cong swap e) e') , λ q _ _ → at-once q n
 
     standing : ∀ r → Lawful r → ∀ n N → n < N →
-      Σ Nat λ m → Σ Claim λ c → (N ≤ m) × Binds r c n m
+      Σ Nat λ m → Σ Claim λ c → (N ≤ m) ×
+        (∀ q → Lawful q → (∀ i → i < n → q i ≡ r i) → Binds q c n m)
     standing r _ n N lt with A.Stream.visits (bits r) N n lt
-    ... | m , le , e = m , old , le , again r n m e
+    ... | m , le , e = m , old , le , λ q _ _ →
+      again q n m (trans (position (bits q) (bits r) m) e)
 
     fallible : ∀ c a → Σ Seal λ b →
       (fresh b ≡ fresh a) × ¬ (quotes c b ≡ quotes c a)

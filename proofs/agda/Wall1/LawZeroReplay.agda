@@ -460,9 +460,10 @@ module Rota (σ : Nat → Lab)
     where
     comes : ∀ r {v w N} → (Σ Nat λ n → (N ≤ n) × (σ n ≡ v) × (σ (suc n) ≡ w)) →
       Σ Nat λ n → Σ Nat λ m → Σ Claim λ c → (N ≤ n) × (n < m) ×
-        (turn (at r n) ≡ v) × (turn (at r m) ≡ w) × Setting.Binds setting r c n m
+        (turn (at r n) ≡ v) × (turn (at r m) ≡ w) ×
+        (∀ q → Lawful q → (∀ i → i < n → q i ≡ r i) → Setting.Binds setting q c n m)
     comes r (n , le , e , e') = n , suc n , last , le , ≤-refl ,
-      trans (turn-at r n) e , trans (turn-at r (suc n)) e' , Grown.at-once r n
+      trans (turn-at r n) e , trans (turn-at r (suc n)) e' , λ q _ _ → Grown.at-once q n
     again : ∀ r {v N} → (Σ Nat λ n → (N ≤ n) × (σ n ≡ v)) →
       Σ Nat λ n → (N ≤ n) × (turn (at r n) ≡ v)
     again r (n , le , e) = n , le , trans (turn-at r n) e
