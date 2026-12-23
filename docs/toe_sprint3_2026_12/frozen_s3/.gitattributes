@@ -1,0 +1,2 @@
+# Preserve exact LF line endings so SHA256SUMS.txt stays valid on every OS
+* text eol=lf
