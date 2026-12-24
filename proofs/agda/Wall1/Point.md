@@ -9,7 +9,7 @@ $$
  h(x)=r(\Delta U,*,x).
 $$
 
-[Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L493) identifies two tests for the **same** response.
+[Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L511) identifies two tests for the **same** response.
 
 $$
  \mathrm{F}:\ h(x)=*,\qquad \mathrm{V}:\ h(x)=x.
@@ -204,6 +204,6 @@ Test the weakest such request first. In a result type independent of the trailin
 
 [Reproduce the checks](../../../verification/paper1_two_regimes/README.md#open-unit-comparisons). All four Agda files use `--safe --without-K`. The native experiment checks particular judgments. The syntax proof maps one fragment to production syntax and does not establish a complete Rust-to-Agda correspondence.
 
-* [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L276) and [SectionProbe](SectionProbe.agda#L102) give the earlier activation and open comparison tests.
+* [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L294) and [SectionProbe](SectionProbe.agda#L102) give the earlier activation and open comparison tests.
 * In the adjacent book checkout see `chapters/ch03_constitutive_law.tex` lines 81–97, 140–157 and 174–213 and `appendices/app_a_two_laws_formal_axioms.tex` lines 166–282, 300–346 and 767–781 for the public-use, specialization and closed-observation requirements.
 * In `../atomic-m1-integrated/docs/open_s0/` see `pen_unit_audit/RESULT.md` lines 93–115, `pen_contextual_rules/RESULT.md` lines 16–41 and 61–93 and `source_adequacy/RESULT.md` lines 17–36. Compare `fixed_adjunction_v4/result.md` lines 63–118 for the extra hypotheses used there. The registered checker is in `experiments/pen-contextual-rules/src/main.rs` lines 81–100, 185–249 and 350–379 of that checkout.

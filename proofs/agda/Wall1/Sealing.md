@@ -8,8 +8,8 @@ This is the follow-up to [the occlusion study](Occlusion.md). Its question was w
 
 | Source | What is preserved |
 |---|---|
-| [Paper 0, commitment](../../../papers/foundations_reality.tex#L338) and [integration](../../../papers/foundations_reality.tex#L406) | Past actuality remains in history. An act can reshape the continuation cone. |
-| [Paper 1, coherence depth](../../../papers/paper_1_the_law_of_appearance.tex#L222) | For the specified structural obligations, the higher trace is computable over a fixed lower boundary. |
+| [Paper 0, commitment](../../../papers/foundations_reality.tex#L348) and [integration](../../../papers/foundations_reality.tex#L416) | Past actuality remains in history. An act can reshape the continuation cone. |
+| [Paper 1, coherence depth](../../../papers/paper_1_the_law_of_appearance.tex#L240) | For the specified structural obligations, the higher trace is computable over a fixed lower boundary. |
 | [Paper 2, multiple horizons, v1.2.0](https://github.com/HalvorLande/two-laws-program/blob/v1.2.0/papers/paper_2_the_great_occlusion.tex#L103) | The proposed shared arena must avoid globally flat transport. The private frame example in §3 tests whether sealing alone excludes such transport. |
 | [Paper 3, the two roles](../../../papers/paper_3_the_two_sides_of_the_turnstile.tex#L56) | The distinction between history $H$ and the available alternatives $A(H)$ matters even for a single reusable request. |
 | [Paper 4, four movements](../../../papers/paper_4_the_ladder_and_the_loss.tex#L116) | A compact stable interface, reuse at a higher layer and irreversible dependency have distinct roles. |
@@ -47,7 +47,7 @@ $$
 
 **Evidence from the actual seal.** The optional [receipt check](../../../verification/paper1_two_regimes/sealing.mjs) follows the H3 equation into the H4 free seal and its prospective derivability census. It checks the pinned archive, old boundary prefix flag, generator identity, bodyless declaration, type, exact shared filler, computation evidence and matching digests. Adding $n=0,\ldots,64$ fresh binders to the raw equation gives the same head and point, family variable $n+1$, seed and right side $n$. These are checks on the archived record and its syntax. The Agda result handles arbitrary finite depth. Neither check adds general rewrite authority to the Rust kernel.
 
-The companion's own scope is recorded in `atomic-m1-integrated/docs/open_s0/fresh_head_admission/RESULT.md` and `beta_transport_replay/RESULT.md` in that directory tree. They distinguish an admitted computation rule from reduction of an opaque head alone. The latter replay establishes one particular transport consequence. The [Paper 1 question about the origin of a use](../../../papers/paper_1_the_law_of_appearance.tex#L528) remains independent.
+The companion's own scope is recorded in `atomic-m1-integrated/docs/open_s0/fresh_head_admission/RESULT.md` and `beta_transport_replay/RESULT.md` in that directory tree. They distinguish an admitted computation rule from reduction of an opaque head alone. The latter replay establishes one particular transport consequence. The [Paper 1 question about the origin of a use](../../../papers/paper_1_the_law_of_appearance.tex#L546) remains independent.
 
 ### B. Vary only the higher structural trace
 
@@ -143,7 +143,7 @@ The first computation gives a real inherited obligation. Its public inputs and o
 
 The next decisive test is **independent extension after a promise**. Start with an actual old request whose public test distinguishes two possible local outcomes. Show that each private act still has a lawful lift over precisely the same sealed history. Check the needed target recoding against that history's remaining symmetries. A witness should construct the two lifts from the earlier operations without building the two desired comparisons into the permission rule. The restricted control shows exactly why legality before adding the promise is insufficient.
 
-If those lifts exist, the proof in §4 supplies distinct comparisons. The [dependent transport argument](Reconciliation.md#5-does-this-require-paths) then requires a further premise about what dependent substitution must implement. The H3–H4 receipt by itself supplies neither the separating use nor the lifts. This leaves the [activation question](../../../papers/paper_1_the_law_of_appearance.tex#L528) open, including autonomous generation through $M_{10}$.
+If those lifts exist, the proof in §4 supplies distinct comparisons. The [dependent transport argument](Reconciliation.md#5-does-this-require-paths) then requires a further premise about what dependent substitution must implement. The H3–H4 receipt by itself supplies neither the separating use nor the lifts. This leaves the [activation question](../../../papers/paper_1_the_law_of_appearance.tex#L546) open, including autonomous generation through $M_{10}$.
 
 The [follow-up on independent extension](Amalgamation.md) constructs the two lifts for certified local programs, tests a lawful veto and gives a route to distinct comparisons without recoding a stored address.
 

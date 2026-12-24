@@ -116,7 +116,7 @@ This finite example and §3 reach the same active behavior by different premises
 
 ## 5. What the founding implementation actually does
 
-[Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L278) supplies one owner and its point. The actual source archive has one frame with a section request and a linked computation request. The native probe uses the ambient kernel and the separate experimental UPA-1 checker. It restores the authenticated package, replays its origin and reopens the published interface. It never registers a new rule.
+[Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L296) supplies one owner and its point. The actual source archive has one frame with a section request and a linked computation request. The native probe uses the ambient kernel and the separate experimental UPA-1 checker. It restores the authenticated package, replays its origin and reopens the published interface. It never registers a new rule.
 
 In $\Gamma=(A:\mathcal U_0,b:A,c:A)$ make two constant-motive calls with seeds $b,c$. The ordinary B3 return uses $\lambda u.\,b$ or $\lambda u.\,c$. The UPA-1 call uses the admitted head and its authenticated computation equation. The [probe](../../../verification/paper1_two_regimes/companion/open-seeds.rs#L34) checks each substituted judgment with its original authority.
 
@@ -143,7 +143,7 @@ A separate enumeration tests 331,997 lossless two-position updates on carriers o
 
 ### Consequence for Wall 1
 
-The construction gives a source of binding delivery without a named target, provided a generic old input must be recoverable from the recipient's own two visible positions. Once different inputs and executable route composition are present, this can force different comparisons. The [existing path argument](Reconciliation.md#5-does-this-require-paths) still requires the comparisons to act by natural dependent substitution. The [fixed jet and debt certificate](../../../papers/paper_1_the_law_of_appearance.tex#L528) remain further obligations.
+The construction gives a source of binding delivery without a named target, provided a generic old input must be recoverable from the recipient's own two visible positions. Once different inputs and executable route composition are present, this can force different comparisons. The [existing path argument](Reconciliation.md#5-does-this-require-paths) still requires the comparisons to act by natural dependent substitution. The [fixed jet and debt certificate](../../../papers/paper_1_the_law_of_appearance.tex#L546) remain further obligations.
 
 **The next decisive test is whether a real old use requires receiver-only readback.** Trace a client that must replay a previously committed answer after the original context is unavailable. Identify the exact surviving public fields. Give two consistent implementations with the same receiver view and different old answers, or prove such a pair impossible and construct readback. Test whether the use really needs a new route once existing projections, ordinary substitution and an extra retained field are allowed. A requirement for the old answer to survive somewhere in history is too weak.
 

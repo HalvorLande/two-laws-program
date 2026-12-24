@@ -66,7 +66,7 @@ The first three controls replay the complete specialized calls. The last one fac
 
 ## 2. What primeness removes
 
-[Paper 0](../../../papers/foundations_reality.tex#L394) excludes a sufficient proper component. [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L444) also checks demand connection for irreducible public commitments. The companion law permits finite support and earlier public interfaces. Free instances, forced projections and old parameters do not incur a fresh charge simply because an implementation holds them. These conditions do not define a minimum number of runtime fields.
+[Paper 0](../../../papers/foundations_reality.tex#L404) excludes a sufficient proper component. [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L462) also checks demand connection for irreducible public commitments. The companion law permits finite support and earlier public interfaces. Free instances, forced projections and old parameters do not incur a fresh charge simply because an implementation holds them. These conditions do not define a minimum number of runtime fields.
 
 Here is a stronger minimality test. For legal trials $t:T$, fix the existing receiver reading $v(t)$ and the old client's required answer $a(t)$. Consider every code admitting both decoders on actual trials. The least information such a code can preserve is
 
@@ -150,6 +150,6 @@ A separate audit checks all two-input tables on two and three values (16 and 19,
 
 Look for a downstream client that consumes the *action* of a computation comparison. Hold its entire remaining support fixed, including the old section and any retained instance data. Seek two legal continuations agreeing on that support and on both endpoints but separated by a registered dependent result. First check whether ordinary substitution, the already authenticated transport or a permitted restriction resolves the case. A universal consumer remains an extra premise until derived.
 
-A successful separation would identify a use for comparison data beyond the returned value. Turning that use into path debt still requires [natural dependent substitution](Reconciliation.md#5-does-this-require-paths) and certified underivability. Activating connection debt later would additionally require the [fixed-jet test](../../../papers/paper_1_the_law_of_appearance.tex#L528). Blind activation through $M_{10}$ remains open.
+A successful separation would identify a use for comparison data beyond the returned value. Turning that use into path debt still requires [natural dependent substitution](Reconciliation.md#5-does-this-require-paths) and certified underivability. Activating connection debt later would additionally require the [fixed-jet test](../../../papers/paper_1_the_law_of_appearance.tex#L546). Blind activation through $M_{10}$ remains open.
 
 [The comparison investigation](Action.md) executes that test. It constructs a client needing no chosen value in the moving family, proves when the old data hide the difference, and checks the application against the companion verifier.

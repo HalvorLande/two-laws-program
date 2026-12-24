@@ -61,7 +61,7 @@ For reversible comparisons, each proposal is a bijection $f:X\to Y$ of the bare 
 
 On two positions the two rows in §1 now follow. More generally, given a way to move any target position to any other and a second position distinct from $y$, [Policy.At.force](Reconciliation.agda#L256) constructs both outcomes. [Policy.persistent](Reconciliation.agda#L170) proves the alternative argument using a nonempty, covariant unmarked policy whose permissions survive every target choice.
 
-This marks a boundary for [Paper 0's localizability and commitment](../../../papers/foundations_reality.tex#L322). Reading the receiver's pin can itself be a local operation. Retaining old facts allows old permissions to change. Neither principle alone implies either of the two sufficient admission conditions. In this model the fork has no further commitment acts once both sites have chosen. The comparison service is a separately specified use of the two records.
+This marks a boundary for [Paper 0's localizability and commitment](../../../papers/foundations_reality.tex#L332). Reading the receiver's pin can itself be a local operation. Retaining old facts allows old permissions to change. Neither principle alone implies either of the two sufficient admission conditions. In this model the fork has no further commitment acts once both sites have chosen. The comparison service is a separately specified use of the two records.
 
 ## 4. Why the answer is invariant, and exactly what it costs
 
@@ -166,7 +166,7 @@ The [independent diagnostic](../../../verification/paper1_two_regimes/reconcilia
 
 [Paper 2](../../../papers/paper_2_the_great_occlusion.tex#L87) raises the issue of when distinct horizons require nontrivial transport. [The preceding countermodel](Commitment.md) kept reciprocal influence and flat public transport. The present result identifies an additional use capable of requiring motion. One must preserve a choice of reversible identifications whose difference can be detected by a legitimate local record, and that choice must act by transport in the same family.
 
-For [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L266), the next concrete test is to find a comparison already licensed on an unmarked interface and prove that adding a private mark preserves its permission. Try the alignment-only rule on the same derivation. If that rule satisfies every prior requirement, the second comparison is still optional. If an existing use excludes the rule, check whether the client asks for open dependent substitution or only an explicit table. The distinction determines what kind of debt can arise.
+For [Paper 1](../../../papers/paper_1_the_law_of_appearance.tex#L284), the next concrete test is to find a comparison already licensed on an unmarked interface and prove that adding a private mark preserves its permission. Try the alignment-only rule on the same derivation. If that rule satisfies every prior requirement, the second comparison is still optional. If an existing use excludes the rule, check whether the client asks for open dependent substitution or only an explicit table. The distinction determines what kind of debt can arise.
 
 The proof assumes the two sites, available positions, a comparison service and the permitted observations. It derives neither the first cut from the founding acts nor the entire spine to $M_{10}$. It does not select a particular higher presentation of the comparison space.
 

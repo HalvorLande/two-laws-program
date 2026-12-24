@@ -8,12 +8,12 @@ The distinction matters for [selection depth](README.md). A demand for one more 
 
 | Premise | What it requires | What remains possible |
 |---|---|---|
-| [Local satisfiability](../../../papers/foundations_reality.tex#L527) | New compatibility burdens can be discharged locally. | A finite test involving three visible exports. |
-| [Localizability](../../../papers/foundations_reality.tex#L572) | Rank by the realized present, the candidate and its immediate admissible field. | Joint dependence on several features of that field. |
+| [Local satisfiability](../../../papers/foundations_reality.tex#L537) | New compatibility burdens can be discharged locally. | A finite test involving three visible exports. |
+| [Localizability](../../../papers/foundations_reality.tex#L582) | Rank by the realized present, the candidate and its immediate admissible field. | Joint dependence on several features of that field. |
 | [Opaque sealing](../../../papers/1_coherence_depth_LMCS.tex#L742) | Future layers may use public fields while their derivations stay hidden. | Comparing two terms built entirely from those fields. |
-| [Cumulative commitment](../../../papers/foundations_reality.tex#L590) | Retain the past through the update. | Rejecting an incompatible new proposal before commitment. |
+| [Cumulative commitment](../../../papers/foundations_reality.tex#L600) | Retain the past through the update. | Rejecting an incompatible new proposal before commitment. |
 
-Paper 0 [allows global constraints in the representation](../../../papers/foundations_reality.tex#L559) and [applies selective locality to an already specified field of proposals](../../../papers/foundations_reality.tex#L572). We grant the stronger requirement that no past be disqualified by requiring the next step. We also import opacity from LMCS. Neither strengthening produces a free face.
+Paper 0 [allows global constraints in the representation](../../../papers/foundations_reality.tex#L569) and [applies selective locality to an already specified field of proposals](../../../papers/foundations_reality.tex#L582). We grant the stronger requirement that no past be disqualified by requiring the next step. We also import opacity from LMCS. Neither strengthening produces a free face.
 
 In [Third.agda](Third.agda#L173), let $p=abc$ be the composite of three public permutations. A new $f$ must satisfy $fp=pf$. The identity passes for every past. The local rule chooses $a$ if legal and the identity otherwise. It never consults a private proof or a future step. Forgetting the chosen extension recovers the old history exactly. Consequently, if an old-history predicate holds for every extendible past, it holds for every past (`Prefix.conservative`). The rule can be iterated. Simultaneous relabeling conjugates both sides and preserves the test and the decision.
 

@@ -2,7 +2,7 @@
 
 ## Representation and minimality
 
-[Paper 0 §4](../../../papers/foundations_reality.pdf#page=9) starts with questions about events at finite resolution. The reader knows the candidate labels. A report may reveal which labels are possible, which one was realized or both in combination with other reports. The reader gets neither the possible set nor the realized label as side information.
+[Paper 0 §4](../../../papers/foundations_reality.pdf#page=10) starts with questions about events at finite resolution. The reader knows the candidate labels. A report may reveal which labels are possible, which one was realized or both in combination with other reports. The reader gets neither the possible set nor the realized label as side information.
 
 | Result | Checked argument |
 |---|---|
@@ -13,7 +13,7 @@
 | Independent check | [EventQuestions](EventQuestions.agda) drops the subset format. The normalized monotone Boolean questions commuting with pullback are could, did and must. The two complement decoders and four non-recovery results yield exactly two information classes. |
 | Changed target | [EligibilityReports](EligibilityReports.agda) permits an independently visible eligible subset containing the mark. `Enriched.exactly-three` classifies reports as the mark, eligible set or full support. |
 
-The subset proofs compare membership by mutual implication. On discrete carriers the unmarked binary membership test determines every report. The two-way classification assumes this one test is decidable. Extracting witnesses from an adequate family uses searchable indices and a decision per report. The enriched classification uses a Boolean eligibility predicate, two binary decisions and finite search. The paper combines the adjacent-level calculations into a finite tree. Its [trial register](../../../papers/foundations_reality.pdf#page=28) and the further premises connecting reports to explanation are arguments in the manuscript.
+The subset proofs compare membership by mutual implication. On discrete carriers the unmarked binary membership test determines every report. The two-way classification assumes this one test is decidable. Extracting witnesses from an adequate family uses searchable indices and a decision per report. The enriched classification uses a Boolean eligibility predicate, two binary decisions and finite search. The paper combines the adjacent-level calculations into a finite tree. Its [trial register](../../../papers/foundations_reality.pdf#page=29) and the further premises connecting reports to explanation are arguments in the manuscript.
 
 To replay these six modules from `proofs/agda` with Agda 2.8.0, run the following PowerShell commands. They use only built-ins and sibling modules.
 
@@ -45,7 +45,7 @@ This is a conditional connection between the two papers. A second experiment giv
 
 ## 1. What would have to be unified?
 
-[Foundations, §§1 and 3](../../../papers/foundations_reality.tex#L175) distinguishes what can be admitted from what enters realized history. Its [exhaustiveness theorem](../../../papers/foundations_reality.tex#L405) concerns uniform reports on finite records. Its [discussion of local satisfiability](../../../papers/foundations_reality.tex#L521) places the depth theorem within the constitutive role.
+[Foundations, §§1 and 3](../../../papers/foundations_reality.tex#L175) distinguishes what can be admitted from what enters realized history. Its [exhaustiveness theorem](../../../papers/foundations_reality.tex#L415) concerns uniform reports on finite records. Its [discussion of local satisfiability](../../../papers/foundations_reality.tex#L531) places the depth theorem within the constitutive role.
 
 [LMCS, §5](../../../papers/1_coherence_depth_LMCS.tex#L2083) counts the old opaque interfaces that an obligation irreducibly uses. The [conclusion](../../../papers/1_coherence_depth_LMCS.tex#L2960) gives $d_{\rm obl}=2$ and $d_\mu\leq 2$ for the fixed calculus. The first concerns exact spaces of witnesses. The second bounds the arity of primitive fields in minimal public signatures. Neither counts axioms, steps of time or bits of choice.
 
@@ -67,7 +67,7 @@ Q_H(x)\times\neg\sum_{y\in A_j(H)}
 \bigl(Q_H(y)\times(y\prec_H x)\bigr).
 $$
 
-This implements the [local eligibility schema](../../../papers/foundations_reality.tex#L701). The order and both filters can depend on the whole public history. Their specific content is a parameter.
+This implements the [local eligibility schema](../../../papers/foundations_reality.tex#L711). The order and both filters can depend on the whole public history. Their specific content is a parameter.
 
 Given a winning step $w$ with underlying extension $x$, set
 

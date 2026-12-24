@@ -10,7 +10,7 @@ There is a positive alternative. If even two already authorized answers can fall
 
 ## 1. What the two laws require at the moment of entry
 
-[Paper 0, §5](../../papers/foundations_reality.tex#L366) permits comparison by a present structural opportunity. Whether anyone will eventually take it up is unavailable. The [open branch of the formal selection test](../../proofs/agda/Wall1/TwoRegimes.agda#L117) makes a more specific choice. Fix an external test language and let $E_H(q)$ mean that question $q$ can actually be served at history $H$, under its declared conditions. An open proposal $x$ must satisfy
+[Paper 0, §5](../../papers/foundations_reality.tex#L376) permits comparison by a present structural opportunity. Whether anyone will eventually take it up is unavailable. The [open branch of the formal selection test](../../proofs/agda/Wall1/TwoRegimes.agda#L117) makes a more specific choice. Fix an external test language and let $E_H(q)$ mean that question $q$ can actually be served at history $H$, under its declared conditions. An open proposal $x$ must satisfy
 
 $$
 \exists q\quad E_{H+x}(q)\ \land\ \neg E_H(q).
@@ -22,7 +22,7 @@ Three limits follow.
 
 * A privately repaired index may settle a binding obligation without conferring a new public right. Restoring the promised service is sufficient if it fully settles the active demand. The two laws do not license inventing that demand to pay for an otherwise silent entry.
 * Using an existing registration service need not be an independently selected extension of that service. An unfinished part may instead be integrated in a jointly indispensable package. If one part already suffices on its own, adding the rest to that same proposal fails primeness.
-* The public beneficiary, lifetime, inputs and required access conditions matter. A right to query a live issuer is compatible with a completely uninformative receipt after separation. A button still labelled “check current list” can acquire new arguments as the list grows. It need not preserve a right to check the old list. [Coherent integration](../../papers/foundations_reality.tex#L460) also permits a later authorized withdrawal while preserving the historical fact of the original undertaking.
+* The public beneficiary, lifetime, inputs and required access conditions matter. A right to query a live issuer is compatible with a completely uninformative receipt after separation. A button still labelled “check current list” can acquire new arguments as the list grows. It need not preserve a right to check the old list. [Coherent integration](../../papers/foundations_reality.tex#L470) also permits a later authorized withdrawal while preserving the historical fact of the original undertaking.
 
 ### A counting test for when a particular holder must gain something
 

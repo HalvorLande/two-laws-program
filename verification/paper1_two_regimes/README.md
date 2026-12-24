@@ -50,7 +50,7 @@ The [optional native checker exercise](companion/selector.md) is included in `-O
 
 **A certified end to debt discharge can be followed by open structural growth.** Starting from the three supplied acts, the bounded experiment advances after the owner-specific eliminator. In some runs different histories end with exactly the same executable tests. In others they disagree, even with the grammar held fixed. No run establishes the full blind spine or a halt at $M_{10}$.
 
-This is a research implementation of [Paper 0 subsection 5.6](../../papers/foundations_reality.tex#L376) and [Paper 1, Technical Postscript 3a](../../papers/paper_1_the_law_of_appearance.tex#L537). The [formal results](../../proofs/agda/Wall1/README.md) and the [machine-readable census](results.json) have different evidential roles. Agda checks the abstract theorems and the generated witnesses. Two finite programs check the histories. There is no verified translation from the full companion Rust kernel.
+This is a research implementation of [Paper 0 subsection 5.6](../../papers/foundations_reality.tex#L386) and [Paper 1, Technical Postscript 3a](../../papers/paper_1_the_law_of_appearance.tex#L555). The [formal results](../../proofs/agda/Wall1/README.md) and the [machine-readable census](results.json) have different evidential roles. Agda checks the abstract theorems and the generated witnesses. Two finite programs check the histories. There is no verified translation from the full companion Rust kernel.
 
 ## The experiment in numbers
 

@@ -70,7 +70,7 @@ There is a further constraint on the solitary escape. Preserving an already chos
 
 ### Which reading applies to the program?
 
-[Paper 0, Definition 2](../../../papers/foundations_reality.tex#L251) requires equivalence-invariance across structurally equivalent candidates. [Canonicity and local discharge](../../../papers/foundations_reality.tex#L263) concern closed constructions and burdens actually introduced. [Commitment](../../../papers/foundations_reality.tex#L338) constrains later history. These clauses support the refusal theorem once the request is public and the change admissible. They do not specify an independent input service for every open family.
+[Paper 0, Definition 2](../../../papers/foundations_reality.tex#L251) requires equivalence-invariance across structurally equivalent candidates. [Canonicity and local discharge](../../../papers/foundations_reality.tex#L263) concern closed constructions and burdens actually introduced. [Commitment](../../../papers/foundations_reality.tex#L348) constrains later history. These clauses support the refusal theorem once the request is public and the change admissible. They do not specify an independent input service for every open family.
 
 In sibling `../book/appendices/app_a_two_laws_formal_axioms.tex`, lines 98–114 and 158–169, equivalence must preserve public ports and audit conclusions. Lines 126–148 take the least typed congruence containing the verified equations. Lines 240–278 and 300–330 require a positive activation and total specialization of registered families. The distinction is decisive here.
 
@@ -158,6 +158,6 @@ The generic history proof needs no inequality of owners. Its hypothesis is a tes
 
 **Test whether the earlier seal must retain the individual actions or may retain their common answer alone.** Fix one archived public permission before a private address is chosen. Determine which changes act trivially on the shared record. Then compare a replay retaining each action with a replay storing only its earlier equivalence class. Use exactly the same later, independently authorized observation in both trials.
 
-If an old identification survives every legal extension, `unstable` excludes the proposed split. If the late test is already guaranteed and the old actions are individually owed, then identifying them loses a public distinction. The central origin question is whether both promises can be witnessed before introducing the desired capability. This is a test of [the ledger criterion](../../../papers/paper_1_the_law_of_appearance.tex#L528), independent of which syntax eventually pays.
+If an old identification survives every legal extension, `unstable` excludes the proposed split. If the late test is already guaranteed and the old actions are individually owed, then identifying them loses a public distinction. The central origin question is whether both promises can be witnessed before introducing the desired capability. This is a test of [the ledger criterion](../../../papers/paper_1_the_law_of_appearance.tex#L546), independent of which syntax eventually pays.
 
 [Verification and finite controls](../../../verification/paper1_two_regimes/README.md#multi-site-client-origin) cover the Agda modules, the optional mixed proof and the finite enumerations.
