@@ -19,7 +19,7 @@ What would physics look like if the world were only ever met from within, by vie
 
 ## Proofs and checks
 
-The papers retell 79 results. Each result points to its proof in the notes of [Sprint 1](../../docs/toe_sprint_2026_12/) to [Sprint 8](../../docs/toe_sprint8_2026_12/), and to a machine-checked module in [`proofs/agda/Opus`](../../proofs/agda/Opus/) where there is one. All 79 are listed in the [chain](../../docs/toe_sprint8_2026_12/frozen_s8/1_chain.md). A machine-checked module covers the core of a step, and not the step from the laws to the physics.
+The papers retell 79 results. Each result points to its proof in the notes of [Sprint 1](../../docs/toe_sprint_2026_12/) to [Sprint 8](../../docs/toe_sprint8_2026_12/), and to a machine-checked module in [`proofs/agda/Opus`](../../proofs/agda/Opus/) where there is one. All 79 are listed in the [chain](../../docs/toe_sprint8_2026_12/frozen_s8/1_chain.md). Where the chain and the papers differ, the papers hold; the [errata](errata.md) list the five places. A machine-checked module covers the core of a step, and not the step from the laws to the physics.
 
 From inside this folder:
 
