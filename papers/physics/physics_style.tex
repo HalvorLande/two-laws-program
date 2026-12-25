@@ -1,0 +1,167 @@
+% physics_style.tex -- shared look of Physics Papers I to IV
+%
+% Use:   \documentclass[11pt,a4paper]{article}
+%        \input{physics_style}
+%        \physicspaper{I}{Title}{Subtitle}{24 December 2026}
+%        \begin{document}\maketitlepage ... \end{document}
+%
+% Text is set in Palatino, which every TeX system has, and keeps the colours of the older monograph.
+% Compile with pdflatex, bibtex, pdflatex, pdflatex.
+
+% ---------- page and type ----------
+\usepackage[a4paper,textwidth=145mm,textheight=236mm,top=29mm,headheight=14pt,headsep=8mm,footskip=11mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{lmodern}
+\renewcommand{\rmdefault}{ppl}          % Palatino for text ...
+\linespread{1.06}
+% Bullets, dots and the like come from Latin Modern, since Palatino's own need a font that is often missing.
+\DeclareFontFamily{TS1}{ppl}{}
+\DeclareFontShape{TS1}{ppl}{m}{n}{<->ssub*lmr/m/n}{}\DeclareFontShape{TS1}{ppl}{m}{it}{<->ssub*lmr/m/it}{}
+\DeclareFontShape{TS1}{ppl}{b}{n}{<->ssub*lmr/bx/n}{}\DeclareFontShape{TS1}{ppl}{b}{it}{<->ssub*lmr/bx/it}{}
+\DeclareFontShape{TS1}{ppl}{bx}{n}{<->ssub*lmr/bx/n}{}\DeclareFontShape{TS1}{ppl}{bx}{it}{<->ssub*lmr/bx/it}{}
+\DeclareSymbolFont{palitalic}{T1}{ppl}{m}{it}   % ... and for the letters and figures in formulas
+\DeclareSymbolFont{palroman}{T1}{ppl}{m}{n}
+\makeatletter
+\def\ps@each#1#2#3{\@tfor\ps@c:=#1\do{\begingroup\edef\ps@x{\endgroup
+  \noexpand\DeclareMathSymbol{\ps@c}{#2}{#3}{\expandafter`\ps@c}}\ps@x}}
+\ps@each{abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ}{\mathalpha}{palitalic}
+\ps@each{0123456789}{\mathalpha}{palroman}
+\DeclareSymbolFontAlphabet{\mathrm}{palroman}
+\DeclareSymbolFontAlphabet{\mathit}{palitalic}
+\renewcommand{\operator@font}{\mathgroup\sympalroman}
+\usepackage[protrusion=true,expansion=true]{microtype}
+\usepackage{ragged2e,xcolor,titlesec,booktabs,longtable,array,enumitem,fancyhdr,xurl,etoolbox}
+\usepackage[round,authoryear]{natbib}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds,decorations.pathmorphing,decorations.pathreplacing,decorations.markings,patterns,shapes.geometric,intersections}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\urlstyle{tt}
+
+% ---------- colours ----------
+\definecolor{titleblue}{HTML}{1B4F72}
+\definecolor{accentteal}{HTML}{117864}
+\definecolor{accentorange}{HTML}{A04000}
+\definecolor{accentred}{HTML}{922B21}
+\definecolor{softbg}{HTML}{F4F6F7}
+\definecolor{scopebg}{HTML}{FBF8F3}
+\definecolor{ink}{HTML}{22292F}
+\definecolor{quietgrey}{HTML}{6B7780}
+\color{ink}
+\hypersetup{colorlinks=true,linkcolor=titleblue,citecolor=titleblue,urlcolor=titleblue,linktoc=all,bookmarksdepth=2,bookmarksnumbered=true}
+
+% ---------- paragraphs, headings, lists ----------
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt plus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\widowpenalty=10000 \clubpenalty=10000 \displaywidowpenalty=10000
+\raggedbottom
+\newcommand{\needroom}[1]{\par\if@nobreak\else\ph@needroom{#1}\fi}  % never tears a heading from what follows
+\newcommand{\ph@needroom}[1]{\penalty-100\begingroup\dimen@=\pagegoal\advance\dimen@-\pagetotal
+  \ifdim\pagegoal<\maxdimen\ifdim\dimen@<#1\relax\break\fi\fi\endgroup}
+\titleformat{\section}{\Large\color{titleblue}\RaggedRight}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{titleblue!85!black}\RaggedRight}{\thesubsection}{0.6em}{}
+\preto\section{\needroom{10\baselineskip}}\preto\subsection{\needroom{8\baselineskip}}
+\titlespacing*{\section}{0pt}{2.1\baselineskip plus 0.4\baselineskip}{0.8\baselineskip}
+\titlespacing*{\subsection}{0pt}{1.3\baselineskip plus 0.3\baselineskip}{0.45\baselineskip}
+\setlist{leftmargin=1.6em,itemsep=0.25em,topsep=0.45em,parsep=0pt}
+
+% ---------- title block and running heads ----------
+\newcommand{\paperno}{}
+\newcommand{\physicspaper}[4]{\renewcommand{\paperno}{#1}\def\ph@title{#2}\def\ph@sub{#3}\def\ph@date{#4}%
+  \hypersetup{pdftitle={Physics #1: #2},pdfauthor={Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon}}}
+\newcommand{\smallcapsline}[1]{{\footnotesize\textls[110]{\MakeUppercase{#1}}}}
+\newcommand{\paperstatus}{No physicist outside the project has checked these papers. The steps are ours, and so are the errors. Everything that the argument assumes or leaves open is gathered in the section on open problems before the conclusion.}
+\newcommand{\maketitlepage}{%
+  \thispagestyle{plain}\begingroup\setlength{\parindent}{0pt}\RaggedRight
+  {\color{accentteal}\smallcapsline{The Three Laws\enspace\textperiodcentered\enspace Physics \paperno}\par}\vspace{5mm}
+  {\raggedright\color{titleblue}\fontsize{23}{28}\selectfont\ph@title\par}\vspace{2.5mm}
+  \ifx\ph@sub\empty\else{\large\itshape\color{titleblue!75!black}\ph@sub\par}\vspace{1mm}\fi
+  \vspace{5mm}{\color{titleblue!35}\hrule height 0.6pt}\vspace{3.5mm}
+  {Halvor S. Lande\enspace\textperiodcentered\enspace Claude Opus 5.6\enspace\textperiodcentered\enspace Gemini 4.0 Neon\par}\vspace{1mm}
+  {\small\color{quietgrey}\ph@date\enspace\textperiodcentered\enspace with earlier foundations by GPT-6.3 Astra\par}\vspace{3mm}
+  {\footnotesize\color{quietgrey}\paperstatus\par}
+  \endgroup\vspace{7mm}}
+\renewenvironment{abstract}{\begingroup\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}\small}{\par\endgroup\vspace{4mm}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\color{quietgrey}Physics \paperno}
+\fancyhead[R]{\footnotesize\itshape\color{quietgrey}\nouppercase{\rightmark}}
+\fancyfoot[C]{\footnotesize\color{quietgrey}\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{#1}}\renewcommand{\subsectionmark}[1]{}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\footnotesize\color{quietgrey}\thepage}}
+\renewcommand*{\l@section}[2]{\ifnum\c@tocdepth>\z@\par\vspace{0.28em}\begingroup\parindent 0pt\rightskip 2.5em\parfillskip -2.5em\leftskip 1.6em\hskip -1.6em
+  \renewcommand*{\numberline}[1]{\hb@xt@1.6em{\color{quietgrey}##1\hfil}}#1\nobreak\hfil\nobreak\hb@xt@2.5em{\hfil\color{quietgrey}#2}\par\endgroup\fi}
+\newcommand{\contentsblock}{\begingroup\small\setcounter{tocdepth}{1}\setlength{\parskip}{0pt}\tableofcontents\endgroup}
+
+% ---------- figures and tables ----------
+\newcommand{\figfont}{\footnotesize\sffamily}
+\long\def\@makecaption#1#2{\vskip 8pt{\small\RaggedRight\setlength{\parindent}{0pt}{\color{titleblue}\textbf{#1.}}\enspace #2\par}\vskip 2pt}
+% table captions stand above the table
+\preto\table{\let\@makecaption\ph@tablecaption}
+\long\def\ph@tablecaption#1#2{{\small\RaggedRight\setlength{\parindent}{0pt}{\color{titleblue}\textbf{#1.}}\enspace #2\par}\vskip 6pt}
+\setlength{\textfloatsep}{20pt plus 4pt minus 4pt}\setlength{\intextsep}{16pt plus 4pt minus 2pt}
+\renewcommand{\topfraction}{0.85}\renewcommand{\textfraction}{0.12}\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\arraystretch}{1.18}
+\tikzset{
+  every picture/.append style={line cap=round,line join=round},
+  figure/.style={font=\figfont,>={Stealth[length=2.2mm,width=1.7mm]},semithick,color=ink},
+  main line/.style={titleblue,line width=0.9pt}, second line/.style={accentteal,line width=0.9pt},
+  warm line/.style={accentorange,line width=0.9pt}, alarm line/.style={accentred,line width=0.9pt},
+  quiet line/.style={quietgrey,line width=0.5pt}, help line/.style={quietgrey!60,line width=0.4pt,dash pattern=on 1.6pt off 1.8pt},
+  pane/.style={draw=titleblue!55,fill=softbg,rounded corners=2pt,inner sep=5pt,align=center},
+  warm pane/.style={pane,draw=accentorange!55,fill=scopebg}, teal pane/.style={pane,draw=accentteal!55,fill=accentteal!6},
+  label text/.style={font=\figfont,text=ink,align=center,inner sep=2pt}, quiet text/.style={label text,text=quietgrey}}
+
+% ---------- boxes ----------
+\tcbset{calm/.style={enhanced,breakable,frame hidden,boxrule=0pt,arc=0pt,left=4mm,right=4mm,top=2.6mm,bottom=2.6mm,
+  before skip=1.1\baselineskip,after skip=1.1\baselineskip,fontupper=\small,coltext=ink,parbox=false,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}}}}
+\newcommand{\boxhead}[2]{{\color{#1}\textbf{#2}}\par}
+\newtcolorbox{puzzle}[1][The puzzle]{calm,colback=accentteal!6,borderline west={1.6pt}{0pt}{accentteal},before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}\boxhead{accentteal}{#1}}}
+\newtcolorbox{keyidea}[1][In short]{calm,colback=softbg,borderline west={1.6pt}{0pt}{titleblue},before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}\boxhead{titleblue}{#1}}}
+\newtcolorbox{breakbox}[1][Where this can break]{calm,colback=scopebg,borderline west={1.6pt}{0pt}{accentorange},before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}\boxhead{accentorange}{#1}}}
+\newtcolorbox{threelaws}[1][The three laws]{calm,colback=white,borderline north={0.6pt}{0pt}{titleblue!45},borderline south={0.6pt}{0pt}{titleblue!45},left=2mm,right=2mm,fontupper=\normalsize,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{0.5em}\boxhead{titleblue}{#1}}}
+
+% ---------- the 79 results ----------
+% A result keeps its short name from the chain. row_numbers.tex gives it a paper and a number.
+\newcommand{\defrow}[4]{\csdef{rowhome@#1}{#2}\csdef{rowno@#1}{#3}\csdef{rowtitle@#1}{#4}}
+\input{row_numbers}
+\newcommand{\rowcheck}[1]{\ifcsdef{rowno@#1}{}{\PackageError{physics_style}{There is no row `#1'}{See row_map.csv.}}}
+% \res{cone}: a small pointer to a result, as a link if it stands in this paper
+% in the main text \res glues itself to the word before; in the postscript it is written as a word of its own
+\newif\ifph@glue \ph@gluetrue
+\newcommand{\res}[1]{\rowcheck{#1}\ifph@glue\ifhmode\unskip\nobreak\ \fi\fi{\footnotesize\upshape
+  \edef\ps@h{\csuse{rowhome@#1}}\ifx\ps@h\paperno\hyperlink{row:#1}{[\csuse{rowno@#1}]}\else\textcolor{titleblue}{[\csuse{rowno@#1}]}\fi}}
+% \begin{problem}{title} \now ... \wanted ... \stake ... \end{problem}: one open problem, numbered within the paper
+\newcounter{problem}
+\newenvironment{problem}[1]{\refstepcounter{problem}\par\addvspace{0.8\baselineskip}\noindent\begin{minipage}{\linewidth}% never torn by a page
+  {\color{accentorange!85!black}\textbf{Problem \theproblem.}}\enspace\textbf{#1}\par\begingroup\small\leftskip1.25em\parindent0pt}{\par\endgroup\end{minipage}\par\addvspace{0.5\baselineskip}}
+\newcommand{\ph@part}[1]{\par{\color{quietgrey}\textit{#1}}\enspace\ignorespaces}
+\newcommand{\now}{\ph@part{Now.}}\newcommand{\wanted}{\ph@part{Wanted.}}\newcommand{\stake}{\ph@part{At stake.}}
+% \begin{result}{cone} ... \end{result}: the full statement, once, in the technical postscript
+\newenvironment{result}[1]{\rowcheck{#1}\par\needroom{4\baselineskip}\addvspace{0.9\baselineskip}\noindent
+  \edef\ps@h{\csuse{rowhome@#1}}\ifx\ps@h\paperno\else\PackageError{physics_style}{Row `#1' has its home in Physics \ps@h}{}\fi
+  \raisebox{\baselineskip}[0pt][0pt]{\hypertarget{row:#1}{}}%
+  {\color{titleblue}\textbf{\csuse{rowno@#1}\enspace\csuse{rowtitle@#1}}}\enspace{\footnotesize\ttfamily\color{quietgrey}#1}\par\nobreak\noindent\ignorespaces}{\par}
+% \basis{laws}{results}{conditions}{notes}{Agda} is written by fill_basis.py from the frozen chain
+\newcommand{\basis}[5]{\par\nobreak\vspace{0.2em}{\footnotesize\color{quietgrey}\RaggedRight\noindent
+  Laws: \ifblank{#1}{none directly}{#1}.\enspace Rests on: \ifblank{#2}{no other result}{#2}.\enspace \ifblank{#3}{No condition.\enspace}{Needs #3.\enspace}Notes: #4.\ifblank{#5}{}{\enspace Agda: #5.}\par}\nobreak\vspace{0.3em}\@afterindentfalse\@afterheading}
+\newcommand{\why}{\noindent\textit{Why.}\enspace}
+\newcommand{\postscript}{\clearpage\ph@gluefalse\addcontentsline{toc}{section}{Technical postscript: every result, with its proof}%
+  \addtocontents{toc}{\protect\setcounter{tocdepth}{0}}\appendix\linespread{1.0}\small\setlength{\bibsep}{2pt}%
+  \titleformat{\section}{\large\color{titleblue}\RaggedRight}{\thesection}{0.7em}{}\titlespacing*{\section}{0pt}{0pt}{0.5\baselineskip}\preto\section{\par\vspace{1.6\baselineskip plus 0.3\baselineskip}}}
+\renewcommand{\qedsymbol}{\textcolor{titleblue}{\rule{0.9ex}{0.9ex}}}
+
+% ---------- notation ----------
+\newcommand{\dd}{\mathrm{d}} \newcommand{\ee}{\mathrm{e}} \newcommand{\ii}{\mathrm{i}}
+\newcommand{\ket}[1]{\lvert #1\rangle} \newcommand{\bra}[1]{\langle #1\rvert} \newcommand{\braket}[2]{\langle #1\vert #2\rangle}
+\newcommand{\abs}[1]{\lvert #1\rvert} \newcommand{\norm}[1]{\lVert #1\rVert} \newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\lP}{\ell_{\mathrm P}} \newcommand{\mP}{M_{\mathrm P}} \newcommand{\kB}{k_{\mathrm B}}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\condE}{\textup{(E)}} \newcommand{\condL}{\textup{(L)}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\agda}[1]{\path{#1}} \newcommand{\script}[1]{\texttt{\detokenize{#1}}}
+\makeatother

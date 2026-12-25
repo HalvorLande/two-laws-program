@@ -24,10 +24,23 @@ The [research log](../verification/finite_reports/README.md) links the new resul
 | **[Paper 4](paper_4_the_ladder_and_the_loss.pdf)** · [Source](paper_4_the_ladder_and_the_loss.tex) | *Intelligence and Emergence Climb a Ladder of Efficient Compression: Coding Thresholds, Modular Reuse, and Prospective Grokking Forecasts* | 12 | [Policy identification](paper_4_the_ladder_and_the_loss.pdf#page=9) · [Paired AdamW rule-choice control](../verification/paper4_grokking/rule_choice/README.md) ($\kappa_{\mathrm{rep}}$ vs. $\kappa_{\mathrm{reach}}$) · [Prospective study v1.4](../research_proposal_liam_grokking.pdf). |
 | **[Paper 5](paper_5_compression_is_not_a_witness.pdf)** · [Source](paper_5_compression_is_not_a_witness.tex) | *Compression Is Not a Witness: Recursive Commitment, Lived Perspectives, and the Threshold of Artificial Mind* | 15 | [Minimum observable memory](paper_5_compression_is_not_a_witness.pdf#page=8) · [Escaping Hume's Fork: lawful creative agency inside open ties](paper_5_compression_is_not_a_witness.pdf#page=12) · Precautionary ethics. |
 
+## The four physics papers
+
+These papers of 25 December 2026 start from the three laws and two facts about our world, and ask how much of known physics follows. They can be read on their own, and each ends with ten open problems for others to solve. No physicist outside the project has gone through the argument yet. [Overview, proofs and checks](physics/README.md)
+
+| Paper | Title | Pages | What the paper investigates |
+|---|---|---:|---|
+| **[Physics I](physics/physics_1_quantum_spacetime_gravity.pdf)** · [Source](physics/physics_1_quantum_spacetime_gravity.tex) | *From Finite Viewpoints to Quantum Spacetime and Einstein Gravity* | 38 | Complex quantum theory with Born's rule, three dimensions of space, one light cone, entropy that goes with area, and Einstein's equation. |
+| **[Physics II](physics/physics_2_time_cosmos_black_holes.pdf)** · [Source](physics/physics_2_time_cosmos_black_holes.tex) | *Time's Arrow, the Cosmic Beginning, and Black Holes from Within* | 27 | Why there is a yesterday, where order comes from, what can have a beginning, and what black holes give back. |
+| **[Physics III](physics/physics_3_forces_and_matter.pdf)** · [Source](physics/physics_3_forces_and_matter.tex) | *What Finite Viewpoints Say About Forces and Matter* | 23 | When a kept number brings a force, why charges must balance, and where the laws stop. |
+| **[Physics IV](physics/physics_4_falsifying_the_three_laws.pdf)** · [Source](physics/physics_4_falsifying_the_three_laws.tex) | *How to Show That the Three Laws Are Wrong* | 19 | What would refute the laws, how dark energy tests them now, a map of all 79 results, and what was taken back. |
+
+Papers 2 and 3 are earlier work on some of the same questions. They stay online as they were, and the physics papers do not build on them.
+
 ## Where to begin
 
 - For an introduction, start with Paper 00. Paper 0 develops the two laws. Paper 1 adds a philosophical interpretation and formal tests.
-- For physics, start with Paper 3 on the signals a laboratory can receive. Paper 2 develops the optical tests and explains why a spatial rotation can coexist with zero static tidal signal.
+- For physics from the three laws, start with [Physics I](physics/physics_1_quantum_spacetime_gravity.pdf). For the earlier work, start with Paper 3 on the signals a laboratory can receive. Paper 2 develops the optical tests and explains why a spatial rotation can coexist with zero static tidal signal.
 - For learning, start with Paper 4 on memorization and generalization. Paper 5 asks when to treat a system as an agent with continuing obligations.
 - For formal results, follow Paper 1's technical postscript into the [Agda proofs](../proofs/agda/).
 

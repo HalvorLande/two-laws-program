@@ -1,0 +1,37 @@
+% fig_II_1_true_and_false_trace.tex -- Physics II, Figure 1: A true trace and a false one
+% Standalone TikZ fragment (<= 135 mm wide, no title inside; uses physics_style.tex styles).
+\begin{tikzpicture}[figure]
+  % Axes
+  \draw[quiet line, ->] (0,0) -- (11.0,0) node[quiet text, right=2pt] {time};
+  \draw[quiet line, ->] (0,0) -- (0,4.15) node[quiet text, above=2pt] {entropy $S$};
+
+  % Maximum entropy ceiling (equilibrium)
+  \draw[help line] (0,3.55) -- (10.7,3.55);
+  \node[quiet text, anchor=south west] at (0.18,3.60) {maximum entropy (equilibrium)};
+
+  % Present vertical line
+  \draw[help line] (6.8,0) -- (6.8,3.92);
+  \node[label text, text=titleblue, below=3pt] at (6.8,0) {present};
+
+  % Path 1 (True trace): starts at low entropy beginning, rises through the present
+  \draw[main line, line width=1.15pt]
+    (0.45,0.42) .. controls (2.2,0.72) and (4.8,1.52) .. (6.8,2.15)
+                .. controls (8.3,2.62) and (9.5,3.22) .. (10.5,3.45);
+  \fill[titleblue] (0.45,0.42) circle (2.0pt);
+  \node[label text, text=titleblue, anchor=south west] at (0.18,0.86) {orderly start};
+  \node[label text, text=titleblue, anchor=north west] at (3.00,1.08) {true trace\\{\footnotesize\color{quietgrey}(the records are true)}};
+
+  % Path 2 (False trace / Boltzmann fluctuation): sits at equilibrium, dips down to SAME present, rebounds
+  \draw[warm line, line width=1.15pt]
+    (0.45,3.42) .. controls (2.5,3.44) and (4.4,3.40) .. (5.4,3.15)
+                .. controls (6.1,2.95) and (6.45,2.28) .. (6.8,2.15)
+                .. controls (7.18,2.30) and (7.7,3.10) .. (8.6,3.38)
+                .. controls (9.4,3.45) and (10.0,3.46) .. (10.5,3.47);
+  \node[label text, text=accentorange, align=center] at (2.85,2.65) {rare downward dip\\{\footnotesize\color{quietgrey}(the records tell of nothing)}};
+  \draw[warm line, line width=0.55pt, ->] (4.35,2.72) -- (5.58,2.98);
+
+  % Shared present state dot (both histories pass through the EXACT same present)
+  \fill[accentteal] (6.8,2.15) circle (3.0pt);
+  \node[teal pane, anchor=west, align=left] at (7.40,1.48) {same present\\{\footnotesize\color{quietgrey}(same records now)}};
+  \draw[second line, line width=0.6pt, ->] (7.40,1.68) -- (6.92,2.08);
+\end{tikzpicture}

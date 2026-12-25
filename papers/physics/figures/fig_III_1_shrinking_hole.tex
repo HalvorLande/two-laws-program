@@ -1,0 +1,47 @@
+% fig_III_1_shrinking_hole.tex -- Physics III, Figure 1: A hole that shrinks with a number inside
+% Standalone TikZ fragment (<= 135 mm wide, no title inside; uses physics_style.tex styles).
+\begin{tikzpicture}[figure]
+  % ---------- Stage 1: Large hole (room for all values of Q) ----------
+  \begin{scope}[shift={(-4.20,0)}]
+    \fill[titleblue!16] (0,0.35) circle (1.42);
+    \draw[main line, line width=1.2pt] (0,0.35) circle (1.42);
+    \node[label text, text=titleblue] at (0,0.68) {$Q = 0,1,\dots,N$};
+    \node[quiet text] at (0,0.18) {many values fit};
+    \node[quiet text] at (0,-0.25) {$S_{\text{BH}} \gg \log N$};
+    \node[label text] at (0,-1.62) {1. Formed\\{\footnotesize\color{quietgrey}large capacity}};
+  \end{scope}
+
+  % Arrow 1 -> 2
+  \draw[quiet line, ->] (-2.42,0.35) -- (-1.62,0.35);
+
+  % ---------- Stage 2: Evaporating (glow sees no global Q) ----------
+  \begin{scope}[shift={(0.00,0)}]
+    \fill[titleblue!16] (0,0.35) circle (0.98);
+    \draw[main line, line width=1.1pt] (0,0.35) circle (0.98);
+    \node[label text, text=titleblue] at (0,0.35) {$Q$ still\\inside};
+
+    % Outgoing neutral radiation arrows (carry no Q)
+    \foreach \ang in {35, 145, 215, 325} {
+      \draw[second line, ->] (\ang:1.08) ++(0,0.35) -- ++(\ang:0.55);
+    }
+    \node[label text, text=accentteal, above=2pt] at (0,1.62) {neutral glow};
+    \node[quiet text] at (0,-1.02) {outside sees no $Q$};
+    \node[label text] at (0,-1.62) {2. Shrinks\\{\footnotesize\color{quietgrey}$Q$ cannot leave}};
+  \end{scope}
+
+  % Arrow 2 -> 3
+  \draw[quiet line, ->] (1.62,0.35) -- (2.42,0.35);
+
+  % ---------- Stage 3: Small hole (overflow: more values than states!) ----------
+  \begin{scope}[shift={(4.20,0)}]
+    \fill[accentred!14] (0,0.35) circle (0.46);
+    \draw[alarm line, line width=1.2pt] (0,0.35) circle (0.46);
+    \node[label text, text=accentred] at (0,0.35) {$Q?$};
+
+    % Overflow ring / labels showing pigeonhole clash
+    \draw[warm line, dashed] (0,0.35) circle (1.05);
+    \node[warm pane, align=center] at (0,1.65) {more values\\than room};
+    \node[quiet text] at (0,-0.98) {values collide};
+    \node[label text] at (0,-1.62) {3. Too small\\{\footnotesize\color{quietgrey}$Q$ cannot stay exact}};
+  \end{scope}
+\end{tikzpicture}

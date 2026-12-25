@@ -1,0 +1,23 @@
+% fig_I_road.tex -- Physics I, Figure 1: the road of the argument. Arrows follow the frozen chain.
+\begin{tikzpicture}[figure,st/.style={pane,text width=36mm,minimum height=8.6mm,inner sep=2.5pt},x=1mm,y=1mm]
+  \node[teal pane,text width=50mm,minimum height=8.6mm] (laws) at (0,0) {\textbf{Three laws}};
+  \node[st] (odds) at (0,14) {odds};
+  \node[st] (q) at (0,28) {quantum theory};
+  \node[st] (three) at (-46,28) {three dimensions};
+  \node[st] (lost) at (46,28) {nothing is lost,\\facts agree};
+  \node[st] (cone) at (0,43) {one light cone};
+  \node[warm pane,text width=36mm,minimum height=8.6mm,inner sep=2.5pt] (facts) at (46,43) {two facts, \condE{} and \condL{}};
+  \node[st] (rel) at (-46,57) {one cone for all matter,\\also where it bends};
+  \node[st] (area) at (0,57) {a cut has a price,\\and it is an area};
+  \node[st] (grav) at (0,71) {area answers to energy:\\Einstein's equation};
+  \node[st] (anti) at (-46,71) {antimatter,\\Pauli's principle};
+  \node[st] (two) at (46,71) {space in two ways\\at once};
+  \draw[main line,->] (laws)--(odds); \draw[main line,->] (odds)--(q);
+  \draw[main line,->] (q)--(three); \draw[main line,->] (q)--(lost); \draw[main line,->] (q)--(cone);
+  \draw[main line,->] (three.north) to[out=90,in=200] (cone.west);
+  \draw[main line,->] (lost.north west) to[out=130,in=-20] (cone.south east);
+  \draw[warm line,->] (facts)--(cone);
+  \draw[main line,->] (cone)--(area); \draw[main line,->] (cone.north west) to[out=140,in=-20] (rel.south east);
+  \draw[main line,->] (area)--(grav); \draw[main line,->] (rel.north east) to[out=20,in=210] (grav.south west);
+  \draw[main line,->] (grav)--(anti); \draw[main line,->] (rel)--(anti); \draw[main line,->] (grav)--(two);
+\end{tikzpicture}

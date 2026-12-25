@@ -4,6 +4,8 @@
 
 Start with the [guide](paper_00_overview_guide.pdf) or jump directly to a paper. The section titles below follow the PDF bookmarks in order. Page numbers are for this edition. Each paper also has a linked contents page and a more detailed bookmark outline.
 
+The four physics papers of 25 December 2026 have [their own page](physics/README.md).
+
 ## Paper 00 · [Two Laws Unite Logic, Spacetime, Learning, and Mind](paper_00_overview_guide.pdf)
 
 1. Why Can Two Identical Reports Lead to Different Futures?  ·  [p. 3](paper_00_overview_guide.pdf#page=3)

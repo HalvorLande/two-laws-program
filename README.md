@@ -1,6 +1,6 @@
 # The Two Laws & Constructive Idealism Program
 
-**v3.0.0 · 20 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)**
+**v3.0.0 · 20 December 2026 · [Read the seven papers through their headings](papers/reading_path.md)** · **[Read the four physics papers](papers/physics/README.md)**
 
 Halvor S. Lande is the human author. The papers also credit the AI systems Gemini 4.0 Neon throughout the series, and GPT-6.3 Astra and Claude Opus 5.6 on Papers 0, 00, 1, 2 and 3.
 
@@ -51,6 +51,19 @@ All seven papers share a unified monograph layout with prose-first main narrativ
 | **[Paper 4](papers/paper_4_the_ladder_and_the_loss.pdf)** · [Source](papers/paper_4_the_ladder_and_the_loss.tex) | *Intelligence and Emergence Climb a Ladder of Efficient Compression: Coding Thresholds, Modular Reuse, and Prospective Grokking Forecasts* | 12 | [Policy identification](papers/paper_4_the_ladder_and_the_loss.pdf#page=9) · [Paired AdamW rule-choice control](verification/paper4_grokking/rule_choice/README.md) ($\kappa_{\mathrm{rep}}$ vs. $\kappa_{\mathrm{reach}}$) · [Prospective grokking study v1.4](research_proposal_liam_grokking.pdf). |
 | **[Paper 5](papers/paper_5_compression_is_not_a_witness.pdf)** · [Source](papers/paper_5_compression_is_not_a_witness.tex) | *Compression Is Not a Witness: Recursive Commitment, Lived Perspectives, and the Threshold of Artificial Mind* | 15 | [Minimum observable memory](papers/paper_5_compression_is_not_a_witness.pdf#page=8) · [Escaping Hume's Fork: lawful creative agency inside open ties](papers/paper_5_compression_is_not_a_witness.pdf#page=12) · Fault-tolerant obligation scrubbing and precautionary ethics. |
 
+## The four physics papers
+
+These papers of 25 December 2026 start from the three laws and two facts about our world, and ask how much of known physics follows. They can be read on their own, and each ends with ten open problems for others to solve. No physicist outside the project has gone through the argument yet. [Overview, proofs and checks](papers/physics/README.md)
+
+| Paper | Title | Pages | What the paper investigates |
+|---|---|---:|---|
+| **[Physics I](papers/physics/physics_1_quantum_spacetime_gravity.pdf)** · [Source](papers/physics/physics_1_quantum_spacetime_gravity.tex) | *From Finite Viewpoints to Quantum Spacetime and Einstein Gravity* | 38 | Complex quantum theory with Born's rule, three dimensions of space, one light cone, entropy that goes with area, and Einstein's equation. |
+| **[Physics II](papers/physics/physics_2_time_cosmos_black_holes.pdf)** · [Source](papers/physics/physics_2_time_cosmos_black_holes.tex) | *Time's Arrow, the Cosmic Beginning, and Black Holes from Within* | 27 | Why there is a yesterday, where order comes from, what can have a beginning, and what black holes give back. |
+| **[Physics III](papers/physics/physics_3_forces_and_matter.pdf)** · [Source](papers/physics/physics_3_forces_and_matter.tex) | *What Finite Viewpoints Say About Forces and Matter* | 23 | When a kept number brings a force, why charges must balance, and where the laws stop. |
+| **[Physics IV](papers/physics/physics_4_falsifying_the_three_laws.pdf)** · [Source](papers/physics/physics_4_falsifying_the_three_laws.tex) | *How to Show That the Three Laws Are Wrong* | 19 | What would refute the laws, how dark energy tests them now, a map of all 79 results, and what was taken back. |
+
+Papers 2 and 3 are earlier work on some of the same questions. They stay online as they were, and the physics papers do not build on them.
+
 ### Paper 1 asks what a public interface makes possible
 
 The three founding acts supply a universe, Unit and a point. The selective law permits ties. A central question is which capabilities occur on **every maximal history** and which depend on a choice. The [Wall 1 progress report](wall_1_progress.md) separates these results. The [research priorities](research_priorities.md) compare further formal work with an empirical test of Paper 4 and a measurement audit of Paper 3.
@@ -95,6 +108,7 @@ The [first proof supplement](output/pdf/paper_2_continuity_and_finite_records.pd
 ```text
 two-laws-program/
 ├── papers/                                    # Compiled PDFs + LaTeX sources for Papers 00-5
+│   └── physics/                               # Physics Papers I-IV with sources, figures and checks
 ├── proofs/
 │   ├── agda/LawV2/                            # 13 self-contained Agda 2.8.0 (--safe --without-K) proof modules
 │   ├── agda/Wall1/                            # 472 research modules on public use, selection, transport & cube Bianchi

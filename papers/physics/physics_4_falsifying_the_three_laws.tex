@@ -1,0 +1,388 @@
+\documentclass[11pt,a4paper]{article}
+\input{physics_style}
+\physicspaper{IV}{How to Show That the Three Laws Are Wrong}{Dark energy, the stakes, and an honest account}{25 December 2026}
+\renewcommand{\topfraction}{.9}\renewcommand{\floatpagefraction}{.75}\renewcommand{\textfraction}{.08}
+\begin{document}
+\maketitlepage
+\begin{abstract}
+Three papers have drawn quantum theory, gravity, a beginning of time and some conditions on matter from three short laws and two facts about our world. An argument of that size is worth something only if it can fail. This paper says how.
+
+The sharpest test is under way. If dark energy belongs to empty space, as we read our first fact, it never changes. Galaxy maps, taken together with the oldest light, have leaned toward change since 2024, by about three standard deviations. We say what would convince us that we are wrong, what would then fall, and what would not. This test strikes a claim about our world and not the three laws themselves. Three other experiments would strike deeper, one of them the laws alone, and we name them.
+
+We then list two weaker expectations, nine places where others disagree with us, and fifteen questions on which our laws are silent. A map shows how all 79 results hang together. Finally we tell how the work was done, by one human and several language models, and what we had to take back: 487 entries so far. The last section names ten problems whose solution would help, or finish, the whole attempt.
+\end{abstract}
+\contentsblock
+
+\section{What if dark energy is changing?}
+
+In March 2025 a telescope in Arizona made trouble for the simplest idea about the universe. The Dark Energy Spectroscopic Instrument, DESI, had measured the distances of more than 14 million galaxies and quasars. In the map there is a faint ruler, the distance that sound could travel in the first 380\,000 years, and from how large it looks at different ages one can read how fast space has grown.
+
+For a quarter of a century the simplest account of that growth has been a constant: each cubic meter of empty space contains the same small energy, everywhere and always. By itself DESI's map had little against that. Put together with the oldest light, it preferred a dark energy that changes, by 3.1 standard deviations. With exploding stars added, it was 2.8, 3.8 or 4.2, depending on which collection of stars one used \citep{DESI2025}.
+
+Since then the numbers have moved. The team with the largest of these numbers calibrated its stars anew, and 4.2 became 3.2 \citep{Popovic2025}. A second collection went from 3.8 to 3.4, while a third went up, from 2.8 to 3.2 \citep{Hoyt2026}. In July 2026 DESI added a new measurement from distant hydrogen clouds. The preference is now 2.7 without exploding stars and 3.2 with them \citep{DESI2026}.
+
+So the evidence stands at about three standard deviations. Many such hints have come and gone in physics, and a few have stayed.
+
+\subsection{Why this matters to us}
+
+In physics one describes dark energy by a number $w$, its pressure divided by its density. A constant has $w=-1$. If $w$ is larger, dark energy thins out as space grows. If it is smaller, dark energy gets denser. Figure~\ref{fig:dark} shows what the data prefer, and what we say.
+
+\begin{figure}[t]\centering\input{figures/fig_IV_1_dark_energy}
+\caption{Dark energy against time. Blue: our prediction. Orange with its band, and dashed: the usual fits, a straight line in the size of the universe with two free numbers, to DESI's map, the oldest light and two sets of exploding stars. Numbers from \citet{Popovic2025} and \citet{DESI2025}. The measurement of July 2026 is not in the curves. With supernovae it leaves the preference at 3.2.}\label{fig:dark}
+\end{figure}
+
+We say that $w$ is $-1$, for all places and all times. We do not say it because the constant is simple. We say it because of the first of our two facts about the world, as we read it. If the orange curve is right, then a claim is false on which 48 of our 79 results rest, and most of what Physics~I said about gravity becomes only nearly true.
+
+This is the most dangerous test that is now being made, so we begin with it. But it should be said at once what it can hit. It strikes our first \emph{fact}, and with it the claim that the laws describe the space we live in. It does not strike the three \emph{laws}. We know of no planned map of the sky that could. One experiment would strike the laws and nothing else: a superposition that ends by itself. Two more would strike them together with the two facts: two masses that fail to get entangled by gravity, and two different top speeds. All three stand in section~\ref{sec:signs}.
+
+\begin{puzzle}[The question of this paper]
+How could all of this be shown to be wrong, who can do it, and what would then be left?
+\end{puzzle}
+
+\section{Why empty space may not change}\label{sec:still}
+
+\subsection{The laws and the two facts}
+
+\begin{threelaws}
+\textbf{Law 0 (Appearance).} There is one settled whole {\small(0a)}. It appears only from within {\small(0b)}, to finite viewpoints: finitely many questions settle what one can know {\small(0c)}. A viewpoint is somewhere, at some moment, and faces some way {\small(0e)}, and it can move {\small(0f)}. What is open to it is really open {\small(0g)}. Two things that are alike can change each other, little by little, without a third {\small(0i)}.
+
+\textbf{Law 1 (Form).} What no viewpoint can tell apart is the same {\small(1a)}.
+
+\textbf{Law 2 (Becoming).} Nothing is preferred {\small(2a)}, and nothing is ruled out {\small(2b)}, without a ground. A ground must be settled, and it must be at hand: what does not touch shares only what it has brought with it {\small(2c)}.
+\end{threelaws}
+
+The laws leave many worlds open. Two facts say which of them we are in:
+\begin{keyidea}[Two facts besides the laws]
+\condE{} In the empty space we know, nothing is settled but the room and the viewpoint.
+
+\condL{} There is a wide window of sizes without any other built-in length.
+\end{keyidea}
+
+\subsection{The argument}
+
+Take empty space, and let somebody fly through it. If nothing is settled there but the room and the viewpoint, nothing tells the traveler how fast they are going\res{rel}. So the energy of empty space must look the same at every speed. There is only one form of energy and pressure for which that is true. Its table of energy, momentum and pressure is a number times the metric of space and time,
+\begin{equation}
+T_{\mu\nu}=-\rho\,g_{\mu\nu},\qquad\text{and so}\qquad p=-\rho,\quad w=-1 .
+\label{eq:still}
+\end{equation}
+
+Einstein's equation\res{7b} says that energy is kept at every place. For a table of this form that means that $\rho$ cannot have a slope, in any direction, as long as nothing else gives or takes. What does not change from here to there does not change from now to then. So $\rho$ is one number.
+
+One way out is left. Something else \emph{could} give and take: the matter in space. Then $\rho$ might follow, say, the size of the whole room, and matter would pay the difference. Against this stands clause~2c. The far edge of the room is not at hand, and what is not at hand is no ground. A messenger that brings the news would be a \emph{thing} in space, and space with it would not be empty.
+
+This last step is the weakest, and Physics~II shows where one can doubt it. There, places in the first room carry its size with them, as a clock. They can, since they once touched, and since something else was in that room and drove its growth. So the size of a room can be at hand if something carries it. That nothing of the kind is at work today, and that dark energy trades nothing with matter, is not shown. We read it into \condE.
+
+\begin{keyidea}
+If dark energy is a property of empty space, and trades nothing with matter, it has $w=-1$ and the same density at all places and all times that such space joins.\res{still}
+\end{keyidea}
+
+The formula is old. New is what hangs on it. A dark energy that changes is not a property of empty space. It is a thing in it. One can move against it, it can clump and ripple, and it can act on other things.
+
+\subsection{What is ours, and what is not}
+
+Quantum theory and general relativity do not forbid a dark energy that rolls slowly down some slope. Neither do our three laws. It is \condE{} that forbids it, and \condE{} can be read in two ways. In the strong reading, dark energy belongs to empty space. In the weak one, it may be a thing, and \condE{} speaks of a space without it that nobody has ever seen.
+
+We take the strong reading, because it can be tested. There is something to be said for it: dark energy seems alike everywhere, and nobody has found a part of it that could be carried away. The oldest light also fills all space, and it shows who is at rest. But a wall keeps it out. A dark energy that rolls would be inside every empty box. There is something to be said against it as well. In Physics~II the first room contained something that changed, and it filled all space.
+
+So let us be exact. If dark energy changes because it is a thing, the three laws survive. What dies is our claim that they describe the space we live in without further additions.
+
+\section{What would convince us}\label{sec:rule}
+
+\subsection{A rule, and its date}
+
+It is easy to explain away a result after it has come. So here is a rule. We wrote it on 24 December 2026. At that time the evidence already stood at about three standard deviations against us, so it was not written in innocence. It was written before the next round of data. We shall say that dark energy changes, and that equation~\eqref{eq:still} is false of our world, when
+\begin{itemize}
+\item galaxy maps, oldest light and exploding stars together prefer a change by at least \emph{five} standard deviations, with each of at least two large collections of stars, and
+\item at least \emph{three} remain if one leaves out the stars, or the oldest light, or either of the two large maps, DESI's and Euclid's.
+\end{itemize}
+We count in the usual way, by what the two free numbers of figure~\ref{fig:dark} gain over a constant. And we close one door behind us. Table~\ref{tab:five} below lists five things that one takes for granted in such a fit. If one of them has been \emph{measured} to be otherwise by then, the fit is to be repeated with the measured value. A mere possibility does not count.
+
+Where does it stand today? All together: 3.2. Without the stars: 2.7. Without the oldest light it was 1.7, 2.7 or 3.3 in the data of 2025, depending on the stars \citep{DESI2025}. Euclid's map is still to come, as are more data from DESI and the first ones from the Rubin Observatory. If the number still lies between three and five at the end of 2030, we shall say that the sky leans against us and that we have no answer.
+
+Why such a hard second line? One new calibration of one set of stars moved the result by a whole standard deviation. George Efstathiou had suspected in 2024 that a mismatch of 0.04 magnitudes between near and distant stars produced much of the effect \citep{Efstathiou2024}. The team answered that most of the mismatch has good reasons, and stood by its result \citep{Vincenzi2025}. Its own new calibration came ten months later. A discovery must not hang on one catalog.
+
+A steady drift of a constant of nature would count against us as well, if no light kind of dark matter causes it. So far atomic clocks have seen none.
+
+\subsection{A weaker claim}
+
+There is a weaker claim, which is also a known theorem for ordinary fields. An even dark energy that keeps to itself and lasts never gets \emph{denser}\res{15}. Physics~II told why: to get below $w=-1$, something must have a great deal of entropy that it shares with what lies beyond the edge of our room, and nothing we know has enough. In figure~\ref{fig:dark} both curves dip below the line in the past. So the data lean against this, too.
+
+By how much? Between 2 and 2.8 standard deviations, by our own count. We fitted DESI's numbers of 2025. The usual form with two free numbers fits better than a constant by 7.8 (in units of $\chi^2$), and the best history that never gets denser by only 0.45. With the Union3 stars the numbers are 13.6 and 10.0. The gap between the two is what speaks against us, and simulated data tell how often chance would make one as large. Our fit is a mild one. It uses only three numbers from the oldest light. With all of that light DESI finds 12.5 and 17.4 for the usual form, where we have 7.8 and 13.6. And the Union3 stars have been corrected since. We have not repeated the fit.
+
+This reading of the sky takes the five things in table~\ref{tab:five} for granted, and none of them is a claim of ours.
+
+\begin{table}[t]\centering
+\caption{What one takes for granted when one reads dark energy from the sky. Any one of the changes in the last column brings our weaker claim about level with the usual fit if the Union3 stars are included (the neutrinos leave a small gap). Without stars only the dark matter does; the others leave about 3 to 5 of the 7.4 that are missing. And our claim has more freedom in the fit than the usual form has.}\label{tab:five}\small
+\begin{tabular}{@{}>{\RaggedRight}p{57mm}>{\RaggedRight\arraybackslash}p{78mm}@{}}\toprule
+Taken for granted & What would be enough\\\midrule
+No matter is lost, and none feeds dark energy & Dark matter has lost 6\,\% in one step; or neutrinos fall apart\\
+Space is flat & It is bent like a saddle, by 0.2\,\%\\
+The ruler has its usual length & It is 0.5\,\% shorter\\
+There is as much matter as the oldest light says & 1.1\,\% less\\
+Clumps and voids do not lengthen the way of the oldest light & They do, by 0.4\,\%\\\bottomrule
+\end{tabular}
+\end{table}
+
+Each line of table~\ref{tab:five} can be measured, and each will be. If they all hold and dark energy still got denser, one door stays open. Some dark part of the world that we do not know could pay, with an entropy of about one fortieth of the whole edge of the universe. None of our results forbids that. If somebody names such a thing, it can be looked for. If not, one of the results that the weaker claim rests on is wrong, or its proof.
+
+\subsection{What falls, and what does not}
+
+Four things carry equation~\eqref{eq:still}. If it fails, one of them is false, and in principle the sky can tell which (table~\ref{tab:which}). In practice that may be hard. A dark energy that rolls smoothly hardly clumps at all.
+
+\begin{table}[t]\centering
+\caption{If dark energy changes: what may have failed, and how one would know.}\label{tab:which}\small
+\begin{tabular}{@{}>{\RaggedRight}p{62mm}>{\RaggedRight\arraybackslash}p{73mm}@{}}\toprule
+What fails & What one would see besides\\\midrule
+\condE{} as we read it: dark energy is a thing & It clumps a little and ripples. It may turn the light that crosses it\\
+Einstein's equation, or \condL, at the largest distances & Matter clumps faster or slower than the growth of space says\\
+Relativity, and so clause 2a & Light, matter and gravity have different top speeds\\
+Clause 2c & Dark energy follows the size of the whole room, without ripples, and matter pays for it\\\bottomrule
+\end{tabular}
+\end{table}
+
+The first case is the smallest change to physics, and there the laws stand. What Physics~I says about quantum theory and the three dimensions of space stands as it is. The light cone, gravity and all else that rests on \condE{} is then exact only for a space that does not exist, and nearly true of ours. We have not worked out how nearly. The word would have to be added by hand, and a theory that needs such additions has lost much of its appeal.
+
+A second hint is less clear. The swing of the oldest light seems to be turned by about a quarter of a degree, all over the sky and in the same sense, at 4.8 standard deviations, or 3.5 when dust is treated more carefully \citep{Eskilt2026}. A dark energy that rolls could do that. A very light kind of dark matter could do it, too, and would not touch \condE. Light that was scattered again by the first stars can help to tell.
+
+\section{Two weaker expectations}\label{sec:weak}
+
+In two other places we expect more than quantum theory and general relativity say. Both have a weak \emph{if}. They hold if a certain count of the ways of small black holes is right, and Physics~III called that count bold. If they fail, we can say that the count was wrong, and careful counts would not have promised it. So we call them expectations and not predictions.
+
+\emph{What is neutral is exactly neutral}\res{faint}. Today's limit for atoms and neutrons is $10^{-21}$ of the electron's charge \citep{Bressi2011}. An instrument planned at the European Spallation Source could go further \citep{Santoro2025}. Hydrogen and the neutron are different cases. That hydrogen is neutral follows in Physics~III a second time, from the balance of the charges\res{balance}, and that needs no black holes. A charge on hydrogen would strike this result, or its premise that the charges sit at places in a world with finitely many ways. The neutron could have a charge without that, if neutrinos have one.
+
+\emph{There is no further force that pushes charges and reaches without end,} on ordinary matter\res{faint}. Weights of different metals should fall alike, or else differ by a force that has no charge behind it or does not reach without end. The French satellite MICROSCOPE let two such weights fall around the Earth for two years. If there is a further force that counts baryons and leptons, one nucleon carries at most $0.8\times10^{-24}$ of the electron's charge of it \citep{Fayet2018}.
+
+Many who work on quantum gravity expect both, on similar grounds.
+
+\section{Where others disagree with us}\label{sec:signs}
+
+A theory can also stick its neck out by siding with one camp. In nine places ordinary physics says what we say, or nearly, but somebody denies it or looks for the opposite, and nature can decide (table~\ref{tab:nine}). They do not weigh the same. Line 4 strikes the laws alone, lines 3 and 7 strike them together with the two facts. Lines 1 and 2 belong together, and a simple constant would do nearly as well in line 2 as we do. Line 8 tests a picture. Line 9 has two \emph{ifs}.
+
+\begin{table}[tp]\centering
+\caption{Nine places where nature can decide against us, and what we could still say then.}\label{tab:nine}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}r>{\RaggedRight}p{33mm}>{\RaggedRight}p{33mm}>{\RaggedRight}p{31mm}>{\RaggedRight\arraybackslash}p{31mm}@{}}\toprule
+ & We expect & Against us would be & So far & A way out\\\midrule
+1 & Dark energy never gets denser\res{15} & A rise, with all of table~\ref{tab:five} measured & Leans against us, 2 to 2.8 standard deviations & An unknown dark thing with very much entropy\\[2pt]
+2 & Two light neutrinos and one heavy\res{15} & Two heavy ones. A hint only & 2.2 to 2.3 for two light ones \citep{Esteban2026} & Table~\ref{tab:five}. Above all, neutrinos that fall apart\\[2pt]
+3 & Two masses that meet only through gravity get entangled\res{pair} & They do not, though each is blurred by less than a known limit & Nobody can do it yet & None\\[2pt]
+4 & Nothing settles by itself, and nothing is too heavy to be in two places\res{1}\res{C} & A superposition that ends while nobody learns where the thing is & 172\,000 atomic units in two places \citep{Pedalino2026} & Something nearby has learned it. That can be tested by better shielding\\[2pt]
+5 & Space does not shake by itself in Planck steps\res{16} & Noise in a pair of light arms that grows with the root of their length & Nothing seen \citep{Chou2016} & None\\[2pt]
+6 & Large holes give no echo, and gravity's waves are Einstein's\res{7b} & An echo after a merger, or a new term in the waves & No echo, no new term \citep{Hamoudy2025,Zhu2026} & It is no hole, or something around it throws the waves back\\[2pt]
+7 & One top speed for all things\res{cone} & Two speeds in empty space & Light and gravity agree to a few parts in $10^{15}$ \citep{Abbott2017} & Something on the way slows one of them, or they did not start together\\[2pt]
+8 & The seeds of galaxies follow a bell curve, and gravity waves from the first growth weaken as Physics~II says\res{spots}\res{ratio} & A clear lean of the curve, or another rate & Lean of the usual kind: $f_{\mathrm{NL}}=-0.9\pm5.1$ \citep{PlanckNG2020} & Only the picture of the first room falls, and no law\\[2pt]
+9 & No light black hole from the beginning is left, if old holes keep shining and mix\res{awake} & Dark matter made of them, or a single one & None that is certain & One of the two \emph{ifs}\\\bottomrule
+\end{tabular}
+\end{table}
+
+Four of them deserve a word.
+
+\emph{Two masses.} This is the cleanest. Take two tiny balls, each in two places at once, that feel nothing but each other's gravity. We say that they get entangled, and an experiment proposed in 2017 would show it \citep{Bose2017,MarlettoVedral2017}. If they do not, and if it is certain that nothing else has blurred them, then our proof is wrong, or one of the 27 results that it uses. The experiment needs masses ten million to a hundred million times heavier than those that have been in two places so far.
+
+\emph{Settling by itself.} Some physicists think that a large superposition ends by itself, by some law that is not in the books yet. We say that what is settled for you is what you have a trace of, and nothing else. If a molecule is found to settle while nobody and nothing has learned where it is, then the result that nothing is lost falls, and with it 65 others and at least one clause of the laws.
+
+\emph{Neutrinos.} The oldest light and the galaxy maps together leave little room for the mass of neutrinos. If dark energy never gets denser, they leave even less, as Sunny Vagnozzi and his colleagues noticed in 2018 \citep{Vagnozzi2018}. By our fit the three weigh less than 0.09 electron volts together, at 95\,\%. With two heavy ones it would be at least 0.10, with two light ones 0.06. The JUNO detector in China will tell which it is. This is a weak test. With today's data the least sum for two heavy ones fits worse than the least for two light ones by only one and a half standard deviations, and nearly as much with a simple constant.
+
+\emph{Old holes.} Georgi Dvali and his colleagues have proposed that small black holes from the first second nearly stop shining when they are half gone, and that they may be the dark matter \citep{Dvali2020}. We say that they can do so only if the edge of an old hole breaks one of two other rules as well. In 2023 a detector in the Mediterranean caught the most energetic neutrino ever seen, and some have asked whether it came from such a hole \citep{BocciaIocco2025}. If that were shown, one of our premises would be false.
+
+\section{Where we say nothing}\label{sec:silent}
+
+It is just as useful to know where a theory is silent. A finding there would neither help nor hurt us, and whoever claims otherwise later, ourselves included, should be reminded of table~\ref{tab:silent}.
+
+\begin{table}[tp]\centering
+\caption{Fifteen questions on which our laws are silent, and why.}\label{tab:silent}\small
+\begin{tabular}{@{}r>{\RaggedRight}p{52mm}>{\RaggedRight\arraybackslash}p{76mm}@{}}\toprule
+ & Question & Why we cannot say\\\midrule
+1 & How fast do protons fall apart? & A number that is counted by threes can protect them forever, and black holes do not wear it away\\
+2 & How many light kinds of matter are there? & Tests of gravity allow up to $10^{32}$, if most of them were never warm\\
+3 & What is dark matter? & Nearly all is allowed. But it must feel gravity\\
+4 & Why are there forces beside gravity? & A world without them breaks no law\\
+5 & Why these forces? & Many sets keep their books. Ours is not the smallest\\
+6 & Why three families? & No result asks for three\\
+7 & Is there a colorless thing with a part of a charge? & It depends on heavy things that nobody has seen\\
+8 & How many magnetic charges are left? & They may exist. No result counts them\\
+9 & What is at the end inside a hole? & Einstein's equation tells all but the last Planck time, for a young hole without spin and charge\\
+10 & Is something small left of a hole? & Allowed, if it has few ways to be\\
+11 & Why did the first room grow as fast as it did (Physics~II)? & Our picture works for any number\\
+12 & Can clocks show that our room is finite? & The effect is too small by some 40 powers of ten\\
+13 & Why are the largest spots on the sky weak? & Today's room is not the one they were made in\\
+14 & Does the thickness of an edge tell which matter there is? & The same number can come about in many ways\\
+15 & Was there a bounce before the first room? & Allowed, if it was wide and the room was closed\\\bottomrule
+\end{tabular}
+\end{table}
+
+A line that is missing should be named, too. We have no number that we alone give and that a laboratory will measure soon. The prediction $w=-1$ comes closest, and the simplest usual model has it as well. If it fails, both sides can retreat, the others to general relativity with a rolling field, and we to the weak reading of \condE. We should then lose the claim that the laws describe our space without additions.
+
+\section{How it all hangs together}\label{sec:map}
+
+\subsection{The map}
+
+Physics~I to IV contain 79 numbered results. Figure~\ref{fig:map} shows them, drawn by a script from the list in which each result names what it uses. There is no circle in it. The longest road through it passes 19 results.
+
+\begin{figure}[tp]\centering\input{figures/fig_IV_2_79_row_map}
+\caption{All 79 results. What a result rests on lies below it. Blue: Physics~I. Teal: Physics~II. Orange: Physics~III. Red: the one result of this paper, with what it uses directly. A bold outline marks the 30 results that need neither \condE{} nor \condL. The names are the short names of the list in the postscript, which gives the number of each.}\label{fig:map}
+\end{figure}
+
+Whoever wants to bring the building down should not start at the top. Near the bottom are \emph{told}\res{told}, \emph{open}\res{open}, \emph{odds}\res{odds}, \emph{U}\res{U} and \emph{C}\res{C}. All but the second carry more than 70 others each, and the second carries 48. They say that what makes a difference can be found out, that not everything is settled, that what is open has odds, that two alike things act on each other fairly, and that quantum theory with complex numbers is the only arithmetic that fits. An error in one of these five would bring down most of the rest.
+
+\subsection{What each clause carries}
+
+Take one clause away and count how many proofs stop working (figure~\ref{fig:falls}). Law~1, that what nobody can tell apart is the same, carries everything. Each of the two facts carries 48, and 47 results need both. They carry less than any clause. We began with the first of them because it is the one that is being tested now.
+
+\begin{figure}[t]\centering\input{figures/fig_IV_3_clause_falls}
+\caption{How many of the 79 results lose their proof if one clause is taken away. This does not mean that they become false.}\label{fig:falls}
+\end{figure}
+
+The figure can be read the other way around. Thirty results need no fact about our world at all. Among them are quantum theory, the three dimensions of space, that nothing is lost, that those who compare notes agree, that whoever has a true record has a beginning, and that memory points away from it. A discovery about dark energy does not touch them, if it is \condE{} that has failed. If it is clause 2a or 2c (table~\ref{tab:which}), many of them fall as well.
+
+\section{What we took back}\label{sec:back}
+
+\subsection{How the work was done}
+
+These papers have three authors, and two of them are language models. Halvor Lande asked the questions, wrote the first versions of the laws, chose the directions, and decided what is claimed. Claude Opus~5.6 wrote most of the proofs and scripts of the chain. Gemini~4.0 Neon attacked them, recomputed them and wrote its own. Earlier foundations came from GPT-6.3 Astra. The two models worked in turns, by letters, and each looked for errors in the other's last letter before going on.
+
+This is a new way to do physics, and it has a new way to go wrong. A language model writes a bad proof as fluently as a good one. So we made some rules. Every claim has a page and, where it can, a script. The logical core of 43 results is checked in Agda, a language in which a computer verifies each step. These are separate pieces, and what they take from physics enters as an assumption (problem~\ref{pr:agda}). The work went in eight rounds, which the project calls sprints. The pages of a finished round are never changed, and errors in them are listed and not erased. From the fifth round on, each version was read by fresh copies of a model that had seen nothing of the work and were asked to break it.
+
+\subsection{The list}
+
+The lists of the last seven rounds have 487 entries: claims that were wrong, claims that said too much, and premises that had been used and not named. In the four rounds that had fresh readers, those readers found 249 of 390. So the authors missed about two of three. Five of the larger ones show what sort of errors they were.
+
+\emph{The baryons.} For six rounds we said that no number without a field of its own is kept exactly, and hoped to get a lifetime for the proton from it. The proof counts values, and a number with few values escapes. The lifetime disappeared, and what is left is the more modest result in Physics~III.
+
+\emph{Long waves.} We had claimed that small disturbances of a certain kind fade for short waves, and concluded that they are harmless. We had read our own list backward. The long waves were disturbed most, and a whole page had to be replaced.
+
+\emph{The mass in two places.} One of our own rules says that the edge of a room pays for the matter in it (Physics~I). As we first had it, it would have given the edge a copy of where each thing is. No superposition could have survived, not even that of a molecule. The rule had to be restricted to what changes the totals, and space in two ways at once came out of the repair.
+
+\emph{The smallest family.} We said that three of the thirteen small sets of matter need a companion. A reader who had never seen the work found that all thirteen do.
+
+\emph{A symbol.} In the draft of Physics~II two formulas used one letter for two kinds of order, and as printed both were false. A fresh reader of Gemini's found it while the draft was being checked. The proofs behind the two formulas were not touched. It shows how easily a mistake enters while one is making things readable.
+
+\subsection{What the list means}
+
+One can read 487 corrections in two ways. They show that errors are looked for and found. They also show how many there were to find, and nobody knows how many are left. The copies of one model share their blind spots, and two models trained on the same books share some, too. All that this procedure can show is that we could not break the argument ourselves.
+
+The fresh readers of these four papers were sharper than we were. One of them, asked to referee Physics~I, found that a central step used two different states of empty space without saying so. Another found that this paper was kinder to its authors than their own notes. A third found that right-handed neutrinos, which Physics~III suggests, undo what the same section had said about neutrons. All three points are now in the text, the first as an open problem.
+
+\section{Open problems}\label{sec:open}
+
+\subsection{What was put in, counted}
+
+Eleven clauses and two facts make \emph{thirteen}. That is the number we use, and it is the friendliest one. A strict reader will say that some words carry more than they seem to: what \emph{really open} means, what it means to change each other little by little, what counts as a ground, that the sources of the far-reaching fields are at most electric, that somebody has a true record. Such a reader ends at \emph{twenty}. Whoever counts each meaning one by one, and our reading of \condE{} as well, ends at \emph{twenty-five}. And whoever also counts apart what we take to be contained in the clauses, such as Einstein's principle of relativity in clause~2a, ends at \emph{twenty-nine}.
+
+For comparison, the usual account has the axioms of quantum theory, those of relativity, the number of dimensions, the kinds of matter and some two dozen measured numbers. We do not replace the last two. Our claim is that thirteen, or twenty-nine, plain sentences about viewpoints do the work of the others. Whether that is an explanation or a translation is for others to judge.
+
+\subsection{Ten problems}
+
+\begin{problem}{Has anybody outside looked?}
+\now No. Two language models and one human have checked each other.
+\wanted One careful, hostile reading by a physicist of the five results at the bottom of figure~\ref{fig:map}, and of the road from entropy and area to Einstein's equation in Physics~I.
+\stake All 79 results.
+\end{problem}
+
+\begin{problem}{Is there a world that obeys the laws?}
+\now We have small worlds for single steps: a few bits that remember, grow or keep a number. We have no complete one, with gravity, in which all eleven clauses hold as nearly as a finite room allows.
+\wanted Such a model. Or a proof that the clauses contradict each other.
+\stake If they contradict each other, anything can be proved from them, and the results mean nothing.
+\end{problem}
+
+\begin{problem}{Do the clauses need each other?}
+\now For each clause we looked for a world that lacks only that one. For some we have candidates, and for none a complete world beyond doubt.
+\wanted Eleven clean examples, or a proof that one clause follows from the rest. Two have fallen in this way already.
+\stake The number thirteen.
+\end{problem}
+
+\begin{problem}{Can the two facts be derived?}
+\now We see no way to get \condE{} or \condL{} from the laws.
+\wanted A derivation of either, or two worlds that obey all laws and differ in one of them.
+\stake 48 results would lose their condition, or we would know that they cannot.
+\end{problem}
+
+\begin{problem}{If dark energy changes, what is left of gravity?}
+\now The 48 results are then nearly true of our space, and we have not said how nearly.
+\wanted Error bounds for the light cone and Einstein's equation, in a space that contains one slowly rolling thing.
+\stake Whether a discovery by DESI or Euclid would damage the theory or only correct it.
+\end{problem}
+
+\begin{problem}{Which of the four has failed?}
+\now Table~\ref{tab:which} says in words what one would see.
+\wanted A single analysis of galaxy maps, oldest light, lensing and gravitational waves that gives odds for the four lines.
+\stake The difference between a wrong fact and a wrong law.
+\end{problem}
+
+\begin{problem}{How small may a room be?}
+\now Several results hold only if our laws are good for holes of a few Planck lengths. With the 118 known kinds of waves the edge of such a hole is about one Planck length thick.
+\wanted The smallest size at which the clauses hold to a given accuracy, for a given number of kinds.
+\stake Both expectations of section~\ref{sec:weak}.
+\end{problem}
+
+\begin{problem}{A number of our own}
+\now We have none that a laboratory could soon measure and that ordinary physics does not give.
+\wanted One. The blur that two masses can stand is a start, but it tests a principle that others share.
+\stake Whether these papers are physics or a way of speaking about physics.
+\end{problem}
+
+\begin{problem}{The whole chain in a proof checker}\label{pr:agda}
+\now The logical core of 43 results is verified in separate pieces. Premises from physics enter each piece as assumptions, and nothing checks that the pieces fit.
+\wanted One formal text from the eleven clauses to at least complex quantum theory, with every premise in the open.
+\stake A whole class of errors: premises that are used and not named.
+\end{problem}
+
+\begin{problem}{Can people do without the machines?}
+\now Language models found and tested most of the argument, in some two hundred letters.
+\wanted A short proof, by a human and for humans, of any one of the main results: complex numbers, three dimensions, or that whoever remembers had a beginning.
+\stake Whether anybody understands the argument, or has only checked it.
+\end{problem}
+
+\section{Conclusion}
+
+We began four papers ago with stripes on a screen, and asked why nature calculates with the square root of minus one. The answer that we proposed was that nobody has a view from nowhere. Every fact is a fact for somebody, somewhere, at some moment, and there is an end to what each of them can know. If one takes that seriously, and adds that nothing is so without a ground, then much of the stage of physics can be read off: its arithmetic, its three directions, its one light cone, its gravity, its yesterday, and the reason why the books of matter must balance.
+
+That may be true. It may also be a very long string of words in which each step looks right and one is not. From inside we cannot tell the two apart, and our own theory would say that of any viewpoint.
+
+So we have written down what would decide it. Telescopes will say whether empty space is still. One day somebody will put two small weights in two places each and see whether we are right. And anyone with a pencil can begin at the bottom of figure~\ref{fig:map}. If we are wrong, that is where it will be found.
+
+\postscript
+\section{How to read this postscript}
+
+This paper has one result of its own. It stands here with its proof. Then follow the numbers behind section~\ref{sec:rule} and the list of all 79 results. \emph{Notes} points to the full proofs: \texttt{s7/2 \S\,1} is section 1 of page 2 in the folder \path{docs/toe_sprint7_2026_12} of the project's repository.
+
+\section{Empty space}
+
+\begin{result}{still}
+Empty space that looks the same however one moves has $w=-1$, and the same density at all places and moments that such space joins, where nothing else gives or takes.
+\basis{2c}{\res{rel}, \res{7b}}{\condE{} and \condL{}}{s7/2 \S\,1}{}
+\end{result}
+\why (1) Nothing is settled but the room and the viewpoint \condE, so no speed is preferred (\res{rel}). A symmetric table $T_{\mu\nu}$ that is the same for all speeds and directions is a multiple of the metric $g_{\mu\nu}$ (signs $-+++$): turns make it diagonal with equal pressures, and one change of speed then gives $p=-\rho$. (2) By \res{7b}, $\nabla^\mu T_{\mu\nu}=0$. For $T_{\mu\nu}=-\rho g_{\mu\nu}$ this is $\partial_\nu\rho=0$. (3) Could $\rho$ follow the size of the whole room? That size is not at hand and is no ground (2c). Something at the place would have to carry it, and that is a thing. \emph{What is not shown:} two rooms that no such space joins may have different values (\res{down}). That dark energy does not depend on matter nearby is part of our reading of \condE, and so is that no constant of nature drifts.
+
+\section{The numbers behind section 3}
+
+\emph{Data.} DESI's 13 numbers from 2025 with its prior from the oldest light, and the 22 bins of the Union3 stars. The gain is the fall of $\chi^2$ against a constant. Histories start at redshift 30. Our program gives back DESI's own gain of 8.0 as 7.8.
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrr@{}}\toprule
+Dark energy & Gain, no stars & With Union3 & Extra numbers\\\midrule
+Never gets denser, any history & 0.45 & 10.0 & up to 21, 42\\
+The usual fit, $w_0$ and $w_a$ & 7.8 & 13.6 & 2\\
+Anything at all & 13.4 & & 21\\\bottomrule
+\end{tabular}
+\end{center}
+
+A gap as large as the one between the first two lines came up in 0.4 to 0.9\,\% of simulated skies without stars, and in 0.8 to 5\,\% with them, when the simulated dark energy never got denser. That is 2.6 to 2.8 and 2.0 to 2.6 standard deviations, counted on both sides. If one of the five points of table~\ref{tab:five} is changed as said there, the first line gains 4.5, 4.9 and 4.8 without stars, and 14.0, 14.5 and 14.3 with them, for a bent space, a shorter ruler and a longer way. The usual fit still leads without stars, by about 3. For neutrinos that fall apart it is 3.1 and 12.7. With 1.1\,\% less matter the usual fit leads by 3.1 without stars and not at all with them. The dark matter that loses 6\,\% in one step does as well as the usual fit \citep{LaPenna2026}. With DESI's data of 2026 these fits have not been repeated.
+
+\emph{Limits of the method.} The fits use a short formula for the length of the ruler and three numbers from the oldest light, not the whole sky. (Notes: s7/2 \S\S\,3--9.)
+
+\emph{Neutrinos.} Limits at 95\,\% on the sum of the three masses: 0.097 eV for a constant, 0.089 for a dark energy that never gets denser, 0.29 for the usual fit, without stars. DESI, with more data from the oldest light, finds 0.064 for a constant and 0.16 for the usual fit \citep{DESI2025}. The least possible sums are 0.059 for two light ones and 0.100 for two heavy ones, and in our fit the second is worse by 2.4 in $\chi^2$ (2.2 for a constant). If neutrinos fall apart into new things without mass, the limits get much weaker \citep{FrancoAbellan2026}.
+
+\section{All 79 results}
+
+The numbers are those of the four papers, and the short names are those of figure~\ref{fig:map}. \emph{Clauses} are those used directly. \emph{Facts} are needed directly or through another result. \emph{Carries} is the number of other results that rest on this one, directly or not. The table is written by a script from the frozen list.
+
+\input{all_rows}
+
+\section{Materials}
+
+The chain of all 79 results is \path{docs/toe_sprint8_2026_12/frozen_s8/1_chain.md}, with the predictions in \path{4_predictions.md}. Withdrawn claims are in \path{withdrawn.md} of each sprint. Checks: \path{verification/probes_opus/s7_t001}, \path{s7_t005}, \path{s7_t019}, \path{s8_t005}.
+
+
+\setlength{\bibsep}{0.3pt plus 1pt}\enlargethispage{2\baselineskip}\bibliographystyle{plainnat}\footnotesize
+\bibliography{physics}
+\end{document}

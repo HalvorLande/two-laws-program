@@ -1,0 +1,65 @@
+% fig_I_2_the_cut.tex -- Physics I, Figure 3: The flat cut, area links, and boost flow
+% Standalone TikZ fragment (<= 135 mm wide, no title inside; uses physics_style.tex styles).
+\begin{tikzpicture}[figure]
+  % ---------- Left panel: spatial cut and shared links along the boundary ----------
+  \begin{scope}[shift={(-3.35,0)}]
+    % Room outline
+    \fill[softbg, rounded corners=3pt] (-2.70,-1.55) rectangle (0,1.55);
+    \fill[accentteal!6, rounded corners=3pt] (0,-1.55) rectangle (2.70,1.55);
+    \draw[quiet line, rounded corners=3pt] (-2.70,-1.55) rectangle (2.70,1.55);
+
+    % The flat cut
+    \draw[main line, line width=1.4pt] (0,-1.68) -- (0,1.68);
+
+    % Shared entanglement links concentrated across the cut (short-range)
+    \foreach \y in {-1.18, -0.70, -0.22, 0.26, 0.74, 1.22} {
+      \fill[titleblue] (-0.42, \y) circle (1.4pt);
+      \fill[accentteal] (0.42, \y) circle (1.4pt);
+      \draw[warm line, line width=0.8pt] (-0.42, \y) to[bend left=18] (0.42, \y);
+    }
+
+    % Deep interior dots (unlinked across the cut)
+    \foreach \x/\y in {-1.90/0.85, -1.60/-0.15, -2.00/-0.95, 1.80/0.90, 1.65/-0.10, 1.95/-0.95} {
+      \fill[quietgrey!70] (\x, \y) circle (1.3pt);
+    }
+
+    % Labels
+    \node[label text, text=titleblue] at (-1.50, 1.25) {Side $A$};
+    \node[label text, text=accentteal] at (1.50, 1.25) {Side $B$};
+    \node[label text, text=titleblue, above=2pt] at (0, 1.68) {flat cut};
+    \node[quiet text] at (0, -2.12) {shared links sit at the cut: $S = \eta \times \mathrm{area}$};
+  \end{scope}
+
+  % ---------- Right panel: spacetime wedge & boost flow behind the cut ----------
+  \begin{scope}[shift={(3.25,0)}]
+    % Right Rindler wedge (side B) shaded
+    \fill[accentteal!8] (0,0) -- (2.15,1.85) -- (2.15,-1.85) -- cycle;
+    % Left wedge faintly shaded
+    \fill[softbg] (0,0) -- (-2.15,1.85) -- (-2.15,-1.85) -- cycle;
+
+    % Axes (subtle)
+    \draw[help line, ->] (-2.20,0) -- (2.38,0) node[quiet text, right=1pt] {$x$};
+    \draw[help line, ->] (0,-1.88) -- (0,1.95) node[quiet text, above=1pt] {$t$};
+
+    % Light-cone horizon lines
+    \draw[main line] (-1.85,-1.60) -- (1.85,1.60);
+    \draw[main line] (-1.85,1.60) -- (1.85,-1.60);
+
+    % Cut origin dot & clean non-overlapping pointer label
+    \fill[accentorange] (0,0) circle (2.0pt);
+    \node[label text, text=accentorange] (cutlbl) at (-0.65, -0.32) {cut};
+    \draw[warm line, line width=0.5pt] (cutlbl) -- (-0.08, -0.05);
+
+    % Boost flow hyperbolas in right wedge (arrows upward)
+    \draw[warm line, ->] plot[domain=-1.05:1.05, samples=30] ({0.56*cosh(\x)}, {0.48*sinh(\x)});
+    \draw[warm line, ->] plot[domain=-0.88:0.88, samples=30] ({1.06*cosh(\x)}, {0.92*sinh(\x)});
+    \draw[warm line, ->] plot[domain=-0.68:0.68, samples=30] ({1.52*cosh(\x)}, {1.32*sinh(\x)});
+
+    % Counter-directed arrow in left wedge (subtle)
+    \draw[quiet line, ->] plot[domain=0.80:-0.80, samples=25] ({-1.15*cosh(\x)}, {0.98*sinh(\x)});
+
+    % Boost flow label cleanly to the right of all hyperbolas
+    \node[label text, text=accentorange, anchor=west] at (2.22, 0.98) {boost\\flow};
+    \node[quiet text] at (0, -2.12) {modular flow $= 2\pi \times \text{boost}$};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,56 @@
+% fig_IV_1_dark_energy.tex -- Physics IV, Figure 1: Dark energy equation of state w(z) vs redshift
+% Standalone TikZ fragment (<= 135 mm wide, no title inside; uses physics_style.tex styles).
+% Data from cited papers only:
+%   - Flat prediction (row still): w(z) = -1 everywhere and always.
+%   - DESI DR2 + CMB + DES-Dovekie (Popovic et al. 2025, arXiv:2511.07517):
+%       w0 = -0.803 +/- 0.054, wa = -0.72 +/- 0.21 (3.2 sigma; CPL 1-sigma band with pivot z_p ~ 0.4).
+%   - DESI DR2 + CMB + Pantheon+ (DESI Collaboration 2025, arXiv:2503.14738):
+%       w0 = -0.838 +/- 0.055, wa = -0.62 (+0.22/-0.19) (2.8 sigma).
+\begin{tikzpicture}[figure]
+  % Scale: z in [0, 2.0] -> x in [0, 8.0] (4.0 cm/unit); w in [-1.65, -0.55] -> y in [0, 4.18]
+  \fill[softbg] (0,0) rectangle (8.00,2.47);
+  \node[quiet text, anchor=south west] at (0.16, 0.14) {below $-1$: dark energy gets denser};
+
+  % Axes
+  \draw[quiet line, ->] (0,0) -- (8.35,0) node[quiet text, right=2pt] {redshift $z$};
+  \draw[quiet line, ->] (0,0) -- (0,3.95) node[quiet text, above=2pt] {$w(z)$};
+
+  % X-axis ticks (z = 0, 0.5, 1.0, 1.5, 2.0 -> x = 0, 2.0, 4.0, 6.0, 8.0)
+  \foreach \z/\x in {0/0.0, 0.5/2.0, 1.0/4.0, 1.5/6.0, 2.0/8.0} {
+    \draw[quiet line] (\x, 0) -- (\x, -0.11) node[quiet text, below=2pt] {$\z$};
+  }
+  \node[quiet text] at (0, -0.76) {(today)};
+  \node[quiet text] at (8.0, -0.76) {(earlier)};
+
+  % Y-axis ticks (w = -1.4, -1.2, -1.0, -0.8 -> y = 0.95, 1.71, 2.47, 3.23)
+  \foreach \w/\y in {-1.4/0.95, -1.2/1.71, -1.0/2.47, -0.8/3.23} {
+    \draw[quiet line] (0, \y) -- (-0.11, \y) node[quiet text, left=2pt] {$\w$};
+  }
+
+  % DESI DR2 + CMB + DES-Dovekie 1-sigma shaded band (scaled x by 4.0/4.4)
+  \fill[accentorange!18]
+    (0.00,3.42)--(0.80,2.88)--(1.60,2.56)--(2.40,2.36)--(3.20,2.21)--(4.00,2.10)--(4.80,2.01)--(5.60,1.93)--(6.40,1.87)--(7.20,1.82)--(8.00,1.77)--
+    (8.00,1.02)--(7.20,1.10)--(6.40,1.20)--(5.60,1.31)--(4.80,1.44)--(4.00,1.60)--(3.20,1.79)--(2.40,2.03)--(1.60,2.32)--(0.80,2.65)--(0.00,3.01)--cycle;
+
+  % DESI DR2 + CMB + DES-Dovekie best fit (warm orange)
+  \draw[warm line, line width=1.25pt] plot[smooth] coordinates {
+    (0.00,3.22) (0.80,2.76) (1.60,2.44) (2.40,2.19) (3.20,2.00) (4.00,1.85) (4.80,1.73) (5.60,1.62) (6.40,1.53) (7.20,1.46) (8.00,1.39)
+  };
+
+  % DESI DR2 + CMB + Pantheon+ best fit (dashed teal)
+  \draw[second line, dashed] plot[smooth] coordinates {
+    (0.00,3.09) (0.80,2.69) (1.60,2.41) (2.40,2.20) (3.20,2.04) (4.00,1.91) (4.80,1.80) (5.60,1.71) (6.40,1.64) (7.20,1.57) (8.00,1.51)
+  };
+
+  % Our flat prediction: w = -1 everywhere and always (bold blue line)
+  \draw[main line, line width=1.45pt] (0,2.47) -- (8.00,2.47);
+
+  % Direct curve labels on right (comfortably inside 135 mm)
+  \node[label text, text=titleblue, anchor=west, align=left] at (8.16, 2.58) {\textbf{our prediction}\\{\footnotesize\color{quietgrey}$w = -1$ (constant)}};
+  \node[label text, text=accentteal, anchor=west, align=left] at (8.16, 1.82) {{\footnotesize + Pantheon+ ($2.8\sigma$)}};
+  \node[label text, text=accentorange, anchor=west, align=left] at (8.16, 1.15) {DESI DR2 + CMB\\{\footnotesize\color{quietgrey}+ DES-Dovekie ($3.2\sigma$)}};
+
+  % Crossing callout
+  \draw[quiet line, ->] (2.45, 3.35) -- (1.65, 2.54);
+  \node[quiet text, anchor=west] at (2.52, 3.38) {CPL fit crosses $w=-1$ near $z\approx 0.4$};
+\end{tikzpicture}

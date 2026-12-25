@@ -1,0 +1,60 @@
+% fig_II_2_past_of_viewpoint.tex -- Physics II, Figure 2: The whole has no date; a viewpoint's past has a start
+% Standalone TikZ fragment (<= 135 mm wide, no title inside; uses physics_style.tex styles).
+\begin{tikzpicture}[figure]
+  % ---------- Left panel: The settled whole (no external clock) ----------
+  \begin{scope}[shift={(-3.55,0)}]
+    \shade[inner color=white, outer color=titleblue!12] (0,0.40) circle (1.50);
+    \draw[main line, line width=1.05pt] (0,0.40) circle (1.50);
+
+    % Subtle internal structure (timeless settled whole)
+    \draw[help line] (-1.15,0.72) .. controls (-0.3,1.10) and (0.4,0.28) .. (1.20,0.62);
+    \draw[help line] (-1.08,-0.04) .. controls (-0.2,-0.42) and (0.5,0.34) .. (1.12,-0.08);
+    \fill[accentteal] (0.25,0.50) circle (2.0pt);
+    \node[label text, text=accentteal, above=3pt] at (0.25,0.52) {viewpoint};
+
+    % Crossed-out external clock note cleanly below sphere, above panel label
+    \draw[quiet line, dashed] (-1.95,-1.42) -- (1.95,-1.42);
+    \draw[alarm line, line width=0.85pt] (-0.16,-1.56) -- (0.16,-1.28) (-0.16,-1.28) -- (0.16,-1.56);
+    \node[quiet text, below=3pt] at (0,-1.56) {no external time axis};
+
+    \node[label text] at (0,-2.68) {The settled whole\\{\footnotesize\color{quietgrey}one state; no ``before'' outside it}};
+  \end{scope}
+
+  % ---------- Centre zoom arrow ----------
+  \draw[second line, ->] (-1.62,0.45) -- node[label text, above=2pt, text=accentteal] {from within} (-0.22,0.45);
+
+  % ---------- Right panel: Past of a viewpoint narrows to a start ----------
+  \begin{scope}[shift={(3.10,0)}]
+    % Causal past funnel narrowing down to a minimal start
+    \fill[accentteal!9]
+      (-1.90,1.72) .. controls (-1.28,0.78) and (-0.42,-0.38) .. (-0.14,-1.24)
+      -- (0.14,-1.24)
+      .. controls (0.42,-0.38) and (1.28,0.78) .. (1.90,1.72) -- cycle;
+
+    % Outer causal boundary curves
+    \draw[main line] (-1.90,1.72) .. controls (-1.28,0.78) and (-0.42,-0.38) .. (-0.14,-1.24);
+    \draw[main line] (1.90,1.72) .. controls (1.28,0.78) and (0.42,-0.38) .. (0.14,-1.24);
+
+    % Horizontal slices showing shrinking room size (fewer ways) going back
+    \draw[quiet line] (-1.48,1.15) -- (1.48,1.15);
+    \draw[quiet line] (-0.96,0.42) -- (0.96,0.42);
+    \draw[quiet line] (-0.48,-0.34) -- (0.48,-0.34);
+
+    % Viewpoint's own life line (orange) running up from start to "now"
+    \draw[warm line, ->, line width=1.1pt] (0,-1.24) .. controls (0.12,-0.30) and (-0.12,0.65) .. (0.04,1.66);
+    \fill[accentorange] (0,-1.24) circle (2.2pt);
+    \fill[accentteal] (0.04,1.72) circle (2.2pt);
+
+    % Annotations
+    \node[label text, text=accentteal, above=2pt] at (0.04,1.73) {now (large room)};
+    \node[label text, text=accentorange, below=3pt] at (0,-1.26) {start (one way to be)};
+    \node[quiet text, anchor=west] at (1.54,1.15) {room so far};
+    \node[quiet text, anchor=west] at (0.60,-0.34) {fewer ways};
+
+    % Own-clock arrow on left
+    \draw[quiet line, ->] (-2.35,-1.20) -- (-2.35,1.62);
+    \node[quiet text, rotate=90, above=2pt] at (-2.35,0.20) {own clock};
+
+    \node[label text] at (0,-2.68) {Past of a viewpoint\\{\footnotesize\color{quietgrey}narrows backward to a first act}};
+  \end{scope}
+\end{tikzpicture}

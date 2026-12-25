@@ -1,0 +1,51 @@
+% fig_IV_3_clause_falls.tex -- Physics IV, Figure 3: How many of the 79 results fall when one clause is removed
+% Standalone TikZ fragment (<= 135 mm wide, no title inside; uses physics_style.tex styles).
+% Exact counts from frozen_s8/1_chain.md section 4 ("Falls"):
+%   1a: 79;  0i: 78;  0b: 76;  0g: 76;  2a: 76;  0c: 74;  2b: 74;
+%   0a: 68;  0e: 58;  2c: 52;  0f: 50;  (E): 48;  (L): 48.
+\begin{tikzpicture}[figure]
+  % Scale: 79 -> 7.11 cm (0.09 cm per result) -> total width comfortably <= 132 mm
+  \def\xscale{0.09}
+  \def\dy{0.44}
+
+  % Vertical reference lines at 0, 20, 40, 60, 79
+  \foreach \v in {20,40,60} {
+    \draw[help line] ({\v*\xscale}, 0.28) -- ({\v*\xscale}, {-12.5*\dy});
+    \node[quiet text, below=2pt] at ({\v*\xscale}, {-12.5*\dy}) {$\v$};
+  }
+  \draw[quiet line, dashed] ({79*\xscale}, 0.35) -- ({79*\xscale}, {-12.5*\dy});
+  \node[label text, text=titleblue, below=2pt] at ({79*\xscale}, {-12.5*\dy}) {$79$ (all)};
+  \draw[quiet line] (0, 0.35) -- (0, {-12.5*\dy});
+  \node[quiet text, below=2pt] at (0, {-12.5*\dy}) {$0$};
+
+  % Bars sorted descending by count, color-coded by law / fact
+  \foreach \i/\code/\desc/\val/\fc/\dc in {
+    0/1a/{indiscernibles are one}/79/accentteal!65/accentteal,
+    1/0i/{two alike change each other}/78/titleblue!55/titleblue,
+    2/0b/{appears only from within}/76/titleblue!55/titleblue,
+    3/0g/{what is open is really open}/76/titleblue!55/titleblue,
+    4/2a/{nothing preferred without ground}/76/accentorange!60/accentorange,
+    5/0c/{finite viewpoints}/74/titleblue!55/titleblue,
+    6/2b/{nothing ruled out without ground}/74/accentorange!60/accentorange,
+    7/0a/{one settled whole}/68/titleblue!55/titleblue,
+    8/0e/{somewhere, a moment, a way}/58/titleblue!55/titleblue,
+    9/2c/{grounds at hand; touch to share}/52/accentorange!60/accentorange,
+    10/0f/{a viewpoint can move}/50/titleblue!55/titleblue,
+    11/(E)/{empty space settles nothing}/48/accentred!55/accentred,
+    12/(L)/{wide window without a scale}/48/accentred!55/accentred%
+  } {
+    \pgfmathsetmacro{\y}{-\i*\dy}
+    \fill[\fc] (0, {\y - 0.14}) rectangle ({\val*\xscale}, {\y + 0.14});
+    \draw[\dc, line width=0.5pt] (0, {\y - 0.14}) rectangle ({\val*\xscale}, {\y + 0.14});
+    \node[label text, anchor=east] at (-0.15, \y) {\textbf{\code}\;{\footnotesize\color{quietgrey}\desc}};
+    \node[label text, anchor=east, text=ink, inner sep=1pt] at ({\val*\xscale - 0.08}, \y) {$\val$};
+  }
+
+  % Compact colour key at top
+  \node[quiet text, anchor=west] at (0.02, 0.58) {%
+    \textcolor{titleblue}{\rule{2.1mm}{2.1mm}}\, Law 0\quad
+    \textcolor{accentteal}{\rule{2.1mm}{2.1mm}}\, Law 1\quad
+    \textcolor{accentorange}{\rule{2.1mm}{2.1mm}}\, Law 2\quad
+    \textcolor{accentred}{\rule{2.1mm}{2.1mm}}\, Facts (E), (L)%
+  };
+\end{tikzpicture}

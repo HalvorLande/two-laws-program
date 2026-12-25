@@ -1,0 +1,48 @@
+% fig_III_3_link_ladder.tex -- Physics III, Figure 3: A link with a ladder of levels (few ways)
+% Standalone TikZ fragment (<= 135 mm wide, no title inside; uses physics_style.tex styles).
+% Heights follow exact Gaussian decay exp(-0.38 * n^2) for n = -4..+4.
+\begin{tikzpicture}[figure]
+  % ---------- Left schematic: two places joined by one link ----------
+  \begin{scope}[shift={(-4.30,0.45)}]
+    \fill[titleblue] (-1.20,0) circle (3.2pt);
+    \fill[titleblue] (1.20,0) circle (3.2pt);
+    \draw[warm line, line width=1.6pt] (-1.08,0) -- (1.08,0);
+    \node[label text, text=titleblue, below=4pt] at (-1.20,0) {place $x$};
+    \node[label text, text=titleblue, below=4pt] at (1.20,0) {place $y$};
+    \node[label text, text=accentorange, above=3pt] at (0,0.06) {link flux $n$};
+
+    \node[pane, align=center, text width=3.1cm] at (0,-1.55) {cut off at $\abs{n} \le K$:\\error shrinks as $\ee^{-c K^2}$};
+  \end{scope}
+
+  % ---------- Right chart: occupation weight of link levels n = -4..+4 ----------
+  \begin{scope}[shift={(1.95,-1.55)}]
+    % Cutoff window shading (|n| <= 2 kept)
+    \fill[accentteal!8] (-2.15,0) rectangle (2.15,3.45);
+    \draw[second line, dashed] (-2.15,0) -- (-2.15,3.45);
+    \draw[second line, dashed] (2.15,0) -- (2.15,3.45);
+
+    % Axes
+    \draw[quiet line, ->] (-3.95,0) -- (4.15,0) node[quiet text, right=2pt] {level $n$};
+    \draw[quiet line, ->] (-3.80,0) -- (-3.80,3.60) node[quiet text, above=2pt] {weight $w_n$};
+
+    % Exact Gaussian bars (x = 0.85*n, width = 0.44)
+    % Kept levels |n| <= 2 in titleblue
+    \foreach \n/\h in {-2/0.678, -1/2.120, 0/3.100, 1/2.120, 2/0.678} {
+      \fill[titleblue!75] ({0.85*\n - 0.22}, 0) rectangle ({0.85*\n + 0.22}, \h);
+      \node[quiet text, below=2pt] at ({0.85*\n}, 0) {$\n$};
+    }
+    % Tail levels |n| >= 3 in quiet/orange (nearly empty!)
+    \foreach \n/\h in {-4/0.025, -3/0.101, 3/0.101, 4/0.025} {
+      \fill[accentorange!75] ({0.85*\n - 0.22}, 0) rectangle ({0.85*\n + 0.22}, \h);
+      \node[quiet text, below=2pt] at ({0.85*\n}, 0) {$\n$};
+    }
+
+    % Smooth Gaussian envelope curve
+    \draw[warm line, line width=0.8pt] plot[domain=-3.55:3.55, samples=60] (\x, {3.10*exp(-0.526*\x*\x)});
+
+    % Annotations
+    \node[label text, text=accentteal, above=2pt] at (0,3.45) {kept: $\abs{n} \le K$};
+    \node[quiet text, align=center] at (3.10,1.25) {high levels\\almost empty};
+    \draw[quiet line, ->] (2.95,0.85) -- (2.60,0.22);
+  \end{scope}
+\end{tikzpicture}

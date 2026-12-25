@@ -1,0 +1,60 @@
+% fig_III_4_fifteen_sets.tex -- Physics III, Figure 4: The 15 smallest anomaly-free sets (no U(1))
+% Standalone TikZ fragment (<= 135 mm wide, no title inside; uses physics_style.tex styles).
+% Data from Sprint 8 verified census (docs/toe_sprint8_2026_12/frozen_s8/2_pairs_links_and_smallest_sets.md):
+%   4 members: 1 set (SU(2), needs companion)
+%   8 members: 4 sets (SU(2), SU(2)^2, SU(2)^3, need companion)
+%   12 members: 8 sets (SU(2)..SU(2)xSp(4), need companion)
+%   14 members: 1 set (SU(2)xSU(3), chiral, no companion needed)
+%   15 members: 1 set (SU(5), chiral, no companion needed -- our family!)
+\begin{tikzpicture}[figure]
+  % Axes
+  \draw[quiet line, ->] (0,0) -- (10.5,0) node[quiet text, right=2pt] {members};
+  \draw[quiet line, ->] (0,0) -- (0,3.85) node[quiet text, above=2pt] {number of sets};
+
+  % Y-axis ticks (1 unit = 0.42 cm; max = 8 -> 3.36 cm)
+  \foreach \y in {2,4,6,8} {
+    \draw[quiet line] (0, {\y*0.42}) -- (-0.12, {\y*0.42}) node[quiet text, left=2pt] {$\y$};
+    \draw[help line] (0, {\y*0.42}) -- (10.2, {\y*0.42});
+  }
+
+  % X-axis ticks (x = m * 0.62, for m = 4, 8, 12, 14, 15)
+  % Bar 1: 4 members, 1 set (needs companion, muted blue)
+  \fill[titleblue!45] (2.48-0.24, 0) rectangle (2.48+0.24, {1*0.42});
+  \draw[main line] (2.48-0.24, 0) rectangle (2.48+0.24, {1*0.42});
+  \node[quiet text, below=2pt] at (2.48, 0) {$4$};
+  \node[label text, text=titleblue, above=2pt] at (2.48, {1*0.42}) {$1$};
+
+  % Bar 2: 8 members, 4 sets (need companion, muted blue)
+  \fill[titleblue!45] (4.96-0.24, 0) rectangle (4.96+0.24, {4*0.42});
+  \draw[main line] (4.96-0.24, 0) rectangle (4.96+0.24, {4*0.42});
+  \node[quiet text, below=2pt] at (4.96, 0) {$8$};
+  \node[label text, text=titleblue, above=2pt] at (4.96, {4*0.42}) {$4$};
+
+  % Bar 3: 12 members, 8 sets (need companion, muted blue)
+  \fill[titleblue!45] (7.44-0.24, 0) rectangle (7.44+0.24, {8*0.42});
+  \draw[main line] (7.44-0.24, 0) rectangle (7.44+0.24, {8*0.42});
+  \node[quiet text, below=2pt] at (7.44, 0) {$12$};
+  \node[label text, text=titleblue, above=2pt] at (7.44, {8*0.42}) {$8$};
+
+  % Bar 4: 14 members, 1 set (chiral, no companion, teal)
+  \fill[accentteal!65] (8.68-0.22, 0) rectangle (8.68+0.22, {1*0.42});
+  \draw[second line] (8.68-0.22, 0) rectangle (8.68+0.22, {1*0.42});
+  \node[label text, text=accentteal, below=2pt] at (8.68, 0) {$14$};
+
+  % Bar 5: 15 members, 1 set (OUR FAMILY, warm orange!)
+  \fill[accentorange!78] (9.35-0.22, 0) rectangle (9.35+0.22, {1*0.42});
+  \draw[warm line] (9.35-0.22, 0) rectangle (9.35+0.22, {1*0.42});
+  \node[label text, text=accentorange, below=2pt] at (9.35, 0) {$15$};
+
+  % Explanatory callouts
+  \node[pane, anchor=north west, align=left] at (0.35, 3.65) {13 sets (4--12 members):\\{\footnotesize\color{quietgrey}non-chiral; need a companion}};
+
+  \node[teal pane, anchor=west, align=left] (n14) at (8.25, 2.55) {14: $SU(2)\times SU(3)$\\{\footnotesize\color{quietgrey}chiral, no $e_R^c$}};
+  \draw[second line, line width=0.55pt, ->] (8.68, 2.02) -- (8.68, 0.50);
+
+  \node[warm pane, anchor=west, align=left] (n15) at (8.85, 1.38) {\textbf{15: our family}\\{\footnotesize\color{quietgrey}$SU(5)$: $\bar 5 + 10$}};
+  \draw[warm line, line width=0.6pt, ->] (9.35, 0.86) -- (9.35, 0.50);
+
+  % Note on U(1) single loads below x-axis
+  \node[quiet text, anchor=west] at (0.10, -0.78) {With $U(1)$ single loads: endless sets, starting at 5 members $(1,5,-7,-8,9)$.};
+\end{tikzpicture}
