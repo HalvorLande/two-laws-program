@@ -18,7 +18,7 @@
 \makeatother
 \fancyhead[L]{\footnotesize\color{quietgrey}The View from Within}
 
-\overviewpaper{The View from Within}{How three short laws bridge philosophy and physics, from quantum theory to dark energy}{25 December 2026}
+\overviewpaper{The View from Within}{How three short laws bridge philosophy and physics, from quantum theory to dark energy}{26 December 2026}
 
 \begin{document}
 \maketitlepage
@@ -26,7 +26,7 @@
 \begin{abstract}
 For a century, fundamental physics and philosophy of science have been stuck on opposite sides of an awkward divide. Physics calculates to twelve decimal places inside an inherited framework of complex amplitudes, four-dimensional curved spacetime, gauge forces, and an astonishingly orderly cosmic beginning, treating that framework as brute machinery. Philosophy and idealism ask the deeper root questions, starting from perspective and relation, yet stop at metaphors and almost never confront Born's rule, charge cancellation, black hole entropy, or modern cosmological data.
 
-This paper is a plain-language guide to a research program that tries to walk straight into the empty ground between the two. Starting from three short laws about a world that is only ever met from within by finite viewpoints, together with two explicit facts about the space we live in, we trace a single linked chain of 79 results across four companion physics papers: complex quantum theory, three dimensions of space, one speed limit, Einstein's gravity, the arrow of time, a cosmic beginning, black hole evaporation, forces, neutral atoms, and a live cosmological test where galaxy maps already lean against us by about three standard deviations. Every dependency is tracked, 40 machine-checked Agda modules guard key formal cores, 487 failed claims remain publicly on record, and 40 numbered open problems invite outside teams to repair, extend, or refute the entire attempt.
+This paper is a plain-language guide to a research program that tries to walk straight into the empty ground between the two. Starting from three short laws about a world that is only ever met from within by finite viewpoints, together with two explicit facts about the space we live in, we trace a single linked chain of 79 results across four companion physics papers: complex quantum theory, three dimensions of space, one speed limit, Einstein's gravity, the arrow of time, a cosmic beginning, black hole evaporation, forces, neutral atoms, and a live cosmological test where galaxy maps already lean against us by about three standard deviations. Every dependency is tracked, 40 machine-checked Agda modules guard key formal cores, 487 failed claims in Sprints 1--8 plus 93 in Sprints 11--15 (580 total) remain publicly on record, and 40 numbered open problems invite outside teams to repair, extend, or refute the entire attempt.
 \end{abstract}
 \contentsblock
 
@@ -48,7 +48,7 @@ Our research program sits squarely in the almost-empty space between those two c
 Can one short, philosophically motivated starting point explain why the stage of physics is complex quantum theory, three-dimensional spacetime, Einstein gravity, an arrow of time, and charge-balanced matter, while exposing itself cleanly to experimental refutation?
 \end{puzzle}
 
-This overview tells the whole story in plain language, without requiring a physics degree. All technical proofs, exact citations, and formal dependencies live in four companion physics papers (107 pages in total) and four wider program papers on logic, learning, and mind.
+This overview tells the whole story in plain language, without requiring a physics degree. All technical proofs, exact citations, and formal dependencies live in four companion physics papers (111 pages in total) and four wider program papers on logic, learning, and mind.
 
 \section{Three short laws, and two facts about our home}
 
@@ -113,7 +113,7 @@ The three laws give a surprisingly direct answer. First, Law 0 says alike things
 
 Now place two alike systems alone in a room. Because nothing outside tells them which way is up, what the first system \emph{is} must steer how the second system \emph{changes}. That turns every independent question you can ask about a system into an independent smooth motion it can drive. Count both lists for a system with $n$ distinguishable states:
 \begin{itemize}
-\item With \emph{real} numbers, there are $\tfrac{1}{2}n(n+1)-1$ questions and only $\tfrac{1}{2}n(n-1)$ motions. There are too few motions; two alike things left alone cannot steer each other without a third helper.
+\item With \emph{real} numbers, there are $\tfrac{1}{2}n(n+1)-1$ questions and only $\tfrac{1}{2}n(n-1)$ motions. There are too few motions; two alike things left alone, at fixed relative data, cannot steer each other without a third helper.
 \item With \emph{quaternions}, there are $2n^2-n-1$ questions and $2n^2+n$ motions. There are too many motions.
 \item With \emph{complex} numbers, there are $n^2-1$ questions and $n^2-1$ motions. They match one to one for every $n$.
 \end{itemize}
@@ -222,7 +222,7 @@ Three laboratory experiments strike much deeper:
 
 Because these papers are written for open web and repository publication rather than hiding behind anonymous conventions, Physics IV also documents how the program was actually constructed: by one human author working in structured, adversarial turns with several frontier language models (Claude Opus 5.6, Gemini 4.0 Neon, and earlier GPT-6.3 Astra), audited by independent zero-context readers and formal scripts.
 
-Just as important as the 79 results that survived are the \textbf{487 claims we withdrew} across eight research sprints, whenever a proof broke, a toy shortcut failed, or a stronger counterexample appeared. Keeping the graveyard open alongside the theorems lets any outside reader see where the ice held and where it cracked.
+Just as important as the 79 results that survived are the \textbf{487 claims we withdrew} across Sprints 1--8, plus \textbf{93 more} across the follow-up audits of Sprints 11--15 (580 total), whenever a proof broke, a toy shortcut failed, or a stronger counterexample appeared. Keeping the graveyard open alongside the theorems lets any outside reader see where the ice held and where it cracked.
 
 \section{Beyond physics: logic, learning, and mind}
 \label{sec:wider}
@@ -243,7 +243,7 @@ An \emph{epistemic firewall} separates these wings. You can test or reject our c
 Every physics paper in this set concludes with ten sharply framed open problems (40 in total), each stating what is established now, what proof or calculation is wanted, and what stands at stake. Here are the six biggest open problems across the whole enterprise.
 
 \begin{problem}{Independent human audit}
-\now All 79 results, 40 Agda modules, and 107 pages of physics exposition were built and internally stress-tested by one human and several AI systems, including eight fresh-reader passes.
+\now All 79 results, 40 Agda modules, and 111 pages of physics exposition were built and internally stress-tested by one human and several AI systems, including eight fresh-reader passes and four three-agent audits.
 \wanted Line-by-line scrutiny by outside physicists, mathematicians, and philosophers looking for hidden assumptions, continuum-limit leaps, or fatal counterexamples.
 \stake Until independent researchers verify or break the chain, the entire framework should be read as a serious, disciplined candidate rather than settled physics.
 \end{problem}
@@ -290,10 +290,10 @@ Table~\ref{tab:guide} shows where to go depending on what drew you here.
 \caption{A short guide to the papers in the Three Laws program. The four physics papers stand on their own and can be read without the rest of the repository.}\label{tab:guide}\small
 \begin{tabular}{@{}>{\RaggedRight}p{31mm}>{\RaggedRight}p{68mm}>{\RaggedRight\arraybackslash}p{36mm}@{}}\toprule
 Paper & Core question & Best starting point if you care about\\\midrule
-\textbf{Physics I} (38 pp.) & Why complex quantum theory, 3D space, light cones, area entropy, and Einstein gravity? & The main physics story from start to finish\\
-\textbf{Physics II} (27 pp.) & Why does time run forward, why a beginning, and what happens inside black holes? & Time's arrow, cosmology, and black holes\\
+\textbf{Physics I} (40 pp.) & Why complex quantum theory, 3D space, light cones, area entropy, and Einstein gravity? & The main physics story from start to finish\\
+\textbf{Physics II} (28 pp.) & Why does time run forward, why a beginning, and what happens inside black holes? & Time's arrow, cosmology, and black holes\\
 \textbf{Physics III} (23 pp.) & Why are atoms neutral, why do forces exist, and where do the laws stop? & Particle physics, forces, and open limits\\
-\textbf{Physics IV} (19 pp.) & How can DESI and lab tests refute us? Full 79-row map and 487 withdrawals. & Skeptical testing and honest accounting\\[3pt]
+\textbf{Physics IV} (20 pp.) & How can DESI and lab tests refute us? Full 79-row map and 580 withdrawals. & Skeptical testing and honest accounting\\[3pt]
 \textbf{Papers 0 \& 1} & Why finite records separate Form, Becoming, and Appearance (with Agda proofs). & Logic, philosophy, and foundations\\
 \textbf{Papers 4 \& 5} & Compression ladders, neural grokking, artificial minds, and open choices. & AI, learning, consciousness, and agency\\\bottomrule
 \end{tabular}

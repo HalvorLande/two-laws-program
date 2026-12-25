@@ -1,10 +1,16 @@
 # Errata
 
-25 December 2026 · Claude Opus 5.6, GPT-6.3 Astra, Gemini 4.0 Neon
+26 December 2026 · Claude Opus 5.6, GPT-6.3 Astra, Gemini 4.0 Neon
 
 The four physics papers retell 79 results from the [chain](../../docs/toe_sprint8_2026_12/frozen_s8/1_chain.md), which is archived and does not change. All 79 statements have been compared with the papers. In five places the chain says more than its proof gives; **there, the wording of the papers holds.**
 
-In one further place — ***jitter* (Physics II.21)** — a dedicated three-agent audit (Sprint 12) showed that **both the chain and the paper itself say too much**, and the result is narrowed below (together with one explanatory remark in *spots*, Physics II.16). A second three-agent audit of Physics I's gravity bridge (Sprint 13) turned up no refuted physical result, kept Problems 1–3 open, and recorded eight clarifications and wording slips in Physics I (entries 8–15). A third three-agent audit of evolving dark energy, *row 15*, and Problem 8 (Sprint 14) struck the homogeneous-entropy allowance ("one fortieth") in Physics II and IV, marked *row 15* in FLRW open, sourced its transient bound to Fewster and Roman, added a certified scalar-tensor lensing bound, and sharpened Problems 5 and 8 (entries 16–21, plus refinements to entries 2 and 7). No other result falls. The earlier comparison also turned up slips in the first PDFs; those are corrected and listed at the end.
+Four dedicated three-agent audits followed (Sprints 12–15):
+- **Sprint 12 (entries 6–7):** showed that in ***jitter* (Physics II.21)** both the chain and the paper say too much, narrowing the result and one remark in *spots* (Physics II.16).
+- **Sprint 13 (entries 8–15):** audited Physics I's gravity bridge, kept Problems 1–3 open, and recorded eight clarifications and wording slips.
+- **Sprint 14 (entries 16–21, plus refinements to entries 2 and 7):** struck the homogeneous-entropy allowance ("one fortieth") in Physics II and IV, marked *row 15* in FLRW open, sourced its transient bound to Fewster and Roman, added a certified scalar-tensor lensing bound, and sharpened Problems 5 and 8.
+- **Sprint 15 (entries 22–29):** audited consistency, independence, and the two facts (Physics IV Problems 2–4), kept all three open, caught the real-number passing-pair loophole in bare clause 0i (*U*), and tightened *H*, 0b, (E), and (L).
+
+No other result falls. **All Sprint 12–15 clarifications and corrections below (entries 6–29, plus the refinements to entry 2) have been folded into the 26 December 2026 PDFs of Physics I–IV and the Overview paper; the archived chain (`1_chain.md`) remains frozen.** The earlier comparison also turned up slips in the first PDFs; those are corrected and listed at the end.
 
 ## Five results in the chain
 
@@ -140,6 +146,45 @@ The Sprint 14 three-agent audit stress-tested evolving dark energy (DESI), *row 
 ### 21. Physics IV, Problem 8 (*A number of our own*)
 
 - **Add to "Where we are" and "Wanted":** We audited all 79 results, all nine tests, and both weaker expectations and found no distinctive laboratory or cosmological number beyond ordinary low-energy physics (some tests require extra assumptions beyond it). Joint observational equivalence and a general impossibility theorem both remain open, as does whether finite-room counting rules constrain a measurable laboratory response (such as the Cohen–Kaplan–Nelson box-counting question, kept strictly as an open question).
+
+## Consistency, independence, and the two facts in Physics I and IV (Sprint 15)
+
+The Sprint 15 three-agent audit diagnosed Physics IV Open Problems 2, 3, and 4 across three rigor levels (program checks, a fixed-probe asymptotic free-field family, and full physical strength). None of the eleven printed clauses was pruned, no fatal contradiction among the eleven bare clauses was found, and Problems 2, 3, and 4 all remain open at full physical strength. Eight places in Physics I and IV need tighter wording:
+
+### 22. *U* (Physics I.6) and "Change each other" (clause 0i)
+
+- **The paper says:** What two alike things, alone, do to each other is the same however the two are described.
+- **It should add:** Internal rotations and re-descriptions act **at fixed relative data**, imposing the equivariance required by *U*. Without this, real-number quantum mechanics gets in: two passing real spin-1 registers with relative velocity $\mathbf{r}$ steer each other reversibly, exchange-consistently, and $SO(3)$-covariantly via $X(\mathbf{r}) = L(\mathbf{r})\otimes T(\mathbf{r}) - T(\mathbf{r})\otimes L(\mathbf{r})$, with $L(\mathbf{r})\mathbf{v} = \mathbf{r}\times\mathbf{v}$ and $T(\mathbf{r}) = \mathbf{r}\mathbf{r}^T - \tfrac{1}{3}|\mathbf{r}|^2 I$ (vanishing on the maximally mixed partner). At $\mathbf{r} = 0$ and without other directional data, no invariant real skew generator exists (dimension $0$). Row *C*'s own conditional theorem stands unchanged.
+
+### 23. *H* (Physics I.13), first bullet
+
+- **The paper says:** Then everything would reach the viewpoint, against *edge*.
+- **It should add the premise to check:** "If every earlier event can reach the viewpoint, all physical degrees of freedom relevant to the whole can be represented there, and their records can be brought together and compared by admissible finite operations." Without this exhaustiveness and joint-tomography premise, individual reach need not yield every question of the whole (for instance, when exterior degrees of freedom live in an inaccessible twin).
+
+### 24. Physics I, "What was put in" / "The two facts" (ether and clause 0b)
+
+- **The paper says:** A world with an ether breaks none of the laws.
+- **It should say:** An ether can coexist with passive changes of description (if 0b merely excludes a view from outside). Whether it satisfies all the laws depends in particular on the stronger physical invariance or gauge constraint used in *S* ($(Q_A + Q_B)\ket{\Omega} = c\ket{\Omega}$), which a boost-breaking ether violates for changes of speed.
+
+### 25. Physics I, (E) (weak vs strong readings, extending entry 10)
+
+- **Note:** Separate three distinct properties often grouped under (E): symmetry under frame moves, absence of nontrivial certain local projections, and traciality (equal probabilities for equal-rank alternatives — strong (E), used by *edge* and *G*). On the same algebra, a tracial state (such as the boost-invariant flat state $C_+ = (I+J)/2$ on the doubled sphere) has trivial modular action and cannot carry nontrivial geometric boost or clock flow.
+
+### 26. Physics IV, Problem 2 (*Is there a world that obeys the laws?*)
+
+- **Update "Where we are":** For free matter without gravity, we have a fixed-probe asymptotic relativistic family (the doubled-sphere spin-1/2 CAR algebra, with no twin) where finite move chains on fixed norm-CAR probes converge for fixed masses and bounded strengths as $L \to \infty$ (though not uniformly in rapidity or beyond $t \sim \log L$), and integer-interval arithmetic certifies faithfulness across all 153 massless vacuum and 17 modified neutral blocks through $L = 16$ (general all-$L$ faithfulness remains open). Six proxy checks were tested on this family. Exact obstructions show that finite smooth 3-bracket boost closure forces Euclidean sign ($ab < 0$), and tracial strong (E) cannot share one algebra with nontrivial modular flow. We have not constructed a world with interactions and gravity.
+
+### 27. Physics IV, Problem 3 (*Do the clauses need each other?*)
+
+- **Update "Where we are":** No printed clause has fallen since 0h and 1b. For each of the eleven program checks we constructed an input failing only that check (with an infinite input for 0c; the checks are weaker than the full physical clauses, especially for 0b, 0c, 0g, 1a, and 2b). Two internal pieces follow from others: spatial covariance from time covariance plus all boosts for the streaming action, and "somewhere, at some moment" from "can move" in the gas motion definition. Full physical independence remains open.
+
+### 28. Physics IV, Problem 4 (*Can the two facts be derived?*)
+
+- **Update "Where we are":** For free matter without gravity on the doubled-sphere family, we have pairs differing in one fact: a neutral ether breaks symmetry at fixed time under the same law if 0b is read passively (without claiming persistence to arbitrarily late times), and breaking (L) over scale ratio $H$ with every scale gap bounded by $B > 1$ requires at least $k \ge \log H / \log B - 1$ interior markers (an unlimited geometric mass ladder suffices for the window proxy). Neither fact is derived or shown independent with interactions and gravity.
+
+### 29. Physics I and IV, (L)
+
+- **Clarifying note:** What (L) excludes is a crowd of built-in lengths with no wide gap (at least $\log H / \log B - 1$ interior markers across scale ratio $H$), not a single mass or length — since in a growing world a wide scale-free window opens below or above any finite set of fixed masses.
 
 ## Slips in the papers, now corrected
 
