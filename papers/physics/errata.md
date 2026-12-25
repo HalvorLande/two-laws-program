@@ -4,7 +4,7 @@
 
 The four physics papers retell 79 results from the [chain](../../docs/toe_sprint8_2026_12/frozen_s8/1_chain.md), which is archived and does not change. All 79 statements have been compared with the papers. In five places the chain says more than its proof gives. **There, the wording of the papers holds.**
 
-No result falls. The comparison also turned up two slips in the papers themselves, listed at the end. Gemini has not yet checked this page.
+No result falls. The comparison also turned up slips in the papers themselves. They are corrected, and listed at the end. Gemini has not yet checked this page.
 
 ## Five results in the chain
 
@@ -13,7 +13,7 @@ No result falls. The comparison also turned up two slips in the papers themselve
 - **The chain says:** All changes of viewpoint come little by little.
 - **It should say:** Changes of place and speed come in steps as small as one likes, and so do changes of moment, unless time is Newton's.
 - **Why:** The proof makes a small shift in time from a change of speed and a displacement. In Newton's world the two together give no shift in time. The [proof](../../docs/toe_sprint2_2026_12/frozen_s2/6_fewer_sentences.md) (section 3) does not mention this case.
-- **What it touches:** Little. The light cone (*H*, I.13) rules out Newton's world and does not use small shifts in time. What rests on *H* may use the full sentence. For *S*, which does not rest on it, see the second slip below.
+- **What it touches:** Little. The light cone (*H*, I.13) rules out Newton's world and does not use small shifts in time. What rests on *H* may use the full sentence. For *S*, which does not rest on it, see the last part of this page.
 
 ### 2. *J2* (Physics I.21)
 
@@ -43,7 +43,10 @@ No result falls. The comparison also turned up two slips in the papers themselve
 - **Why:** The word "only" is too strong. The table in the [proof](../../docs/toe_sprint5_2026_12/frozen_s5/4_order_and_true_traces.md) (section 1) already lists the lost half.
 - **What it touches:** The wording only. The balance of order in the proof is unchanged.
 
-## Two slips in the papers
+## Slips in the papers, now corrected
 
-- **Physics II.12, *dark*.** The proof begins: "In the empty room no moment is preferred, so if one is not the last, none is." That line was withdrawn in Sprint 5, because a room can end by chance, with the same odds at every moment. The result does not need it, since it speaks of a viewpoint that goes on without end. Please skip the sentence.
-- **Physics I.16, *S*.** That the rest can read a body's *energy* uses small shifts in time. By the first correction, that part rests on *H* too, and so on both facts, (E) and (L). The same goes for energies in *relative* (I.40). Momentum, spin, center of mass and charge are not affected. The papers count both among the 30 results that need neither fact. For energy this is so only if small shifts in time can be had in some other way, and we have not shown one.
+These stood in the first version of the PDFs (commit `3ca3e9c`, 25 December 2026).
+
+- **Physics II.12, *dark*.** The proof began: "In the empty room no moment is preferred, so if one is not the last, none is." That line was withdrawn in Sprint 5, because a room can end by chance, with the same odds at every moment. The result does not need it, since it speaks of a viewpoint that goes on without end. The line is gone.
+- **Physics I.16, *S*.** That the rest can read a body's *energy* uses small shifts in time. By the first correction, that part rests on *H* too, and so on both facts, (E) and (L). The same goes for energies in *relative* (I.40). Momentum, spin, center of mass and charge are not affected. Both proofs now say so, and so do Physics I and IV where they count the 30 results that need neither fact. The gray lines and the table still follow the chain.
+- **Physics I, section 11.** The introduction promised nine problems. There are ten.
