@@ -1,0 +1,308 @@
+\documentclass[11pt,a4paper]{article}
+\input{physics_style}
+
+% Custom header and title page for the plain-language overview paper
+\makeatletter
+\newcommand{\overviewpaper}[3]{\def\ov@title{#1}\def\ov@sub{#2}\def\ov@date{#3}%
+  \hypersetup{pdftitle={#1: #2},pdfauthor={Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon}}}
+\renewcommand{\maketitlepage}{%
+  \thispagestyle{plain}\begingroup\setlength{\parindent}{0pt}\RaggedRight
+  {\color{accentteal}\smallcapsline{The Three Laws\enspace\textperiodcentered\enspace Plain-Language Overview}\par}\vspace{5mm}
+  {\raggedright\color{titleblue}\fontsize{24}{29}\selectfont\ov@title\par}\vspace{2.5mm}
+  {\large\itshape\color{titleblue!75!black}\ov@sub\par}\vspace{5mm}
+  {\color{titleblue!35}\hrule height 0.6pt}\vspace{3.5mm}
+  {Halvor S. Lande\enspace\textperiodcentered\enspace Claude Opus 5.6\enspace\textperiodcentered\enspace Gemini 4.0 Neon\par}\vspace{1mm}
+  {\small\color{quietgrey}\ov@date\enspace\textperiodcentered\enspace with earlier foundations by GPT-6.3 Astra\par}\vspace{3mm}
+  {\footnotesize\color{quietgrey}Draft overview of the four physics papers and the wider Three Laws program. No physicist outside the project has checked the argument yet. Everything assumed, left open, or currently challenged by data is gathered in the open-problems section before the conclusion.\par}
+  \endgroup\vspace{6mm}}
+\makeatother
+\fancyhead[L]{\footnotesize\color{quietgrey}The View from Within}
+
+\overviewpaper{The View from Within}{How three short laws bridge philosophy and physics, from quantum theory to dark energy}{25 December 2026}
+
+\begin{document}
+\maketitlepage
+
+\begin{abstract}
+For a century, fundamental physics and philosophy of science have been stuck on opposite sides of an awkward divide. Physics calculates to twelve decimal places inside an inherited framework of complex amplitudes, four-dimensional curved spacetime, gauge forces, and an astonishingly orderly cosmic beginning, treating that framework as brute machinery. Philosophy and idealism ask the deeper root questions, starting from perspective and relation, yet stop at metaphors and almost never confront Born's rule, charge cancellation, black hole entropy, or modern cosmological data.
+
+This paper is a plain-language guide to a research program that tries to walk straight into the empty ground between the two. Starting from three short laws about a world that is only ever met from within by finite viewpoints, together with two explicit facts about the space we live in, we trace a single linked chain of 79 results across four companion physics papers: complex quantum theory, three dimensions of space, one speed limit, Einstein's gravity, the arrow of time, a cosmic beginning, black hole evaporation, forces, neutral atoms, and a live cosmological test where galaxy maps already lean against us by about three standard deviations. Every dependency is tracked, 40 machine-checked Agda modules guard key formal cores, 487 failed claims remain publicly on record, and 40 numbered open problems invite outside teams to repair, extend, or refute the entire attempt.
+\end{abstract}
+\contentsblock
+
+\section{The century-old split}
+
+Mainstream physics and philosophy of science have been stuck in an awkward split for a century.
+
+On one side stands fundamental physics, the most accurate predictive enterprise human beings have ever built. It calculates the magnetic moment of an electron to twelve decimal places and tracks colliding black holes across billions of light-years. Yet it does all of this inside an inherited framework: complex Hilbert space, a curved $3+1$-dimensional Lorentzian spacetime, specific gauge symmetries, and a low-entropy Big Bang initial condition so special that Roger Penrose estimated its odds at one in $10^{10^{123}}$ \citep{Penrose1979,Penrose1981}. Physics treats that entire stage as brute machinery. When it tries to dig deeper, through string theory, loop quantum gravity, or holography, it usually adds heavier mathematical machinery on top rather than asking why quantum mechanics, three-dimensional space, and the arrow of time exist in the first place.
+
+On the other side stand philosophy of science and modern idealism, including analytic idealism, panpsychism, and process philosophy. These traditions ask the right foundational questions. They notice that every observation ever made belongs to a perspective inside the world, and they refuse to pretend that an observerless ``view from nowhere'' \citep{Nagel1986} is somehow more real than lived appearance. Yet they almost never pay the mathematical rent. They stop at metaphors and broad conceptual sketches, and they almost never confront Born's rule, anomaly cancellation, Bekenstein--Hawking entropy, or the Dark Energy Spectroscopic Instrument's latest galaxy maps.
+
+\begin{figure}[t]\centering\input{figures/fig_0_split_and_bridge}
+\caption{The century-old split between fundamental physics and philosophy of science, and the bridge attempted by the Three Laws program.}\label{fig:split}
+\end{figure}
+
+Our research program sits squarely in the almost-empty space between those two camps (figure~\ref{fig:split}). Instead of treating the stage of physics as a patchwork of unrelated miracles, we start where philosophers start, with finite witnessing from within, indistinguishability, and no ungrounded preference. Then we try to pay the full mathematical rent: definitions, theorems, quantitative numbers, machine-checked formal cores, and a pre-registered test against real sky data that can prove our picture wrong.
+
+\begin{puzzle}[The wager of this program]
+Can one short, philosophically motivated starting point explain why the stage of physics is complex quantum theory, three-dimensional spacetime, Einstein gravity, an arrow of time, and charge-balanced matter, while exposing itself cleanly to experimental refutation?
+\end{puzzle}
+
+This overview tells the whole story in plain language, without requiring a physics degree. All technical proofs, exact citations, and formal dependencies live in four companion physics papers (107 pages in total) and four wider program papers on logic, learning, and mind.
+
+\section{Three short laws, and two facts about our home}
+
+Textbooks draw the universe from the outside, like a map spread flat on a desk. You can see every star, every clock, and the whole sweep of history at a single glance. That outside vantage is a marvelous tool for calculation, yet nobody has ever occupied it. Every measurement ever recorded belonged to somebody, somewhere, at some moment, able to gather only a finite amount of information.
+
+Instead of pushing that fact to the margins as an embarrassment to be explained away later, we put it first. Two seventeenth-century thoughts from Gottfried Wilhelm Leibniz then do the rest of the framing \citep{LeibnizClarke1717}: two things that cannot be told apart in any way are one thing, and nothing is one way rather than another without a ground. Albert Einstein used both ideas in 1905 without calling them philosophy when he threw out absolute rest and kept the speed of light the same for all observers \citep{Einstein1905}.
+
+Here is the exact text used across all four physics papers. The short codes in brackets label the eleven clauses so that every later result can name precisely what it leans on.
+
+\begin{threelaws}
+\textbf{Law 0 (Appearance).} There is one settled whole {\small(0a)}. It appears only from within {\small(0b)}, to finite viewpoints: finitely many questions settle what one can know {\small(0c)}. A viewpoint is somewhere, at some moment, and faces some way {\small(0e)}, and it can move {\small(0f)}. What is open to it is really open {\small(0g)}. Two things that are alike can change each other, little by little, without a third {\small(0i)}.
+
+\textbf{Law 1 (Form).} What no viewpoint can tell apart is the same {\small(1a)}.
+
+\textbf{Law 2 (Becoming).} Nothing is preferred {\small(2a)}, and nothing is ruled out {\small(2b)}, without a ground. A ground must be settled, and it must be at hand: what does not touch shares only what it has brought with it {\small(2c)}.
+\end{threelaws}
+
+Read these eleven clauses slowly, because nothing hidden is smuggled in behind them.
+
+A \emph{viewpoint} here is nothing mystical. You have one, a digital camera has one, and a single atom that flips into a new state when a photon hits it has one. To appear to a viewpoint simply means to make a difference there. Starting from witnessing from within puts the one datum no human can honestly deny, that experience and perspective exist, at the base of the edifice rather than trying to conjure awareness out of inert clockwork at the end.
+
+\emph{Law 0} says the whole universe is one definite, settled state, yet anyone inside it sees only a finite slice. Inside that slice, many questions remain genuinely open, meaning there is no hidden answer sheet tucked away backstage. That genuine openness also leaves honest room for real choices rather than rigid pre-scripted clockwork, a theme we return to in section~\ref{sec:wider}. The final clause asks for the barest minimum of interaction: two alike things, left alone in a room, must be able to influence each other smoothly without needing a third referee.
+
+\emph{Law 1} trims away phantom machinery. If no viewpoint inside the world could ever distinguish two descriptions, they describe the same reality.
+
+\emph{Law 2} is fairness with locality. If nothing tells two possibilities apart, neither can be favored, so they carry equal odds, and viewpoints in identical situations see the same laws. Conversely, what nothing forbids is allowed to happen. And a reason only counts if it is settled and locally present; an event on the far side of the galaxy cannot steer your laboratory before a signal arrives. Notice that Einstein's principle of relativity is not secretly smuggled in later: for moving viewpoints with nothing to distinguish them, ``nothing is preferred'' already says the laws look the same at every steady speed.
+
+\subsection{Separating universal laws from local facts}
+
+Three short laws still leave room for many kinds of worlds, including tiny barren rooms and crowded worlds filled with invisible winds. To pick out the kind of universe we actually inhabit, the physics papers add two explicit empirical claims about nature.
+
+\begin{keyidea}[Two facts about our world]
+\condE\ In the empty space we know, nothing is settled except the room and the viewpoint.
+
+\condL\ There is a wide window of sizes without any other built-in length.
+\end{keyidea}
+
+Here a viewpoint's \emph{room} means everything it can reach, out to its horizon. Fact \condE\ says that empty space is genuinely empty: it hides no preferred direction, no cosmic breeze, and no secret message. Fact \condL\ says that between the tiny quantum-gravity length and the vast span of the observable cosmos lies an enormous range of scales where space has no built-in ruler of its own.
+
+Keeping the laws separate from \condE\ and \condL\ is one of the best habits of this program. Quantum theory, Born's rule, three dimensions of space, and the arrow of time need neither fact; they come straight from the three laws. The speed of light, Einstein's gravity, and our cosmological predictions do need them. So if an astronomical survey proves one of those predictions wrong, we know immediately whether the blow struck a local fact about our universe or the three laws themselves.
+
+\begin{figure}[t]\centering\input{figures/fig_0_four_papers_map}
+\caption{How the three laws and two local facts feed forward across the four physics papers and connect to the wider program.}\label{fig:map}
+\end{figure}
+
+Figure~\ref{fig:map} shows the complete road ahead. Let us walk through each of the four physics papers in turn.
+
+\section{Building the stage: quantum theory, space, and gravity}
+\label{sec:stage}
+
+\emph{Physics I: From Finite Viewpoints to Quantum Spacetime and Einstein Gravity} asks why the stage of nature looks the way it does, rather than any other way. It builds 42 linked results from the ground up.
+
+\subsection{Why nature calculates with $\sqrt{-1}$}
+
+Fire electrons one by one toward two narrow slits \citep{Tonomura1989}. Each arrives as a single crisp dot, yet after fifty thousand dots the screen displays bright and dark stripes. Places that receive electrons when either slit is open alone go dark when both slits are open. To calculate those stripes, quantum mechanics assigns each path a complex number containing $\ii=\sqrt{-1}$, adds the numbers, and squares the size of the sum:
+\begin{equation}
+p = \abs{a_1 + a_2}^2 = \abs{a_1}^2 + \abs{a_2}^2 + 2\,\mathrm{Re}(a_1^* a_2).
+\end{equation}
+No meter has ever read $\ii$. Why does a theory of real laboratory outcomes insist on complex numbers?
+
+The three laws give a surprisingly direct answer. First, Law 0 says alike things change each other \emph{little by little}. Try to invent ``half a coin flip'' for an ordinary classical coin that only knows heads and tails. You cannot: doing a classical operation twice either leaves the coin alone or flips it cleanly, never passing halfway through. Smooth change forces states where the outcome is genuinely open, and fairness under betting fixes the ordinary rules of probability \citep{deFinetti1937}.
+
+Now place two alike systems alone in a room. Because nothing outside tells them which way is up, what the first system \emph{is} must steer how the second system \emph{changes}. That turns every independent question you can ask about a system into an independent smooth motion it can drive. Count both lists for a system with $n$ distinguishable states:
+\begin{itemize}
+\item With \emph{real} numbers, there are $\tfrac{1}{2}n(n+1)-1$ questions and only $\tfrac{1}{2}n(n-1)$ motions. There are too few motions; two alike things left alone cannot steer each other without a third helper.
+\item With \emph{quaternions}, there are $2n^2-n-1$ questions and $2n^2+n$ motions. There are too many motions.
+\item With \emph{complex} numbers, there are $n^2-1$ questions and $n^2-1$ motions. They match one to one for every $n$.
+\end{itemize}
+Complex numbers are the unique number system in which \emph{what can be the case} and \emph{what can be done} are the exact same list. Combined with fairness across alternatives, that forces the full state space of complex quantum mechanics and Born's squared-length rule for probabilities. And because the whole universe remains one settled state, global evolution can never destroy information: time steps are unitary.
+
+\subsection{Why space has three dimensions}
+
+Paul Ehrenfest noticed in 1917 that planets would spiral out of orbit in four spatial dimensions \citep{Ehrenfest1917}. That tells us why we would not be around to ask in a four-dimensional world, yet it does not explain why space has three dimensions in the first place.
+
+Law 0 says a viewpoint \emph{faces some way}. Take the simplest quantum system that can carry an orientation, a two-level quantum bit (a spin-$\tfrac{1}{2}$ particle). Its pure states form a smooth sphere, the Bloch sphere, which lives in exactly three spatial dimensions. If two viewpoints turn together and send each other the simplest directional messages, the space of directions they share must match the geometry of that sphere: three dimensions, no more and no less \citep{MuellerMasanes2013}.
+
+\subsection{One speed limit, area entropy, and Einstein's gravity}
+
+Now bring in the two facts about our world, \condE\ and \condL. Because a viewpoint is finite, it cannot absorb the entire cosmos at once; something must always stay beyond its reach. If signals could travel infinitely fast, everything could reach everywhere instantaneously and that boundary would collapse. Combining finite reach with relativity carves a single speed limit, the light cone, shared by light, gravity, and every fast particle.
+
+Next, draw a closed boundary around a viewpoint's room. How much information can the inside share with the outside? Because interactions are local, only degrees of freedom touching the boundary connect the two sides. The maximum entanglement across the surface therefore scales with its \emph{area}, not its volume \citep{Bekenstein1973,Srednicki1993}. Let $\eta$ be the fixed amount of entropy each unit of area can carry.
+
+Now drop a lump of energy into the room. That energy changes the information balance inside. Following the thermodynamic insight pioneered by Ted Jacobson \citep{Jacobson1995,Jacobson2016}, the only way the area's entropy budget can stay in equilibrium for every local viewpoint is for the boundary area itself to shrink and bend in proportion to the energy flowing through it. That bending is Einstein's field equation of general relativity, with Newton's gravitational constant fixed directly by the information capacity of area:
+\begin{equation}
+G = \frac{1}{4\hbar\eta}.
+\end{equation}
+Gravity is not an extra force painted onto a rigid box. It is the bookkeeping bill that space pays whenever energy changes what a finite viewpoint can know.
+
+Along the same chain in Physics I, two more everyday mysteries drop out without extra axioms. Every kind of particle acquires an antimatter twin with opposite charge, and identical matter particles obey Wolfgang Pauli's exclusion principle, refusing to crowd into the same state, which is why atoms stay puffy and a wooden table holds up your coffee cup. Finally, because gravity answers to quantum matter that can sit in two places at once, spacetime geometry itself can sit in superposition.
+
+\section{Time's arrow, the cosmic beginning, and black holes}
+\label{sec:time}
+
+\emph{Physics II: Time's Arrow, the Cosmic Beginning, and Black Holes from Within} takes on 28 results about why yesterday feels utterly different from tomorrow.
+
+\subsection{The broken cup and Boltzmann's trap}
+
+Drop a coffee cup and it shatters. Yet every collision between its atoms obeys laws that work just as cleanly backward as forward. Ludwig Boltzmann explained why the cup breaks tomorrow: there are unimaginably more ways to be a heap of shards than an intact cup, so random motion drifts toward higher entropy.
+
+The trouble is that Boltzmann's counting works backward too. Given only the present state of the room, the overwhelmingly most likely past is also higher entropy: your half-melted ice cube probably froze by a freak fluctuation, and your family photographs assembled themselves from dust. Even worse, if the universe sat in eternal equilibrium waiting for rare fluctuations \citep{Boltzmann1895}, single brains with false memories would outnumber real histories by an incomprehensible margin. Standard physics escapes this trap by adding a brute assumption called the \emph{past hypothesis} \citep{Albert2000}: the universe just happened to start in astonishingly good order.
+
+\subsection{Order from growth, seen from within}
+
+The view from within flips the problem upside down. First, the whole universe has no external clock sitting outside it, so the whole has no date. What \emph{can} have a beginning is the past of a viewpoint inside it.
+
+Ask a sharp question: what does it take for a viewpoint to hold even a single trustworthy record of the past? In Physics II we show that any viewpoint holding a true trace must have a finite past with a definite start. And at that start, the room was as small as a room can be: it had only \emph{one} way to be.
+
+Pause over what that means. A room with only one possible state cannot be ``improbably ordered'' or ``disordered.'' There is nothing there to arrange! As the room grows, its number of possible states swells while the actual state carried forward stays constrained by its single origin. \emph{Order is not an unexplained miracle smuggled in at $t=0$; new order is created by the growth of the room itself.} Both light waves radiating outward and memories written into brains and rocks point in the exact same direction: away from that small start.
+
+Even better, an empty room whose size fluctuates by chance tends to grow rather than shrink, simply because larger rooms offer exponentially more ways to be. And if a viewpoint can go on without end, empty space cannot collapse back to nothing; its dark energy must be positive. If the earliest room grew smoothly step by step, the ripples frozen into the oldest light in the sky directly count that early growth.
+
+\subsection{Black holes keep their receipts}
+
+Black holes were long thought to break quantum mechanics. Throw an encyclopedia into a black hole, wait billions of years for Hawking radiation to evaporate the hole completely \citep{Hawking1975}, and if the glow is purely thermal, the book appears erased from history.
+
+Under Law 0, the whole remains settled and nothing is ever lost. A black hole has a finite number of internal states proportional to its horizon area, and whatever falls in must come back encoded in subtle correlations among the outgoing radiation. As the hole evaporates, the entanglement between the hole and its glow rises until roughly halfway through its life and then falls back to zero, tracing Don Page's famous curve \citep{Page1993,Page2013}. What waits behind the horizon of a very old black hole remains honestly open, yet the book is never burned.
+
+\section{Forces, neutral atoms, and where the laws stop}
+\label{sec:forces}
+
+\emph{Physics III: What Finite Viewpoints Say About Forces and Matter} tackles 8 further results and asks one of the most humbling questions in science: how much of particle physics is forced by first principles, and how much is local detail?
+
+\subsection{Why two strangers balance to twenty-one digits}
+
+Your hand contains roughly $10^{26}$ electrons and just as many protons, yet it does not explode from electric repulsion. Laboratory measurements confirm that the electric charges of the electron and the proton cancel to one part in $10^{21}$ \citep{Bressi2011}.
+
+Think about how bizarre that is. The electron and the proton are not mirror twins; the electron's twin is the positron. The proton is 1,836 times heavier, has a physical size, feels the strong nuclear force, and is built from three quarks of charges $+\tfrac{2}{3}$, $+\tfrac{2}{3}$, and $-\tfrac{1}{3}$. The electron feels no strong force and looks like a point. How do two complete strangers agree on the exact same electric charge to twenty-one decimal places?
+
+In 1972 physicists discovered that quantum theories of the weak force blow up mathematically unless certain sums of all particle charges vanish \citep{Bouchiat1972,GrossJackiw1972}. Quarks and electrons spoil the sums in equal and opposite amounts, rescuing each other. Physics III traces why finite-viewpoint physics enforces this bookkeeping in the first place.
+
+First, imagine a conserved quantity like baryon number that has no long-range force field attached to it. Drop $10^{57}$ baryons into a black hole. Because no field reaches outside, the black hole's Hawking glow cannot tell how many baryons are inside, so the hole shrinks while trying to hide $10^{57}$ distinct internal labels inside a horizon that soon runs out of states. To avoid that contradiction, any exact conserved quantity with arbitrarily many values must carry a long-range field: \emph{a conserved number brings a force.}
+
+Second, in a world with finitely many states per region and a window of nearly free waves, the charges of left-handed and right-handed particles must balance, and the number of weak doublets must be even. For our weak force, that balance equation forces the hydrogen atom to be electrically neutral. Physics III also proves that a finite-state world can host the famously lopsided, left-handed weak force if any grid-like space can.
+
+\subsection{The grammar, not the sentence}
+
+Here is where intellectual honesty matters most. Many ambitious theories try to claim they predict every particle mass and force constant out of thin air. Ours does not.
+
+The three laws do \emph{not} prove that forces beyond gravity must exist. They do \emph{not} single out the Standard Model's three forces ($\mathrm{SU}(3)\times\mathrm{SU}(2)\times\mathrm{U}(1)$), nor explain why matter repeats in three generations, nor calculate the electron's mass. To test whether our matter table is secretly unique, we ran a complete census of all smallest consistent matter sets with up to 15 chiral members. Fifteen families pass the rules; ours is one allowed sentence among others.
+
+The three laws give the \emph{grammar} of forces and matter. They do not dictate the specific \emph{sentence} spoken by our universe.
+
+\section{Putting the theory in harm's way}
+\label{sec:falsify}
+
+\emph{Physics IV: How to Show That the Three Laws Are Wrong} is the paper that keeps the rest of the program honest. A framework that explains everything and risks nothing is not physics.
+
+\subsection{The live test in the sky}
+
+In 2025, the Dark Energy Spectroscopic Instrument (DESI) mapped more than 14 million galaxies and quasars \citep{DESI2025}. Combined with the cosmic microwave background and exploding stars, the sky leaned toward a startling possibility: dark energy might not be a constant property of empty space after all, it might be changing over cosmic time. After updated supernova calibrations \citep{Popovic2025,Hoyt2026} and DESI's July 2026 measurements from distant hydrogen clouds \citep{DESI2026}, the preference for changing dark energy stands at roughly $3.2$ standard deviations with exploding stars and $2.7$ without them.
+
+This hits our program squarely on the chin. Under our strong reading of fact \condE, empty space holds nothing that can trade energy with matter or mark a clock, so its energy density must stay strictly constant ($w = -1$) everywhere and always. If dark energy really varies, our strong reading of \condE\ is false, and the 48 results that lean on it (including our derivation of exact Einstein gravity in our actual sky) fall or become mere approximations.
+
+It is far too easy to move goalposts after data arrive. So Physics IV records an explicit, dated verdict rule written on 24 December 2026, before the Euclid satellite and Rubin Observatory finish their surveys:
+\begin{breakbox}[Our pre-registered dark energy verdict]
+We will concede that dark energy changes and that our strong reading of \condE\ is false of our universe if, by the end of 2030, galaxy maps, the oldest light, and at least two large supernova catalogs together reject a constant by at least $5\sigma$, while at least $3\sigma$ remains when leaving out the stars, the oldest light, DESI, or Euclid. If the evidence still sits between $3\sigma$ and $5\sigma$ at the end of 2030, we will state plainly that the sky leans against us and that we have no answer.
+\end{breakbox}
+
+\subsection{What strikes the laws themselves}
+
+Notice the exact blast radius. Changing dark energy would strike fact \condE, telling us that what we call empty space actually contains a hidden substance or interacts with dark matter. It would \emph{not} refute the three laws themselves.
+
+Three laboratory experiments strike much deeper:
+\begin{enumerate}
+\item \emph{Spontaneous collapse of a quantum superposition.} If ongoing matter-wave interferometry with heavy nanoparticles \citep{Pedalino2026} discovers that quantum superpositions collapse on their own without any environmental record, unitarity breaks and the three laws fall directly, with no escape hatch.
+\item \emph{Gravity that refuses to entangle.} If two tiny masses interact only through gravity and fail to become entangled \citep{Bose2017,MarlettoVedral2017}, our quantum-spacetime bridge breaks.
+\item \emph{Two distinct top speeds.} Precision comparisons of gravitational waves and gamma rays already match the speed of light to one part in $10^{15}$ \citep{Abbott2017}. Any verified mismatch would break the single light cone shared across all matter.
+\end{enumerate}
+
+\subsection{How this work was built, and what failed}
+
+Because these papers are written for open web and repository publication rather than hiding behind anonymous conventions, Physics IV also documents how the program was actually constructed: by one human author working in structured, adversarial turns with several frontier language models (Claude Opus 5.6, Gemini 4.0 Neon, and earlier GPT-6.3 Astra), audited by independent zero-context readers and formal scripts.
+
+Just as important as the 79 results that survived are the \textbf{487 claims we withdrew} across eight research sprints, whenever a proof broke, a toy shortcut failed, or a stronger counterexample appeared. Keeping the graveyard open alongside the theorems lets any outside reader see where the ice held and where it cracked.
+
+\section{Beyond physics: logic, learning, and mind}
+\label{sec:wider}
+
+Although the four physics papers stand completely on their own, they are one wing of a broader three-law architecture documented in Papers 0, 1, 4, and 5 of the repository. Knowing how the wings fit together helps explain why the starting point feels so natural.
+
+\emph{Foundations of logic and records (Papers 0 and 1).} Paper 0 starts without any metaphysics at all and asks what any system of finite public records needs in order to distinguish what \emph{could} occur from what \emph{did} occur. For one given reader, exactly two structural roles emerge: Form (Law 1) and Becoming (Law 2). Paper 1 then proves with machine-checked Agda models that bare Form and Becoming leave room for a flat, lifeless world unless we ask a third question: \emph{for whom?} Introducing finite viewpoints and living measures inside the world brings in Law 0, making constructive idealism a structural necessity rather than an ornament.
+
+\emph{Emergence and machine learning (Paper 4).} Finite viewpoints cannot memorize an endless universe raw; they survive by compressing experience into reusable layers. Paper 4 applies this compression-ladder lens to neural networks, investigating why trained models abruptly snap from brittle memorization to compact general rules (the phenomenon called \emph{grokking}) and setting out prospective empirical tests.
+
+\emph{Consciousness and lawful agency (Paper 5).} If a machine builds a brilliant compressed model of the world and speaks fluently about itself, does that make it a lived subject? Paper 5 argues no: compression is not a witness. It also examines an age-old philosophical trap known as Hume's fork, which says your actions are either rigidly determined by past causes (no freedom) or else random coin-flips (no authorship). Inside our framework, Law 0's genuine openness and Law 2's equal-ground ties create lawful open junctions where history is neither pre-scripted clockwork nor arbitrary rule-breaking. That does not prove human free will as a theorem, yet it removes the classical physics wall that declared real agency impossible.
+
+An \emph{epistemic firewall} separates these wings. You can test or reject our cosmology without touching the neural-network work, and you can study the quantum-gravity chain without subscribing to any claim about artificial minds.
+
+\section{Open problems}
+\label{sec:open}
+
+Every physics paper in this set concludes with ten sharply framed open problems (40 in total), each stating what is established now, what proof or calculation is wanted, and what stands at stake. Here are the six biggest open problems across the whole enterprise.
+
+\begin{problem}{Independent human audit}
+\now All 79 results, 40 Agda modules, and 107 pages of physics exposition were built and internally stress-tested by one human and several AI systems, including eight fresh-reader passes.
+\wanted Line-by-line scrutiny by outside physicists, mathematicians, and philosophers looking for hidden assumptions, continuum-limit leaps, or fatal counterexamples.
+\stake Until independent researchers verify or break the chain, the entire framework should be read as a serious, disciplined candidate rather than settled physics.
+\end{problem}
+
+\begin{problem}{Deriving the furniture of our universe}
+\now The laws derive the stage (complex quantum mechanics, 3D space, Einstein gravity, time's arrow) and the grammar of forces (charge balance, gauge fields from conserved numbers), yet leave out particle masses, force strengths, the exact Standard Model gauge group, three generations of matter, and the identity of dark matter.
+\wanted Either a deeper principle within the three laws that narrows the 15-set matter census down toward our world, or a proof that these numbers are genuinely contingent facts about our particular cosmos.
+\stake Decides whether the program stops at the laws of the stage or reaches all the way to the actors on it.
+\end{problem}
+
+\begin{problem}{The fate of empty space and dark energy}
+\now Our strong reading of \condE\ predicts $w=-1$, while current galaxy and supernova datasets lean against a constant at roughly $3.2\sigma$.
+\wanted Final cosmological verdicts from DESI, Euclid, and the Rubin Observatory by 2030, alongside theoretical work on whether a weaker, dynamic version of \condE\ can still derive local gravity.
+\stake If $w \ne -1$ reaches our $5\sigma$ threshold, 48 of our 79 results lose their claim to describe empty space directly.
+\end{problem}
+
+\begin{problem}{Why is our room so huge?}
+\now Fact \condL\ assumes a wide window of scales between the Planck length and the cosmic horizon (about $61$ orders of magnitude, giving $\sim 2\times 10^{122}$ entropy units).
+\wanted A derivation from the three laws explaining why a viable universe of finite viewpoints must be astronomically large rather than a tiny ten-qubit room.
+\stake Resolving this would eliminate the cosmological hierarchy problem from our starting list and shrink the two empirical facts toward zero.
+\end{problem}
+
+\begin{problem}{Closing the formal-to-physical bridge}
+\now Forty-three of the 79 results have machine-checked Agda cores in strict safe mode, yet those modules verify finite algebraic skeletons rather than the full continuum limits used in spacetime and field theory.
+\wanted Formalized proofs of the continuum bridges, tighter handling of the two descriptions of empty space in Physics I, and a full account of what lies inside a very old black hole in Physics II.
+\stake Separates airtight mathematical derivations from plausible physical approximations.
+\end{problem}
+
+\begin{problem}{One universe, or many?}
+\now Because the three laws allow multiple matter tables and leave local facts like \condE\ and \condL\ open, they do not yet tell us whether our universe is the unique viable world or one branch among many.
+\wanted A clear classification of which finite-viewpoint worlds satisfy all eleven clauses without collapsing into triviality.
+\stake Answers whether the ultimate explanation of our cosmos is necessity or selection among lawful worlds.
+\end{problem}
+
+\section{Where to read next}
+
+The century-old divide between physics and philosophy has lasted so long because crossing it is uncomfortable from both ends. Physicists rightly distrust grand verbal stories that never survive contact with an equation or a telescope. Philosophers rightly distrust theories that treat human perspective as an accidental footnote to equations floating in nowhere.
+
+We do not claim to have closed that gap for good. What we offer is a working bridge you can actually walk across, kick the struts of, and try to break. Every assumption is labeled, every failed attempt is logged, and the sky is already running the sharpest test.
+
+Table~\ref{tab:guide} shows where to go depending on what drew you here.
+
+\begin{table}[htbp]\centering
+\caption{A short guide to the papers in the Three Laws program. The four physics papers stand on their own and can be read without the rest of the repository.}\label{tab:guide}\small
+\begin{tabular}{@{}>{\RaggedRight}p{31mm}>{\RaggedRight}p{68mm}>{\RaggedRight\arraybackslash}p{36mm}@{}}\toprule
+Paper & Core question & Best starting point if you care about\\\midrule
+\textbf{Physics I} (38 pp.) & Why complex quantum theory, 3D space, light cones, area entropy, and Einstein gravity? & The main physics story from start to finish\\
+\textbf{Physics II} (27 pp.) & Why does time run forward, why a beginning, and what happens inside black holes? & Time's arrow, cosmology, and black holes\\
+\textbf{Physics III} (23 pp.) & Why are atoms neutral, why do forces exist, and where do the laws stop? & Particle physics, forces, and open limits\\
+\textbf{Physics IV} (19 pp.) & How can DESI and lab tests refute us? Full 79-row map and 487 withdrawals. & Skeptical testing and honest accounting\\[3pt]
+\textbf{Papers 0 \& 1} & Why finite records separate Form, Becoming, and Appearance (with Agda proofs). & Logic, philosophy, and foundations\\
+\textbf{Papers 4 \& 5} & Compression ladders, neural grokking, artificial minds, and open choices. & AI, learning, consciousness, and agency\\\bottomrule
+\end{tabular}
+\end{table}
+
+If you want the full physics narrative from the ground up, start with \emph{Physics I}. If you prefer to see immediately where the whole theory sticks its neck out and could break, start with \emph{Physics IV}. Either way, the doors are open, and the 40 open problems are waiting.
+
+{\linespread{0.98}\footnotesize\setlength{\bibsep}{0.6pt}
+\bibliographystyle{plainnat}
+\bibliography{physics}}
+
+\end{document}

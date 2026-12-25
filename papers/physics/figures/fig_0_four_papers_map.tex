@@ -1,0 +1,61 @@
+\begin{tikzpicture}[figure]
+  % Top row: The Root (fits cleanly within 142mm)
+  \node[pane, text width=82mm, inner sep=6pt, align=center] (laws) at (-2.45, 4.85) {%
+    {\color{titleblue}\bfseries The Three Laws (11 clauses)}\\[2pt]
+    Law 0: Appearance from within to finite viewpoints\\
+    Law 1: What no viewpoint can tell apart is the same\\
+    Law 2: Nothing preferred or ruled out without a local ground
+  };
+
+  \node[warm pane, text width=44mm, inner sep=6pt, align=center] (facts) at (4.55, 4.85) {%
+    {\color{accentorange}\bfseries Two facts about home}\\[2pt]
+    \condE\ Empty space is empty\\
+    \condL\ Wide window of sizes\\
+    {\color{quietgrey}(needed above the light cone)}
+  };
+
+  % Middle row: Physics I, II, III, IV
+  \node[pane, text width=28.5mm, minimum height=30mm, align=left, inner sep=5pt] (p1) at (-5.25, 1.55) {%
+    {\color{titleblue}\bfseries Physics I}\\[-1pt]
+    {\color{quietgrey}38 pp. \textperiodcentered\ 42 rows}\\[3pt]
+    Complex $\psi$, Born's rule, 3D space, light cone, area entropy, Einstein gravity, Pauli rule
+  };
+
+  \node[pane, text width=28.5mm, minimum height=30mm, align=left, inner sep=5pt] (p2) at (-1.75, 1.55) {%
+    {\color{titleblue}\bfseries Physics II}\\[-1pt]
+    {\color{quietgrey}27 pp. \textperiodcentered\ 28 rows}\\[3pt]
+    Arrow of time, finite past of a viewpoint, order from growth, $\Lambda>0$, Page curve
+  };
+
+  \node[pane, text width=28.5mm, minimum height=30mm, align=left, inner sep=5pt] (p3) at (1.75, 1.55) {%
+    {\color{titleblue}\bfseries Physics III}\\[-1pt]
+    {\color{quietgrey}23 pp. \textperiodcentered\ 8 rows}\\[3pt]
+    Black holes force gauge fields, charge balance, neutral atoms, where laws stop
+  };
+
+  \node[warm pane, text width=28.5mm, minimum height=30mm, align=left, inner sep=5pt] (p4) at (5.25, 1.55) {%
+    {\color{accentorange}\bfseries Physics IV}\\[-1pt]
+    {\color{quietgrey}19 pp. \textperiodcentered\ full map}\\[3pt]
+    Live DESI test ($w=-1$), 2030 verdict rule, lab tests, 79-row map, 487 withdrawals
+  };
+
+  % Arrows from Root to Papers
+  \draw[main line, ->] (-5.25, 3.82) -- (-5.25, 3.12);
+  \draw[main line, ->] (-1.75, 3.82) -- (-1.75, 3.12);
+  \draw[warm line, ->] (4.55, 3.82) -- (4.55, 3.45) -- (-4.35, 3.45) -- (-4.35, 3.12);
+  \draw[warm line, ->] (4.55, 3.45) -- (5.25, 3.45) -- (5.25, 3.12);
+
+  % Forward chain arrows between papers
+  \draw[main line, ->] (p1.east) -- (p2.west);
+  \draw[main line, ->] (p2.east) -- (p3.west);
+  \draw[warm line, ->] (p3.east) -- (p4.west);
+
+  % Bottom strip: Wider program
+  \node[teal pane, text width=132mm, inner sep=6pt, align=center] (wider) at (0, -1.25) {%
+    {\color{accentteal}\bfseries Companion wings of the wider program (modular, independently testable)}\\[3pt]
+    {\bfseries Papers 0 \& 1:} Logical foundations, finite public records, and why shared worlds need Law 0\\[1.5pt]
+    {\bfseries Papers 4 \& 5:} Neural grokking, compression ladders, and lawful agency inside open ties
+  };
+
+  \draw[second line, dashed, <->] (0, -0.02) -- (0, -0.52);
+\end{tikzpicture}

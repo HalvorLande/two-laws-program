@@ -1,0 +1,35 @@
+\begin{tikzpicture}[figure]
+  % Left box: Mainstream Fundamental Physics
+  \node[pane, text width=56mm, minimum height=31mm, align=left, inner sep=6pt] (phys) at (-3.55, 2.75) {%
+    {\color{titleblue}\bfseries Mainstream fundamental physics}\\[3pt]
+    Calculates to twelve decimal places.\\[2pt]
+    Treats Hilbert space, $3+1$ spacetime, gauge symmetry, and a tidy Big Bang as inherited brute machinery.\\[2pt]
+    {\color{quietgrey}Adds heavier machinery on top rather than asking why the stage exists.}
+  };
+
+  % Right box: Mainstream Philosophy of Science & Idealism
+  \node[warm pane, text width=56mm, minimum height=31mm, align=left, inner sep=6pt] (phil) at (3.55, 2.75) {%
+    {\color{accentorange}\bfseries Philosophy of science \& idealism}\\[3pt]
+    Asks the right root questions.\\[2pt]
+    Starts from perspective, experience, and relation rather than dead matter.\\[2pt]
+    {\color{quietgrey}Stops at metaphors; rarely confronts Born's rule, charge balance, or DESI.}
+  };
+
+  % Gap divider between them
+  \draw[quiet line, dashed] (0, 4.4) -- (0, 1.1);
+  \node[fill=white, inner sep=2.5pt, font=\figfont\itshape, text=accentred] at (0, 2.75) {the gap};
+
+  % Bottom bridge box: The Three Laws Program
+  \node[teal pane, text width=130mm, align=center, inner sep=7pt] (bridge) at (0, -1.25) {%
+    {\color{accentteal}\bfseries The Three Laws program: starting inside, paying the full mathematical rent}\\[4pt]
+    One root (finite witnessing from within, indistinguishability, no ungrounded preference)\\
+    $\longrightarrow$ complex quantum theory, 3D space, Einstein gravity, time's arrow, neutral atoms, and a sky test.\\[3pt]
+    {\color{quietgrey}79 results \enspace\textperiodcentered\enspace 40 Agda modules \enspace\textperiodcentered\enspace 40 open problems \enspace\textperiodcentered\enspace 487 withdrawn claims on record}
+  };
+
+  % Connecting arrows anchored cleanly to node borders
+  \draw[main line, ->] (phys.south) -- (phys.south |- bridge.north)
+    node[midway, left=3pt, quiet text] {mathematical rigor};
+  \draw[warm line, ->] (phil.south) -- (phil.south |- bridge.north)
+    node[midway, right=3pt, quiet text] {first-person root};
+\end{tikzpicture}
