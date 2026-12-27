@@ -1,16 +1,24 @@
 # Errata
 
-26 December 2026 · Claude Opus 5.6, GPT-6.3 Astra, Gemini 4.0 Neon
+27 December 2026 · Claude Opus 5.6, GPT-6.3 Astra, Gemini 4.0 Neon
 
 The four physics papers retell 79 results from the [chain](../../docs/toe_sprint8_2026_12/frozen_s8/1_chain.md), which is archived and does not change. All 79 statements have been compared with the papers. In five places the chain says more than its proof gives; **there, the wording of the papers holds.**
 
-Four dedicated three-agent audits followed (Sprints 12–15):
+Twelve dedicated three-agent audits followed (Sprints 12–23):
 - **Sprint 12 (entries 6–7):** showed that in ***jitter* (Physics II.21)** both the chain and the paper say too much, narrowing the result and one remark in *spots* (Physics II.16).
 - **Sprint 13 (entries 8–15):** audited Physics I's gravity bridge, kept Problems 1–3 open, and recorded eight clarifications and wording slips.
 - **Sprint 14 (entries 16–21, plus refinements to entries 2 and 7):** struck the homogeneous-entropy allowance ("one fortieth") in Physics II and IV, marked *row 15* in FLRW open, sourced its transient bound to Fewster and Roman, added a certified scalar-tensor lensing bound, and sharpened Problems 5 and 8.
 - **Sprint 15 (entries 22–29):** audited consistency, independence, and the two facts (Physics IV Problems 2–4), kept all three open, caught the real-number passing-pair loophole in bare clause 0i (*U*), and tightened *H*, 0b, (E), and (L).
+- **Sprint 16 (entries 30–31):** audited Physics I Problem 2 (two descriptions of empty space), joined both states in a finite-$D$ clock-dressed model with sharp rare-mode slopes and two-clock nested cuts, and kept the physical boost/edge bridge open.
+- **Sprint 17 (entries 32–33, plus refinements to entries 3 and 4):** audited Physics II Problems 6–7 (room duration, record trust, and *dark*/*kept*/*18b*), mapped four cosmological architectures against readings of 0c, and exposed the one-room vs. all-rooms measure fork.
+- **Sprint 18 (entries 34–36, plus refinement to entry 8):** audited Physics I Problem 1 (finite-$D$ Borchers, Reeh–Schlieder, and Guido–Longo), proving finite-room leak, cost, and mirror-energy bounds while keeping physical uniform continuum bounds open.
+- **Sprint 19 (entries 37–39):** audited Physics III Problems 1 and 4 and *Links with few ways*, proving a room-size-independent cutoff for responding Abelian matter, strong-coupling density-wave balance, and a leaky-wall bound while keeping chiral lattice construction and interacting particle interpretation open.
+- **Sprint 20 (entries 40–43):** audited Physics II Problems 1–2, *ends* Lemmas 1–2, and §4.3, closing the printed Lemma 2 mirror gap, catching the §4.3 overclaim and pure-orbit degeneracy obstruction, and sharpening the waiting/branching measure fork.
+- **Sprint 21 (entries 44–47):** audited Physics III Problems 2–3, *17*, *force*, *faint*, and §7.1/§7.4, adding a self-gravitating two-hole merger upper bound, exact mod-$k$ code range, and neutral $\mathbb{Z}_2$-only record models while keeping both problems open.
+- **Sprint 22 (entries 48–51):** audited Physics I Problems 9 and 4, *X*, *cone*, §4, *flow*, and *D*, replacing the strong relational use of Law 1 in *cone* with pair momentum trades (keeping step 7 and (L) for local cones), tightening *X* and *flow*, and charting spinless $d \ge 4$ matter.
+- **Sprint 23 (entries 52–54):** audited Physics II Problems 3–4, §`sec:order`, §`sec:grow`, and *fill*, separating global Haar rarity from local splitting genericity, proving an autonomous "even or moving, not both" theorem, and tightening *fill* and first-room counting examples.
 
-No other result falls. **All Sprint 12–15 clarifications and corrections below (entries 6–29, plus the refinements to entry 2) have been folded into the 26 December 2026 PDFs of Physics I–IV and the Overview paper; the archived chain (`1_chain.md`) remains frozen.** The earlier comparison also turned up slips in the first PDFs; those are corrected and listed at the end.
+No other result falls. **All Sprint 12–23 clarifications and corrections below (entries 6–54, plus the refinements to entries 2, 3, 4, and 8) have been folded into the 27 December 2026 PDFs of Physics I–IV and the Overview paper; the archived chain (`1_chain.md`) remains frozen.** The earlier comparison also turned up slips in the first PDFs; those are corrected and listed at the end.
 
 ## Five results in the chain
 
@@ -32,14 +40,14 @@ No other result falls. **All Sprint 12–15 clarifications and corrections below
 
 - **The chain says:** Dark energy is positive. The room must last longer than light needs to cross it, but need not last for ever.
 - **It should say:** In the empty space of a viewpoint that goes on without end, dark energy is positive.
-- **Why:** The proof asks what reaches a viewpoint in the end. For a viewpoint that ends it gives nothing, as the [proof itself](../../docs/toe_sprint3_2026_12/frozen_s3/13_hard_questions.md) says (section 4). The weaker condition came in with Sprint 5, and we find no proof of it in the notes.
+- **Why:** The proof asks what reaches a viewpoint in the end. For a viewpoint that ends it gives nothing, as the [proof itself](../../docs/toe_sprint3_2026_12/frozen_s3/13_hard_questions.md) says (section 4). The weaker condition came in with Sprint 5, and we find no proof of it in the notes. *(Sprint 17 clarification: "gives nothing" applies to a hard maximum age $T_{\max}$, which leaves $\Lambda = 0$ open and yields only the single-slice central-geodesic AdS$_4$ lower bound $\Lambda \ge -3\pi^2/(4c^2 T_{\max}^2)$. Stochastic ends without a hard cap can still exclude $\Lambda \le 0$ under either a uniform finite bound on jointly testable questions with clean ends, or momentary finite access with exhaustive access to a common pure state and preserved tracial comparisons.)*
 - **What it touches:** *pace* (II.14), *down* (II.15) and *jitter* (II.21), which name *dark*. Whoever takes the sign of dark energy from the sky, where it is measured to be positive, does not need this row for them.
 
 ### 4. *kept* (Physics II.22)
 
 - **The chain says:** In a finite room, what can be asked from now on can also be asked from any later moment on. This holds only as long as the room lasts.
 - **It should say:** This holds in a finite room in which all moments are alike and that lasts without end.
-- **Why:** If the room ends, the later stretch of time is the shorter one, and the two are no longer alike. The result then holds only nearly: the better, the longer the rest of the room's life is against the time that one waits.
+- **Why:** If the room ends, the later stretch of time is the shorter one, and the two are no longer alike. The result then holds only nearly: the better, the longer the rest of the room's life is against the time that one waits. *(Sprint 17 clarification: under stationarity and a common nested capacity budget $N$, mean capacity loss scales as at most $N(1 - e^{-\Gamma s})$ for a stochastic exit rate $\Gamma$, or $sN/(T_{\max}-s+1)$ for a fixed life $T_{\max}$; neither gives a per-book or evaporation-deadline guarantee for *18b*.)*
 - **What it touches:** The return of what falls into a black hole (*18a*, II.24, and *18b*, II.25), and with them *inside* (II.28). They need a room that lasts without end, or very much longer than the hole.
 
 ### 5. *order* (Physics II.4)
@@ -75,7 +83,7 @@ The Sprint 13 three-agent audit of Physics I's gravity bridge neither derives no
 ### 8. Problem 1 (*Theorems for finite rooms*), the number $5\times 10^{-26}$ and "Wanted"
 
 - **The paper says:** "$5\times 10^{-26}$, for a laboratory of one meter, on the way from the price of a cut to Einstein's equation" — placed right after the sentence on Borchers, Reeh–Schlieder, and Guido–Longo, where it reads as covering those three theorems. "Wanted" asks for finite-$D$ versions of the three theorems for all states.
-- **It should say:** $5\times 10^{-26} = 4\times 2a/R$ is the error of the cut price alone; we have no such error bound for the three infinite-dimensional theorems. For the factor $2\pi$ there is a conditional finite-$D$ two-test lemma (half-turn plus finite-shift Jensen exclusion), whose seven inputs are not supplied by *5* and *6*. "Wanted" should specify states of bounded energy at a stated norm budget, since no uniform finite-$D$ version holds for all states at once.
+- **It should say:** $5\times 10^{-26} = 4\times 2a/R$ is the error of the cut price alone; we have no such error bound for the three infinite-dimensional theorems. For the factor $2\pi$ there is a conditional finite-$D$ two-test lemma (half-turn plus finite-shift Jensen exclusion), whose seven inputs are not supplied by *5* and *6*. "Wanted" should specify states of bounded energy at a stated norm budget, since no uniform finite-$D$ version holds for all states at once. *(Updated in Sprint 18, entries 34–36.)*
 
 ### 9. *reach* (Physics I.31)
 
@@ -185,6 +193,151 @@ The Sprint 15 three-agent audit diagnosed Physics IV Open Problems 2, 3, and 4 a
 ### 29. Physics I and IV, (L)
 
 - **Clarifying note:** What (L) excludes is a crowd of built-in lengths with no wide gap (at least $\log H / \log B - 1$ interior markers across scale ratio $H$), not a single mass or length — since in a growing world a wide scale-free window opens below or above any finite set of fixed masses.
+
+## Finite-room clock bridge in Physics I (Sprint 16)
+
+The Sprint 16 three-agent audit examined Physics I Problem 2 (*Two descriptions of empty space*). No existing result falls, and Problem 2 remains open as a physical derivation of equation `(eq:K)`. Two constructive additions sharpen the problem statement:
+
+### 30. Physics I, Problem 2 (one finite-$D$ algebra and two-clock nested cuts)
+
+- **Constructive result:** On the gauge-invariant clock-dressed algebra $\mathcal{A}_D = \{H_M + H_C\}'$ for an evenly spaced clock and grid-aligned matter gaps, weighting *G*'s uniform $1/D$ state by $\exp(b H_C)$ yields the exact thermal matter flow for any finite $D$ and any edge count $W(E)$, requiring an explicit working-clock preparation rule. Room entropy balance holds to first order at fixed clock probabilities, while its reduction to matter alone depends on the clock and its correlations. Adding a second clock inside the earlier cut gives a unital completely positive coarse-graining map preserving relative-entropy ordering ($D_1 \ge D_2$); generalized-entropy monotonicity acquires a residual measuring how well the transported reference matches the later cut's count.
+- **Still open:** Deriving both cut counts from one physical edge, identifying the finite modular generator with the boost, obtaining the light-ray limit in that same model, and bounding cross-gap correlations (*reach*) against *D*.
+
+### 31. *6* (Physics I.26), sharp rare-mode response hierarchy
+
+- **Addition to entry 11:** For nested cuts with empty-state conditional mutual information $\mu = I_\sigma(X : E \mid B)$, first-order slopes $|\operatorname{Tr}((R\sigma + \sigma R^\dagger)O)|$ obey a sharp hierarchy: $0$ for local unitaries on $A$, $X$, or $B$ alone; $\le 2\|R\|\mu$ on strip $X$ alone; $\le 2\|R\|\lambda \sim 2\|R\|\sqrt{2\mu}$ (dimension-free, where $\lambda + e^{-\lambda} - 1 = \mu$) on one wing alone; and a strip-dimension-dependent bound ($\sim 2\|B\|\sqrt{2\mu\log(d/\mu)}$ at fixed $\mu$) for joint acts linking strip and wing.
+
+## Room duration, record trust, and *dark* in Physics II (Sprint 17)
+
+The Sprint 17 three-agent audit mapped four cosmological futures (`F0` static endless, `FA` stochastic terminal exit, `FB` upward ladder, `FT` hard maximum age $T_{\max}$) against three readings of clause 0c and twelve downstream claims. No contradiction among the Three Laws was found, and Problems 6 and 7 remain open:
+
+### 32. Physics II, Problem 6 (*Does our room last too long?*) and *18b*
+
+- **Measure fork:** *ends* and Problem 6 implicitly sample equal times along one room. Under equal-time sampling in a fixed finite room, a recurring trace claiming that the unique start was recent eventually gives the wrong date almost always, whereas other memories depend on a record-formation model and counting rule. Counting expected observations across all expanding space (physical 4-volume) sharply limits typical room ages (for any room-lifetime law $L$ at normalized false budget $W$, $P(L \ge t) \ge q \Rightarrow t \le \frac{R}{3}\log(1 + 3e^K W/q)$), though applying that limit to black holes depends on formation selection across rooms. Problem 6 therefore hangs directly on Problem 1.
+- **Evaporation deadline (*18b*):** Spatial propagation alone does not prove recovery in radiation by evaporation. A uniform bound $S(T_\rho) \le C$ (or $\sup_\rho I(X:T)_\rho$) on the inaccessible complement $T$ is *sufficient* for approximate recovery via a single decoder ($\min_\rho F_{\text{ent}} \ge \exp(-\sup_\rho I(X:T)_\rho) \ge e^{-2C}$), not necessary; the laws do not yet supply it.
+
+### 33. Physics II, Problem 7 (*How much must reach a viewpoint that ends?*)
+
+- **Update:** A common finite bound on jointly accessible questions excludes $\Lambda \le 0$ if arbitrarily long possible lives there would give access to arbitrarily many independent questions (even with stochastic ends, given clean ends). With only momentary bounds, excluding $\Lambda \le 0$ requires exhaustive access to a common pure state and the specified tracial comparisons. A fixed longest life $T_{\max}$ leaves flat space ($\Lambda = 0$) open under this test and gives only the single-slice central-geodesic bound $\Lambda \ge -3\pi^2/(4c^2 T_{\max}^2)$.
+
+## Finite-room tests of Borchers, Reeh–Schlieder, and Guido–Longo in Physics I (Sprint 18)
+
+The Sprint 18 three-agent audit tested finite-$D$ analogues of the three continuum theorems in Physics I Problem 1. Problem 1 remains open as a uniform physical derivation; three concrete finite-room diagnostics sharpen its statement:
+
+### 34. Finite-$D$ Borchers $2\pi$ test
+
+- **Result:** At finite dimension, the signed error of the factor $2\pi$ times a state response equals an integral of a discrepancy, which measures a commutator across the cut whenever the shift leaves the vacuum fixed. In free lattice models specific packets show shrinking errors (and a range-2 local positive surrogate puts the floor identically at the vacuum), while interacting chains show both improving and worsening examples ($\Delta = 0.5$ vs. $\Delta = -0.4$ in XXZ+$J_2$). The curved surrogate is not *row 7*'s physical shift.
+
+### 35. Finite-$D$ Reeh–Schlieder cost bound
+
+- **Result:** Local preparation obeys a conditional cost bound for displaced, energy-damped targets (matching the exact free-chiral Hardy curve). As verified by read-only dependency parsing, *5*, *6*, and *7* do not use *reach*, while printed continuum *9*, *13*, and *20* still rely on it because the finite-$D$ single-cut statements are weaker than the continuum theorems.
+
+### 36. Finite-$D$ mirror energy, rotation grading, and composite Pauli
+
+- **Result:** A split charge reverses under a standard mirror, and a Poisson-type integral compares damped energy distributions between conjugate sectors. Agreement of definite rotation and grading signs ($R^2 = \pm 1$) has a three-error stability test, and dressed composite Pauli suppression obeys an explicit ratio bound controlled by pair clustering and wave-function overlap. Uniform bounds for the physical shift on the gravity reference state, localization, long-range fields, and two-excitation exchange remain open.
+
+## Finite-link cutoffs and strong-coupling charge balance in Physics III (Sprint 19)
+
+The Sprint 19 three-agent audit tested Physics III Problems 1 and 4 and the postscript section *Links with few ways*. Both problems remain open; three finite-room theorems sharpen the paper:
+
+### 37. Physics III, *Links with few ways* (responding vs. pinned matter)
+
+- **The paper says:** "For a rule that is the same everywhere we expect $m$ to be small and have not proved it."
+- **It should say:** For a force like electricity at fixed strength, in a periodic room with sides of similar length, both the held-energy offset and the preferred level $m$ stay bounded independently of room size if each small cell can take either sign of unit charge and the other conserved numbers allow the change (pinned charges can make $m$ grow with the side, up to $O(QL)$). Keeping the whole ground state accurate also requires counting the links and allowing for the energy gap: with a bounded starting level, fixed accuracy, and a gap closing at most as an inverse power of the size, an extra number of levels growing more slowly than the logarithm of the link count suffices. Non-Abelian forces and weak-coupling $g \to 0$ scaling remain open.
+
+### 38. Physics III, Problem 1 (*Does the weak force fit into a finite world?*)
+
+- **Update:** Under the link and gap conditions above, a finite cutoff approximates the ground state to prescribed accuracy. For a wall shaped like a line or a tube, a persistent imbalance of smoothly weighted charge signals requires coupling to the interior — measuring the kinetic energy of hops across the cut (not a stationary net flow of charge). The Standard Model family passes all charge-balance tests (4 linear and 20 cubic commuting sums vanish, with 4 weak doublets); constructing the interacting weak force in a finite room remains open, and Craig's proposed construction has not been checked here.
+
+### 39. Physics III, Problem 4 (*Do the books balance if waves are never free?*)
+
+- **Update:** Holding a tube's width fixed, taking longer waves ($p \to 0$) first, and then widening the energy-to-momentum window ($A \to \infty$ with $A|p| \to 0$), the ground-state charge weights at opposite Fourier momenta balance ($|k_R(A) - k_L(A)| \le 2\pi C/A$) however strong the interactions. When isolated, nearly free waves exhaust the low-energy signal, the signed difference per unit magnetic flux counts $\sum q^3$. What gives that particle interpretation — including composite bound states — when waves are never free remains open.
+
+## Weighing moments and grounds in Physics II (Sprint 20)
+
+The Sprint 20 three-agent audit examined Physics II Problems 1 and 2, *ends* Lemmas 1–2, and §4.3. Both problems remain open, and two printed gaps/overclaims in Physics II are repaired:
+
+### 40. Physics II, *ends* (Lemma 1) and Problem 1 (*How should the moments of an endless life be weighed?*)
+
+- **Lemma 1:** Replace *"no start or no end"* with *"no start"*, since a life with a start admits a second shift-consistent family: geometric discounting $p(1-p)^t$, which preserves true records and matches the expected live-count trace odds of an independent random ending at rate $p$ (while lacking a ground in 2a). With a start, invariance under the conditional shift test together with zero weight at the first date forces equal stretches.
+- **Branching:** Where rooms split, unit/currency re-weighing does not resolve the choice between pooled moments along one line (plus a rule for undated visits) and counting all rooms; that fork remains open and ties directly into Problem 6.
+
+### 41. Physics II, *ends* (Lemma 2) — mirror pairing and degenerate pure-orbit caveat
+
+- **Gap fixed:** The printed Lemma 2 did not exclude an invariant non-uniform state grounded by the rule itself. Pairing each energy level with its conjugate mirror level ($-H^*$) gives pairs of equal total energy; if exchanging two such pairs changes only names and untouched rooms are independent, the squared odds force all original odds to be equal, grounding only the uniform predictive state.
+- **Degeneracy caveat:** A settled pure orbit whose rule has degenerate energy levels ($L < D$) has time-averaged state rank $\le L < D$ and cannot equal the uniform whole $I/D$: its averaged state keeps order forever (though restricted local observations inside it can still see exact counting odds).
+
+### 42. Physics II, §4.3 (*Whoever remembers had a beginning*)
+
+- **The paper says:** "So there is no order in the mean, and no trustworthy record."
+- **It should say:** "So there is no order in the mean, and no record that tells more than counting does" — matching the predictive-odds definition in *ends* (a record can still match counting odds without beating them).
+
+### 43. Physics II, Problem 2 (*What makes a rule a ground?*)
+
+- **Update:** The distinction between order brought about and order merely preserved follows from three explicit demands on the grounded predictive state: nothing is its own ground; names (including mirror image and joint symmetry across pairs of rooms) are no ground; and untouched rooms are independent. Deriving these three demands — especially the mirror symmetry — from bare 2a and 2c, and answering why this rule acts, remain open.
+
+## Small holes, forces, and kept numbers in Physics III (Sprint 21)
+
+The Sprint 21 three-agent audit examined Physics III Problems 2 and 3, *17*, *force*, *faint*, and §7.1/§7.4. Both problems remain open; four updates tighten the text:
+
+### 44. *17* (Physics III.1) and Problem 3 (*How many ways has a small hole?*)
+
+- **Addition:** Two equal holes falling together supply a second, self-gravitating count. On a symmetric charge range with independent inputs, no net charge escaping, and the area rule holding at each fixed charge, at most $2 e^{12\pi M^2}$ values fit, multiplied by an escape allowance $e^U$ (calculated after subtracting the area lost to radiated energy). Thus $b = 12$ is a leading large-$M$ upper limit when $U = o(M^2)$, while exterior radiation and fixed-charge prefactors remain uncertified for small holes, and the bold $b = 1$ count is still unproved. At radius $6\,\lP$ ($M = 3$), a $10^{-21}\,e$ atomic charge is excluded if $b < 1.7848$ (single) or $b < 1.7726$ (pair); conditional merger-to-Reissner–Nordström crossings remain at $1.27$–$2.31\,\lP$.
+
+### 45. *force* (Physics III.2) and *faint* (Physics III.3)
+
+- **In *force*:** Treat $ng \sim 2.5$ as a heuristic crossover rather than a sharp threshold, and note that even when a trip reverses a charge's sign (as in Alice $O(2)$ sectors), magnitude can still distinguish loads if those distinctions stay with the hole.
+- **In *faint*:** For a single field with fine charge steps, the leading integral correction factor is $1 - 3/(64\pi M^2)$ (about $0.9983$ at radius $6\,\lP$), while *faint* remains an estimate with a model-dependent cap.
+
+### 46. Problem 2 (*Why are there forces at all?*) and quantum codes
+
+- **Update:** Passive local phase freedom asks for nothing (it is a choice of words). Small models can store and copy classical records while the only common conserved operators are combinations of identity and $\mathbb{Z}_2$ parity. Quantum erasure codes obey a sharp mod-$k$ range threshold $k\lfloor d/2\rfloor + (d\text{ odd})\min(q, k-q)$ (mirroring *17*), but yield boundary distinguishability rather than dynamical spin-1 forces. Neither a law forcing a long-range force nor a complete 3+1D gravitating neutral counter-universe has been constructed.
+
+### 47. Physics III, §7.1 and §7.4
+
+- **§7.1:** Replace *"Things fall toward each other, form stars and leave traces"* with *"Things fall toward each other. The exclusion of two identical fermions from the same one-particle state can support a cold star. We have not shown how one forms or leaves records."*
+- **§7.4:** Replace *"So this demand would ask for a force like the strong one"* with *"So a force like the strong one would meet this demand"* (one mechanism, not uniqueness).
+
+## Three dimensions and one light cone in Physics I (Sprint 22)
+
+The Sprint 22 three-agent audit examined Physics I Problems 9 and 4, *X*, *cone*, §4, *flow*, and *D*. Problem 9 remains open on both horns, and Problem 4 is sharpened conditionally:
+
+### 48. *X* (Physics I.10) and Problem 9 (*Does the smallest thing have to face some way?*)
+
+- **In *X*:** State explicitly that *C* gives at least two levels, and we read 0e as saying that a two-level thing exists that turns carry into itself, faithfully and transitively on its clear states (separately from spatial displacement transitivity). The printed icosahedral miss range ($19^\circ$–$37^\circ$) is confirmed ($D = 37.38^\circ$; best orbit covering radius in $[18.69^\circ, 18.80^\circ]$).
+- **In Problem 9:** Parts of the gravity focusing and null-tensor algebra carry over to four or five dimensions under the same assumptions. In weak gravity, slow spinless matter with conserved particle number and contact repulsion forms strictly bound drops in every $d \ge 3$, and numerical two-component drops lower their energy via $\ell = 1$ dipolar shift; whether such drops can form, survive, and keep records in a full relativistic world remains open.
+
+### 49. *cone* (Physics I.17), §4, and Problem 4 (*One light cone without the strong use of Law 1*)
+
+- **Replacement of strong Law 1 for equal strength:** In §4 and step 6 of *cone*, replace the strong relational use of Law 1 with an isolated pair momentum trade: conserving total momentum $P$ and the conserved flux $Q = \sum_i f_i p_i$ forces $f_A = f_B$ for any two kinds linked by momentum exchange (ordinary exchange of one massless spin-2 ripple supplies this trade if the two can scatter without cancellation). Ordinary Law 1 remains upstream in *S* and *rel*; the gray basis line continues to follow the frozen chain.
+- **Equal strength is not yet one cone:** A disformal tilting field keeps $f_A = f_B$ while splitting local light cones near its source. Excluding local cone splitting still requires step 7 and (L), at first order outside the source.
+
+### 50. *flow* (Physics I.29)
+
+- **The paper says:** "Like $K$ and the boost, $d$ can be read outside, so it depends on totals only and adds up."
+- **It should say:** Outside readability alone does not force additivity; write *"We take it to add up over things that are far apart."* Replace the final sentence to note that extra totals such as summed inner spins are excluded by collisions *if these mix momenta and inner states well enough* (neither scattering additivity nor connected mixing is yet derived from the bare clauses).
+
+### 51. *D* (Physics I.19), no-triangle illustration
+
+- **Addition:** After *"some pair does not touch"*, add the side-sharing cubical grid illustration (*(Think of cubes, and let two touch if they share a side. Odd and even places alternate, so no three all touch each other.)*), noting that this illustrates the no-triangle premise without proving the Markov premise or removing the finite-grid caveat.
+
+## Place-by-place order and the first room in Physics II (Sprint 23)
+
+The Sprint 23 three-agent audit examined Physics II Problems 3 and 4, §`sec:order`, §`sec:grow`, and *fill*. Both problems remain open, with sharper mathematical boundaries:
+
+### 52. Physics II, §`sec:order` and Problem 3 (*Why does order show place by place?*)
+
+- **§`sec:order`:** Replace the necessary phrasing *"For that, new places must come in one by one, each settled, and be stirred slowly"* with the sharp sufficient condition: *"For that it is enough that at every time some fixed share of the places came in settled, and has been stirred too little since (staying uniformly below the angle cutoff) to lose its order."*
+- **Problem 3 (both halves):** Under uniform Haar weighting over global acts on the whole room, seeing even a tenth of the order place by place is doubly exponentially rare (leading exponent $0.458805\,D$ for qubits). Under local splitting with a fixed number of neighbor layers per doubling, a fixed share nearly always shows. No law was found fixing either preferred places or a weight on rules. For Penrose's gravitational half, no law was found demanding a smooth start; in a fixed autonomous bounded-range lattice model on alike settled places without long ties, vanishing per-site total-energy variance forces an exact stationary state where nothing happens (size-dependent vanishing-floor interactions, time-dependent rules, global ties, growth-injected energy, and gravitational energy remain outside this theorem).
+
+### 53. Physics II, §`sec:grow` and Problem 4 (*Was there a first room, and what was its clock?*)
+
+- **§`sec:grow`:** Add after *"comes from the start of a past"*: *"From a single way at the start, the count need not describe the first steps. In examples we found both a lag and rooms that never get away."*
+- **Problem 4:** Counting-level reversible examples combine one start, one rule, up/down size steps, eventual patch exit (though sector counts alone do not force exit: deterministic rules above the discrete interior border $4.04$ can harbor exponentially growing surviving loops even when the root exits), and a choice of visible or hidden post-exit order — but put the exit size in by hand and lack lengths, directions, moving viewpoints, gravity, and a non-jumping exit radius.
+
+### 54. *fill* (Physics II.20), end of proof
+
+- **Addition:** Append: *"This leaves out the edge itself. And it does not say that smooth heat is what most ways look like: in a fixed box, with gravity, a large hole can have more."* (In a static box at `fill = 1`, a mixed black-hole-plus-radiation state beats pure heat once the subvolume holds more than $0.985763$ of the room's energy at matched temperature, or $0.988594$ at fixed volume, across an exact nucleation barrier $1.131375$ times the leading bath estimate.)
 
 ## Slips in the papers, now corrected
 
