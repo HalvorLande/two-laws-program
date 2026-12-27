@@ -1,6 +1,6 @@
 # One scale for Law 2: bits of record kept for a promised service
 
-21 December 2026 · Reviewed and corrected 22 December 2026 · [Checks](verify_record_scale.py) · Tests [pending.md](pending.md), [order_replay.md](order_replay.md), [routing.md](routing.md) and [A49](../probes_a/a49.md)–[A51](../probes_a/a51.md)
+21 December 2026 · Reviewed and corrected 22 December 2026; updated 27 December 2026 · [Checks](verify_record_scale.py) · Tests [pending.md](pending.md), [order_replay.md](order_replay.md), [routing.md](routing.md) and [A49](../probes_a/a49.md)–[A51](../probes_a/a51.md)
 
 ## 1. The scale
 
@@ -86,7 +86,7 @@ An order-sensitive call cannot be kept as one shift. Charging it the same $c$ ca
 | Shift only, one-bit messages | 2 | 3 | 3 | 3 | 3 |
 | Separate hops, two-bit messages | 2 | 3 | 3 | 3 | 3 |
 
-All tied histories agree. The volume bound puts a fourth direction near $3\times10^5$ sites with separate hops and near $4\times10^4$ with the shift alone. Three is therefore a range of sizes and not a limit.
+All tied histories agree at these five sizes. Among commuting calls, a fourth direction starts to pay near $3\times10^5$ sites with separate hops and near $4\times10^4$ with the shift alone, and tied histories can disagree near these sizes (for example at $n = 300{,}007$). Letting order-sensitive calls compete at every step rather than restricting to commuting calls, an order-sensitive call ($x \mapsto ux$) can win the fourth step instead with separate hops at tested primes near $2.5\times10^5$, before commuting shifts win again at much larger $n$. Three is therefore a range of sizes and not a limit.
 
 ## 5. R + αR²
 

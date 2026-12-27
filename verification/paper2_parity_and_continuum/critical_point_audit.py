@@ -232,21 +232,40 @@ def test_module_1_cdt_critical_point() -> dict:
     T_fss = 96
     k_kin_c, k_curv_c = 3.0, 6.0
 
-    # Exact continuum saddle check (V_min -> 0) across N4 = 1e3 -> 6.4e4 using tight L-BFGS-B on a_t = V_t^(1/3)
+    # Exact continuum saddle check (V_min -> 0) across N4 = 1e3 -> 6.4e4 using exact-gradient L-BFGS-B on a_t = V_t^(1/3)
     T_sad = 160
     saddle_N4 = [1000, 4000, 16000, 64000]
     saddle_w = []
     t_s = np.arange(T_sad, dtype=float) - (T_sad // 2)
     for N4 in saddle_N4:
-        def s_loss(a):
+        def s_loss_and_grad(a):
             v_raw = (a * a) * np.abs(a) + 1e-12
-            V = float(N4) * v_raw / np.sum(v_raw)
+            s_v = float(np.sum(v_raw))
+            V = float(N4) * v_raw / s_v
             nxt = np.roll(V, -1)
-            return (k_kin_c * np.sum(((nxt - V) ** 2) / (nxt + V)) + k_curv_c * np.sum(V ** (1.0 / 3.0))) / math.sqrt(N4)
+            prv = np.roll(V, 1)
+            inv_sqrt = 1.0 / math.sqrt(N4)
+            loss = (k_kin_c * np.sum(((nxt - V) ** 2) / (nxt + V)) + k_curv_c * np.sum(V ** (1.0 / 3.0))) * inv_sqrt
+            g_V = (
+                k_kin_c * ((V - nxt) * (V + 3.0 * nxt) / ((V + nxt) ** 2)
+                           + (V - prv) * (V + 3.0 * prv) / ((V + prv) ** 2))
+                + (k_curv_c / 3.0) * (V ** (-2.0 / 3.0))
+            ) * inv_sqrt
+            g_v = (float(N4) * g_V - float(np.dot(g_V, V))) / s_v
+            g_a = g_v * (3.0 * a * np.abs(a))
+            return float(loss), g_a
         w0 = 0.7 * (N4 ** 0.25)
-        a0 = np.maximum(0.0, np.cos(np.clip(t_s / (1.8 * w0), -0.5 * math.pi, 0.5 * math.pi)))
-        opt = minimize(s_loss, a0, method="L-BFGS-B", options={"ftol": 1e-15, "gtol": 1e-12, "maxiter": 5000})
-        v_raw = (opt.x * opt.x) * np.abs(opt.x)
+        x = np.maximum(0.0, np.cos(np.clip(t_s / (1.8 * w0), -0.5 * math.pi, 0.5 * math.pi)))
+        for _ in range(20):  # restarts clear stale curvature pairs
+            opt = minimize(
+                s_loss_and_grad, x, jac=True, method="L-BFGS-B",
+                options={"ftol": 1e-16, "gtol": 1e-13, "maxiter": 20000, "maxfun": 200000, "maxcor": 40},
+            )
+            done = float(np.max(np.abs(opt.x - x))) < 1e-9
+            x = opt.x
+            if done:
+                break
+        v_raw = (x * x) * np.abs(x)
         p = v_raw / np.sum(v_raw)
         saddle_w.append(math.sqrt(float(np.sum(p * (t_s ** 2)))))
     s_slope = float(np.polyfit(np.log(saddle_N4), np.log(saddle_w), 1)[0])

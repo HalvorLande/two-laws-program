@@ -1,0 +1,37 @@
+% fig_B_1_stalemate_to_root.tex -- The century-old stalemate and its hidden root
+\begin{tikzpicture}[figure]
+  % Top-left: Divided Physics
+  \node[pane, text width=61mm, minimum height=34mm, align=left, inner sep=5.5pt] (phys) at (-3.45, 2.55) {%
+    {\color{titleblue}\bfseries 1. Physics from an imaginary ``outside''}\\[3pt]
+    {\color{accentred}\bfseries Split stage:} deterministic curved spacetime (GR) vs.\ complex state vectors on a fixed stage (QT).\\[2.5pt]
+    {\color{ink}\bfseries ``Shut up and calculate'':} treats $\ii=\sqrt{-1}$, Born's rule, $d=3$, one speed $c$, Pauli exclusion, neutral atoms, and a $1\text{-in-}10^{10^{123}}$ start as \emph{brute facts}.
+  };
+
+  % Top-right: Verbal Philosophy
+  \node[warm pane, text width=61mm, minimum height=34mm, align=left, inner sep=5.5pt] (phil) at (3.45, 2.55) {%
+    {\color{accentorange}\bfseries 2. Philosophy without mathematical teeth}\\[3pt]
+    {\color{ink}\bfseries Right questions:} What is reality? How does possibility become history? Why every fact belongs to a perspective.\\[2.5pt]
+    {\color{quietgrey}\bfseries Missing price:} stops at prose; derives no Lie algebra, no horizon equation, and risks no telescope test.
+  };
+
+  % Fault line between them
+  \draw[alarm line, dashed] (0, 4.35) -- (0, 0.75);
+
+  % Shared diagnosis banner
+  \node[fill=white, draw=accentred!55, rounded corners=2pt, inner sep=3.5pt, font=\figfont] (blind) at (0, 0.15) {%
+    {\color{accentred}\bfseries Common root error:}\enspace pretending to describe the universe from a \emph{View from Nowhere}
+  };
+
+  \draw[quiet line, ->] (-3.45, 0.80) -- (-2.15, 0.42);
+  \draw[quiet line, ->] (3.45, 0.80) -- (2.15, 0.42);
+
+  % Bottom unified box
+  \node[teal pane, text width=129mm, align=center, inner sep=6.5pt] (root) at (0, -2.05) {%
+    {\color{accentteal}\bfseries Banishing the outside seat: The Three Laws + Two Empirical World-Facts}\\[3pt]
+    \textbf{Appearance (Law 0)} from within to finite viewpoints \enspace+\enspace \textbf{Form (Law 1)} indiscernibles are one \enspace+\enspace \textbf{Becoming (Law 2)} local grounds\\[2.5pt]
+    $\Longrightarrow$\enspace Complex QT, 3D space, one light cone, Einstein gravity, time's arrow, neutral hydrogen, and a live $w=-1$ sky test.\\[2pt]
+    {\color{quietgrey}79 linked theorems \enspace\textperiodcentered\enspace 43 Agda-verified formal cores \enspace\textperiodcentered\enspace 580 withdrawn claims logged in public}
+  };
+
+  \draw[second line, ->] (blind.south) -- (root.north);
+\end{tikzpicture}

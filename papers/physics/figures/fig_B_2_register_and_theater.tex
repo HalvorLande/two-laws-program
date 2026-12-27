@@ -1,0 +1,67 @@
+% fig_B_2_register_and_theater.tex -- From the Two-Law register to the Three-Law world with no outside
+\begin{tikzpicture}[figure]
+  % ---------- Left Panel: Paper 0 Register (Form vs Becoming) ----------
+  \begin{scope}[shift={(-3.55,0)}]
+    \node[label text, text=titleblue] at (0, 2.28) {\textbf{A. One external reader (Paper 0)}};
+    \node[quiet text] at (0, 1.84) {Two irreducible roles on a finite ledger};
+
+    % Nodes of register tree
+    \node[circle, draw=accentteal, fill=accentteal!12, minimum size=6.2mm, inner sep=1pt, font=\figfont\bfseries] (root) at (0, 1.05) {$\epsilon$};
+    \node[circle, draw=accentteal, fill=accentteal!12, minimum size=6.2mm, inner sep=1pt, font=\figfont\bfseries] (c) at (-1.05, -0.02) {$c$};
+    \node[circle, draw=accentteal, fill=accentteal!12, minimum size=6.2mm, inner sep=1pt, font=\figfont\bfseries] (c0) at (-1.05, -1.12) {$c0$};
+
+    \node[circle, draw=titleblue!65, fill=white, minimum size=6.2mm, inner sep=1pt, font=\figfont] (e) at (1.05, -0.02) {$e$};
+    \node[circle, draw=titleblue!65, fill=white, minimum size=6.2mm, inner sep=1pt, font=\figfont] (e1) at (1.05, -1.12) {$e1$};
+
+    \draw[second line, line width=1.35pt, ->] (root) -- (c);
+    \draw[second line, line width=1.35pt, ->] (c) -- (c0);
+    \draw[main line, dashed, ->] (root) -- (e);
+    \draw[main line, dashed, ->] (e) -- (e1);
+
+    \node[quiet text, align=right, anchor=east] at (-1.42, -0.58) {{\color{accentteal}\textbf{Law 2}}\\committed\\history};
+    \node[quiet text, align=left, anchor=west] at (1.42, -0.58) {{\color{titleblue}\textbf{Law 1}}\\coherent\\tree};
+
+    \node[pane, text width=56mm, inner sep=4.5pt] at (0, -2.32) {%
+      Blueprint alone leaves occurrence open;\\history alone hides counterfactuals.
+    };
+  \end{scope}
+
+  % Centre transition arrow
+  \draw[warm line, ->, line width=1.0pt] (-0.42, 0.10) -- (0.42, 0.10)
+    node[midway, above=3pt, label text, text=accentorange] {remove\\[-1pt]outside};
+
+  % ---------- Right Panel: Physics I Theater (No Outside -> Law 0) ----------
+  \begin{scope}[shift={(3.55,0)}]
+    \node[label text, text=titleblue] at (0, 2.28) {\textbf{B. No outside seat (Physics I--IV)}};
+    \node[quiet text] at (0, 1.84) {One settled whole, met only from within};
+
+    % Settled whole boundary
+    \fill[softbg] (0, -0.08) circle (1.56);
+    \draw[main line, line width=1.1pt] (0, -0.08) circle (1.56);
+    \node[quiet text] at (0, 1.08) {settled whole};
+    \node[quiet text] at (0, 0.78) {(no external clock)};
+
+    % Overlapping finite rooms / viewpoints
+    \fill[accentteal!12] (-0.48, -0.38) circle (0.72);
+    \draw[second line] (-0.48, -0.38) circle (0.72);
+    \fill[accentorange!12] (0.48, -0.38) circle (0.72);
+    \draw[warm line] (0.48, -0.38) circle (0.72);
+
+    % Viewpoint dots with direction arrows
+    \fill[accentteal] (-0.76, -0.34) circle (1.8pt);
+    \draw[second line, ->] (-0.76, -0.34) -- (-0.44, -0.04);
+    \node[label text, text=accentteal] at (-0.98, -0.58) {$V_1$};
+
+    \fill[accentorange] (0.76, -0.34) circle (1.8pt);
+    \draw[warm line, ->] (0.76, -0.34) -- (0.44, -0.04);
+    \node[label text, text=accentorange] at (0.98, -0.58) {$V_2$};
+
+    % Shared record in overlap
+    \fill[titleblue] (0.00, -0.28) circle (1.9pt);
+    \node[quiet text, fill=white, fill opacity=0.90, text opacity=1, rounded corners=1pt, inner sep=1pt] at (0.00, -0.66) {shared\\[-1.5pt]copy};
+
+    \node[teal pane, text width=56mm, inner sep=4.5pt] at (0, -2.32) {%
+      {\color{accentteal}\textbf{Law 0 (Appearance):}} finite rooms\\with an unreachable outside edge.
+    };
+  \end{scope}
+\end{tikzpicture}

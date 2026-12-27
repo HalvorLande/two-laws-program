@@ -353,9 +353,11 @@ and `critical_point_audit.py` (`critical_point_results.json`).
   propagators (failing Källén–Lehmann spectral positivity).
 - **Prescribed-$V^{1/3}$ 4D Causal-Slice Mini-Superspace Check (`Module 1`):**
   - The continuum scaling $d_H = 4$ is built into the prescribed 3D spatial
-    curvature exponent $V_t^{1/3}$ (verified on tight `L-BFGS-B` continuum saddle
-    across $N_4 = 10^3 \to 6.4\times 10^4$: $\sigma_t / N_4^{1/4} = 0.665 \to 0.636$,
-    $d_H = 4.171$).
+    curvature exponent $V_t^{1/3}$ (verified on converged exact-gradient `L-BFGS-B`
+    continuum saddle across $N_4 = 10^3 \to 6.4\times 10^4$: $\sigma_t / N_4^{1/4}
+    = 0.662 \to 0.635$, $d_H = 4.147$; over $N_4 = 1.6\times 10^4 \to 1.024\times 10^6$
+    it moves to $d_H = 4.088$, with no proof that the lowest local minimum found
+    is global).
   - Finite-volume MC profiles ($N_4 = 800 \to 6400$) fit the $\cos^3(\omega t)$
     profile shape to `R^2 = 0.99962`–`0.99987` (without comparison against rival
     shapes), while the finite-$N_4$ width exponent (`0.1325`, $d_H^{\mathrm{eff}} = 7.545$)

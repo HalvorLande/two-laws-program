@@ -1,0 +1,53 @@
+% fig_B_3_twins_qt_gr.tex -- How Quantum Mechanics and Einstein Gravity grow as twins from one root
+\begin{tikzpicture}[figure]
+  % Bottom Root
+  \node[teal pane, text width=124mm, inner sep=5.5pt] (root) at (0, 0) {%
+    {\color{accentteal}\bfseries Common Root:}\enspace One settled whole (0a) met from within by finite moving viewpoints (0b--0i),\\
+    with indiscernibles identical (1a) and no preference or exclusion without a local settled ground (2a--2c)
+  };
+
+  % First tier: relative to root.north so zero overlap is guaranteed
+  \node[pane, text width=56mm, minimum height=20mm, inner sep=5pt, align=left,
+        above=7.5mm of root.north, xshift=-33.5mm] (L1) {%
+    {\color{titleblue}\bfseries Gradual change \& two-body steering}\\[2pt]
+    ``Half a flip'' forces open odds. Questions ($n^2-1$) match motions ($n^2-1$) \emph{only} over $\mathbb{C}$.
+  };
+
+  \node[warm pane, text width=56mm, minimum height=20mm, inner sep=5pt, align=left,
+        above=7.5mm of root.north, xshift=33.5mm] (R1) {%
+    {\color{accentorange}\bfseries Unreachable edge \& light cone}\\[2pt]
+    Settled whole + open empty space \condE\ $\implies$ half the world stays out of reach $\implies$ one top speed $c$.
+  };
+
+  % Second tier: relative to L1 / R1
+  \node[pane, text width=56mm, minimum height=21mm, inner sep=5pt, align=left,
+        above=6.5mm of L1] (L2) {%
+    {\color{titleblue}\bfseries Complex QT, unitarity \& 3D space}\\[2pt]
+    Born's rule $p=\abs{\braket{a}{\psi}}^2$; no lost states. Smallest 2-level ball has 3 turns $\implies d=3$.
+  };
+
+  \node[warm pane, text width=56mm, minimum height=21mm, inner sep=5pt, align=left,
+        above=6.5mm of R1] (R2) {%
+    {\color{accentorange}\bfseries Area entropy \& Einstein gravity}\\[2pt]
+    Sharing sits at cuts ($S=\eta A$). Area pays for matter ($\eta\,\delta A + \delta S_{\mathrm{m}}=0$) $\implies G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}$.
+  };
+
+  % Top Keystone: relative to midpoint of L2.north and R2.north
+  \coordinate (mid2) at ($(L2.north)!0.5!(R2.north)$);
+  \node[pane, draw=accentteal!75, fill=softbg, text width=124mm, inner sep=6pt, align=center,
+        above=7.5mm of mid2] (top) {%
+    {\color{titleblue}\bfseries Reconciled Quantum Spacetime (No War Between QT and GR)}\\[2.5pt]
+    Cut reflection yields \textbf{antimatter} and \textbf{Pauli exclusion}. Because horizon area answers to energy branch by branch\\
+    without loss, a mass in two places puts \textbf{spacetime geometry in superposition} and entangles masses via gravity.
+  };
+
+  % Arrows anchored directly to node borders
+  \draw[main line, ->] (root.north -| L1.south) -- (L1.south)
+    node[midway, left=4pt, quiet text] {Three Laws alone};
+  \draw[warm line, ->] (root.north -| R1.south) -- (R1.south)
+    node[midway, right=4pt, quiet text] {+ facts \condE, \condL};
+  \draw[main line, ->] (L1.north) -- (L2.south);
+  \draw[warm line, ->] (R1.north) -- (R2.south);
+  \draw[second line, ->] (L2.north) -- (top.south -| L2.north);
+  \draw[second line, ->] (R2.north) -- (top.south -| R2.north);
+\end{tikzpicture}

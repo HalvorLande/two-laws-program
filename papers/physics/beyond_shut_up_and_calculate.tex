@@ -1,0 +1,483 @@
+\documentclass[11pt,a4paper]{article}
+\input{physics_style}
+
+% Custom title block and running head for the flagship popular-science synthesis
+\makeatletter
+\newcommand{\essaypaper}[3]{\def\es@title{#1}\def\es@sub{#2}\def\es@date{#3}%
+  \hypersetup{
+    pdftitle={Beyond "Shut Up and Calculate": How Three Laws of Reality Undo the Brute Facts of Physics and Unite Quantum Mechanics with Gravity},
+    pdfauthor={Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon}
+  }}
+\renewcommand{\maketitlepage}{%
+  \thispagestyle{plain}\begingroup\setlength{\parindent}{0pt}\RaggedRight
+  {\color{accentteal}\smallcapsline{The Three Laws Program\enspace\textperiodcentered\enspace Synthesis Essay}\par}\vspace{5mm}
+  {\raggedright\color{titleblue}\fontsize{22.5}{27.5}\selectfont\es@title\par}\vspace{3mm}
+  {\large\itshape\color{titleblue!78!black}\es@sub\par}\vspace{5mm}
+  {\color{titleblue!35}\hrule height 0.6pt}\vspace{3.5mm}
+  {Halvor S. Lande\enspace\textperiodcentered\enspace Claude Opus 5.6\enspace\textperiodcentered\enspace Gemini 4.0 Neon\par}\vspace{1mm}
+  {\small\color{quietgrey}\es@date\enspace\textperiodcentered\enspace synthesizing Paper~0 and Physics~I--IV, with earlier foundations by GPT-6.3 Astra\par}\vspace{3mm}
+  {\footnotesize\color{quietgrey}A standalone synthesis of the Three Laws foundations and physics series. No physicist outside the project has audited the full derivation chain yet. Every empirical premise, continuum bridge, withdrawn claim, and falsification threshold stands in plain sight in Section~\ref{sec:gauntlet} and the Technical Postscript.\par}
+  \endgroup\vspace{6mm}}
+\makeatother
+\tcbset{breakable=false}
+\fancyhead[L]{\footnotesize\color{quietgrey}Beyond ``Shut Up and Calculate''}
+
+\essaypaper{Beyond ``Shut Up and Calculate''}{How Three Laws of Reality Undo the Brute Facts of Physics and Unite Quantum Mechanics with Gravity}{27 December 2026}
+
+\begin{document}
+\maketitlepage
+
+\begin{abstract}
+Fundamental science has been locked in an intellectual stalemate for nearly a century. At the top of physics sit two crowning theories---Quantum Mechanics and General Relativity---that flatly contradict each other's account of reality. Rather than excavate their foundations, modern physics bought predictive triumph through ontological surrender: \emph{``shut up and calculate''} turned $\sqrt{-1}$, Born's probability rule, unitarity, three spatial dimensions, one cosmic speed limit, Einstein's curvature, Pauli exclusion, electrically neutral atoms, and a $1\text{-in-}10^{10^{123}}$ low-entropy Big Bang into an expanding museum of unexplained ``brute facts.'' Philosophy of science saw the conceptual void---asking what reality actually is, how mere possibility becomes history, and why every observation belongs to a perspective---yet stopped at prose, offering metaphors without theorems, numbers, or experimental risk.
+
+This essay argues that both failures spring from one root error: \textbf{the View from Nowhere}, the fiction that the universe can be described from an imaginary seat outside it. When we banish that outside seat and pay the full mathematical price---from machine-checked formal theorems to Lie-algebra classifications and horizon thermodynamics---ten supposed brute facts give way. Reality requires \textbf{Form} (what can coherently be), \textbf{Becoming} (what locally qualifies to enter history), and, in a world with no outside, \textbf{Appearance} (finite viewpoints inside one settled whole). Together with two testable facts about empty space, these three short laws point to complex quantum mechanics, three dimensions of space, a single light cone, and Einstein's field equation as twin aspects of finite quantum information---healing the conceptual rift between Einstein and the quantum at their common root, generating time's arrow without a miraculous beginning, explaining why atoms are neutral, marking cleanly where structural necessity ends and historical contingency begins, and staking the framework on a live dark-energy test where galaxy maps already lean three standard deviations against us.
+\end{abstract}
+\contentsblock
+
+\section[The grand stalemate]{The grand stalemate at the heart of science}\label{sec:stalemate}
+
+Walk into two lecture halls across the courtyard of any major university and you will hear two incompatible stories about what the universe is made of.
+
+In the first hall, General Relativity describes reality as a smooth, deterministic four-dimensional fabric of space and time. Matter and energy tell that fabric how to bend; the bent fabric tells matter how to move; and deep inside black holes or at the birth of the cosmos, the equations drive curvature to infinity and break down. Nothing in the room is genuinely uncertain. Every event simply sits at its coordinates.
+
+Walk across the courtyard to Quantum Mechanics, and the stage freezes rigid while everything on it dissolves into interfering possibilities. Systems evolve in an abstract space built out of complex numbers ($\ii = \sqrt{-1}$), no meter ever reads a complex amplitude directly, probabilities arise by squaring lengths, distant particles share entangled fates that no local hidden ledger can mimic, and when an experimenter looks, textbooks invoke a second rule---``measurement''---that abruptly collapses possibilities into a single laboratory record.
+
+For eighty years, physicists have tried to bolt these two theories together from the top down, adding ten or eleven spacetime dimensions, supersymmetric partners nobody has seen, $10^{500}$ string vacua, or discrete loops of quantized geometry. Still, ask the simplest physical question Richard Feynman posed at Chapel Hill in 1957---what happens to Earth's gravitational field when a microscopic mass is placed in a quantum superposition of two locations at once \citep{ChapelHill1957}?---and textbooks fall silent. You cannot stitch two theories together at the roof when they were built on contradictory foundations in the basement.
+
+\subsection{The ``shut up and calculate'' abdication}
+
+How did the most precise science in human history learn to live with a split personality? By turning philosophical incuriosity into a badge of honor.
+
+Feynman himself admitted plainly that ``nobody understands quantum mechanics'' \citep{Feynman1965}. N.~David Mermin captured the prevailing courtroom instruction of twentieth-century physics in four words: \emph{``Shut up and calculate!''} \citep{Mermin1989}. As John Bell protested in one of his final essays, physics replaced clear words about what actually exists with operational recipes valid ``for all practical purposes,'' smuggling vague words like \emph{measurement}, \emph{observer}, and \emph{macroscopic apparatus} into the basic axioms of nature \citep{Bell1990}.
+
+Because the equations predicted the magnetic moment of the electron to twelve decimal places, asking \emph{why} nature computes with the square root of minus one---or what a physical fact actually is when Eugene Wigner waits outside a sealed laboratory while his friend records a measurement inside \citep{Wigner1961}---was dismissed as after-dinner metaphysics. Engineering triumph purchased ontological surrender.
+
+\subsection{The museum of brute facts}
+
+Once a discipline stops asking why its basic rules hold, unexplained starting assumptions pile up in the hallway. Open standard textbooks of quantum theory, relativity, cosmology, and particle physics side by side, and count the main assumptions simply stipulated as ``brute facts'' of nature:
+\begin{enumerate}
+\item \textbf{Complex amplitudes and Born's rule.} Why does nature add complex numbers $a_1 + a_2$ and square their magnitude $\abs{a_1+a_2}^2$ to produce real laboratory frequencies \citep{Tonomura1989}, rather than using ordinary real numbers or four-part quaternions?
+\item \textbf{Unitarity.} Why is quantum information conserved globally at every tick of time, forbidding fundamental loss?
+\item \textbf{Three spatial dimensions.} Paul Ehrenfest showed in 1917 that planetary orbits and atoms are unstable in four spatial dimensions \citep{Ehrenfest1917}. That explains why observers like us would not survive in four dimensions; it gives zero reason why nature declined to build four-dimensional space in the first place.
+\item \textbf{One universal speed limit.} Light, gravitational waves, and ultra-relativistic particles obey the exact same top speed to better than one part in $10^{15}$ \citep{Abbott2017}. Why do utterly different fields respect one common light cone?
+\item \textbf{Unshieldable Einstein gravity.} A thin sheet of copper blocks an electric field completely. Nothing shields gravity, nothing falls upward, and spacetime curves in exact proportion to energy and momentum. Why?
+\item \textbf{Antimatter and Pauli's exclusion principle.} Why does every charged particle have an opposite-charge twin of identical mass \citep{Dirac1931}, and why do two electrons refuse to occupy the same state \citep{Pauli1940}---the sole rule keeping atoms, tables, and planets from collapsing into a dense soup \citep{DysonLenard1967}?
+\item \textbf{Yesterday and the $10^{10^{123}}$ miracle.} Microscopic collisions run equally well backward and forward. Standard cosmology rescues time's arrow only by stipulating that the universe began in an unimaginably special state of low entropy---a ``Past Hypothesis'' \citep{Albert2000} whose share of phase space Roger Penrose estimated at one part in $10^{10^{123}}$ \citep{Penrose1979,Penrose1981}.
+\item \textbf{Positive dark energy.} Why is empty space accelerating cosmic expansion rather than coasting or recollapsing \citep{Riess1998,Perlmutter1999}?
+\item \textbf{Black-hole bookkeeping.} Why shouldn't an evaporating black hole burn the information thrown into it \citep{Hawking1975}?
+\item \textbf{Electrically neutral atoms.} A proton is a roaring bundle of three quarks bound by gluons; an electron is a pointlike lepton that ignores the strong force entirely. Why do two complete strangers carry opposite electric charges matching to one part in $10^{21}$ \citep{Bressi2011}, keeping your hand from flying apart?
+\end{enumerate}
+
+Treating ten architectural pillars of the cosmos as unrelated axioms is not humility. It is a sign that we have missed the root from which the tree grows.
+
+\subsection{Philosophy's opposite failure: insight without mathematical teeth}
+
+If mainstream physics calculated while refusing to ask what reality is, philosophy of science committed the mirror-image sin.
+
+Philosophers saw the conceptual blind spots early and clearly. Gottfried Wilhelm Leibniz argued three centuries ago against Newton that space cannot be an invisible container filled with indistinguishable points, and that no asymmetry can hold without a differentiating ground \citep{LeibnizClarke1717}. Process philosophers insisted against static determinism that reality is an ongoing passage from possibility into binding commitment \citep{Whitehead1929}. Thomas Nagel gave modern science's founding illusion a name that stuck: \emph{the view from nowhere}---the attempt to picture the world as it looks to nobody at all \citep{Nagel1986}. Contemporary structural realists and metaphysicians of physics continue to debate whether laws govern dynamically or constrain histories ``all at once'' \citep{LadymanRoss2007,Maudlin2007,Adlam2022,ChenGoldstein2022}.
+
+Yet philosophy almost never paid the mathematical rent. Words remained words. No philosophical treatise started from perspective and sufficient reason and stayed at the blackboard long enough to prove why Hilbert space must be complex rather than real, why the constant $2\pi$ links acceleration to horizon heat, why left-handed weak charges must sum their cubes to zero, or what the Dark Energy Spectroscopic Instrument (DESI) must measure in the Arizona desert to prove the ontology wrong. Without theorems and numbers, philosophy lost its seat at the table of discovery, while physics marched deeper into technical virtuosity atop unexamined premises (figure~\ref{fig:stalemate}).
+
+\begin{figure}[t]\centering\input{figures/fig_B_1_stalemate_to_root}
+\caption{The century-old divide between top-down mathematical physics and non-mathematical philosophy of science, traced to a single shared blind spot: the View from Nowhere.}\label{fig:stalemate}
+\end{figure}
+
+\begin{puzzle}[The wager of this essay]
+What happens if we confront the question \emph{``What is reality, actually?''} directly, discard the View from Nowhere completely, and pay the full mathematical price---in formal proofs, Lie algebras, horizon entropies, and pre-registered experimental kill-switches?
+\end{puzzle}
+
+Our claim, developed across five companion papers---a foundational logical treatise (Paper~0) and four physics monographs (Physics~I--IV)---is bold enough that it deserves to be stated plainly before we earn it step by step: \textbf{every one of the ten brute facts listed above loses its brute status and is traced back to one chain, and Quantum Mechanics and Einstein Gravity cease to be rivals, once reality is formulated strictly from within}---with every remaining open bridge exposed in full.
+
+\section[What is reality, actually?]{What is reality, actually? Killing the View from Nowhere}\label{sec:reality}
+
+Ask a modern theoretical physicist what reality ultimately \emph{is}, and when the equations stop, you usually get one of two answers. Either reality is a giant four-dimensional ``block'' in which past, present, and future sit side by side forever, or---pushed to its logical extreme by Max Tegmark's Mathematical Universe Hypothesis---physical reality \emph{just is} a mathematical structure \citep{Tegmark2008}.
+
+Both answers fail a test so elementary that you can run it on a scrap of paper.
+
+\subsection{Why a mathematical blueprint is not a world}
+
+Imagine an office register that already holds yesterday's entries and has room for one more. Its rules permit either of two repairs today---call them $c$ (which requires follow-up code $0$) and $e$ (which requires follow-up code $1$). Each repair is 100\,\% consistent with the rules. Suppose you possess a complete, flawless mathematical blueprint of every lawful sequence the register allows.
+
+Do you have a history? No. Knowing that both $c0$ and $e1$ are mathematically coherent tells tomorrow's clerk nothing about \emph{which} obligation she actually inherited. Conversely, simply reading the single realized string $c0$ leaves out whether $e1$ was ever a genuine alternative or whether $c0$ was forced all along.
+
+In Paper~0 (\emph{Reality Requires Two Laws}), we turned this intuition into a machine-verified representation and minimality theorem in the proof assistant Agda (six zero-postulate modules in \path{SelectionDepth}). For any single reader inspecting finite public records across arbitrary changes of resolution (grouping fine labels into coarser categories, such as merging shades of scarlet and crimson into ``red''), explaining determinate becoming requires \textbf{two irreducible explanatory roles}---no fewer, and, unless hidden eligibility rankings are withheld, no more:
+\begin{itemize}
+\item \textbf{The Law of Form (Constitutive Constraint):} \emph{What can coherently exist?} Form demands constructive witnesses rather than empty verbal promises, invariance across equivalent descriptions, determinate outcomes for closed instructions, and compatibility checks that settle locally without triggering an infinite backward regress.
+\item \textbf{The Law of Becoming (Selective Actualization):} \emph{What qualifies to enter realized history and reshape what comes next?} Becoming operates locally on the inherited past and immediate continuation cone---never peeking into the unmade future---requiring updates to discharge live obligations without gratuitous piggybacking, and locking committed choices into the context successor events must reckon with.
+\end{itemize}
+
+Even asking a third seemingly fundamental modal question---\emph{``What must occur?''}---collapses mathematically back into the same two information classes, because necessity is simply the impossibility of the opposite ($\mathrm{Must}(V) = \neg\mathrm{Could}(\Omega\setminus V)$). Blueprints map the tree of the possible; becoming marks the path actually walked (figure~\ref{fig:register}A). Neither reduces to the other.
+
+\begin{figure}[t]\centering\input{figures/fig_B_2_register_and_theater}
+\caption{Left (Paper~0): For a single external reader, any determinate history separates irreducibly into the tree of coherent possibilities (Form) and the committed path (Becoming). Right (Physics~I--IV): Banishing the external clerk leaves one settled whole met only from within across finite viewpoints (Appearance), forcing every observer to face an unreachable outside edge.}\label{fig:register}
+\end{figure}
+
+\subsection{Dropping the clerk outside the universe}
+
+Now ask the question that turns logic into physics: \emph{Who is reading the register?}
+
+For a ledger sitting on an office desk, the clerk stands outside it. When physicists write down a ``wavefunction of the universe'' from above, or lay out a four-dimensional spacetime manifold on a blackboard, they unconsciously cast themselves as that external clerk. That imaginary vantage smuggles in phantom quantities that nobody inside the cosmos could ever measure: where the entire universe sits, how fast the whole moves, what time an external clock reads, or a master list of every fact seen simultaneously from nowhere.
+
+In Paper~1 and Physics~I, we prove through machine-checked countermodels that bare Form and Becoming alone do not generate a shared physical cosmos; left to themselves, they permit flat, frozen histories. To get a living physical world, you must throw away the seat outside the theater (figure~\ref{fig:register}B). Reality has \textbf{no outside}, and \textbf{a difference that could never register to anything within the world is no difference at all}.
+
+What \emph{is} reality, then? Reality is \textbf{one settled whole that appears, differentiates, and commits possibilities into records solely from within, across finite viewpoints.}
+
+Here are the \textbf{Three Laws} in full, with the eleven clause codes used across our 79-theorem chain:
+
+\begin{threelaws}[The Three Laws of Reality]
+\textbf{Law 0 (Appearance).} There is one settled whole {\small(0a)}. It appears only from within {\small(0b)}, to finite viewpoints: finitely many questions settle what one can know {\small(0c)}. A viewpoint is somewhere, at some moment, and faces some way {\small(0e)}, and it can move {\small(0f)}. What is open to it is really open {\small(0g)}. Two things that are alike can change each other, little by little, without a third {\small(0i)}.
+
+\textbf{Law 1 (Form).} What no viewpoint can tell apart is the same {\small(1a)}.
+
+\textbf{Law 2 (Becoming).} Nothing is preferred {\small(2a)}, and nothing is ruled out {\small(2b)}, without a ground. A ground must be settled, and it must be at hand: what does not touch shares only what it has brought with it {\small(2c)}.
+\end{threelaws}
+
+Strip away every ounce of mysticism before reading further. A \emph{viewpoint} does not require a human brain or a ghostly soul. You have a viewpoint, a silicon camera sensor has one, and a single hydrogen atom whose state registers an incoming photon has one. ``Appearing'' to a viewpoint means making an actual, distinguishable difference there \citep[cf.][]{Wheeler1990,Rovelli1996}.
+
+Look at the work each law does:
+\begin{itemize}
+\item \textbf{Law 0} anchors existence from within. The whole cosmos is \emph{settled}---in one definite global state, not a hazy classical ensemble---yet any viewpoint inside it can ask only finitely many independent questions. Consequently, much of the world is genuinely \emph{open} to any insider: there is no hidden cheat-sheet backstage where unmeasured answers are already written down. And two identical systems, left alone, can gradually influence one another without needing an external referee.
+\item \textbf{Law 1} is Leibniz's razor with sharp teeth: if two alleged states or coordinate labels produce identical answers for every viewpoint inside the universe, they are not two states; they are one and the same reality.
+\item \textbf{Law 2} enforces local sufficient reason. Without a settled, locally present ground, no outcome and no moving observer is favored over an indistinguishable rival---which means Einstein's principle of relativity \citep{Einstein1905} is built directly into Clause~2a for moving viewpoints, applied to future odds as well as static descriptions. Conversely, whatever no local ground forbids remains possible, and distant systems that do not touch share only correlations carried from a common past.
+\end{itemize}
+
+Because these three laws govern \emph{any} finite-viewpoint world---including tiny ten-bit toy universes or worlds filled with a cosmic wind---picking out the universe we actually inhabit requires \textbf{two explicit, testable facts about our home}:
+
+\needroom{10\baselineskip}
+\begin{keyidea}[Two empirical facts about our world]
+\condE\ \textbf{Empty space is truly empty:} in the vacuum we inhabit, nothing is settled except the reachable room and the viewpoint itself (no ether, no preferred compass direction, no leftover message).
+
+\condL\ \textbf{A wide scale-free window:} between nature's smallest grain and the cosmic horizon lies a vast span of distances with no other built-in ruler.
+\end{keyidea}
+
+Keeping the Three Laws cleanly separated from facts \condE\ and \condL\ keeps the accounting sharp. Quantum mechanics, Born's rule, unitarity, three spatial dimensions, and the existence of a cosmic beginning require \textbf{neither} empirical fact; they follow from the Three Laws alone. The light cone, Einstein's gravity, antimatter, Pauli exclusion, and constant dark energy use \condE\ and \condL. Here is how they follow, one by one.
+
+\section[Undoing the quantum brute facts]{Undoing the brute facts, I: why quantum mechanics and 3D space are inevitable}\label{sec:quantum}
+
+Generations of students have been handed the postulates of quantum mechanics like stone tablets from Sinai: \emph{states are rays in a complex Hilbert space; observables are Hermitian operators; evolution is unitary; measurement probabilities follow Born's rule $p = \abs{\braket{a}{\psi}}^2$.} Ask why, and ``shut up and calculate'' slams the door.
+
+Open the door from within, and every one of those postulates turns out to be forced.
+
+\subsection{Why ``half a flip'' and two-body history force \texorpdfstring{$\sqrt{-1}$}{sqrt(-1)}}
+
+Start with Clause~0i: two alike things can change each other \emph{little by little}. Take the simplest conceivable system, a two-state register (a coin showing heads or tails). If every question about that coin were always settled---strictly yes or no at every instant---could the coin change gradually? Try to invent ``half a flip'': a single rule that, applied twice in succession, turns heads into tails and tails into heads. On settled yes-or-no states, no such operation exists. Keeping the coin fixed twice keeps it fixed; flipping it twice brings it back; sending both faces to heads loses tails forever. To pass smoothly from heads to tails, a finite viewpoint \emph{must} traverse genuinely open states where outcomes carry fair betting odds \citep{deFinetti1937,Vovk2005}.
+
+Now put two identical $n$-level systems alone in an empty room, at rest relative to each other, with no third object to act as a compass. By Clause~0i, they must be able to steer each other: what the first system \emph{is} drives how the second system \emph{moves} at first order in time, and if nothing is settled about the first system (the maximally mixed center), it provides no ground to steer in any direction and drives nothing.
+
+Pause over that requirement. It sets up an exact dictionary between \textbf{independent questions you can ask a system} (its state parameters) and \textbf{independent reversible motions it can undergo} (the generators of its symmetry group). Neither list can come up short, and neither can leave orphan motions behind. Count both lists across the three division algebras of mathematics for any system with $n \ge 2$ levels, leaving aside the trivial question that always answers yes:
+
+\begin{table}[ht]\centering
+\caption{Why nature rejects real numbers and quaternions: matching what a finite $n$-level system \emph{is} (independent questions) to what it \emph{can drive} in an identical partner (reversible motions).}\label{tab:numbers}\small
+\begin{tabular}{@{}>{\RaggedRight}p{31mm}cc>{\RaggedRight\arraybackslash}p{51mm}@{}}\toprule
+Number system & Questions & Motions & Two-body steering?\\\midrule
+Real ($\mathbb{R}$) & $\tfrac{1}{2}n(n+1)-1$ & $\tfrac{1}{2}n(n-1)$ & \textbf{Never} ($n\ge 2$): too few motions\\
+Complex ($\mathbb{C}$) & $n^2-1$ & $n^2-1$ & \textbf{Always}: exact one-to-one match\\
+Quaternions ($\mathbb{H}$) & $2n^2-n-1$ & $2n^2+n$ & \textbf{Never}: surplus ungrounded motions\\\bottomrule
+\end{tabular}
+\end{table}
+
+Look at the first row of table~\ref{tab:numbers}. In real-number quantum mechanics \citep{Stueckelberg1960,Renou2021,Chen2022,HoffreumonWoods2025}, reversible motions are antisymmetric matrices while symmetric two-body interactions are symmetric; left alone without external directional scaffolding, two identical real systems freeze and have no history together! With complex numbers, multiplying the swap operator $S$ by $\ii = \sqrt{-1}$ turns a symmetric exchange into a reversible motion, driving the partner at the exact commutator rate $\dd\sigma/\dd t = -\ii g[\rho,\sigma]$.
+
+In Physics~I (Technical Postscript, Result~I.5), we prove the full classification theorem without assuming matrices at the start: across \emph{all} finite-dimensional convex state spaces where no pure state or distinguishable pair is preferred (Clause~2a), no consistent question is barred (Clause~2b), and states steer identical partners covariantly (Clause~0i), \textbf{the unique solution is the space of $n\times n$ complex density matrices, with Born's rule $p(a)=\abs{\braket{a}{\psi}}^2$ as its probability law} \citep[cf.][]{Hardy2001,Chiribella2011,MasanesMueller2011}. Nature calculates with $\sqrt{-1}$ because complex arithmetic is the only fair ledger in which what a thing \emph{is} and what a thing \emph{does} are the same list.
+
+\subsection{Measurement without collapse magic}
+
+What about quantum mechanics' longest-running riddle, the ``measurement problem''?
+
+Because the whole cosmos stays settled (Clause~0a) and finite rooms have finitely many levels (Clause~0c), a theorem going back to E.~Brian Davies leaves global time steps only two choices: either preserve every distinction via unitary rotation ($\rho \mapsto U\rho U^\dagger$), or erase everything into one dead output \citep{Davies1976}. Since viewpoints learn from interactions, \textbf{nothing is ever fundamentally lost}.
+
+How, then, do definite facts appear inside a unitary universe? Return to Wigner and his friend \citep{Wigner1961}. When the friend measures an electron spin inside a closed lab, the spin is copied into her detector, the air molecules, and her notebook. \emph{For the friend}, and wherever a copy of that distinction can be accessed, the fact is settled. For Wigner outside the sealed door, who holds no copy, the entire laboratory remains an open quantum superposition that could in principle still interfere.
+
+Critics immediately ask: \emph{won't Wigner and his friend contradict each other when the door opens?} Never. A short theorem on unitary copying proves that \textbf{any two viewpoints that both still hold a copy of the same event agree with probability one}, regardless of what happens elsewhere in the universe. Paradoxes like the four-observer chain of \citet{FrauchigerRenner2018} arise only when one tries to stitch together a fifth ``View from Nowhere'' ledger combining earlier records that had to be physically erased before later ones could exist. Banish the outside ledger, and ``measurement collapse'' needs no magical axiom: facts are durable local copies, and everyone who can compare notes agrees.
+
+\subsection{Why space has three dimensions---in four lines}
+
+String theorists spend careers explaining why we fail to notice six or seven extra spatial dimensions. From within, the number three falls out before we even write down a spacetime metric.
+
+Clause~0e says a viewpoint \emph{faces some way}, and we read orientation as elementary: it already registers in the smallest nontrivial quantum system nature allows, a single yes-or-no quantum bit ($n=2$). By our complex-quantum theorem, the state space of a two-level system is not an abstract mystery; every $2\times 2$ density matrix takes the form $\rho = \tfrac{1}{2}(1 + x\sigma_x + y\sigma_y + z\sigma_z)$ with $x^2+y^2+z^2 \le 1$---an ordinary round three-dimensional ball whose surface holds pure states and whose center represents complete openness.
+
+If turning a viewpoint in physical space registers faithfully in that smallest quantum compass without preferring any axis, spatial rotations must match the continuous rotations of the ball \citep{MuellerMasanes2013,DakicBrukner2013}. In $d$-dimensional space, independent rotations correspond to coordinate planes, so there are $\tfrac{1}{2}d(d-1)$ of them. The quantum ball has exactly three:
+\begin{equation}
+\tfrac{1}{2}d(d-1) = 3 \quad\Longrightarrow\quad d = 3 .
+\label{eq:three}
+\end{equation}
+In two dimensions there is only one turn, missing most of the ball; in four dimensions there are six turns, leaving spatial rotations to which the smallest quantum bit is completely blind. \textbf{Space has three dimensions because the smallest quantum yes-or-no is a three-dimensional ball.} (Whether the laws themselves force orientation to show in a two-level system rather than only in multi-body relations remains an explicit open question in Physics~I, Problem~9.)
+
+\section[Uniting quantum theory with gravity]{Healing the rift: why quantum mechanics and Einstein gravity are twins}\label{sec:gravity}
+
+Now watch what happens when we bring in our two empirical facts about empty space---\condE\ (empty space settles nothing beyond the room and viewpoint) and \condL\ (a wide scale-free window)---and confront the eighty-year cold war between Quantum Theory and General Relativity.
+
+In conventional physics, spacetime is built first as a classical manifold, and physicists then struggle to ``quantize'' its metric ripples. Seen from within, that order is backward. \textbf{Relativity and gravity exist only because the world is quantum and met by finite viewpoints} (figure~\ref{fig:twins}).
+
+\begin{figure}[t]\centering\input{figures/fig_B_3_twins_qt_gr}
+\caption{Quantum Mechanics and General Relativity stop clashing when grown from their common root: quantum amplitudes govern open questions inside a finite room (left), while the unreachable horizon required by a settled whole bends its area to pay for matter inside (right), uniting at the top in superposed quantum geometry.}\label{fig:twins}
+\end{figure}
+
+\subsection{Why there is one cosmic speed limit}
+
+Hold two statements side by side that look as if they ought to blow up on contact:
+\begin{enumerate}
+\item By Law~0a, \textbf{the whole universe is settled} (in one pure quantum state).
+\item By Fact~\condE, \textbf{empty space is maximally open} (no local alternative is preferred over any other).
+\end{enumerate}
+
+How can both be true at once? Only if \textbf{no viewpoint inside the universe can ever receive news from everywhere}. Suppose signals from the entire cosmos could reach your laboratory. Then every comparison across the whole universe would be a question you could ask locally; your room would \emph{be} the whole, and a state with $D > 1$ levels cannot be simultaneously pure (settled) and maximally mixed (open). Exact quantum state-purity counting proves more: \textbf{what remains forever outside your reach must possess at least as many quantum states as everything you can ever reach.} Every viewpoint has an edge---a causal horizon.
+
+More than a century ago, \citet{Ignatowski1910} and later \citet{LevyLeblond1976} showed that symmetry between moving observers alone leaves only four candidate spacetime geometries: a frozen world where nothing moves, a Euclidean world where past loops back into future, Newton's world with unlimited signal speeds, and Einstein--Minkowski spacetime with one invariant top speed $c$. Our horizon theorem kills Newton's world instantly: without a top speed, arbitrarily fast messengers bring news of the entire universe into every room, destroying the unreachable outside that empty-space openness requires. And could blue light, neutrinos, and gravitational waves each travel along slightly different light cones near a star? Let two kinds pass each other and trade momentum in an isolated pair: total momentum stays fixed while the conserved gravitational flux counts each kind with its own weight, so any two kinds linked by momentum exchange must carry the exact same gravitational strength. Ruling out local light-cone tilting then uses the absence of a built-in length (\condL) and the local coupling constraints of Physics~I at first order outside the source, leaving \textbf{one universal light cone} for everything linked by momentum trades.
+
+\subsection{Gravity is horizon accounting}
+
+Once every viewpoint sits inside a finite causal room bounded by an edge, gravity ceases to be an enigmatic force and becomes an accounting identity.
+
+Slice an empty room mentally in two. Because the global state is settled, whatever is open on the left side of the cut is shared (entangled) with the right side. By Clause~2c, distant places that do not touch share nothing in empty space beyond short-range vacuum correlations falling off steeply away from the boundary. Consequently, the shared openness sits right on the dividing surface and adds up over equal patches in direct proportion to its \textbf{area} \citep{Bekenstein1973,Bombelli1986,Srednicki1993}:
+\begin{equation}
+S = \eta\,A ,
+\label{eq:area}
+\end{equation}
+where $\eta$ is a single universal constant---the information capacity of one unit of area---because Clause~2a forbids the price of area from varying from place to place without a settled field touching the cut.
+
+Now take the special cut that bounds a viewpoint's entire causal room, holding $D$ equally likely vacuum microstates---like $D$ keys on a board. Place some matter in a specific arrangement $m$ inside the room. Specifying what the matter is doing narrows the board down to the subset of $W(m)$ edge states compatible with $m$, occurring with probability $p(m) = W(m)/D$. Taking logarithms and averaging over small variations around empty space forces a zero-sum balance between the horizon's area and the entropy of the matter inside \citep[cf.][]{GibbonsHawking1977,CLPW2023}:
+\begin{equation}
+\eta\,\delta A + \delta S_{\text{matter}} = 0 .
+\label{eq:balance}
+\end{equation}
+Read equation~\eqref{eq:balance} in plain English: \textbf{whatever you put into a room is paid for by shrinking the area of its edge.} A rigid, unbending stage cannot pay that bill. Geometry \emph{must} flex in response to matter.
+
+How much area does a pulse of energy cost? Focusing light rays past energy shrinks a bundle's cross-sectional area in proportion to spacetime curvature $R_{kk}$, whereas algebraic quantum field theory fixes the vacuum modular energy price behind any flat cut at the exact factor $2\pi/\hbar$ \citep{BisognanoWichmann1975,Borchers1992}---the same $2\pi$ that makes empty space glow at the Unruh temperature $T = \hbar a/(2\pi c \kB)$ to an accelerating observer \citep{Unruh1976}. Equating the geometric price list to the quantum energy price list across every light ray yields, following and deepening Ted Jacobson's thermodynamic road \citep{Jacobson1995,Jacobson2016}, \textbf{Einstein's field equation of General Relativity}:
+\begin{equation}
+R_{\mu\nu} - \tfrac{1}{2}R\,g_{\mu\nu} + \Lambda\,g_{\mu\nu} = 8\pi G\,T_{\mu\nu}, \qquad G = \frac{1}{4\hbar\eta} .
+\label{eq:einstein}
+\end{equation}
+Because gravitational ripples carry energy, conservation and coordinate-relabeling invariance (Law~1) lock in all higher nonlinear self-interactions uniquely \citep{Weinberg1965,Deser1970,Wald1986,Lovelock1971}. Read backward, $G = 1/(4\hbar\eta)$ fixes $\eta \approx 9.6\times 10^{68}\text{ m}^{-2}$, or one quarter of a natural entropy unit per Planck area: gravity feels weak to us precisely because a square meter of horizon can hide a titanic number of quantum states. And why can't a sheet of copper shield gravity? Because the ``charge'' of gravity is energy, and shifting cuts proves that vacuum energy is the floor ($E \ge \abs{\mathbf{p}}$): there is no negative energy out of which to build a gravitational screen.
+
+\subsection{Antimatter, solid tables, and spacetime in two shapes at once}
+
+Three more puzzles collapse immediately from the same cut geometry:
+\begin{itemize}
+\item \textbf{Antimatter.} Rotating a flat cut's boost flow halfway through imaginary time mirrors the right side onto the left, reversing motion and negating every conserved charge while preserving mass \citep{ReehSchlieder1961,GuidoLongo1995}. Every charged particle \emph{must} have an antiparticle twin of identical mass.
+\item \textbf{Pauli's exclusion principle.} Under the same reflection, swapping two identical particles carries the exact phase sign of one full $360^\circ$ rotation, $(-1)^{2s}$. Because the three-dimensional quantum ball of Section~\ref{sec:quantum} acquires a minus sign under one full turn ($s = \tfrac{1}{2}$), putting two identical electrons into the same state equates a state vector to its own negative---leaving zero. Solid tables hold up coffee cups because a $360^\circ$ rotation of a single qubit remembers a minus sign.
+\item \textbf{Feynman's quantum-gravity puzzle solved.} Return to the mass placed in a quantum superposition of two locations \citep{ChapelHill1957}. Could spacetime stay classical and bend only toward the average position, as hybrid classical-gravity models propose \citep{Oppenheim2023}, or force the mass to collapse spontaneously \citep{Diosi1987,Penrose1996}? Spontaneous collapse destroys information, violating unitarity; bending only to the average breaks the branch-by-branch horizon budget~\eqref{eq:balance}. Unitarity proves a clean go-between theorem: \emph{whatever answers faithfully to an open quantum system without leaking a copy elsewhere becomes open itself.} When Vienna physicists recently sent nanoparticles of $172\,000$ atomic mass units along two paths $133\text{ nm}$ apart \citep{Pedalino2026}, cut areas between the mass and laboratory entered a quantum superposition differing by roughly $3\times 10^{15}$ Planck areas. \textbf{Spacetime itself sits in superposition.} And deep inside a black hole, infinite curvature singularities cannot occur because infinite tidal states do not fit inside a finite room.
+\end{itemize}
+
+Quantum Theory and General Relativity were never rival descriptions of two different worlds. Quantum theory is how finite viewpoints experience open questions inside a room; General Relativity is how the edge of that room keeps the books.
+
+\section[Abolishing the Big Bang miracle]{Undoing the brute facts, II: yesterday, dark energy, and black holes without miracles}\label{sec:time}
+
+Turn next to the riddle of time. Drop a porcelain cup and it shatters into shards; play the movie backward and every molecular collision obeys Newton's and Schr\"odinger's equations, yet nobody believes shards leap off kitchen floors into waiting hands.
+
+Ludwig Boltzmann explained tomorrow brilliantly: there are overwhelmingly more microscopic ways to be broken shards than an intact cup, so entropy $S = \log W$ climbs toward the future. What haunted Boltzmann is that \textbf{the exact same counting predicts higher entropy yesterday too}. Given only the present room, statistical mechanics says the overwhelmingly cheapest way to produce your current brain and your family photo album is not fourteen billion years of cosmic evolution---it is a momentary random fluctuation assembling a lone ``Boltzmann brain'' stocked with fake memories out of thermal equilibrium \citep{Boltzmann1895}, which immediately invalidates every memory on which science itself rests! Mainstream cosmology escapes this self-devouring trap only by postulating Penrose's $1\text{-in-}10^{10^{123}}$ Past Hypothesis miracle at $t = 0$ \citep{Albert2000,Penrose1979}.
+
+\subsection{Why trusting a single memory forces a beginning}
+
+Look at time instead from within (Physics~II). First, \textbf{the whole universe has no date}. Shift the entire cosmos and every viewpoint inside it forward by an hour: no insider could detect a difference, so by Law~1 nothing changed. Asking what happened ``before'' the whole universe is like asking what lies north of the North Pole.
+
+What \emph{does} have a history is the causal past of an insider---everything that can have reached a viewpoint up to now (its ``room so far''). Follow that room backward step by step. Because anything that reached you yesterday has also reached you today, the room so far never enlarges going backward, and its number of quantum states $D$ is a finite whole number. A positive whole number that never grows must eventually stop shrinking. That leaves only two mathematical possibilities (figure~\ref{fig:order}):
+\begin{enumerate}
+\item \textbf{An eternal room} of fixed finite size that has churned forever without beginning to grow; or
+\item \textbf{A definite start}, which by unitary equivalence under Law~1 can always be told as a state with \textbf{just one way to be ($D = 1$)} followed by the action of the dynamical rule.
+\end{enumerate}
+
+\begin{figure}[t]\centering\input{figures/fig_B_4_order_from_growth}
+\caption{Why yesterday exists without a $1\text{-in-}10^{10^{123}}$ miracle. Left: in an eternal finite room, no local ground sustains order in the time average, reducing records to random accidents. Right: a finite past ends backward at a $D=1$ start (where nothing can be disordered), and subsequent internal growth expands capacity $\log D$ faster than local stirring $\sum S_i$, minting the order $O$ that underwrites memory.}\label{fig:order}
+\end{figure}
+
+Now ask: can an observer in an eternal room hold a single trustworthy memory? Define the \textbf{order} $O$ of a room as its total state capacity minus its actual quantum openness:
+\begin{equation}
+O = \log D - S .
+\label{eq:order}
+\end{equation}
+To trust a 10-bit photograph claiming to record a special past that random shuffling would hit only once in $2^{30}$ tries, exact probability bounds show you must pay at least $20$ bits of order; without order, the photograph is almost certainly a fluke. In an eternal room where no external clock distinguishes one epoch from another, Clause~2a weights equal stretches of time equally, and pairing each energy level with its conjugate mirror level leaves no local ground to favor a permanently ordered state over maximal randomness (which unitary rules preserve just as well). Thus an eternal room holds \textbf{zero order in the mean---and no record that tells more than counting does} (for a non-degenerate room).
+
+Turn that theorem around and the Boltzmann-brain nightmare evaporates: \textbf{whoever holds even one true record of anything has a past with a beginning.} And because rational doubt itself relies on remembered meanings and arguments, nobody can coherently deny holding one.
+
+\subsection{Order is grown, not put in by hand}
+
+Even better, look at that $D = 1$ beginning. Physicists agonize over ``why the universe was in such extraordinary order at the start.'' On a sheet of paper with room for zero letters ($\log 1 = 0$), nothing can be either tidy or scribbled! The question was backwards. \textbf{At the beginning there was no order and no disorder; order came afterward, minted by growth from within} \citep[cf.][]{Layzer1975,Frautschi1982}.
+
+Whenever a room generates new degrees of freedom internally by a unitary rule, those new degrees of freedom have never touched the outside world, so by Clause~2c they enter unentangled---bringing pure capacity $\log D$ with zero added openness $S$. Our observable cosmic room today can hold roughly $\pi R^2/\lP^2 \approx 2\times 10^{122}$ natural units of entropy, whereas all thermal radiation and black holes inside it use at most $\sim 10^{104}$---less than one part in $10^{18}$ of capacity. Penrose's famous number does not measure an inexplicable miracle at $t = 0$; it measures how far our room has outgrown the stirring of its contents. That global order shows place by place whenever enough new places enter settled and stay lightly stirred, though why our early universe started smooth with its gravity almost unused remains open (Physics~II, Problem~3). Light spreading outward, memories pointing backward, and heat rising locally as previously separate systems entangle ($\sum_i S_i = S + \text{correlations}$) all point along one single arrow: away from the small start.
+
+Three cosmological consequences march right behind:
+\begin{itemize}
+\item \textbf{Empty rooms naturally expand.} Because a room larger by $x$ natural entropy units possesses $\ee^x$ times as many microstates, unbiased random fluctuations in room size drift upward by half their squared spread, $\avg{x} = \tfrac{1}{2}\avg{x^2}$. No ad-hoc pushing force is needed; counting alone favors larger rooms.
+\item \textbf{Dark energy must be positive ($\Lambda > 0$).} Solve Einstein's equation~\eqref{eq:einstein} for empty space with $\Lambda \le 0$: an observer who endures without a fixed maximum age eventually receives signals from the \emph{entire} spacetime, violating both finite lifetime capacity (Clause~0c) and the horizon theorem of Section~\ref{sec:gravity}. Only $\Lambda > 0$ maintains a permanent cosmological horizon, turning the 1998 discovery of cosmic acceleration \citep{Riess1998,Perlmutter1999} from a shock into a structural necessity for viewpoints without a hard lifetime cap (a fixed longest life leaves flat space open and gives only a lower bound on negative $\Lambda$).
+\item \textbf{Galaxy seeds and black-hole return.} \emph{If} our early universe underwent rapid nearly-empty growth using only its own size as a clock, the unavoidable statistical jitter $\sqrt{2/n}$ of that clock imprints density ripples matching the Planck satellite's $2.1\times 10^{-9}$ cosmic microwave background spots \citep{Planck2018} at a growth rate of $n \approx 9.5\times 10^8$ entropy units per light-crossing. And when stars later collapse into black holes, finite room capacity and Clause~2c forbid detached ``baby universes'' or tiny remnants \citep{Susskind1995} from hiding swallowed books: radiation entropy must bend back down past the hole's half-life along Don Page's unitary curve \citep{Page1993,Page2013,Penington2020,AEMM2019} so information is never lost, though proving that every bit has already emerged in the radiation by the exact moment the hole vanishes remains an open problem (Physics~II, Problem~6).
+\end{itemize}
+
+\section[Forces, neutral atoms, and the wall]{Undoing the brute facts, III: why atoms don't explode---and the sharp line between necessity and history}\label{sec:matter}
+
+Rub a party balloon on your hair and stick it to the ceiling: a few hundred billion transferred electrons easily overpower the gravitational pull of the entire planet Earth. Yet your own body holds $10^{26}$ protons and $10^{26}$ electrons in calm electrical truce, their charges canceling to one part in $10^{21}$ \citep{Bressi2011}. Why do quarks inside a proton know the exact charge of a pointlike electron?
+
+\subsection{Shrinking black holes force electromagnetism; a finite floor makes atoms neutral}
+
+Physics~III uncovers two deep accounting laws for matter and forces inside any finite-viewpoint world:
+
+\textbf{1. Exact multi-valued counts create long-range forces.} Suppose particles carry a conserved whole number $Q$---say electric charge, or baryon number---that no field reveals outside a sealed box. Drop $10^{57}$ such particles into a black hole and wait while Hawking radiation shrinks the hole down toward a few Planck lengths \citep{Bekenstein1972,BanksSeiberg2011}. Because nothing outside reads $Q$, the outgoing thermal glow cannot preferentially shed it; the shriveling hole must still distinguish all $10^{57}$ possible totals internally. Yet a tiny hole's horizon area leaves room for only $\ee^{b\pi M^2}$ states---far too few! Either the count is \emph{not} conserved exactly (allowing protons to decay, unless protected by a small remainder clock such as baryon triality modulo~$3$), or else \textbf{something outside the horizon must display the number at every size}. By Steven Weinberg's spin-classification theorem \citep{Weinberg1964}, scalars die off on horizons and spin~$2$ couples universally to energy as gravity, leaving \textbf{a massless spin-1 gauge field---a force like electromagnetism}. Charge does not happen to enjoy an electric field as a bonus gift; in a world with evaporating black holes, exact conservation \emph{forces} the field into existence.
+
+\textbf{2. A finite world has a bottom, and that bottom makes hydrogen neutral.} In textbook quantum field theory, energy levels run downward without end like a bottomless well (Dirac's infinite sea). Thread a unit of magnetic flux smoothly through a three-dimensional box of massless left- and right-handed fermions \citep{Laughlin1981}: left-movers shift down the energy ladder while right-movers climb up. In an infinite textbook well, fresh particles bubble up endlessly from $-\infty$ without anyone asking who paid for them. \textbf{In a finite room (Clause~0c), every ladder has a bottom rung.} Nothing can rise on the right unless an equal charge sank on the left, forcing the cubic and mixed charge sums of left-handed and right-handed species to balance identically \citep[anomaly cancellation;][]{Bouchiat1972,GrossJackiw1972,Witten1982}.
+
+Write that finite-bottom balance out for one Standard Model family---quark doublet hypercharge $y$ (in three colors) against lepton doublet hypercharge $l$:
+\begin{equation}
+3y + l = 0 \quad\Longleftrightarrow\quad \underbrace{\bigl(2(y+\tfrac{1}{2}) + (y-\tfrac{1}{2})\bigr)}_{\text{proton } (uud)} + \underbrace{\bigl(l - \tfrac{1}{2}\bigr)}_{\text{electron}} = 0 .
+\label{eq:hydrogen}
+\end{equation}
+Look at equation~\eqref{eq:hydrogen}. \textbf{The electrical neutrality of the hydrogen atom is literally the statement that the weak force lives in a world with a bottom} \citep[cf.][]{GengMarshak1989}. On the lattice side \citep{NielsenNinomiya1981}, Physics~III proves that truncating infinite gauge-link ladders down to finitely many rungs preserves exact gauge symmetry while matching ground-state energies to arbitrary precision---with a room-size-independent cutoff for a force like electricity at fixed strength when matter can respond, and five rungs (55 states per link) already matching $\mathrm{SU}(2)$ loop energies to one part in a million---though constructing the full interacting left-handed weak force in a finite room remains an open problem (recent chiral proposals such as \citet{Kaplan2023} and \citet{Craig2026} have not been verified here).
+
+\subsection{The grammar, not the sentence: why stopping here is a discovery}
+
+At this point, standard ``Theory of Everything'' hype would promise to deduce the mass of the muon, the fine-structure constant $\alpha \approx 1/137$, and the three generations of quarks and leptons out of pure logic.
+
+We tried every road we could find, and \textbf{they do not follow}. That negative result is as clarifying as our positive derivations:
+\begin{itemize}
+\item We have found no clause of the Three Laws that rules out a world with gravity and a single massive, electrically neutral spin-$\tfrac{1}{2}$ fermion alone (though no complete model of one has been built either). Forces beyond gravity are permitted and regulated by the laws, not commanded by them.
+\item Running a complete computer census across all compact gauge groups (up to four factors) for minimal balanced chiral and non-chiral matter sets of up to $15$ members without an extra $\mathrm{U}(1)$ factor yields $15$ distinct consistent worlds; thirteen require heavy companions to build a neutral spin-$\tfrac{1}{2}$ composite, leaving our $15$-member family \citep{GeorgiGlashow1974} and a $14$-member cousin---while letting $\mathrm{U}(1)$ hypercharges vary opens infinitely many balanced solutions.
+\item Nothing in the eleven clauses picks out three generations of matter (beyond an upper ceiling of six before hypercharge blows up below the Planck scale) or explains why the Higgs boson carries its built-in $10^{-18}\text{ m}$ scale.
+\end{itemize}
+
+Johannes Kepler once tried to deduce the number of planets and their orbital radii from the five Platonic solids; Isaac Newton taught physics to separate universal dynamical laws from contingent historical architecture. The Three Laws expose that exact dividing line one level deeper. \textbf{Finite viewpoints dictate the stage of reality and the grammar of its bookkeeping; they do not dictate which contingent sentence our particular cosmos speaks.}
+
+\section[Throwing down the gauntlet]{Throwing down the gauntlet: falsification in an age of untestable theories}\label{sec:gauntlet}
+
+The worst disease of late-twentieth-century fundamental theory was immunity to embarrassment. Whenever a predicted supersymmetric partner failed to appear at CERN or a cosmological constant missed naive estimates by $120$ orders of magnitude, theorists retreated into an unobserved multiverse where everything happens somewhere.
+
+A theory that cannot be killed by an observation says nothing about nature. Physics~IV puts our entire 79-theorem chain to the test---starting with an astronomical measurement already flashing warning lights right now.
+
+\subsection{High noon in the Arizona desert: DESI versus \texorpdfstring{$w = -1$}{w = -1}}
+
+Ask what Fact~\condE---that empty space settles nothing beyond the room and viewpoint---implies for dark energy. If a traveler flies through truly empty space, nothing there marks a preferred rest frame, so the stress-energy tensor of empty space must look identical at every speed: $T_{\mu\nu} = -\rho\,g_{\mu\nu}$, fixing the ratio of pressure to energy density at \textbf{strictly $w = p/\rho = -1$}. By Einstein's conservation law $\nabla^\mu T_{\mu\nu} = 0$, $\rho$ cannot vary from place to place or epoch to epoch unless empty space trades energy with matter or consults the distant horizon---which Clause~2c forbids because the far edge of the room is not locally at hand.
+
+Our strong reading of Fact~\condE\ therefore makes an uncompromising prediction: \textbf{dark energy is a pure constant ($w = -1$) everywhere and always.}
+
+Now look at the sky (figure~\ref{fig:desi}). Since March 2025, DESI's three-dimensional map of over 14 million galaxies and quasars, combined with Planck's cosmic microwave background data and exploding Type~Ia supernovae, has preferred a dark energy that \emph{changes} over cosmic history \citep{DESI2025}. After updated supernova recalibrations \citep{Popovic2025,Hoyt2026} and DESI's July 2026 Lyman-$\alpha$ hydrogen-cloud measurements \citep{DESI2026}, the data lean against $w = -1$ at \textbf{$3.2$ standard deviations with supernovae and $2.7$ without them} (and against our weaker quantum-null-energy expectation $w \ge -1$ \citep{CeyhanFaulkner2020} at $2.0\sigma$ to $2.8\sigma$).
+
+\begin{figure}[t]\centering\input{figures/fig_IV_1_dark_energy}
+\caption{The sharpest live threat to our empirical empty-space premise \condE. Blue: our strict prediction $w(z)=-1$. Orange band and dashed teal curve: dynamical dark-energy fits ($w_0,w_a$) to DESI DR2 galaxy acoustic scales, Planck CMB, and DES-Dovekie / Pantheon+ supernovae \citep{Popovic2025,DESI2025}, currently leaning against a constant at $\sim 3.2\sigma$.}\label{fig:desi}
+\end{figure}
+
+Three-sigma anomalies often evaporate when systematic calibration errors settle; sometimes they herald revolutions. Rather than hedge, Physics~IV locked in a dated, pre-registered surrender rule on 24~December~2026, ahead of Euclid, Rubin Observatory, and final DESI releases:
+
+\needroom{16\baselineskip}
+\begin{breakbox}[Pre-committed falsification rule (written 24 December 2026)]
+We will declare equation $w = -1$ false of our universe, and concede that our strong reading of Fact~\condE\ has failed, when:
+\begin{itemize}
+\item galaxy acoustic maps, cosmic microwave background data, and supernovae together prefer evolving dark energy over $w=-1$ by at least \textbf{5 standard deviations} across each of at least two independent supernova catalogs; and
+\item at least \textbf{3 standard deviations} remain when dropping the supernovae, or the oldest light, or either DESI or Euclid individually (after re-fitting any measured shift in spatial curvature, sound-horizon ruler length, matter density, dark-matter decay, or lensing delay).
+\end{itemize}
+If the tension still sits between $3\sigma$ and $5\sigma$ at the end of 2030, we will state plainly that the sky leans against us and we have no rescue.
+\end{breakbox}
+
+Notice the exact blast radius if DESI wins. A changing dark energy proves that ``empty'' space in our universe is not truly empty---it is permeated by a slowly rolling physical field (a \emph{thing} you can move relative to, that ripples and can slightly suppress gravitational lensing or rotate cosmic polarization). The Three Laws themselves---and the 30 theorems needing neither \condE\ nor \condL, including complex quantum theory, 3D space, unitarity, and time's beginning---stand untouched, while the 48 empty-space theorems become idealized approximations that lose their claim to describe our vacuum without extra furniture.
+
+\subsection{Three laboratory kill-switches that strike the Three Laws outright}
+
+Can experiments kill the \textbf{Three Laws themselves}, with zero retreat to ``extra cosmic furniture''? Yes---three clean laboratory and astrophysical tests aim straight at the trunk (table~\ref{tab:gauntlet}):
+
+\begin{table}[t]\centering
+\caption{How to bring down the building: four decisive empirical tests and their exact blast radius across our 79-theorem dependency graph.}\label{tab:gauntlet}\small
+\begin{tabular}{@{}>{\RaggedRight}p{33mm}>{\RaggedRight}p{40mm}>{\RaggedRight}p{28mm}>{\RaggedRight\arraybackslash}p{29mm}@{}}\toprule
+Test & Observation that refutes us & Current status & What falls\\\midrule
+\textbf{1. Spontaneous collapse} & Well-shielded massive superposition collapses without any environmental record & Up to $172\,000\text{ amu}$ stays coherent \citep{Pedalino2026} & \textbf{The Three Laws directly} (unitarity + 65 theorems)\\[3pt]
+\textbf{2. Gravity entanglement} & Two superposed micro-masses interact via gravity alone and fail to entangle (with blur $<0.145$) & Needs $\sim 10^{-14}\text{ kg}$ masses \citep{Bose2017,MarlettoVedral2017} & \textbf{Quantum spacetime bridge} (27 upstream theorems)\\[3pt]
+\textbf{3. Split light cones} & Two fundamental top speeds in empty space & Light \& gravity match to $\sim 10^{-15}$ \citep{Abbott2017} & \textbf{Single light cone} (Laws + \condE, \condL)\\[3pt]
+\textbf{4. Evolving dark energy} & $w(z)\ne -1$ crossing our $5\sigma / 3\sigma$ rule by 2030 & Leans \textbf{against} us at $2.7\sigma$--$3.2\sigma$ \citep{DESI2026} & \textbf{Strong Fact \condE} (48 vacuum results lose exact ground)\\\bottomrule
+\end{tabular}
+\end{table}
+
+Look especially at \textbf{Test~1} and \textbf{Test~2}. If nanoparticle interferometers ever catch a quantum superposition collapsing spontaneously in ultrahigh vacuum while nothing in the universe acquires a trace of its position, global unitarity breaks and the Three Laws are dead on the spot. And if experimentalists suspend two $10^{-14}\text{ kg}$ micro-spheres in spatial superposition side by side for $2.5$ seconds so only their mutual Newtonian pull acts between them \citep{Bose2017,MarlettoVedral2017}, classical-gravity hybrids \citep{Oppenheim2023} require blurring each sphere by at least $0.145$, whereas our horizon estimate predicts an irreducible gravitational blur of $10^{-52}$ and unmistakable quantum entanglement. Failure to entangle under clean shielding brings down our entire unification of gravity and quantum mechanics.
+
+\subsection{How this was built: adversarial machines, proof checkers, and 820 public retractions}
+
+Finally, candor demands saying \emph{how} this synthesis was built---because the method itself breaks the old mold of theoretical physics.
+
+These papers were constructed by one human architect (Halvor Lande) working across structured adversarial sprints with frontier reasoning models (Claude Opus~5.6 and Gemini~4.0~Neon, building on earlier foundations with GPT-6.3~Astra). Language models possess an intoxicating and dangerous talent: they write plausible-sounding false proofs as fluently as true ones. Treating AI output as authority is fatal. Instead, we built a hostile courtroom:
+\begin{itemize}
+\item Every one of the 79 results sits in an acyclic dependency graph checked by automated Python verification scripts (\script{check_map.py}), naming every clause, upstream theorem, and empirical fact it touches.
+\item The formal logical cores of \textbf{43 physics theorems} (plus Paper~0's six representation-theorem modules) are machine-verified in \textbf{Agda}, a proof assistant that rejects any unproved leap.
+\item Across Sprints~5--8 and twelve dedicated three-agent audits (Sprints~12--23), fresh zero-context ``hostile referee'' instances---given none of our history and instructed solely to break the proofs---attacked every draft and every open problem.
+\item Nothing broken was swept under the rug: our repository permanently logs \textbf{820 withdrawn, corrected, or trimmed claims} (487 in Sprints~1--8, 93 in Sprints~11--15, and 240 in Sprints~16--23), from an early false hope of predicting the proton's decay lifetime (foiled by modulo-3 baryon triality!) to a subtle sign reversal in long-wavelength perturbations and a hidden dual-vacuum step inside Physics~I's gravity bridge.
+\end{itemize}
+
+That public graveyard of 820 mistakes is our strongest credential, and also our clearest warning. Proof checkers verify that conclusions follow from formalized premises; they cannot guarantee that finite-dimensional premises capture every subtlety of continuum quantum fields, nor defeat blind spots shared across models trained on humanity's existing physics literature. \textbf{No human physicist outside our project has audited the chain yet.}
+
+\section[No seat outside the theater]{Conclusion: no seat outside the theater}\label{sec:conclusion}
+
+Return to where we began: fifty thousand electrons painting interference stripes one dot at a time with the square root of minus one; three dimensions of space holding planetary orbits steady; light and gravity racing across $130$ million years at one shared speed; spacetime curving around stars without a copper shield to stop it; teacups shattering forward in time without a $1\text{-in-}10^{10^{123}}$ magic wand; and protons balancing electrons to twenty-one decimal places so your hand can hold this page.
+
+For a hundred years, physics treated those facts as separate mysteries and tolerated a cold war between Einstein and the quantum because it clung to a single invisible habit: pretending to view the cosmos from an armchair outside it. Philosophy saw through the armchair and forgot to bring mathematics.
+
+Once you throw away the View from Nowhere and do the arithmetic from within, the separate mysteries turn out to be different faces of one fact. A single settled world that appears only to finite insiders \emph{must} leave questions open, \emph{must} calculate their fair steering with complex amplitudes, \emph{must} turn in three dimensions, \emph{must} hide at least half of itself behind a light-cone horizon, \emph{must} bend that horizon's area to pay for energy inside, \emph{must} trace every trustworthy memory back to a beginning from which growth mints order, and \emph{must} balance the charges of atoms above a finite floor.
+
+Either these eleven clauses and two empirical facts genuinely uncover the common root of modern physics, or one of the bottom rungs of our 79-step ladder hides a crack that neither our proof checkers nor our adversarial audits managed to break. From inside our own finite viewpoint, we claim no certainty. Telescopes in Arizona and space, superposed nanoparticles in vacuum chambers, and skeptical physicists armed with sharp pencils now have everything they need to decide.
+
+\clearpage
+\addcontentsline{toc}{section}{Technical postscript: commitments, proofs, and open gaps}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{0}}
+\appendix\linespread{1.0}\small\setlength{\bibsep}{1.2pt}
+\titleformat{\section}{\large\color{titleblue}\RaggedRight}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{0pt}{0.5\baselineskip}
+\preto\section{\par\vspace{1.6\baselineskip plus 0.3\baselineskip}}
+\renewcommand{\sectionmark}[1]{\markboth{Technical postscript}{#1}}
+
+\section*{Technical postscript: commitments, proofs, and open gaps}
+
+This postscript provides a concise second register for physicists, mathematicians, and philosophers of science. Rather than repeat the main narrative, we state the exact mathematical backbone of the four core derivations, separate machine-checked theorems from continuum field-theory imports, record how a strict critic counts our hidden semantic commitments, and name the four sharpest open mathematical gaps in the program. Full proofs, scripts, and Agda paths reside in Paper~0 (\path{papers/foundations_reality.tex}) and Physics~I--IV (\path{papers/physics/}).
+
+\section{Minimality of Form and Becoming at finite resolution (Paper 0)}
+
+Fix a finite horizon $n$ and finite sets $\Omega_k$ ($0\le k\le n$) of candidate public records of length $k$ connected by prefix truncations $\pi_k:\Omega_{k+1}\to\Omega_k$ deleting the final entry ($\Omega_0=\{\epsilon\}$). At each stage a fixed reader poses two Boolean event tests on subsets $B\subseteq\Omega_k$: \emph{Could the record lie in $B$?} ($C_k(B)$) and \emph{Did it lie in $B$?} ($R_k(B)$). Both reject $\varnothing$, accept $\Omega_k$, distribute over unions ($F_k(A\cup B)=F_k(A)\lor F_k(B)$), and satisfy prefix consistency $F_k(B)=F_{k+1}(\pi_k^{-1}B)$; settled occurrence $R_k$ additionally distributes over intersections ($R_k(A\cap B)=R_k(A)\land R_k(B)$) and satisfies $R_k(B)\Rightarrow C_k(B)$.
+
+Singleton evaluation reconstructs a unique tree of admissible public records $T_k=\{w\in\Omega_k:C_k(\{w\})\}$ together with a unique marked actual path $h_k\in T_k$ satisfying $\pi_k[T_{k+1}]=T_k$ and $\pi_k(h_{k+1})=h_k$. Neither determines the other on branching registers (a single binary slot already exhibits four lawful experiments $\{c\}\ni c$, $\{e\}\ni e$, $\{c,e\}\ni c$, $\{c,e\}\ni e$ against only three nonempty subsets), while the pair $(T_n,\{h_n\})$ recovers every residual continuation cone $L/u=\{v:uv\in L\}$ after each commitment.
+
+To test whether a third independent report could hide at the same resolution, define a \emph{uniform nonempty subset report} $D(X,a)\subseteq X$ on finite pointed outcome sets $(X,a)$ ($a\in X$) that commutes with coarse-graining surjections $f:X\twoheadrightarrow Y$ (merging fine labels into coarser categories):
+\begin{equation}
+f[D(X,a)] = D(Y,f(a)) .
+\end{equation}
+Testing binary isolating surjections onto $\{0,1\}$ proves that \textbf{only two rules survive across all finite pointed sets}: reporting the entire admissible set $D(X,a)=X$ (Form) or reporting the realized singleton $D(X,a)=\{a\}$ (Becoming). Dropping subset lists to allow arbitrary normalized monotone Boolean event questions $Q(X,a,f^{-1}V)=Q(Y,f(a),V)$ admits exactly one additional question---\emph{Must $B$ occur?} ($B=X$)---which collapses into the same two mutual-recovery classes via $\mathrm{Must}(V)=\neg\mathrm{Could}(\Omega\setminus V)$ (machine-checked without postulates in the \texttt{SelectionDepth} Agda suite). An independent third report class enters if and only if an intermediate eligibility subset $\{a\}\subseteq E\subseteq X$ is independently observable yet unrecoverable from pre-commitment public trials, or when moving from one fixed external reader to multiple internal viewpoints whose access differs (\path{Wall1/LawZeroReplay.agda}), motivating Law~0.
+
+\section{Convex state classification and complex Hilbert space (Physics I)}
+
+In Physics~I (Results~I.1--I.5), finite viewpoints facing gradual interactions (Clauses~0c, 0g, 0i, 1a, 2a, 2b) are modeled without assuming linear operators in advance, using the standard operational framework of finite-dimensional compact convex state bodies $\Omega \subset V \oplus \mathbb{R}$ equipped with a compact connected group $G_0$ of reversible transformations. Here an \emph{affine effect} (a ``question'') is a linear functional mapping convex mixtures of states to convex mixtures of probabilities in $[0,1]$, and \emph{pure states} (``clear states'') are extreme points of $\Omega$ that cannot be written as mixtures.
+
+Three operational axioms translate the laws directly:
+\begin{enumerate}
+\item \textbf{No ungrounded exclusion of questions (2b):} every affine functional $\Omega\to[0,1]$ is an admissible effect.
+\item \textbf{Bit symmetry (2a):} $G_0$ acts transitively both on pure states and on perfectly distinguishable pairs of pure states.
+\item \textbf{Covariant two-body steering (0i, 1a, 2a):} at fixed relative spatial data, there exists a nonzero linear map $\delta:V\to\mathfrak{g}$ from traceless state vectors ($V$, centered at the $G_0$-invariant maximally mixed state) into the Lie algebra $\mathfrak{g}=\mathrm{Lie}(G_0)$ satisfying $\delta(g\omega)=g\,\delta(\omega)\,g^{-1}$.
+\end{enumerate}
+
+Why does this force $\Omega$ to be the complex density matrices $\mathcal{D}(\mathbb{C}^n)$? By Moreau's cone-projection theorem, (1) and (2) make the state cone self-dual and irreducible under $G_0$. Irreducibility forces $\ker\delta=\{0\}$ and identifies $V\cong\mathfrak{g}$ under the adjoint representation of a compact simple Lie algebra $\mathfrak{g}$! Projecting $\Omega$ onto a maximal torus of $\mathfrak{g}$ via Kostant's convexity theorem produces a Weyl-orbit polytope $P$ whose facets stand in one-to-one correspondence with its vertices. Inspecting the Dynkin diagrams of all compact simple Lie algebras eliminates $B_r, C_r, G_2, F_4, E_7, E_8$ (which contain $-1$ in their Weyl group for $r>1$, violating facet-vertex duality), and eliminates odd $D_m$ ($m\ge 5$) and $E_6$ (whose fundamental weights fail the single-end connected removal condition), leaving \textbf{uniquely $A_{n-1} = \mathfrak{su}(n)$ in its defining representation on $\mathbb{C}^n$}, with $\delta(\rho)\propto -\ii[\rho,\cdot\,]$, inner-product overlap giving Born's rule $p(a)=\abs{\braket{a}{\psi}}^2$, and tensor-product composition $AB = A\otimes B$ emerging as a theorem rather than an axiom.
+
+\emph{Scope caveat on two-body steering:} The qualifier ``at fixed relative spatial data'' in (3) is essential. Without it, two passing real spin-$1$ systems with nonzero relative velocity $\mathbf{r}$ admit an $SO(3)$-covariant skew generator $X(\mathbf{r})=L(\mathbf{r})\otimes T(\mathbf{r})-T(\mathbf{r})\otimes L(\mathbf{r})$ built from angular momentum $L(\mathbf{r})\mathbf{v}=\mathbf{r}\times\mathbf{v}$ and the symmetric traceless quadrupole $T(\mathbf{r})=\mathbf{r}\mathbf{r}^T-\tfrac{1}{3}\abs{\mathbf{r}}^2 I$. Requiring internal state steering even at $\mathbf{r}=\mathbf{0}$ rules out the real workaround.
+
+\section{From horizon state counting to Einstein's equation (Physics I \& II)}
+
+Let a closed causal room of finite Hilbert-space dimension $D$ sit inside a pure global state $\ket{\Psi}$ of the whole universe (0a). Evaluating the sum of squared expectations over a complete orthonormal basis of $D^2-1$ traceless Hermitian observables $Q_a$ yields $\sum_a \avg{Q_a}^2 = D\tr(\rho^2)-1$, which equals $D-1$ for a pure global state and $0$ for the maximally mixed empty-room state required by strong Fact~\condE. Schmidt decomposition across the room/exterior split forces $D_{\text{ext}} \ge D$ whenever $D>1$ (Result~I.12): at least half the world's Hilbert-space entropy stays permanently behind a causal edge, eliminating Galilean ($b=0$) and Euclidean ($ab<0$) kinematics in the Ignatowsky--L\'evy-Leblond classification $\mathbf{x}'=\mathbf{x}-a\mathbf{v}t$, $t'=t-b\mathbf{v}\cdot\mathbf{x}$ and leaving a single Lorentzian light cone $c^2=a/b$ (Result~I.13).
+
+To pass from area-law cut entropy $S=\eta A$ (Results~I.19--I.21) to Einstein's equation:
+\begin{enumerate}
+\item Conditioning the uniform empty-room distribution ($D$ microstates) on macroscopic matter configurations $m$ leaves $W(m)=D\,p(m)$ edge states; first-order variations around the vacuum satisfy $\eta\,\delta A + \delta S_{\text{matter}}=0$ (Result~I.23).
+\item Along an affine null generator $k^\mu$ leaving a locally flat cut at transverse coordinate $y$ and affine distance $\lambda$, Raychaudhuri's focusing equation gives the first-order area deficit via $\delta\avg{K} = \eta\int\dd^2y\int_0^\infty \lambda\avg{R_{kk}}\,\dd\lambda$, where $K=-\log\rho_{\text{half}}$ is the half-space \emph{modular Hamiltonian} (the Hermitian operator generating $\delta S = \delta\avg{K}$ for small state perturbations).
+\item Monotonicity of quantum relative entropy under null half-space inclusions implies positivity of null energy, $E\ge\abs{\mathbf{p}}$ (Result~I.26). In the continuum quantum-field limit (\condL), \citet{Borchers1992} proved that any half-space modular group acting on positive-energy null translations satisfies half-sided modular inclusions fixing the Bisognano--Wichmann identity \citep{BisognanoWichmann1975}:
+\begin{equation}
+K = \frac{2\pi}{\hbar}\int\dd^2y\int_0^\infty \lambda\,T_{kk}\,\dd\lambda .
+\end{equation}
+\item Equating $\eta R_{kk} = (2\pi/\hbar)T_{kk}$ across all null directions $k^\mu$ and imposing covariant conservation $\nabla^\mu T_{\mu\nu}=0$ fixes $R_{\mu\nu}-\tfrac{1}{2}Rg_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}$ with $G=1/(4\hbar\eta)$ at linearized order (Result~I.27), while stress-energy self-consistency and coordinate-relabeling gauge invariance (1a) eliminate 27 of 28 cubic spin-2 interaction terms (plus 4 pure field redefinitions) and extend uniquely to all orders via \citet{Wald1986} and \citet{Lovelock1971} (Result~I.30).
+\end{enumerate}
+
+\section{Scoreboard of commitments and the four sharpest open gaps}
+
+A reader evaluating this program should distinguish our friendly headline count---\textbf{11 clauses plus 2 empirical facts (13 inputs)}---from the stricter audit presented in Physics~IV (Section~9.1). Counting explicit operational definitions built into our prose (\emph{really open} as defensive-forecasting odds; \emph{little by little} as statistically indistinguishable small steps; fixed-relative-data steering; orientation registering in $n=2$; far-reaching non-gravitational fields being at most electric in Result~I.35; existence of at least one true record in Result~II.6) brings the count to \textbf{20}, and counting every sub-clause of Clause~2a (including Einstein boost invariance and time-translation uniformity) separately brings it to \textbf{29}. All 29 stand explicitly in the text, replacing the standard patchwork of Hilbert-space axioms, Lorentzian manifold postulates, spatial dimension, unitarity, collapse rules, and the Past Hypothesis.
+
+Of the \textbf{79 numbered results} across Physics~I--IV, \textbf{30 require neither \condE\ nor \condL}, and \textbf{43 possess safe-mode Agda proof modules} (\path{proofs/agda/Opus/}) verifying their finite algebraic or combinatorial core. Where the program remains genuinely vulnerable to mathematical refutation---even before DESI or tabletop gravity experiments finish---lies primarily in four technical bridges that we invite outside specialists to attack:
+
+\begin{enumerate}
+\item \textbf{Finite-$D$ error bounds for continuum algebraic QFT theorems (Physics~I, Problem~1).} Exact Lorentz boosts cannot act unitarily on a finite-dimensional Hilbert space \citep{Goheer2003}, whereas the theorems of \citet{Borchers1992}, \citet{ReehSchlieder1961}, and \citet{GuidoLongo1995} (used for the $2\pi$ modular factor, antimatter, and Pauli spin-statistics) are proved on infinite-dimensional Type~III von Neumann algebras. Finite-dimension discrepancy-integral, local-preparation cost, and mirror-energy tests now exist for specified states, but uniform bounds on the physical shift and gravity reference state remain open.
+\item \textbf{Joining the two vacuum descriptions at a cut (Physics~I, Problem~2).} Horizon state counting~\eqref{eq:balance} uses the tracial microcanonical room state (where all $D$ keys count equally and include the observer's clock, yielding trivial raw modular flow), whereas the Bisognano--Wichmann energy formula uses the conditional thermal state of matter relative to the clock \citep[as in][]{CLPW2023}. A finite-$D$ clock-dressed model now joins both states on one algebra with two-clock nested coarse-graining and sharp rare-mode response bounds, while deriving both cut counts from one physical edge and identifying the modular generator with the boost remain open.
+\item \textbf{Consistent interacting finite-room model with gravity (Physics~IV, Problem~2).} For free spin-$\tfrac{1}{2}$ fermions without gravity, our doubled-sphere CAR family converges to relativistic dynamics on fixed probes as lattice size $L\to\infty$. On a fixed translation-invariant lattice, however, coupling a spin-2 field hits a tangential nonlinear gauge obstruction and one-loop polarization splitting. No complete interacting finite-$D$ model satisfying all eleven clauses alongside dynamical gravity has yet been constructed.
+\item \textbf{Cosmological dark-energy bounds, measures, and lifetime of the final room (Physics~II, Problems~1 \& 6; Physics~IV, Problem~5).} Extending flat-space Quantum Null Energy Condition bounds \citep{CeyhanFaulkner2020} ($w\ge -1$) rigorously to an isolated dark component in an expanding FLRW background remains open, as does choosing between one-room and all-rooms counting measures when reconciling Clause~0c, black-hole evaporation deadlines, and late-time Boltzmann fluctuations in an eternal de~Sitter room \citep{DysonKlebanSusskind2002}.
+\end{enumerate}
+
+{\linespread{0.98}\footnotesize\setlength{\bibsep}{1.2pt}
+\bibliographystyle{plainnat}
+\bibliography{physics,../foundations_reality_refs,beyond_extra}}
+
+\end{document}

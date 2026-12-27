@@ -19,7 +19,7 @@ Both cases use the [growing world](LawZeroStrong.agda#L693): the same lawful his
 | Order of turns | Law 0 | Who learns what |
 | --- | --- | --- |
 | Alternating | Holds | [Everyone can replay everything](LawZeroReplay.agda#L496) |
-| Four turns in a row each | Holds | In every run of four, two consecutive calls are [never seen or quoted by the other laboratory](LawZeroReplay.agda#L706) |
+| Four turns in a row each | Holds | In every run of four (starting at $1 \bmod 4$), three consecutive calls ($4j+1, 4j+2, 4j+3$) are never seen or quoted by the other laboratory; the Agda proof exhibits [two of them](LawZeroReplay.agda#L706) |
 
 In the second case the other laboratory [cannot replay those two calls](LawZeroReplay.agda#L761), whenever they differ and their order matters. This holds
 
@@ -38,6 +38,7 @@ Law 0 says that no event is ever finally beyond checking. It does not say by who
 - With this clause and memory, [the right follows](LawZeroReplay.agda#L227). Every viewpoint comes to hold a code for each batch that is correct on every history it cannot rule out.
 - The clause [does not follow from Law 0](LawZeroReplay.agda#L928) and is [compatible with it](LawZeroReplay.agda#L490).
 - The exact condition is that [every event becomes known to every viewpoint](LawZeroReplay.agda#L150). Without a public summary it is [sufficient](LawZeroReplay.agda#L160) and [necessary](LawZeroReplay.agda#L171) for replaying all batches of all calls.
+- **No fixed audit schedule can supply this clause for every fair order of turns** (checked in Lean 4 on branch `liam/next-targets`, `verification/next_targets/turn_orders/TurnOrders.lean`): for any schedule fixed in advance that audits every event again and again, there is a fair order in which one laboratory never learns events 0 and 1 and cannot replay them if their order matters, even with the tally. Supplying delivery therefore requires an unbiased open (random) audit rule independent of turn order (aligning with Law 0g and Law 2a without introducing a global referee), or restricting to commuting calls as below.
 
 In the formal version the time of the later quotation is fixed in advance, so that the viewpoint knows which event it is quoting.
 
