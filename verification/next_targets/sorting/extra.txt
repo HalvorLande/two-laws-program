@@ -1,0 +1,21 @@
+threshold 0.2 {'base': 15, 'layer 1': 4, 'layer 2': 46, 'both': 14, 'layer 1 comp': 17, 'layer 2 comp': 16} of 64 | layer 2 minus layer 1 [0.656, 0.531, 0.766]
+threshold 0.35 {'base': 22, 'layer 1': 4, 'layer 2': 51, 'both': 18, 'layer 1 comp': 23, 'layer 2 comp': 23} of 64 | layer 2 minus layer 1 [0.734, 0.625, 0.844]
+threshold 0.5 {'base': 27, 'layer 1': 5, 'layer 2': 51, 'both': 21, 'layer 1 comp': 27, 'layer 2 comp': 26} of 64 | layer 2 minus layer 1 [0.719, 0.609, 0.828]
+threshold 0.65 {'base': 29, 'layer 1': 5, 'layer 2': 51, 'both': 23, 'layer 1 comp': 28, 'layer 2 comp': 28} of 64 | layer 2 minus layer 1 [0.719, 0.609, 0.828]
+threshold 0.8 {'base': 38, 'layer 1': 15, 'layer 2': 57, 'both': 29, 'layer 1 comp': 36, 'layer 2 comp': 44} of 64 | layer 2 minus layer 1 [0.656, 0.531, 0.781]
+ratio between .35 and .65: {'base': 7, 'layer 1': 1, 'layer 2': 0, 'both': 5, 'layer 1 comp': 5, 'layer 2 comp': 5, 'larger layer 2': 1, 'layer 1 x1.5': 4, 'layer 2 x1.5': 7}
+layer 1 | became two-stage 0 became one-stage 22
+layer 2 | became two-stage 25 became one-stage 1
+both | became two-stage 5 became one-stage 11
+layer 1 x1.5 | became two-stage 1 became one-stage 12
+layer 2 x1.5 | became two-stage 7 became one-stage 1
+larger layer 2 | became two-stage 22 became one-stage 0
+layer 1 comp | became two-stage 0 became one-stage 0
+layer 2 comp | became two-stage 0 became one-stage 1
+one seed, opposite types under layer 1 and layer 2: 46 of 64
+lists of 64, by arm {'base': 0.896, 'layer 1': 0.884, 'layer 2': 0.931} | layer 2 minus layer 1 [0.047, 0.03, 0.064]
+lists of 16, by arm {'base': 0.989, 'layer 1': 0.987, 'layer 2': 0.995}
+base two-stage 8 long: two-stage 0.93 one-stage 0.879
+layer 1 two-stage 1 long: two-stage 0.973 one-stage 0.88
+layer 2 two-stage 16 long: two-stage 0.958 one-stage 0.875
+separate code, 24 seeds: layer 2 minus layer 1 [0.542, 0.333, 0.75] {'base': 9, 'one': 2, 'two': 15}

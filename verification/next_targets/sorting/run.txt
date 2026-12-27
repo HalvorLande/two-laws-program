@@ -1,0 +1,21 @@
+Sun Dec 27 18:24:10 CET 2026
+A 16 of 64 seeds 145 s
+A 32 of 64 seeds 288 s
+A 48 of 64 seeds 420 s
+A 64 of 64 seeds 551 s
+Traceback (most recent call last):
+  File "~/two-laws-program/verification/next_targets/sorting/confirm.py", line 115, in <module>
+    run(part, out, parts[part])
+  File "~/two-laws-program/verification/next_targets/sorting/confirm.py", line 49, in run
+    train({k: torch.cat([q[k] for q in nets]).to(DEVICE) for k in nets[0]}, updates, SCHEDULE, size=256, vocab=vocab, comp=comp,
+  File "~/two-laws-program/verification/next_targets/sorting/model.py", line 99, in train
+    grads = torch.autograd.grad(loss, list(p.values()))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.pyenv/versions/3.11.9/lib/python3.11/site-packages/torch/autograd/__init__.py", line 515, in grad
+    result = _engine_run_backward(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "~/.pyenv/versions/3.11.9/lib/python3.11/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: MPS backend out of memory (MPS allocated: 7.35 GiB, other allocations: 56.06 GiB, max allowed: 63.65 GiB). Tried to allocate 288.00 MiB on private pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to disable upper limit for memory allocations (may cause system failure).
+Sun Dec 27 18:36:12 CET 2026

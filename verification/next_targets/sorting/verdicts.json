@@ -1,0 +1,180 @@
+{
+ "two-stage share": {
+  "base": [
+   0.422,
+   0.297,
+   0.547
+  ],
+  "layer 1": [
+   0.078,
+   0.016,
+   0.156
+  ],
+  "layer 2": [
+   0.797,
+   0.688,
+   0.891
+  ],
+  "both": [
+   0.328,
+   0.219,
+   0.453
+  ],
+  "layer 1 comp": [
+   0.422,
+   0.297,
+   0.547
+  ],
+  "layer 2 comp": [
+   0.406,
+   0.281,
+   0.531
+  ],
+  "larger layer 2": [
+   0.766,
+   0.656,
+   0.859
+  ],
+  "layer 1 x1.5": [
+   0.25,
+   0.156,
+   0.359
+  ],
+  "layer 2 x1.5": [
+   0.516,
+   0.391,
+   0.641
+  ]
+ },
+ "layer 2 minus layer 1": [
+  0.719,
+  0.609,
+  0.828
+ ],
+ "layer 2 minus layer 1, c = 1.5": [
+  0.266,
+  0.156,
+  0.375
+ ],
+ "minus baseline": {
+  "layer 1": [
+   -0.344,
+   -0.469,
+   -0.234
+  ],
+  "layer 2": [
+   0.375,
+   0.25,
+   0.5
+  ],
+  "both": [
+   -0.094,
+   -0.219,
+   0.031
+  ],
+  "layer 1 comp": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "layer 2 comp": [
+   -0.016,
+   -0.047,
+   0.0
+  ],
+  "larger layer 2": [
+   0.344,
+   0.234,
+   0.469
+  ],
+  "layer 1 x1.5": [
+   -0.172,
+   -0.281,
+   -0.078
+  ],
+  "layer 2 x1.5": [
+   0.094,
+   0.016,
+   0.188
+  ]
+ },
+ "seeds that change type": {
+  "layer 1": 22,
+  "layer 2": 26,
+  "both": 16,
+  "layer 1 comp": 0,
+  "layer 2 comp": 1,
+  "larger layer 2": 22,
+  "layer 1 x1.5": 13,
+  "layer 2 x1.5": 8
+ },
+ "B kept type": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "B share at the end": {
+  "base": [
+   0.333,
+   0.167,
+   0.542
+  ],
+  "layer 1": [
+   0.042,
+   0.0,
+   0.125
+  ],
+  "layer 2": [
+   0.667,
+   0.458,
+   0.833
+  ]
+ },
+ "B list of 64, two-stage minus one-stage": [
+  0.071,
+  0.057,
+  0.084
+ ],
+ "B list of 64, two-stage and one-stage": [
+  0.95,
+  0.879
+ ],
+ "B sequence accuracy at the end": 0.99,
+ "C share": {
+  "base": [
+   0.156,
+   0.031,
+   0.281
+  ],
+  "layer 1": [
+   0.031,
+   0.0,
+   0.094
+  ],
+  "layer 2": [
+   0.406,
+   0.25,
+   0.594
+  ]
+ },
+ "C layer 2 minus layer 1": [
+  0.375,
+  0.219,
+  0.531
+ ],
+ "accuracy below .2": {
+  "A": 0,
+  "B": 0,
+  "C": 0
+ },
+ "verdicts": {
+  "1 primary": true,
+  "2 both sides": true,
+  "3 compensation": true,
+  "4 both layers": true,
+  "5 lasts": true,
+  "6 other vocabulary": true,
+  "7 longer lists": true,
+  "control": true
+ }
+}

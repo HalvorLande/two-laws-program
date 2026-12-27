@@ -1,0 +1,4 @@
+QK layer 1 x8 | start 0.0 | after 300 updates: compensated 0.0 plain 26.526360467351047
+VO layer 2 x8 | start 0.0 | after 300 updates: compensated 0.0 plain 28.737643030451224
+all x1/8 | start 0.0 | after 300 updates: compensated 0.0 plain 28.689650660083363
+sgd | compensated 0.0 plain 15.950135330892149

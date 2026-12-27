@@ -1,0 +1,1 @@
+two-stage of 24 {'base': 9, 'one': 2, 'two': 15} | mean sequence accuracy 0.472
