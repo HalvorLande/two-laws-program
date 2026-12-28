@@ -7,4 +7,6 @@ tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 cp "$src/turn_orders/TurnOrders.lean" "$tmp/"
 (cd "$tmp" && "$lean" -o TurnOrders.olean TurnOrders.lean)
-LEAN_PATH="$tmp" "$lean" Local.lean
+export LEAN_PATH="$tmp"
+"$lean" -o "$tmp/Local.olean" Local.lean
+"$lean" Sight.lean

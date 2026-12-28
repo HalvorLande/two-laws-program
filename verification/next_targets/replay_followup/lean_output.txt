@@ -7,3 +7,8 @@
 'LocalAudit.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LocalAudit.standing' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LocalAudit.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sight.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sight.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sight.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sight.sighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sight.blind_quote' does not depend on any axioms
