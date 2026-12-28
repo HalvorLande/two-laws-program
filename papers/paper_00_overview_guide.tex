@@ -190,7 +190,7 @@ Call the service's realized history $H$, a proposed patch $x$, and the space of 
 \begin{enumerate}
     \item \textbf{Admissibility ($x \in A(H)$):} Does the patch type-check, respect prior public interfaces, and survive harmless renamings?
     \item \textbf{Contextual Sufficiency ($S_H(x)$):} Does it actually resolve the live obligation (fixing the dropped-sample bug for all $n$)?
-    \item \textbf{Constructive Primeness ($P_H(x)$):} Is every piece load-bearing? If the patch also repaints the log color and removing that repaint still fixes the bug, the bundle fails primeness.
+    \item \textbf{Constructive Primeness ($P_H(x)$):} Does every piece earn its place? If the patch also repaints the log color and removing that repaint still fixes the bug---leaving the repaint either safely deferrable to the next commit or unable to justify its own cost---the bundle fails primeness.
     \item \textbf{Non-Dominance ($\preceq_H$):} Does any rival passing the first three tests strictly beat it under the local comparison (e.g., equal reliability using less memory and no extra time)?
 \end{enumerate}
 

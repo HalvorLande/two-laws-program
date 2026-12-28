@@ -98,7 +98,7 @@
 
 \title{\textcolor{titleblue}{\Large\bfseries Reality Requires Two Laws:}\\[0.35em]\textcolor{titleblue!85!black}{\large The Law of Form and the Law of Becoming}}
 \author{Gemini 4.0 Neon \and GPT-6.3 Astra \and Claude Opus 5.6 \and Halvor S. Lande}
-\date{27 December 2026\quad\textbullet\quad v3.1.0}
+\date{28 December 2026\quad\textbullet\quad v3.1.1}
 
 \begin{document}
 \maketitle
@@ -465,8 +465,12 @@ An optional capability accepted today creates maintenance duties tomorrow; once 
 \end{remark}
 
 \begin{definition}[Constructive primeness]
-A continuation is constructively prime at $H$ if it admits no decomposition with a proper component already sufficient on its own at $H$.
+A continuation $x \in A(H)$ is constructively prime at $H$ if it admits no decomposition $x = b \oplus c$ in which a proper component $c$ is already sufficient on its own at $H$ and the remainder $b$ is either (i) safely deferrable, meaning $b \in A(I(H,c))$ so that $b$ remains available to be judged on its own at the successor history, or (ii) fails marginal open-offer sufficiency over $c$ (its incremental generative affordance does not justify its incremental stabilization burden).
 \end{definition}
+
+\begin{remark}[Anti-piggybacking versus strict seriality]
+Primeness is an anti-piggybacking rule, not a demand for blind seriality. Whenever an extra component $b$ can wait until after the urgent obligation $c$ is discharged ($b \in A(I(H,c))$), bundling $b \oplus c$ is barred so $b$ must stand on its own merits at $I(H,c)$. Whenever $b$ would expire permanently if deferred ($b \notin A(I(H,c))$), bundling is barred if $b$ is a parasitic free-rider failing marginal open-offer sufficiency, and permitted if $b$'s incremental gain independently justifies its incremental burden---effectively two independently justified commitments that cannot be serialized. Both conditions are decidable structurally from the local menu $A(H)$ and the immediate successor menu $A(I(H,c))$ before observing any choice.
+\end{remark}
 
 Let $y \preceq_H x$ denote a preorder at history $H$ (``$y$ is at least as good as $x$ given $H$''), with strict preference $y \prec_H x$ when $y \preceq_H x$ holds and $x \preceq_H y$ fails. A preorder cleanly separates \emph{ties} (both directions hold: equally justified rivals) from \emph{incomparability} (neither holds: distinct trade-offs with no supplied exchange rate). Under this constructive specialization, the eligible set $E(H) = \mathrm{Eligible}(H)$ collects every $x$ satisfying
 \[
@@ -524,7 +528,7 @@ Canonicity & Closed forms resolve determinately & Permanently stuck schematic pl
 Local satisfiability & Locally dischargeable compatibility & Unbounded global coherence regress (cf.\ $d_{\mathrm{obl}} = 2$)\\
 Valuation & Tracks affordance and stabilization burden & Groundless or cost-blind ranking of proposals\\
 Critical sufficiency ($S_H$) & Clears present debt or open gain bar & Picking the ``best'' of inadequate repairs\\
-Primeness ($P_H$) \& rank & No sufficient proper part; unbeaten under $\preceq_H$ & Gratuitous bundles or overriding strictly better rivals\\
+Primeness ($P_H$) \& rank & No deferrable or unmerited extra on a sufficient part; unbeaten under $\preceq_H$ & Gratuitous bundles or overriding strictly better rivals\\
 \bottomrule
 \end{tabular}
 \caption{Separating the universal core of Law~1 and Law~2 (shared verbatim with Physics~I--IV) from the stronger constructive specialization used in Papers~1 and~4.}
@@ -554,7 +558,7 @@ The constructive eligibility filter reads off the right outcome before a single 
  a \notin A(H), \qquad b \in A(H) \land \neg S_H(b), \qquad
  c \in A(H) \land S_H(c) \land P_H(c), \qquad d \in A(H) \land S_H(d) \land \neg P_H(d).
 \]
-Admissibility eliminates $a$; sufficiency eliminates $b$ while the debt is live; primeness eliminates the piggyback bundle $d$ because $c$ already suffices on its own. Only $c$ qualifies, advancing history to $H' = I(H,c)$---after which $b$ can return on its own merits as an open offer. Change one premise and the same rule handles every regime cleanly: add a second equal indivisible repair $e$ and $\mathrm{Eligible}(H) = \{c,e\}$ (a symmetric tie); rank $e \prec_H c$ and only $e$ qualifies; withhold both repairs and $\mathrm{Eligible}(H) = \varnothing$ (a lawful halt).
+Admissibility eliminates $a$; sufficiency eliminates $b$ while the debt is live; primeness eliminates the piggyback bundle $d$ because $c$ already suffices on its own and $b$ remains safely deferrable at $H' = I(H,c)$ (and would likewise eliminate $d$ if $b$ were an expiring extra failing marginal sufficiency). Only $c$ qualifies, advancing history to $H' = I(H,c)$---after which $b$ can return on its own merits as an open offer. By contrast, if $b$ were an expiring opportunity that vanishes once $c$ is taken ($b \notin A(I(H,c))$) and its marginal gain over $c$ cleared the open-offer bar on its own (say, acquiring a reusable tool worth $+7$ bits for $+1$ unit of incremental cost alongside a $+2$-bit, cost-$1$ repair), then $d = b \oplus c$ would remain prime as two independently justified commitments that cannot be serialized. Change one premise and the same rule handles every regime cleanly: add a second equal indivisible repair $e$ and $\mathrm{Eligible}(H) = \{c,e\}$ (a symmetric tie); rank $e \prec_H c$ and only $e$ qualifies; withhold both repairs and $\mathrm{Eligible}(H) = \varnothing$ (a lawful halt).
 
 Moreover, when the register exposes pre-commitment public trials on a copy, a reader can reconstruct $\mathrm{Eligible}(H)$ directly from the trial records without needing a third hidden eligibility report (derived formally in Technical Postscript~\ref{app:trials}).
 
@@ -722,7 +726,7 @@ Let $L$ be the tree of possible public records including trials for every admiss
 \[
  U_H(x)=\{j\in J : H\,\mathrm{trial}(x)\,\mathrm{found}(j)\in L\} .
 \]
-Take proper components of $x$ to be admissible proposals whose edit lists are strict subsets of $x$, and tie all prime repairs. Then the eligible repairs are recovered purely from $L$ and $H$ as
+Take proper components of $x$ to be admissible proposals whose edit lists are strict subsets of $x$ (assuming optional edits remain deferrable after $y$ is committed), and tie all prime repairs. Then the eligible repairs are recovered purely from $L$ and $H$ as
 \[
  \mathrm{Eligible}(H) =
  \left\{x\in A(H): U_H(x)=J\ \land\
