@@ -12,3 +12,6 @@
 'Sight.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Sight.sighted' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Sight.blind_quote' does not depend on any axioms
+'Sight.triple_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sight.triple_informed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sight.triple_quotes' does not depend on any axioms
