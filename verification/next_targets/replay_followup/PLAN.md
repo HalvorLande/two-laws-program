@@ -1,0 +1,2 @@
+# 28 December 2026
+Derive the exact independent audit thresholds for delivery and replay with counts. Check a local deterministic control against TurnOrders in Lean 4.28 without placeholders. Test the one-event and two-event sparse counterexamples by exact finite products. For both separate-hop samples, compare recorded witnesses by integer arithmetic, then bound the next step even at zero residual delay. Fail if any winning witness leaves enough gain for a fifth call. Exploratory reuse of existing data, no random seeds or statistical inference.

@@ -1,0 +1,174 @@
+{
+  "rival34": {
+    "tested": 12,
+    "wins": [
+      {
+        "n": 257053,
+        "u": 66144,
+        "diameter": 10,
+        "cost": 36,
+        "max_gain": 9
+      },
+      {
+        "n": 441107,
+        "u": 185452,
+        "diameter": 10,
+        "cost": 38,
+        "max_gain": 9
+      },
+      {
+        "n": 487973,
+        "u": 1278,
+        "diameter": 10,
+        "cost": 38,
+        "max_gain": 9
+      },
+      {
+        "n": 769411,
+        "u": 743751,
+        "diameter": 11,
+        "cost": 40,
+        "max_gain": 10
+      },
+      {
+        "n": 832339,
+        "u": 124892,
+        "diameter": 11,
+        "cost": 40,
+        "max_gain": 10
+      }
+    ]
+  },
+  "rival34b": {
+    "tested": 24,
+    "wins": [
+      {
+        "n": 27253,
+        "u": 14062,
+        "diameter": 8,
+        "cost": 30,
+        "max_gain": 14
+      },
+      {
+        "n": 28631,
+        "u": 12200,
+        "diameter": 8,
+        "cost": 30,
+        "max_gain": 14
+      },
+      {
+        "n": 28927,
+        "u": 21648,
+        "diameter": 8,
+        "cost": 30,
+        "max_gain": 14
+      },
+      {
+        "n": 29983,
+        "u": 20535,
+        "diameter": 8,
+        "cost": 30,
+        "max_gain": 14
+      },
+      {
+        "n": 30319,
+        "u": 27761,
+        "diameter": 8,
+        "cost": 30,
+        "max_gain": 14
+      },
+      {
+        "n": 30977,
+        "u": 4546,
+        "diameter": 8,
+        "cost": 30,
+        "max_gain": 14
+      },
+      {
+        "n": 31751,
+        "u": 28188,
+        "diameter": 8,
+        "cost": 30,
+        "max_gain": 14
+      },
+      {
+        "n": 34211,
+        "u": 9846,
+        "diameter": 8,
+        "cost": 31,
+        "max_gain": 14
+      },
+      {
+        "n": 36643,
+        "u": 35226,
+        "diameter": 8,
+        "cost": 31,
+        "max_gain": 14
+      },
+      {
+        "n": 37307,
+        "u": 32057,
+        "diameter": 8,
+        "cost": 31,
+        "max_gain": 14
+      },
+      {
+        "n": 39563,
+        "u": 6372,
+        "diameter": 9,
+        "cost": 31,
+        "max_gain": 16
+      },
+      {
+        "n": 39791,
+        "u": 15112,
+        "diameter": 9,
+        "cost": 31,
+        "max_gain": 16
+      },
+      {
+        "n": 40357,
+        "u": 39990,
+        "diameter": 9,
+        "cost": 31,
+        "max_gain": 16
+      },
+      {
+        "n": 41257,
+        "u": 25524,
+        "diameter": 9,
+        "cost": 31,
+        "max_gain": 16
+      },
+      {
+        "n": 42397,
+        "u": 14945,
+        "diameter": 9,
+        "cost": 31,
+        "max_gain": 16
+      },
+      {
+        "n": 45613,
+        "u": 28340,
+        "diameter": 9,
+        "cost": 31,
+        "max_gain": 16
+      },
+      {
+        "n": 46499,
+        "u": 19419,
+        "diameter": 9,
+        "cost": 32,
+        "max_gain": 16
+      }
+    ]
+  },
+  "miss_1": [
+    0.7701015859412724,
+    0.7701485920809258
+  ],
+  "miss_2": [
+    0.5775761873040527,
+    0.577646700817336
+  ]
+}
