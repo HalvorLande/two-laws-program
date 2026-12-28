@@ -1,5 +1,6 @@
 # Replay under sparse turns and the fifth call
 
+See [CAPACITY.md](CAPACITY.md) for the sharp active sight thresholds with memory under fair and bounded-gap orders.
 28 December 2026. Companion to LawZeroReplay.md and record_scale.md on origin/main at cfa8b03. The Lean and numerical inputs are from verification/next_targets in Liam’s local two-laws-program checkout.
 
 ## Who chooses the next entry? (Lean 4.28)

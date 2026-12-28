@@ -9,4 +9,6 @@ cp "$src/turn_orders/TurnOrders.lean" "$tmp/"
 (cd "$tmp" && "$lean" -o TurnOrders.olean TurnOrders.lean)
 export LEAN_PATH="$tmp"
 "$lean" -o "$tmp/Local.olean" Local.lean
-"$lean" Sight.lean
+"$lean" -o "$tmp/Sight.olean" Sight.lean
+"$lean" Capacity.lean
+"$lean" Bounded.lean

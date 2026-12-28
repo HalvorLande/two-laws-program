@@ -15,3 +15,11 @@
 'Sight.triple_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Sight.triple_informed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Sight.triple_quotes' does not depend on any axioms
+'Capacity.fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Capacity.memory_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounded.stored' depends on axioms: [propext, Quot.sound]
+'Bounded.legalAddr' depends on axioms: [propext, Quot.sound]
+'Bounded.delivers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounded.need_four' depends on axioms: [propext, Quot.sound]
+'Bounded.start_gap' depends on axioms: [propext, Quot.sound]

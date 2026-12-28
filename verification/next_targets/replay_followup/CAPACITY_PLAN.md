@@ -1,0 +1,2 @@
+# 28 December 2026 — sight capacity
+Test deterministic exact current-symbol recovery of the original two quotes, allowing time-dependent decoding, public turns and perfect memory for later replay. Use a sparse fair order and require indistinguishable histories even given one batch tally. Check the lower bound in Lean against all encoders, and use the existing triple for sufficiency. Check failure of the argument for alternating turns. No samples or tuning.
