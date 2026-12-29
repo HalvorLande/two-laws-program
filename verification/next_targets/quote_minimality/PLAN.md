@@ -1,0 +1,2 @@
+# 28 December 2026
+Replace any fixed alphabet budget with a requirement about information. Check whether states with the same local prior transcript and current quote pair yield the same active sight. Test fair orders as a class, using the four-turn bounded-gap order as a negative control and a commuting pair as a positive control. Try allowing finitely many exceptions and arbitrarily rare infinitely recurring exceptions. Check in Lean 4.28 with no warnings, open goals or additional axioms. No statistical tests or seeds apply. Compare the hypothesis with Paper 0 at cfa8b03.

@@ -1,0 +1,3 @@
+# 28 December 2026 — finite control
+
+Question: For one deterministic policy uniform across every fair order, can fixed finite controller state and an arbitrary finite sight alphabet evade commutation? Allow the policy the time, mover and log but no external history of turns. Allow observers perfect memory. Seek a proof by thinning a family of streams into equivalent return transitions, a tight positive control using unbounded turn state, and a countercheck against the quantifiers of the existing theorem. Only claim machine verification for checked Lean statements. Exploratory, no seeds or statistical inference.

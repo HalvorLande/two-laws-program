@@ -1,0 +1,5 @@
+'Algebra.with_tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Algebra.without_tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Algebra.tally_matters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Algebra.reversible_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Algebra.parity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Minimal.iff_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minimal.sparse_extras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minimal.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minimal.minimality' depends on axioms: [propext]
+'Minimal.test' depends on axioms: [propext, Classical.choice, Quot.sound]

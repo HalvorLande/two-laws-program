@@ -1,0 +1,32 @@
+{
+  "1": {
+    "maps": 1,
+    "ordered_pairs": 1,
+    "commuting": 1,
+    "equal": 1,
+    "parity_replay": 1,
+    "equal_tally_replay": 1,
+    "no_tally_replay": 1,
+    "noncommuting_permutation_pairs": 0
+  },
+  "2": {
+    "maps": 4,
+    "ordered_pairs": 16,
+    "commuting": 10,
+    "equal": 4,
+    "parity_replay": 6,
+    "equal_tally_replay": 10,
+    "no_tally_replay": 4,
+    "noncommuting_permutation_pairs": 0
+  },
+  "3": {
+    "maps": 27,
+    "ordered_pairs": 729,
+    "commuting": 141,
+    "equal": 27,
+    "parity_replay": 57,
+    "equal_tally_replay": 141,
+    "no_tally_replay": 27,
+    "noncommuting_permutation_pairs": 18
+  }
+}
