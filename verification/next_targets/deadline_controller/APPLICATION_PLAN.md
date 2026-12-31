@@ -1,0 +1,8 @@
+# 31 December 2026 · deadline applications
+
+Exploratory. Test two conditional routing comparisons at 1,228 sites. Change only the deadline within each comparison. Never treat the extra services as consequences of Law 0. No sampling. Reject the application on any mismatch.
+
+* Global. Keep the whole-batch tariff. Add a live all-interval eligibility condition with G=4 and one extra binary field over the two quotes. Test the central winner against the published bounds, for c=21 and 258 holders, also all holders. Compare D=2 and 3. Check by verifying the literal signed central permutation identities, its diameter, exact margins, the three-probe implication, and a thin-sight counting witness.
+* Local. Price one sealed 21-call all-interval receipt and its own dedicated fixed-width controller separately. For c=21 and 39 holders test D=10 and 11. Verify the count by independent enumeration, simulate all 1,024 messages of the eight-state code on a gapped schedule, and check the branch where the controller may not use the data to change state. Use the other investigations for the global optimality arguments. Scan all holder counts. Do not extrapolate to shared or unpriced storage.
+
+Additional exploratory classification. Check the nine-option obstruction directly on all ordered permutation pairs on five sites. If the test leaves any square-failing pair, require period four with commuting adjacent conjugates and use the two-train argument. Check that the latter case occurs in an explicit shift and toggle pair. Cross-check all short two-train conflicts of equal weight against that example by literal products.

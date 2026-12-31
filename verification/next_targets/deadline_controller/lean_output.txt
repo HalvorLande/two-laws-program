@@ -1,0 +1,5 @@
+'Deadline.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deadline.causal' depends on axioms: [propext, Quot.sound]
+'Deadline.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deadline.loop_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deadline.rigid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

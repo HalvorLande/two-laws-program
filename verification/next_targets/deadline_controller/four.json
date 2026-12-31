@@ -1,0 +1,10 @@
+{
+  "pairs5": {
+    "both_squares": 720,
+    "commute": 840,
+    "nine": 12600,
+    "two_trains": 240
+  },
+  "register4_exception": true,
+  "train_pairs": 3985
+}

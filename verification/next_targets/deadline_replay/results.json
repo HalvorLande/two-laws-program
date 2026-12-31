@@ -1,0 +1,141 @@
+{
+  "central_clique_sizes": {
+    "2": [
+      1,
+      1,
+      2,
+      2,
+      4,
+      4,
+      8,
+      8,
+      16
+    ],
+    "3": [
+      1,
+      1,
+      2,
+      3,
+      3,
+      6,
+      10,
+      10,
+      20
+    ],
+    "4": [
+      1,
+      1,
+      2,
+      3,
+      6,
+      6,
+      12,
+      19,
+      38
+    ],
+    "5": [
+      1,
+      1,
+      2,
+      3,
+      6,
+      10,
+      10,
+      20,
+      35
+    ],
+    "6": [
+      1,
+      1,
+      2,
+      3,
+      6,
+      10,
+      20,
+      20,
+      40
+    ]
+  },
+  "permutations4": {
+    "commuting": 120,
+    "half_rate": 96,
+    "three_word_clique": 360
+  },
+  "prices": {
+    "1/100": {
+      "length32_interval_noncommuting_bound": "15200/29",
+      "length32_whole_central": "59600/101",
+      "length32_whole_other_bound": "7600/13"
+    },
+    "1/84": {
+      "length3_optimum": "50484/85",
+      "length3_other_bound": "25536/43",
+      "length5_noncommuting_bound": "17024/29"
+    },
+    "43/4298": {
+      "length32_interval_noncommuting_bound": "1306592/2493",
+      "length32_whole_central": "2561608/4341",
+      "length32_whole_other_bound": "1306592/2235"
+    }
+  },
+  "ring": {
+    "(324, 938)": {
+      "balanced_histogram_sizes": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "binary": {
+        "conflicting_by_length": [
+          0,
+          0,
+          1,
+          7,
+          43,
+          219,
+          1067,
+          4875,
+          21779
+        ],
+        "pairs": 43435
+      },
+      "derived_order": 2,
+      "signed_classes": 6998
+    },
+    "(87, 61)": {
+      "balanced_histogram_sizes": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17
+      ],
+      "binary": {
+        "conflicting_by_length": [
+          0,
+          0,
+          1,
+          7,
+          43,
+          219,
+          1067,
+          4875,
+          21779
+        ],
+        "pairs": 43435
+      },
+      "derived_order": 614,
+      "signed_classes": 6998
+    }
+  }
+}

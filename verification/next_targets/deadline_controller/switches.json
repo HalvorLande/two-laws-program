@@ -1,0 +1,58 @@
+{
+  "c": 21,
+  "global_case": {
+    "central_diameters": [
+      18,
+      18
+    ],
+    "holders": 258,
+    "probe_visits": [
+      128,
+      132,
+      136,
+      140,
+      144,
+      148,
+      152,
+      156,
+      160,
+      164,
+      168,
+      169
+    ],
+    "scores_D3": {
+      "bundle_upper": "613/2",
+      "central": "2561608/4341",
+      "commuting": "589",
+      "noncentral_4": "1291549/2235",
+      "other_upper": "2613184/4685"
+    },
+    "variable_bits": 16
+  },
+  "local_case": {
+    "holders": 39,
+    "messages_by_states_visits": {
+      "10/10": 1024,
+      "10/11": 2046,
+      "4/10": 48,
+      "4/11": 48,
+      "8/10": 938,
+      "8/11": 1362
+    },
+    "noncentral_diameters": [
+      13,
+      13
+    ],
+    "roundtrips": 1024,
+    "scores": [
+      "369014/627",
+      "5166196/8765"
+    ],
+    "switch_holders": [
+      38,
+      39,
+      40
+    ]
+  },
+  "n": 1228
+}

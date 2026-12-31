@@ -1,0 +1,5 @@
+# 31 December 2026 · sealed binary prefixes and replay
+
+For a pre-query receipt for a prefix of N forward calls of two fixed noncommuting maps, when each later interval query supplies its own B count only, what number of possible reports suffices? Compare exact whole-batch pricing for finite permutation groups with this stricter query contract.
+
+Deductive and exploratory. Test the central-order-two price floor(N/2) bits via exhaustive actual permutations, all word pairs and interval requests up to N=8, verifying sufficiency of one parity of positions and conflict among all pairs of independently swapped blocks. Include a commuting control, an order-three failing example for the parity codec, and direct calculations on the Paper 2 1,228-site affine winner. No stochastic results. Any single violation rejects the corresponding statement. Record output, failed tests if any, and any extensions separately. Do not assume final archive size equals reporter state, a per-batch cost equals all-interval replay cost, or unrestricted signed words admit a forward-only codec.

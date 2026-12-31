@@ -1,0 +1,3 @@
+# 31 December 2026
+
+Determine the exact local visit deadline tradeoff for one sealed prefix and arbitrary binary turn orders under the last finite-controller assumptions. Test the hypothesis that each history can be assigned precisely a unary finite-state trace, via a shared sparse schedule. Lower bound must handle free clock, observations, agnostic receiver and gap updates. Upper bound must actually respect a causal reporter. Explore implications for continuous deadlines and fixed noncommuting pairs. Cross-check versus small exact enumerations. Treat all calculations as exploratory. Reject a claimed equivalence if one direction fails or an independent check differs. No statistical data or seeds.

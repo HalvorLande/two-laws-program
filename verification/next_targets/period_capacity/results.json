@@ -1,0 +1,191 @@
+{
+  "alpha_lower": "92788213/67108864",
+  "alpha_upper": "92804597/67108864",
+  "counts": {
+    "bit_budget_cases": 112,
+    "cycle_prefix_counts": 115,
+    "cycles": 5227,
+    "individual_words": 62289,
+    "labelled_machines": 25834,
+    "saturation_checks": 128,
+    "totient_deficits": 115
+  },
+  "examples": [
+    {
+      "payload": 1,
+      "q": 1,
+      "states_one_spare": 1,
+      "visits": 1
+    },
+    {
+      "payload": 2,
+      "q": 2,
+      "states_one_spare": 2,
+      "visits": 2
+    },
+    {
+      "payload": 4,
+      "q": 3,
+      "states_one_spare": 3,
+      "visits": 5
+    },
+    {
+      "payload": 5,
+      "q": 4,
+      "states_one_spare": 4,
+      "visits": 6
+    },
+    {
+      "payload": 8,
+      "q": 6,
+      "states_one_spare": 6,
+      "visits": 9
+    },
+    {
+      "payload": 10,
+      "q": 8,
+      "states_one_spare": 8,
+      "visits": 11
+    },
+    {
+      "payload": 13,
+      "q": 10,
+      "states_one_spare": 11,
+      "visits": 15
+    },
+    {
+      "payload": 19,
+      "q": 16,
+      "states_one_spare": 16,
+      "visits": 20
+    },
+    {
+      "payload": 22,
+      "q": 18,
+      "states_one_spare": 19,
+      "visits": 26
+    },
+    {
+      "payload": 23,
+      "q": 19,
+      "states_one_spare": 20,
+      "visits": 25
+    },
+    {
+      "payload": 36,
+      "q": 32,
+      "states_one_spare": 32,
+      "visits": 37
+    },
+    {
+      "payload": 39,
+      "q": 34,
+      "states_one_spare": 35,
+      "visits": 44
+    },
+    {
+      "payload": 69,
+      "q": 64,
+      "states_one_spare": 64,
+      "visits": 70
+    },
+    {
+      "payload": 72,
+      "q": 66,
+      "states_one_spare": 67,
+      "visits": 78
+    },
+    {
+      "payload": 134,
+      "q": 128,
+      "states_one_spare": 128,
+      "visits": 135
+    },
+    {
+      "payload": 137,
+      "q": 130,
+      "states_one_spare": 131,
+      "visits": 144
+    },
+    {
+      "payload": 263,
+      "q": 256,
+      "states_one_spare": 256,
+      "visits": 264
+    },
+    {
+      "payload": 266,
+      "q": 258,
+      "states_one_spare": 259,
+      "visits": 274
+    },
+    {
+      "payload": 520,
+      "q": 512,
+      "states_one_spare": 512,
+      "visits": 521
+    },
+    {
+      "payload": 523,
+      "q": 514,
+      "states_one_spare": 515,
+      "visits": 532
+    },
+    {
+      "payload": 1033,
+      "q": 1024,
+      "states_one_spare": 1024,
+      "visits": 1034
+    },
+    {
+      "payload": 1036,
+      "q": 1026,
+      "states_one_spare": 1027,
+      "visits": 1046
+    }
+  ],
+  "sharp_base": [
+    {
+      "at_deadline": 4277678,
+      "deadline": 26,
+      "j": 4,
+      "one_early": 4183708,
+      "q": 18
+    },
+    {
+      "at_deadline": 553494647156,
+      "deadline": 44,
+      "j": 5,
+      "one_early": 546370572864,
+      "q": 34
+    },
+    {
+      "at_deadline": 4734598175674323229608,
+      "deadline": 78,
+      "j": 6,
+      "one_early": 4700993687836080181412,
+      "q": 66
+    },
+    {
+      "at_deadline": 174414495354853724429624980575684325034878,
+      "deadline": 144,
+      "j": 7,
+      "one_early": 173765033175124559570795538902464079499294,
+      "q": 130
+    },
+    {
+      "at_deadline": 118630273604565910065024942793410337868848565766394363590607914483518771274742944,
+      "deadline": 274,
+      "j": 8,
+      "one_early": 118403831271341219937165319056037008341865353930404971293463719172990910656679436,
+      "q": 258
+    },
+    {
+      "at_deadline": 27465746459051833020798253285138642748558460175017862508328604651941725781180979703079854823017681424654198413508338665578681127579566781533494974381247414948,
+      "deadline": 532,
+      "j": 9,
+      "one_early": 27439221365343380670224268311855491197782697609498266575264208335922352488031299642043486451269689232249285728052382781396961318941701151297912910565504972442,
+      "q": 514
+    }
+  ]
+}
