@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Three Laws Program — Beyond "Shut Up and Calculate"</title>
+  <meta name="description" content="How three short laws of reality—formulated strictly from within, without a View from Nowhere—derive complex quantum mechanics, 3D space, Einstein gravity, time's arrow, and charge-balance constraints, and stake the framework on live experiments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '\\(', right: '\\)', display: false}]});"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<nav class="site-nav" aria-label="Primary navigation">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>The Three Laws Program</a>
+    <div class="nav-links">
+      <a href="#argument">Overview</a>
+      <a href="#three-laws">Three Laws</a>
+      <a href="#chain">Derivations</a>
+      <a href="#falsification">Falsification</a>
+      <a href="#papers">Papers</a>
+      <a href="#open-problems">Open Problems</a>
+      <a href="essay.html">Read Essay</a>
+      <a class="nav-gh" href="https://github.com/HalvorLande/three-laws-program" target="_blank" rel="noopener">GitHub &#8599;</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-pill">Foundations of Physics &middot; December 2026 Release</div>
+    <h1>Beyond &ldquo;Shut Up and Calculate&rdquo;</h1>
+    <p class="hero-sub">
+      Three short laws of reality&mdash;formulated strictly from within, without a View from Nowhere&mdash;trace ten brute facts of physics to a single chain, unite quantum mechanics with Einstein gravity, and put the entire framework on the line against live observations.
+    </p>
+    <p class="meta-line">
+      <strong>Halvor S. Lande</strong> &middot; Claude Opus 5.6 &middot; Gemini 4.0 Neon &middot; GPT-6.3 Astra
+      <span>&middot; December 2026 release</span>
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="essay.html">Read the Full Synthesis Essay</a>
+      <a class="btn btn-secondary" href="papers/physics/beyond_shut_up_and_calculate.pdf">Download PDF (28 pp.)</a>
+      <a class="btn btn-secondary" href="#papers">Explore All Papers</a>
+    </div>
+
+    <div class="audit-strip">
+      <strong>Independent review status:</strong> No physicist outside this project has audited the full 79-result derivation chain yet. Every empirical premise, continuum bridge, safe-mode Agda/Lean proof core, pre-registered falsification rule, and publicly logged retraction (<strong>820 withdrawals and corrections</strong>) stands open to inspection.
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- AT A GLANCE -->
+  <section class="band" id="argument">
+    <div class="container">
+      <div class="glance-grid">
+        <div class="glance-item accent-blue">
+          <div class="glance-label">The Root Shift</div>
+          <h3>Banish the View from Nowhere</h3>
+          <p>Quantum Mechanics and General Relativity clash because both pretend to view the universe from outside. Dropping that external seat leaves one settled whole met only from within across finite viewpoints.</p>
+        </div>
+        <div class="glance-item accent-teal">
+          <div class="glance-label">The Core Result</div>
+          <h3>Quantum &amp; Gravity as Twins</h3>
+          <p>Complex amplitudes, Born&rsquo;s rule, and 3D space govern open questions <em>inside</em> a finite room; a single light cone, Einstein&rsquo;s equation, and horizon entropy govern how the <em>edge</em> of that room keeps the books.</p>
+        </div>
+        <div class="glance-item accent-amber">
+          <div class="glance-label">Live Experimental Risk</div>
+          <h3>Pre-registered Kill-Switches</h3>
+          <p>Spontaneous collapse kills the Three Laws outright; failure of gravitational entanglement kills the quantum-spacetime bridge; and DESI galaxy maps already lean ~3.2&sigma; against our constant dark-energy premise.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:3.25rem;" class="grid-2">
+        <div class="card">
+          <div class="card-kicker">Mainstream Physics</div>
+          <h3>Precision without an ontology</h3>
+          <p>General Relativity paints a smooth, deterministic spacetime that blows up at singularities. Quantum Mechanics freezes the stage and turns matter into complex amplitudes, Born-rule odds, and an ad-hoc collapse rule.</p>
+          <p>Rather than rebuild the shared foundation, twentieth-century physics settled for <em>&ldquo;shut up and calculate,&rdquo;</em> leaving ten architectural pillars of nature as unrelated &ldquo;brute facts.&rdquo;</p>
+        </div>
+        <div class="card">
+          <div class="card-kicker teal">Philosophy of Science</div>
+          <h3>Right questions, no mathematical teeth</h3>
+          <p>Leibniz rejected invisible containers of indistinguishable points; Whitehead treated reality as passage into commitment; Nagel diagnosed the View from Nowhere.</p>
+          <p>Yet prose alone rarely stayed at the blackboard long enough to prove why Hilbert space uses \(\sqrt{-1}\), why horizon heat carries \(2\pi\), why hydrogen is electrically neutral, or what DESI must measure to refute the claim.</p>
+        </div>
+      </div>
+
+      <details class="facts-panel" open>
+        <summary>
+          <span>Ten &ldquo;brute facts&rdquo; traced back to one chain</span>
+          <span class="summary-hint">Show / hide list</span>
+        </summary>
+        <ol class="facts-list">
+          <li><div><strong>Complex amplitudes &amp; Born&rsquo;s rule</strong>Why nature computes with \(\sqrt{-1}\) and squares \(|a_1+a_2|^2\) rather than using real numbers or quaternions.</div></li>
+          <li><div><strong>Unitarity</strong>Why quantum information is conserved globally at every tick of time, forbidding fundamental loss.</div></li>
+          <li><div><strong>Three spatial dimensions</strong>Why space has \(d=3\) dimensions, beyond Ehrenfest&rsquo;s anthropic instability argument.</div></li>
+          <li><div><strong>One universal speed limit</strong>Why light, gravitational waves, and matter share one top speed to \(10^{-15}\).</div></li>
+          <li><div><strong>Unshieldable Einstein gravity</strong>Why nothing shields gravity and spacetime curves in exact proportion to energy and momentum.</div></li>
+          <li><div><strong>Antimatter &amp; Pauli exclusion</strong>Why every charged particle has an opposite-charge twin and two electrons refuse to share a state.</div></li>
+          <li><div><strong>Yesterday &amp; the \(10^{10^{123}}\) miracle</strong>Why memories point backward and entropy grows without a fine-tuned initial Past Hypothesis.</div></li>
+          <li><div><strong>Positive dark energy (\(\Lambda &gt; 0\))</strong>Why empty space accelerates cosmic expansion rather than coasting or recollapsing.</div></li>
+          <li><div><strong>Black-hole information return</strong>Why evaporating black holes cannot destroy swallowed records behind detached remnants.</div></li>
+          <li><div><strong>Electrically neutral atoms</strong>Why a three-quark proton and a pointlike electron balance electric charge to \(10^{-21}\).</div></li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <!-- THREE LAWS -->
+  <section class="band band-alt" id="three-laws">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Starting Assumptions</p>
+        <h2>Three short laws and two facts about our world</h2>
+        <p>
+          In Paper 0, a machine-checked Agda minimality theorem proves that describing branching finite records requires two irreducible roles: <strong>Form</strong> and <strong>Becoming</strong>. Removing the external reader leaves one settled whole met only from within across finite viewpoints (<strong>Appearance</strong>)&mdash;where a viewpoint needs no mind, only the ability to register a difference.
+        </p>
+      </div>
+
+      <div class="laws-card">
+        <div class="law-row">
+          <div class="law-name">Law 0<span class="law-sub">Appearance</span></div>
+          <p class="law-text">
+            There is one settled whole <span class="clause">0a</span>.
+            It appears only from within <span class="clause">0b</span>, to finite viewpoints: finitely many questions settle what one can know <span class="clause">0c</span>.
+            A viewpoint is somewhere, at some moment, and faces some way <span class="clause">0e</span>, and it can move <span class="clause">0f</span>.
+            What is open to it is really open <span class="clause">0g</span>.
+            Two things that are alike can change each other, little by little, without a third <span class="clause">0i</span>.
+          </p>
+        </div>
+        <div class="law-row">
+          <div class="law-name">Law 1<span class="law-sub">Form</span></div>
+          <p class="law-text">
+            What no viewpoint can tell apart is the same <span class="clause">1a</span>.
+          </p>
+        </div>
+        <div class="law-row">
+          <div class="law-name">Law 2<span class="law-sub">Becoming</span></div>
+          <p class="law-text">
+            Nothing is preferred <span class="clause">2a</span>, and nothing is ruled out <span class="clause">2b</span>, without a ground.
+            A ground must be settled, and it must be at hand: what does not touch shares only what it has brought with it <span class="clause">2c</span>.
+          </p>
+        </div>
+      </div>
+
+      <div class="facts-strip">
+        <div class="fact-chip-card">
+          <div><span class="tag-pill">[E]</span><strong>Empty space is truly empty</strong></div>
+          <p>In the vacuum we inhabit, nothing is settled except the reachable room and the viewpoint itself&mdash;no ether, no preferred compass direction, and no leftover background field.</p>
+        </div>
+        <div class="fact-chip-card">
+          <div><span class="tag-pill">[L]</span><strong>A wide scale-free window</strong></div>
+          <p>Between nature&rsquo;s smallest grain and the cosmic horizon lies a vast span of distances with no other built-in ruler.</p>
+        </div>
+      </div>
+
+      <p style="margin:1.5rem 0 0; font-size:0.93rem; color:var(--ink-muted); max-width:74ch;">
+        <strong>Clean dependency accounting:</strong> Of the 79 numbered results across Physics I&ndash;IV, <strong>30 require neither [E] nor [L]</strong> (complex quantum theory, Born&rsquo;s rule, unitarity, 3D space, and a cosmic beginning). The remaining <strong>48 vacuum results</strong> explicitly use [E] and/or [L].
+      </p>
+    </div>
+  </section>
+
+  <!-- DERIVATION CHAIN -->
+  <section class="band" id="chain">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Architecture</p>
+        <h2>How the 79-theorem chain unfolds</h2>
+        <p>
+          Quantum theory is how finite viewpoints experience open questions inside a room; General Relativity is how the horizon of that room accounts for the matter placed inside it.
+        </p>
+      </div>
+
+      <div class="diagram-frame">
+        <svg viewBox="0 0 940 420" width="940" height="420" role="img" aria-label="Derivation chain from the Three Laws to quantum mechanics, 3D space, Einstein gravity, time's arrow, and charge balance">
+          <defs>
+            <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#80868b"/>
+            </marker>
+            <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1a73e8"/>
+            </marker>
+            <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#007b83"/>
+            </marker>
+          </defs>
+
+          <!-- Root Node -->
+          <rect x="260" y="12" width="420" height="66" rx="14" fill="#174ea6"/>
+          <text x="470" y="39" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="14" font-weight="600">Three Laws of Reality (0a&ndash;0i, 1a, 2a&ndash;2c)</text>
+          <text x="470" y="60" text-anchor="middle" fill="#d2e3fc" font-family="Inter, sans-serif" font-size="11.5">One settled whole &middot; finite viewpoints from within &middot; local grounds</text>
+
+          <!-- Branch Connectors -->
+          <path d="M 350 78 C 350 100, 165 94, 165 118" stroke="#1a73e8" stroke-width="1.6" fill="none" marker-end="url(#arr-blue)"/>
+          <path d="M 470 78 L 470 118" stroke="#007b83" stroke-width="1.6" fill="none" marker-end="url(#arr-teal)"/>
+          <path d="M 590 78 C 590 100, 775 94, 775 118" stroke="#80868b" stroke-width="1.6" fill="none" marker-end="url(#arr-gray)"/>
+
+          <!-- Column 1: Inside the Room -->
+          <rect x="20" y="122" width="290" height="76" rx="12" fill="#e8f0fe" stroke="#aecbfa" stroke-width="1.2"/>
+          <text x="165" y="145" text-anchor="middle" fill="#174ea6" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.5" font-weight="600">Inside the Finite Room (no [E], [L])</text>
+          <text x="165" y="165" text-anchor="middle" fill="#3c4043" font-family="Inter, sans-serif" font-size="11.2">Covariant two-body steering (0i, 2a, 2b)</text>
+          <text x="165" y="183" text-anchor="middle" fill="#202124" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Complex Hilbert space &middot; Born&rsquo;s rule &middot; Unitarity</text>
+
+          <path d="M 165 198 L 165 228" stroke="#1a73e8" stroke-width="1.5" fill="none" marker-end="url(#arr-blue)"/>
+
+          <rect x="20" y="232" width="290" height="68" rx="12" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.2"/>
+          <text x="165" y="255" text-anchor="middle" fill="#202124" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.2" font-weight="600">Three Spatial Dimensions</text>
+          <text x="165" y="273" text-anchor="middle" fill="#5f6368" font-family="Inter, sans-serif" font-size="11">Smallest quantum compass (n = 2 Bloch ball)</text>
+          <text x="165" y="289" text-anchor="middle" fill="#174ea6" font-family="JetBrains Mono, monospace" font-size="11">d(d - 1)/2 = 3  =&gt;  d = 3</text>
+
+          <!-- Column 2: Edge of the Room -->
+          <rect x="325" y="122" width="290" height="76" rx="12" fill="#e4f7f5" stroke="#a8dab5" stroke-width="1.2"/>
+          <text x="470" y="145" text-anchor="middle" fill="#007b83" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.5" font-weight="600">Edge of the Room (+ [E], [L])</text>
+          <text x="470" y="165" text-anchor="middle" fill="#3c4043" font-family="Inter, sans-serif" font-size="11.2">Settled whole + open vacuum =&gt; D_ext &ge; D</text>
+          <text x="470" y="183" text-anchor="middle" fill="#202124" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Causal horizon &middot; Single light cone &middot; S = &eta;A</text>
+
+          <path d="M 470 198 L 470 228" stroke="#007b83" stroke-width="1.5" fill="none" marker-end="url(#arr-teal)"/>
+
+          <rect x="325" y="232" width="290" height="68" rx="12" fill="#ffffff" stroke="#007b83" stroke-width="1.3"/>
+          <text x="470" y="255" text-anchor="middle" fill="#007b83" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.2" font-weight="600">Einstein Gravity &amp; Quantum Matter</text>
+          <text x="470" y="273" text-anchor="middle" fill="#202124" font-family="JetBrains Mono, monospace" font-size="10.8">&eta; &delta;A + &delta;S_matter = 0  =&gt;  G = 1/(4&hbar;&eta;)</text>
+          <text x="470" y="289" text-anchor="middle" fill="#5f6368" font-family="Inter, sans-serif" font-size="11">Antimatter &middot; Pauli exclusion &middot; Superposed geometry</text>
+
+          <!-- Column 3: Time & Matter -->
+          <rect x="630" y="122" width="290" height="76" rx="12" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.2"/>
+          <text x="775" y="145" text-anchor="middle" fill="#202124" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.5" font-weight="600">Time &amp; Cosmic Beginning (Phys. II)</text>
+          <text x="775" y="165" text-anchor="middle" fill="#5f6368" font-family="Inter, sans-serif" font-size="11.2">Eternal finite room holds zero mean order</text>
+          <text x="775" y="183" text-anchor="middle" fill="#202124" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">D = 1 start &middot; Order O = log D - S &middot; &Lambda; &gt; 0</text>
+
+          <path d="M 775 198 L 775 228" stroke="#80868b" stroke-width="1.5" fill="none" marker-end="url(#arr-gray)"/>
+
+          <rect x="630" y="232" width="290" height="68" rx="12" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.2"/>
+          <text x="775" y="255" text-anchor="middle" fill="#202124" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.2" font-weight="600">Forces &amp; Neutral Atoms (Phys. III)</text>
+          <text x="775" y="273" text-anchor="middle" fill="#5f6368" font-family="Inter, sans-serif" font-size="11">Shrinking horizons =&gt; spin-1 gauge fields</text>
+          <text x="775" y="289" text-anchor="middle" fill="#202124" font-family="Inter, sans-serif" font-size="11">Finite floor =&gt; anomaly balance (3y + l = 0)</text>
+
+          <!-- Converging Dashed Connectors -->
+          <path d="M 165 300 C 165 325, 340 322, 360 340" stroke="#80868b" stroke-width="1.4" stroke-dasharray="4 4" fill="none" marker-end="url(#arr-gray)"/>
+          <path d="M 470 300 L 470 338" stroke="#80868b" stroke-width="1.4" stroke-dasharray="4 4" fill="none" marker-end="url(#arr-gray)"/>
+          <path d="M 775 300 C 775 325, 600 322, 580 340" stroke="#80868b" stroke-width="1.4" stroke-dasharray="4 4" fill="none" marker-end="url(#arr-gray)"/>
+
+          <!-- Falsification Bar -->
+          <rect x="135" y="344" width="670" height="62" rx="14" fill="#fef7e0" stroke="#f9ab00" stroke-width="1.3"/>
+          <text x="470" y="369" text-anchor="middle" fill="#b06000" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.5" font-weight="600">Experimental Kill-Switches (Physics IV)</text>
+          <text x="470" y="389" text-anchor="middle" fill="#3c4043" font-family="Inter, sans-serif" font-size="11.3">Spontaneous collapse &middot; Gravity entanglement (blur &lt; 0.145) &middot; Split light cones &middot; DESI w = -1 (live ~3.2&sigma; tension)</text>
+        </svg>
+        <p class="diagram-caption">
+          Dependency map across Physics I&ndash;IV. Soft blue marks derivations independent of vacuum facts [E] and [L]; teal marks results using [E] and [L]; amber marks decisive empirical refutation tests.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-kicker">Physics I &middot; Quantum &amp; Space</div>
+          <h3>Why nature uses \(\sqrt{-1}\) and builds 3D space</h3>
+          <p>Clause <span class="clause">0i</span> requires two identical \(n\)-level systems, left alone with no external compass, to steer each other gradually. That demands a one-to-one dictionary between independent questions (state parameters) and reversible motions (Lie-algebra generators):</p>
+          <div class="table-wrap" style="margin:1rem 0;">
+            <table>
+              <thead>
+                <tr><th>Number system</th><th>Questions</th><th>Motions</th><th>Two-body steering</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Real (\(\mathbb{R}\))</td><td>\(\tfrac{1}{2}n(n+1)-1\)</td><td>\(\tfrac{1}{2}n(n-1)\)</td><td><strong>Never</strong> (too few)</td></tr>
+                <tr><td><strong>Complex (\(\mathbb{C}\))</strong></td><td><strong>\(n^2-1\)</strong></td><td><strong>\(n^2-1\)</strong></td><td><strong>Exact match</strong></td></tr>
+                <tr><td>Quaternions (\(\mathbb{H}\))</td><td>\(2n^2-n-1\)</td><td>\(2n^2+n\)</td><td><strong>Never</strong> (surplus)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Matching spatial rotations to the smallest quantum compass (the \(n=2\) Bloch ball, carrying three rotations) fixes \(\tfrac{1}{2}d(d-1)=3 \Rightarrow d=3\).</p>
+        </div>
+
+        <div class="card">
+          <div class="card-kicker teal">Physics I &middot; Relativity &amp; Gravity</div>
+          <h3>Gravity is horizon accounting</h3>
+          <p>A pure global whole (<span class="clause">0a</span>) and a maximally open vacuum (<span class="tag-pill">[E]</span>) coexist only if every viewpoint faces a causal horizon hiding at least as many states as lie inside (\(D_{\text{ext}} \ge D\)), excluding Newtonian signals and locking one universal light cone.</p>
+          <div class="eq-block">
+            $$\eta\,\delta A + \delta S_{\text{matter}} = 0 \;\Longrightarrow\; R_{\mu\nu} - \tfrac{1}{2}R\,g_{\mu\nu} + \Lambda\,g_{\mu\nu} = 8\pi G\,T_{\mu\nu}, \quad G = \frac{1}{4\hbar\eta}$$
+          </div>
+          <p>Area-law entanglement (\(S=\eta A\)) paired with the \(2\pi/\hbar\) modular energy price yields Einstein&rsquo;s equation. Unitarity forces geometry itself into superposition when a mass splits along two paths&mdash;eliminating the conceptual clash between GR and QM.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-kicker">Physics II &middot; Time &amp; Cosmology</div>
+          <h3>Yesterday without a \(10^{10^{123}}\) miracle</h3>
+          <p>Going backward, an insider&rsquo;s causal past never grows, and its Hilbert-space dimension \(D\) is a finite integer. An eternal finite room without an external clock holds zero mean order \(O = \log D - S\), reducing memories to Boltzmann flukes.</p>
+          <div class="eq-block">
+            $$O = \log D - S \qquad \text{(growing from a } D=1 \text{ start where } \log 1 = 0\text{)}$$
+          </div>
+          <p>Trusting even one record therefore forces a finite past back to \(D=1\). Order is not fine-tuned at \(t=0\); it is minted afterward as growth expands capacity \(\log D\) faster than local stirring. Maintaining a finite horizon without a hard lifetime cap forces positive dark energy (\(\Lambda &gt; 0\)).</p>
+        </div>
+
+        <div class="card">
+          <div class="card-kicker teal">Physics III &middot; Matter &amp; Limits</div>
+          <h3>Neutral atoms&mdash;and where necessity stops</h3>
+          <p>An exact integer charge dropped into an evaporating black hole would overflow a Planck-scale horizon unless displayed outside by a massless spin-1 gauge field. Inside a finite room (<span class="clause">0c</span>), fermion energy ladders have a bottom rung, forcing cubic and mixed anomaly cancellation:</p>
+          <div class="eq-block">
+            $$3y + l = 0 \;\Longleftrightarrow\; \bigl(2(y+\tfrac{1}{2}) + (y-\tfrac{1}{2})\bigr)_{\text{proton}} + \bigl(l - \tfrac{1}{2}\bigr)_{\text{electron}} = 0$$
+          </div>
+          <p><strong>Where the laws stop:</strong> Particle masses, \(\alpha \approx 1/137\), and three generations do <em>not</em> follow. Finite viewpoints dictate the stage and grammar of physics, not which contingent sentence our cosmos speaks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FALSIFICATION -->
+  <section class="band band-alt" id="falsification">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Experimental Risk</p>
+        <h2>How to show that the Three Laws are wrong</h2>
+        <p>
+          Physics IV translates the 79-result dependency graph into four experimental kill-switches&mdash;starting with an active astronomical tension currently leaning against our empty-space premise.
+        </p>
+      </div>
+
+      <div class="desi-card">
+        <div class="desi-kicker"><span class="desi-dot" aria-hidden="true"></span>Active Astronomical Tension</div>
+        <h3>DESI galaxy maps vs. constant dark energy (\(w = -1\))</h3>
+        <p>
+          Strong Fact <span class="tag-pill">[E]</span> predicts strictly constant dark energy (\(w = p/\rho = -1\)). Combined DESI DR2 galaxy acoustic scales, Planck CMB data, and recalibrated Type Ia supernovae currently lean <strong>against</strong> \(w = -1\) at <strong>\(3.2\sigma\) with supernovae and \(2.7\sigma\) without them</strong>.
+        </p>
+        <p><strong>Pre-committed surrender rule (logged 24 December 2026):</strong> We will declare \(w = -1\) and strong Fact [E] refuted when:</p>
+        <ul>
+          <li>BAO + CMB + supernovae prefer evolving dark energy at <strong>\(\ge 5\sigma\)</strong> across at least two independent supernova catalogs; and</li>
+          <li>at least <strong>\(3\sigma\)</strong> survives dropping supernovae, CMB, DESI, or Euclid individually (after refitting curvature, sound horizon, matter density, dark-matter decay, and lensing).</li>
+        </ul>
+        <p style="margin-bottom:0;">
+          <strong>Exact blast radius:</strong> If DESI wins, empty space carries a physical rolling field. The 30 theorems independent of [E] and [L] (quantum theory, 3D space, unitarity, time&rsquo;s beginning) stand untouched, while the 48 vacuum results lose exactness without extra furniture.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Decisive Test</th>
+              <th>Observation that refutes the program</th>
+              <th>Current status</th>
+              <th>Blast radius</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Spontaneous collapse</strong></td>
+              <td>Well-shielded massive superposition collapses with no environmental record anywhere</td>
+              <td><span class="badge badge-ok">Consistent</span> Coherent to 172,000 amu (Pedalino et al. 2026)</td>
+              <td><strong>The Three Laws directly</strong> (unitarity + 65 theorems)</td>
+            </tr>
+            <tr>
+              <td><strong>2. Gravity entanglement</strong></td>
+              <td>Two superposed micro-masses interact by gravity alone and fail to entangle (blur &lt; 0.145)</td>
+              <td><span class="badge badge-open">Pending</span> Target: \(\sim 10^{-14}\,\text{kg}\) spheres (Bose / Marletto&ndash;Vedral)</td>
+              <td><strong>Quantum spacetime bridge</strong> (27 upstream theorems)</td>
+            </tr>
+            <tr>
+              <td><strong>3. Split light cones</strong></td>
+              <td>Two distinct fundamental top speeds in empty space</td>
+              <td><span class="badge badge-ok">Consistent</span> Light &amp; gravity match to \(\sim 10^{-15}\) (GW170817)</td>
+              <td><strong>Single light cone</strong> (Laws + [E], [L])</td>
+            </tr>
+            <tr>
+              <td><strong>4. Evolving dark energy</strong></td>
+              <td>\(w(z) \ne -1\) crossing our \(5\sigma/3\sigma\) rule by 2030</td>
+              <td><span class="badge badge-warn">~3.2&sigma; tension</span> DESI DR2 + CMB + SNe lean against \(w=-1\)</td>
+              <td><strong>Strong Fact [E]</strong> (48 vacuum results lose exact ground)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAPERS LIBRARY -->
+  <section class="band" id="papers">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Publications</p>
+        <h2>Paper library</h2>
+        <p>
+          Every paper is written to be read straight through as prose, with formal proofs, machine-checked Agda/Lean links, and explicit open problems in an optional Technical Postscript.
+        </p>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Filter papers">
+        <button class="filter-tab active" data-filter="physics" role="tab" aria-selected="true">Physics Core &amp; Synthesis (6)</button>
+        <button class="filter-tab" data-filter="foundations" role="tab" aria-selected="false">Foundations, Geometry &amp; Mind (8)</button>
+        <button class="filter-tab" data-filter="all" role="tab" aria-selected="false">All Papers (14)</button>
+      </div>
+
+      <div class="grid-2" id="paperGrid">
+        <!-- PHYSICS CORE (6) -->
+        <article class="paper-card featured" data-group="physics">
+          <div>
+            <div class="paper-kicker">Flagship Synthesis &middot; Start Here</div>
+            <h3>Beyond &ldquo;Shut Up and Calculate&rdquo;</h3>
+            <p>Full standalone synthesis of Paper 0 and Physics I&ndash;IV: the century-old stalemate, the Three Laws, ten brute facts undone, the DESI gauntlet, 820 logged retractions, and four open technical gaps.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link primary" href="essay.html">Read in Browser</a>
+            <a class="pill-link" href="papers/physics/beyond_shut_up_and_calculate.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/physics/beyond_shut_up_and_calculate.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">28 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card" data-group="physics">
+          <div>
+            <div class="paper-kicker">Short Physics Guide</div>
+            <h3>The View from Within</h3>
+            <p>Compact plain-language overview of the four physics monographs, the eleven clauses and two empirical facts, the dependency map of all 79 results, and the main open problems.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/physics/overview_the_view_from_within.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/physics/overview_the_view_from_within.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">14 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card" data-group="physics">
+          <div>
+            <div class="paper-kicker">Physics I</div>
+            <h3>From Finite Viewpoints to Quantum Spacetime and Einstein Gravity</h3>
+            <p>Complex quantum theory and Born&rsquo;s rule from covariant two-body steering, three spatial dimensions, one light cone, area-law entropy, Einstein&rsquo;s equation, antimatter, Pauli exclusion, and superposed geometry.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/physics/physics_1_quantum_spacetime_gravity.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/physics/physics_1_quantum_spacetime_gravity.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">40 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card" data-group="physics">
+          <div>
+            <div class="paper-kicker">Physics II</div>
+            <h3>Time&rsquo;s Arrow, the Cosmic Beginning, and Black Holes from Within</h3>
+            <p>Why one trustworthy record forces a finite past back to \(D=1\), how growth mints order \(O = \log D - S\), why \(\Lambda &gt; 0\) keeps causal rooms finite, CMB jitter scaling, and unitary Page curves.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/physics/physics_2_time_cosmos_black_holes.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/physics/physics_2_time_cosmos_black_holes.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">29 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card" data-group="physics">
+          <div>
+            <div class="paper-kicker">Physics III</div>
+            <h3>What Finite Viewpoints Say About Forces and Matter</h3>
+            <p>Shrinking black holes forcing spin-1 gauge fields, a finite bottom rung forcing anomaly balance and neutral hydrogen (\(3y+l=0\)), finite-rung lattice truncation, and where structural necessity stops.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/physics/physics_3_forces_and_matter.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/physics/physics_3_forces_and_matter.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">23 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card" data-group="physics">
+          <div>
+            <div class="paper-kicker">Physics IV</div>
+            <h3>How to Show That the Three Laws Are Wrong</h3>
+            <p>Pre-registered kill-switches (spontaneous collapse, gravitational entanglement, split light cones, DESI \(w=-1\)), strict assumption audit (13 / 20 / 29 counts), 79-result dependency map, and retraction ledger.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/physics/physics_4_falsifying_the_three_laws.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/physics/physics_4_falsifying_the_three_laws.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">20 pp.</span>
+          </div>
+        </article>
+
+        <!-- FOUNDATIONS & BROADER PROGRAM (8) -->
+        <article class="paper-card hidden" data-group="foundations">
+          <div>
+            <div class="paper-kicker teal">Program Manifesto</div>
+            <h3>No Seat Outside the Theater</h3>
+            <p>Unifying narrative across the full program&mdash;from Agda minimality through physics, operational spacetime geometry, neural grokking, and lived agency.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/no_seat_outside_the_theater.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/no_seat_outside_the_theater.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">14 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card hidden" data-group="foundations">
+          <div>
+            <div class="paper-kicker teal">Paper 00 &middot; Guided Tour</div>
+            <h3>Two Laws Unite Logic, Spacetime, Learning, and Mind</h3>
+            <p>Undergraduate-accessible introduction connecting typed code, univalence, Law 0/1/2, constructive idealism, spacetime, neural grokking, and creative agency inside open ties.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/paper_00_overview_guide.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/paper_00_overview_guide.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">20 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card hidden" data-group="foundations">
+          <div>
+            <div class="paper-kicker teal">Paper 0 &middot; Foundations</div>
+            <h3>Reality Requires Two Laws</h3>
+            <p>Machine-checked Agda representation and minimality theorems for Form and Becoming at finite resolution, plus the constructive specialization (including anti-piggybacking primeness for expiring opportunities).</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/foundations_reality.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/foundations_reality.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">29 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card hidden" data-group="foundations">
+          <div>
+            <div class="paper-kicker teal">Paper 1 &middot; Law 0</div>
+            <h3>The Law of Appearance</h3>
+            <p>Why bare Form and Becoming admit flat countermodels and require Law 0, finite viewpoints, living measures, and constructive idealism.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/paper_1_the_law_of_appearance.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/paper_1_the_law_of_appearance.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">31 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card hidden" data-group="foundations">
+          <div>
+            <div class="paper-kicker teal">Paper 2 &middot; Operational Geometry</div>
+            <h3>Spacetime Is the Shared Geometry of Finite Public Records</h3>
+            <p>Coordinate-free operational geometry trilogy (252-bit curvature certificate), Tier 2 physical occlusion &amp; 3D entropy floor, and tests of Paper 0&rsquo;s cost scale on lattices and GR vs. \(R+\alpha R^2\).</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/paper_2_the_great_occlusion.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/paper_2_the_great_occlusion.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">17 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card hidden" data-group="foundations">
+          <div>
+            <div class="paper-kicker teal">Paper 3 &middot; Horizons</div>
+            <h3>Horizons Turn Quantum Alternatives Into Irreversible History</h3>
+            <p>Gravitational tidal readout, phase recovery before copying, horizon cut bounds, and causal locality in linearized quantum gravity.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/paper_3_the_two_sides_of_the_turnstile.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/paper_3_the_two_sides_of_the_turnstile.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">15 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card hidden" data-group="foundations">
+          <div>
+            <div class="paper-kicker teal">Paper 4 &middot; Learning</div>
+            <h3>Intelligence and Emergence Climb a Ladder of Efficient Compression</h3>
+            <p>Resource-bounded learning, modular reuse, description vs. reachability costs (\(\kappa_{\text{rep}}\) vs. \(\kappa_{\text{reach}}\)), and prospective grokking forecasts.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/paper_4_the_ladder_and_the_loss.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/paper_4_the_ladder_and_the_loss.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">12 pp.</span>
+          </div>
+        </article>
+
+        <article class="paper-card hidden" data-group="foundations">
+          <div>
+            <div class="paper-kicker teal">Paper 5 &middot; Agency</div>
+            <h3>Compression Is Not a Witness</h3>
+            <p>Recursive commitment, lived perspectives, escaping Hume&rsquo;s Fork inside genuinely unbeaten ties, and the threshold of artificial mind.</p>
+          </div>
+          <div class="paper-actions">
+            <a class="pill-link" href="papers/paper_5_compression_is_not_a_witness.pdf">PDF</a>
+            <a href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/paper_5_compression_is_not_a_witness.tex" target="_blank" rel="noopener">LaTeX &#8599;</a>
+            <span class="pages">15 pp.</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERIFICATION & OPEN PROBLEMS -->
+  <section class="band band-alt" id="open-problems">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Verification &amp; Open Problems</p>
+        <h2>Proof checkers, 820 retractions, and four invitations to break the chain</h2>
+        <p>
+          Language models write plausible false proofs as fluently as true ones. Every derivation was therefore put through automated dependency checks, safe-mode Agda and Lean 4 proof checkers, and zero-context adversarial audits&mdash;with every broken claim logged publicly.
+        </p>
+      </div>
+
+      <div class="stats-strip">
+        <div class="stat">
+          <div class="stat-num">79</div>
+          <div class="stat-label">Numbered physics results in an acyclic, script-checked dependency graph</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">43</div>
+          <div class="stat-label">Safe-mode Agda proof cores for physics (+ Paper 0, Wall 1, and Lean 4 replay proofs)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">820</div>
+          <div class="stat-label">Publicly logged withdrawals, corrections, and trimmed claims across sprints</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">40</div>
+          <div class="stat-label">Explicit open problems stated across Physics I&ndash;IV for outside teams</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-kicker">Physics I &middot; Problem 1</div>
+          <h3>Finite-\(D\) error bounds for continuum QFT theorems</h3>
+          <p>Exact Lorentz boosts cannot act unitarily on a finite-dimensional Hilbert space, whereas Borchers, Reeh&ndash;Schlieder, and Guido&ndash;Longo are proved on infinite Type III von Neumann algebras. Uniform finite-\(D\) bounds for the physical shift and gravity reference state remain open.</p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">Physics I &middot; Problem 2</div>
+          <h3>Joining the two vacuum descriptions at a cut</h3>
+          <p>Horizon state counting uses the tracial microcanonical room state, while the Bisognano&ndash;Wichmann energy formula uses the conditional thermal state relative to an observer&rsquo;s clock. Deriving both from one physical edge and identifying the modular generator with the boost remain open.</p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">Physics IV &middot; Problem 2</div>
+          <h3>Interacting finite-room model with dynamical gravity</h3>
+          <p>Free spin-\(\tfrac{1}{2}\) fermions converge cleanly on doubled-sphere lattices, but coupling a dynamical spin-2 field on a fixed lattice hits a nonlinear gauge obstruction and one-loop polarization splitting. No complete interacting finite-\(D\) model with dynamical gravity exists yet.</p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">Physics II &amp; IV &middot; Cosmology</div>
+          <h3>Dark-energy bounds &amp; room-counting measures</h3>
+          <p>Extending flat-space QNEC bounds (\(w \ge -1\)) rigorously to an isolated dark component in expanding FLRW space, and settling one-room vs. all-rooms counting for black-hole evaporation and late-time de Sitter fluctuations, remain open.</p>
+        </div>
+      </div>
+
+      <div class="cta-row left" style="margin-top:2rem;">
+        <a class="btn btn-secondary" href="https://github.com/HalvorLande/three-laws-program/blob/main/papers/physics/errata.md" target="_blank" rel="noopener">Errata &amp; Audit Log &#8599;</a>
+        <a class="btn btn-secondary" href="https://github.com/HalvorLande/three-laws-program/tree/main/proofs/agda/Opus" target="_blank" rel="noopener">Agda Physics Proofs &#8599;</a>
+        <a class="btn btn-secondary" href="https://github.com/HalvorLande/three-laws-program/blob/main/docs/toe_sprint8_2026_12/frozen_s8/1_chain.md" target="_blank" rel="noopener">79-Result Chain &#8599;</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>The Three Laws &amp; Two Laws Program</strong><br>
+      Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon &amp; GPT-6.3 Astra &middot; December 2026 release.
+    </div>
+    <div>
+      Papers &amp; text: <a href="https://github.com/HalvorLande/three-laws-program/blob/main/LICENSE" target="_blank" rel="noopener">CC BY 4.0</a> &middot;
+      Code &amp; proofs: <a href="https://github.com/HalvorLande/three-laws-program/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a> &middot;
+      <a href="https://github.com/HalvorLande/three-laws-program" target="_blank" rel="noopener">GitHub Repository &#8599;</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Top reading progress indicator
+  const bar = document.getElementById('progressBar');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  }, { passive: true });
+
+  // Paper library filter tabs
+  const tabs = document.querySelectorAll('.filter-tab');
+  const cards = document.querySelectorAll('#paperGrid .paper-card');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.filter;
+      tabs.forEach(t => {
+        t.classList.toggle('active', t === tab);
+        t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+      });
+      cards.forEach(c => {
+        const show = target === 'all' || c.dataset.group === target;
+        c.classList.toggle('hidden', !show);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

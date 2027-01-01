@@ -1,6 +1,6 @@
 # Four papers on physics
 
-25 December 2026 · Halvor S. Lande, Claude Opus 5.6 and Gemini 4.0 Neon
+25 December 2026 · Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon and GPT-6.3 Astra
 
 What would physics look like if the world were only ever met from within, by viewpoints that can hold a finite amount? These papers start from three short laws and two facts about our world, and ask how much of known physics follows. They can be read without the other papers of the program.
 

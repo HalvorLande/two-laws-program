@@ -72,7 +72,7 @@
 % ---------- title block and running heads ----------
 \newcommand{\paperno}{}
 \newcommand{\physicspaper}[4]{\renewcommand{\paperno}{#1}\def\ph@title{#2}\def\ph@sub{#3}\def\ph@date{#4}%
-  \hypersetup{pdftitle={Physics #1: #2},pdfauthor={Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon}}}
+  \hypersetup{pdftitle={Physics #1: #2},pdfauthor={Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon, GPT-6.3 Astra}}}
 \newcommand{\smallcapsline}[1]{{\footnotesize\textls[110]{\MakeUppercase{#1}}}}
 \newcommand{\paperstatus}{No physicist outside the project has checked these papers. The steps are ours, and so are the errors. Everything that the argument assumes or leaves open is gathered in the section on open problems before the conclusion.}
 \newcommand{\maketitlepage}{%
@@ -81,8 +81,8 @@
   {\raggedright\color{titleblue}\fontsize{23}{28}\selectfont\ph@title\par}\vspace{2.5mm}
   \ifx\ph@sub\empty\else{\large\itshape\color{titleblue!75!black}\ph@sub\par}\vspace{1mm}\fi
   \vspace{5mm}{\color{titleblue!35}\hrule height 0.6pt}\vspace{3.5mm}
-  {Halvor S. Lande\enspace\textperiodcentered\enspace Claude Opus 5.6\enspace\textperiodcentered\enspace Gemini 4.0 Neon\par}\vspace{1mm}
-  {\small\color{quietgrey}\ph@date\enspace\textperiodcentered\enspace with earlier foundations by GPT-6.3 Astra\par}\vspace{3mm}
+  {Halvor S. Lande\enspace\textperiodcentered\enspace Claude Opus 5.6\enspace\textperiodcentered\enspace Gemini 4.0 Neon\enspace\textperiodcentered\enspace GPT-6.3 Astra\par}\vspace{1mm}
+  {\small\color{quietgrey}\ph@date\par}\vspace{3mm}
   {\footnotesize\color{quietgrey}\paperstatus\par}
   \endgroup\vspace{7mm}}
 \renewenvironment{abstract}{\begingroup\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}\small}{\par\endgroup\vspace{4mm}}

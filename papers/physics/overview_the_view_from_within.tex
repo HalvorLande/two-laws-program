@@ -4,15 +4,15 @@
 % Custom header and title page for the plain-language overview paper
 \makeatletter
 \newcommand{\overviewpaper}[3]{\def\ov@title{#1}\def\ov@sub{#2}\def\ov@date{#3}%
-  \hypersetup{pdftitle={#1: #2},pdfauthor={Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon}}}
+  \hypersetup{pdftitle={#1: #2},pdfauthor={Halvor S. Lande, Claude Opus 5.6, Gemini 4.0 Neon, GPT-6.3 Astra}}}
 \renewcommand{\maketitlepage}{%
   \thispagestyle{plain}\begingroup\setlength{\parindent}{0pt}\RaggedRight
   {\color{accentteal}\smallcapsline{The Three Laws\enspace\textperiodcentered\enspace Plain-Language Overview}\par}\vspace{5mm}
   {\raggedright\color{titleblue}\fontsize{24}{29}\selectfont\ov@title\par}\vspace{2.5mm}
   {\large\itshape\color{titleblue!75!black}\ov@sub\par}\vspace{5mm}
   {\color{titleblue!35}\hrule height 0.6pt}\vspace{3.5mm}
-  {Halvor S. Lande\enspace\textperiodcentered\enspace Claude Opus 5.6\enspace\textperiodcentered\enspace Gemini 4.0 Neon\par}\vspace{1mm}
-  {\small\color{quietgrey}\ov@date\enspace\textperiodcentered\enspace with earlier foundations by GPT-6.3 Astra\par}\vspace{3mm}
+  {Halvor S. Lande\enspace\textperiodcentered\enspace Claude Opus 5.6\enspace\textperiodcentered\enspace Gemini 4.0 Neon\enspace\textperiodcentered\enspace GPT-6.3 Astra\par}\vspace{1mm}
+  {\small\color{quietgrey}\ov@date\par}\vspace{3mm}
   {\footnotesize\color{quietgrey}Draft overview of the four physics papers and the wider Three Laws program. No physicist outside the project has checked the argument yet. Everything assumed, left open, or currently challenged by data is gathered in the open-problems section before the conclusion.\par}
   \endgroup\vspace{6mm}}
 \makeatother
@@ -220,7 +220,7 @@ Three laboratory experiments strike much deeper:
 
 \subsection{How this work was built, and what failed}
 
-Because these papers are written for open web and repository publication rather than hiding behind anonymous conventions, Physics IV also documents how the program was actually constructed: by one human author working in structured, adversarial turns with several frontier language models (Claude Opus 5.6, Gemini 4.0 Neon, and earlier GPT-6.3 Astra), audited by independent zero-context readers and formal scripts.
+Because these papers are written for open web and repository publication rather than hiding behind anonymous conventions, Physics IV also documents how the program was actually constructed: by one human author working in structured, adversarial turns with several frontier language models (Claude Opus 5.6, Gemini 4.0 Neon, and GPT-6.3 Astra), audited by independent zero-context readers and formal scripts.
 
 Just as important as the 79 results that survived are the \textbf{487 claims we withdrew} across Sprints 1--8, plus \textbf{93} in Sprints 11--15 and \textbf{240 more} across the follow-up audits of Sprints 16--23 (820 total), whenever a proof broke, a toy shortcut failed, or a stronger counterexample appeared. Keeping the graveyard open alongside the theorems lets any outside reader see where the ice held and where it cracked.
 
